@@ -1,11 +1,13 @@
 # Lean Formalizations
 
-A public collection of Lean 4 formalizations accompanying mathematical research papers. Each paper has one directory at the repository root, with its own pinned toolchain, dependencies, proof sources, and verification instructions. Where applicable, the directory will also contain a separate Palomar Challenge, Solution, and Comparator configuration.
+A public collection of Lean 4 formalizations accompanying mathematical research papers, organized as the dedicated source repository for Palomar submissions. Each paper has one directory at the repository root, with its own pinned toolchain, dependencies, proof sources, and verification instructions. Where applicable, the directory will also contain a separate Palomar Challenge, Solution, and Comparator configuration.
 
 | Paper | Formalization | Palomar registration |
 |---|---|---|
 | A Sharp Density Threshold for Fractal Uncertainty on Nonconsecutive Porous Scales | [Paper directory](a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) | Preparation in progress |
 | [Supremum Bounds for Weighted Complete Sequences](https://hexagonmath.org/2612.07582v1) | [Paper directory](supremum-bounds-for-weighted-complete-sequences/) | Pending |
+
+| [A three-level proof of the dimension-free John–Nirenberg inequality for cubes](https://hexagonmath.org/2612.05986v2) | [Paper directory](a-dimension-free-john-nirenberg-inequality-for-cubes/) · [independently replayed source](https://github.com/alizeisnotalice/john-nirenberg-lean/tree/2654e94e5a836340e56eef55e289d69620d6646a) | Source mirrored; Palomar intake pending |
 
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
