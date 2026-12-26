@@ -1,0 +1,77 @@
+version: v0.4
+project:
+  name: A sharp density threshold for fractal uncertainty on nonconsecutive porous scales
+  description: For physical ball porosity and frequency line porosity on arbitrary global dyadic scales
+    of densities a and b, the project targets uniform fractal uncertainty power decay when a+b > 1.
+    It includes counterexamples with a fixed positive norm ratio when a+b ≤ 1, a weighted continuation
+    estimate and a refinement measuring the mass of partially populated hole cells.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42A38
+    - 42B37
+    - 28A80
+    - 35P20
+sources:
+  - title: A sharp density threshold for fractal uncertainty on nonconsecutive porous scales
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08029v1
+    type: paper
+    location: https://hexagonmath.org/2612.08029v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: A simple proof of the fractal uncertainty principle over ℝᵈ
+    authors:
+      - V. Badalucco
+      - L. Franchi
+    type: paper
+    location: https://arxiv.org/abs/2612.35433v1
+    relationship: formalizes
+    note: The single-scale continuation estimate is a mathematical input and a target of the simultaneous
+      choice of constants.
+    id: https://arxiv.org/abs/2612.35433v1
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/8ffdec1ae5883e61fe7d375d686cfecc0be67418/Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.08029v1 include Theorem 1.1, Lemma 2.1, Lemma 3.1, Proposition
+    4.1, Proposition 4.2, Lemma 5.1. The auxiliary joint-constants target includes the single-scale
+    input of Badalucco and Franchi and a simultaneous choice of constants. All six numbered statements
+    and this joint target are listed in comparator.json.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI ChatGPT. The earlier proof development
+        also involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      models:
+        - GPT-6.3 Astra
+      framework: OpenAI Codex
+      tool_setup: OpenAI Codex and GPT-6.3 Astra agents worked on independent Challenge statements,
+        proof migration, adaptation to the target Lean and Mathlib versions, and automated checks.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The shared constants and the single-scale estimate are linked by the jointConstants target.
+    The chain lemma is numbered 2.1 in the cited preprint.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No human review or
+    peer review of this comparison is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

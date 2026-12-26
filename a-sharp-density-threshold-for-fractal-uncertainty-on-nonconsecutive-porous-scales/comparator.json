@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR493.theorem_1_1",
+    "PalomarR493.lemma_2_1",
+    "PalomarR493.lemma_3_1",
+    "PalomarR493.proposition_4_1",
+    "PalomarR493.proposition_4_2",
+    "PalomarR493.lemma_5_1",
+    "PalomarR493.jointConstants"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

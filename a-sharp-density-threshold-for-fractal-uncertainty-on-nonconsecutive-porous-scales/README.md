@@ -1,7 +1,51 @@
-# A Sharp Density Threshold for Fractal Uncertainty on Nonconsecutive Porous Scales
+# A sharp density threshold for fractal uncertainty on nonconsecutive porous scales
 
-Yibo Peng, Haotian Tang, Zhihao Zheng.
+## Original paper
 
-The previous Lean 4.20 source and statement coverage audit are available at the [fixed public PTZ-Lean revision](https://github.com/alizeisnotalice/PTZ-Lean/tree/8ffdec1ae5883e61fe7d375d686cfecc0be67418/Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales).
+Yibo Peng<sup>1</sup>, Haotian Tang<sup>1</sup>, Zhihao Zheng<sup>2</sup>
 
-This directory will contain the port to the newer Lean module system and a separately auditable Challenge/Solution pair for Palomar. This scaffold has not yet been verified by Comparator or registered with Palomar.
+<sup>1</sup> School of Mathematical Sciences, Beijing Normal University, Beijing, China
+
+<sup>2</sup> School of Physics and Astronomy, Beijing Normal University, Beijing, China
+
+[Hexagon 2612.08029v1](https://hexagonmath.org/2612.08029v1)
+
+## Lean formalization
+
+**Zhihao Zheng** is the sole author and responsible maintainer of the formalization.
+The code is licensed under Apache-2.0.
+
+This project builds on the [earlier PTZ-Lean development](https://github.com/alizeisnotalice/PTZ-Lean/tree/8ffdec1ae5883e61fe7d375d686cfecc0be67418/Papers/a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales).
+The earlier proof work involved AI assistance. OpenAI Codex and GPT-6.3 Astra agents
+helped prepare independent Challenge statements, migrate the proofs, adapt the code
+to the target Lean and Mathlib versions, and run automated checks.
+No completed review or human verification is claimed.
+
+## Comparison targets
+
+[Statement alignment](STATEMENT-ALIGNMENT.md) relates the source paper to
+[Challenge.lean](Challenge.lean). Its intentional theorem placeholders specify
+the comparison tasks. The [Solution](Solution.lean) supplies proofs under the same names. [Comparator](comparator.json) selects the following
+declarations.
+
+- `PalomarR493.theorem_1_1`
+- `PalomarR493.lemma_2_1`
+- `PalomarR493.lemma_3_1`
+- `PalomarR493.proposition_4_1`
+- `PalomarR493.proposition_4_2`
+- `PalomarR493.lemma_5_1`
+- `PalomarR493.jointConstants`
+
+## Reproduction
+
+Lean is pinned to leanprover/lean4:v4.38.0-rc2. The dependency manifest fixes
+[Mathlib](https://github.com/leanprover-community/mathlib4/tree/b388042a3844422c2f0c29bb40a8c3c0595befce)
+and the other libraries. See the [repository license](../LICENSE).
+
+From a clean checkout with the pinned toolchain, Git, Python 3.11 or later and
+the operating system sandbox, run `python3 scripts/verify.py OUT` in this directory.
+Choose an unused directory outside the checkout for OUT. The script records
+source hashes, command output, axiom lists, and the sandboxed Comparator report.
+
+
+The [repository index](../README.md) tracks registration separately from the local checks.
