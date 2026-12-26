@@ -7,6 +7,7 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 | [A Sharp Density Threshold for Fractal Uncertainty on Nonconsecutive Porous Scales](https://hexagonmath.org/2612.08029v1) | [Paper directory](a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/) · [Comparison targets](a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/comparator.json) | Pending |
 | [Supremum Bounds for Weighted Complete Sequences](https://hexagonmath.org/2612.07582v1) | [Paper directory](supremum-bounds-for-weighted-complete-sequences/) | Pending |
 | [A three-level proof of the dimension-free John–Nirenberg inequality for cubes](https://hexagonmath.org/2612.05986v2) | [Paper directory](a-dimension-free-john-nirenberg-inequality-for-cubes/) · [independently replayed source](https://github.com/alizeisnotalice/john-nirenberg-lean/tree/2654e94e5a836340e56eef55e289d69620d6646a) | Pending |
+| [Capacity in Drury-Arveson Space](https://hexagonmath.org/2612.07285v3) | [Paper directory](capacity-in-drury-arveson-space/) | Pending |
 
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R144.theorem_1_1",
+    "PTZ.R144.lemma_2_1",
+    "PTZ.R144.lemma_2_2",
+    "PTZ.R144.lemma_3_1",
+    "PTZ.R144.lemma_3_2",
+    "PTZ.R144.proposition_3_3",
+    "PTZ.R144.lemma_4_1",
+    "PTZ.R144.proposition_5_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

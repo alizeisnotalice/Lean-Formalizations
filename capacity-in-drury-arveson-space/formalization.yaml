@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Capacity in Drury–Arveson Space
+  description: On the unit ball of a separable complex Hilbert space, the project targets a capacity
+    criterion for finite positive Carleson measures on the Drury–Arveson space. The squared embedding
+    norm lies between the optimal compact-set testing constant and 17286 times that constant, independently
+    of dimension. The capacity uses the real part of the reproducing kernel.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.FA
+    - math.CV
+  msc2020:
+    - 46E22
+    - 47B32
+    - 31C15
+sources:
+  - title: Capacity in Drury–Arveson Space
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07285v3
+    type: paper
+    location: https://hexagonmath.org/2612.07285v3
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: A problem
+    authors:
+      - N. Arcozzi
+    type: other
+    location: https://doi.org/10.4171/OWR/2010/49
+    relationship: background
+    note: Problem 1 in the list of open problems, Oberwolfach Report 49/2010, pp. 2868–2869. The source
+      addresses the Carleson-measure question.
+    id: https://doi.org/10.4171/OWR/2010/49
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/5547d3894961b527dd9b1221aadef4aabeea79ca/Papers/capacity-in-drury-arveson-space
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07285v3 include Theorem 1.1, Lemma 2.1, Lemma 2.2, Lemma
+    3.1, Lemma 3.2, Proposition 3.3, Lemma 4.1, Proposition 5.1. The multiplier characterization is
+    outside the scope of the source result.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex and OpenAI ChatGPT. The earlier proof
+        development also involved AI assistance. Its full model history and allocation of work are
+        unavailable.
+    - method: agent
+      models:
+        - GPT-6.3 Astra
+      framework: OpenAI Codex
+      tool_setup: OpenAI Codex and GPT-6.3 Astra agents worked on independent Challenge statements,
+        proof migration, adaptation to the target Lean and Mathlib versions, and automated checks.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: Finite Gram tests describe the squared norm in the completed kernel span. The
+    formalization uses the least admissible squared radius and permits infinity. It specifies
+    integrals of sections by their pointwise evaluations and proves membership and a norm identity.
+    The comparison does not include a separate construction of the Bochner integral or the
+    multiplier characterization.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The authorship and statement map are documented. Automated proof checks do not constitute
+    human review or peer review. No human reviewer is listed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

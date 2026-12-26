@@ -1,5 +1,5 @@
 name: Palomar preflight
-run-name: 'Palomar full check for a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales at ${{ github.sha }}'
+run-name: 'Palomar full check for capacity-in-drury-arveson-space at ${{ github.sha }}'
 on:
   workflow_dispatch:
 permissions:
@@ -11,7 +11,7 @@ jobs:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: 'e6254aed82dfc3bace3b4a7109c2c29a1cca56e8'
-      request_id: 'pf72694f99aa'
+      request_id: 'pf1887783508'
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"project_path":"a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales","comparator_config_path":"a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/comparator.json","formalization_metadata_path":"a-sharp-density-threshold-for-fractal-uncertainty-on-nonconsecutive-porous-scales/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"project_path":"capacity-in-drury-arveson-space","comparator_config_path":"capacity-in-drury-arveson-space/comparator.json","formalization_metadata_path":"capacity-in-drury-arveson-space/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
