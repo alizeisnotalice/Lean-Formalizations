@@ -1,0 +1,17 @@
+name: Palomar preflight
+run-name: 'Palomar full check for supremum-bounds-for-weighted-complete-sequences at ${{ github.sha }}'
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 'e6254aed82dfc3bace3b4a7109c2c29a1cca56e8'
+      request_id: 'pfc564a46904'
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"supremum-bounds-for-weighted-complete-sequences","comparator_config_path":"supremum-bounds-for-weighted-complete-sequences/comparator.json","formalization_metadata_path":"supremum-bounds-for-weighted-complete-sequences/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'

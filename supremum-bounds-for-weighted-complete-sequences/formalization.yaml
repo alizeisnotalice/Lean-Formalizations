@@ -1,0 +1,76 @@
+version: v0.4
+project:
+  name: Supremum Bounds for Weighted Complete Sequences
+  description: Given a complete sequence in a separable real or complex Hilbert space and A > 0, the
+    target is a choice of finite weights above prescribed positive lower limits for which the supremum
+    of weighted coefficient magnitudes dominates √A times the vector norm. On the domain of bounded
+    weighted coefficients the project also targets absolute reconstruction with total synthesis norm
+    at most 1/√A and compactness properties of that domain.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.FA
+  msc2020:
+    - 42C15
+    - 46C05
+sources:
+  - title: Supremum Bounds for Weighted Complete Sequences
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07582v1
+    type: paper
+    location: https://hexagonmath.org/2612.07582v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Weighted frames, weighted lower semi frames and unconditionally convergent multipliers
+    authors:
+      - P. Balazs
+      - R. Corso
+      - D. T. Stoeva
+    type: paper
+    location: https://doi.org/10.1007/s00041-025-10216-0
+    relationship: background
+    note: Conjecture 3.1 is the starting point for the supremum estimate.
+    id: https://doi.org/10.1007/s00041-025-10216-0
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/f5cc0136d54d2e082a392f48f326d5a391f86f82/Papers/supremum-bounds-for-weighted-complete-sequences
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07582v1 include Theorem 1.1, Lemma 2.1, Proposition 5.1.
+    Theorem 1.1 includes (4.2) for the same witnesses. Proposition 5.1 is proved for every positive
+    weight sequence and synthesis family satisfying (1.2) and (1.3).
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      models:
+        - GPT-6.3 Astra
+      framework: OpenAI Codex
+      tool_setup: OpenAI Codex and GPT-6.3 Astra agents worked on independent Challenge statements,
+        proof migration, adaptation to the target Lean and Mathlib versions, and automated checks.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: Lean labels start at zero. Inner products use the second argument for the linear variable.
+    Proposition 5.1 identifies the domain by a linear isometry onto its exact range with the stated
+    coefficient norm. See STATEMENT-ALIGNMENT.md for the complete correspondence.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No human review or
+    peer review of this comparison is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
