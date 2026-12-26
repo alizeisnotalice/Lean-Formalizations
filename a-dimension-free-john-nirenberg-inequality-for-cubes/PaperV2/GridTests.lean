@@ -1,4 +1,8 @@
-import PaperV2.GridCore
+module
+
+public import PaperV2.GridCore
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2

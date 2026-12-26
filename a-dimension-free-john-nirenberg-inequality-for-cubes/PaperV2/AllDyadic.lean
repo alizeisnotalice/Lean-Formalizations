@@ -1,5 +1,9 @@
-import JohnNirenberg.TreeEstimate
-import Mathlib.Analysis.Normed.Module.RCLike.Real
+module
+
+public import JohnNirenberg.TreeEstimate
+public import Mathlib.Analysis.Normed.Module.RCLike.Real
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Set Metric

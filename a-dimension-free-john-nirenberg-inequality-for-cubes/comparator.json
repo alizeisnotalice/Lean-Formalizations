@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q19.theorem_1_1",
+    "Q19.proposition_2_1",
+    "Q19.proposition_3_1",
+    "Q19.proposition_3_2",
+    "Q19.proposition_3_3",
+    "Q19.lemma_3_4",
+    "Q19.remark_3_5",
+    "Q19.lemma_4_1",
+    "Q19.lemma_4_2",
+    "Q19.lemma_5_1",
+    "Q19.lemma_5_2",
+    "Q19.lemma_6_1",
+    "Q19.lemma_6_2",
+    "Q19.lemma_7_1",
+    "Q19.lemma_7_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

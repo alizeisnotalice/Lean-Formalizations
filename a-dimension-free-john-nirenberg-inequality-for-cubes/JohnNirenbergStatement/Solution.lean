@@ -51,10 +51,10 @@ theorem answer : Question :=
 
 end JohnNirenbergStatement
 
-/-- info: 'JohnNirenbergStatement.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
-#guard_msgs in
-#print axioms JohnNirenbergStatement.explicit_bound
+/- info: 'JohnNirenbergStatement.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+-- Exact message guard moved to the standalone auxiliary audit.
+-- Auxiliary axiom audit in scripts/auxiliary.json
 
-/-- info: 'JohnNirenbergStatement.answer' depends on axioms: [propext, Classical.choice, Quot.sound] -/
-#guard_msgs in
-#print axioms JohnNirenbergStatement.answer
+/- info: 'JohnNirenbergStatement.answer' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+-- Exact message guard moved to the standalone auxiliary audit.
+-- Auxiliary axiom audit in scripts/auxiliary.json

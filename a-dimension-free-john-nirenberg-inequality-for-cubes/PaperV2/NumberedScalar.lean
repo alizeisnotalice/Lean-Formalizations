@@ -1,7 +1,11 @@
-import JohnNirenberg
-import JohnNirenberg.Rows.Grid19
-import JohnNirenberg.Rows.Grid20
-import JohnNirenberg.Rows.Grid21
+module
+
+public import JohnNirenberg
+public import JohnNirenberg.Rows.Grid19
+public import JohnNirenberg.Rows.Grid20
+public import JohnNirenberg.Rows.Grid21
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2

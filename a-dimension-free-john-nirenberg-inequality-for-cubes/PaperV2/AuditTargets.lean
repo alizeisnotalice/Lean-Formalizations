@@ -1,5 +1,9 @@
-import PaperV2.LiteralTargets
-import PaperV2.FamilyPacking
+module
+
+public import PaperV2.LiteralTargets
+public import PaperV2.FamilyPacking
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2

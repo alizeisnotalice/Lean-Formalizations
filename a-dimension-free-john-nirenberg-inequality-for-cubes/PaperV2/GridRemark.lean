@@ -1,5 +1,9 @@
-import PaperV2.FamilyPacking
-import JohnNirenberg
+module
+
+public import PaperV2.FamilyPacking
+public import JohnNirenberg
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2

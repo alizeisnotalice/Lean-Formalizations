@@ -1,4 +1,8 @@
-import PaperV2.ProductVarianceBase
+module
+
+public import PaperV2.ProductVarianceBase
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2.Product

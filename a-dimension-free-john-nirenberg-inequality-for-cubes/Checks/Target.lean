@@ -1,4 +1,8 @@
-import JohnNirenberg.Basic
+module
+
+public import JohnNirenberg.Basic
+
+@[expose] public section
 open MeasureTheory Metric
 open scoped ENNReal
 

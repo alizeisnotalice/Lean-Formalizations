@@ -1,5 +1,9 @@
-import PaperV2.FamilyTensor
-import PaperV2.GridTests
+module
+
+public import PaperV2.FamilyTensor
+public import PaperV2.GridTests
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2

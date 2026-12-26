@@ -1,0 +1,442 @@
+[
+  {
+    "module": "Checks.Final",
+    "source": "Checks/Final.lean",
+    "lines": [
+      17,
+      21,
+      25
+    ],
+    "names": [
+      "JohnNirenberg.dimensionFree",
+      "JohnNirenberg.johnNirenberg",
+      "JohnNirenberg.exists_constants"
+    ],
+    "expected_axioms": [
+      {
+        "name": "JohnNirenberg.dimensionFree",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.johnNirenberg",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.exists_constants",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "Checks.Progress",
+    "source": "Checks/Progress.lean",
+    "lines": [
+      7,
+      8,
+      9,
+      10,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "names": [
+      "JohnNirenberg.dimensionFree",
+      "JohnNirenberg.johnNirenberg",
+      "JohnNirenberg.exists_constants",
+      "JohnNirenberg.Three.tensorEstimate",
+      "JohnNirenberg.Three.dimensionFree_of_parents",
+      "JohnNirenberg.Mesh.comparison_all",
+      "JohnNirenberg.Law.gap_convex",
+      "JohnNirenberg.Masks.boolean_moment",
+      "JohnNirenberg.Masks.Change.norm_bound",
+      "JohnNirenberg.Masks.comparisons",
+      "JohnNirenberg.Three.tangent",
+      "JohnNirenberg.Three.grid_bound",
+      "JohnNirenberg.Three.mass",
+      "JohnNirenberg.Three.Entropy.product_bound",
+      "JohnNirenberg.Three.sensitivity_le",
+      "JohnNirenberg.Three.scalar_energy",
+      "JohnNirenberg.Three.parent_energy",
+      "JohnNirenberg.Three.pairing_lower",
+      "JohnNirenberg.Three.parents",
+      "JohnNirenberg.Three.dimensionFree_of_tensor"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "JohnNirenbergStatement.Solution",
+    "source": "JohnNirenbergStatement/Solution.lean",
+    "lines": [
+      56,
+      60
+    ],
+    "names": [
+      "JohnNirenbergStatement.explicit_bound",
+      "JohnNirenbergStatement.answer"
+    ],
+    "expected_axioms": [
+      {
+        "name": "JohnNirenbergStatement.explicit_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenbergStatement.answer",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "PaperV2",
+    "source": "PaperV2.lean",
+    "lines": [
+      15,
+      16,
+      21,
+      22,
+      27,
+      28,
+      33,
+      34,
+      39,
+      40,
+      45,
+      46,
+      51,
+      52,
+      57,
+      58,
+      63,
+      64,
+      69,
+      70,
+      75,
+      76,
+      81,
+      82,
+      87,
+      88,
+      93,
+      94,
+      99,
+      100,
+      105,
+      106,
+      111,
+      112,
+      117,
+      118,
+      123,
+      124,
+      129,
+      130,
+      135,
+      136,
+      141,
+      142,
+      147,
+      148,
+      153,
+      154,
+      159,
+      160,
+      165,
+      166
+    ],
+    "names": [
+      "JohnNirenbergStatement.explicit_bound",
+      "JohnNirenbergStatement.explicit_bound",
+      "JohnNirenbergStatement.answer",
+      "JohnNirenbergStatement.answer",
+      "JohnNirenberg.PaperV2.arbitrary_packing",
+      "JohnNirenberg.PaperV2.arbitrary_packing",
+      "JohnNirenberg.Three.mass",
+      "JohnNirenberg.Three.mass",
+      "JohnNirenberg.Three.parent_energy",
+      "JohnNirenberg.Three.parent_energy",
+      "JohnNirenberg.PaperV2.weighted_error_strict",
+      "JohnNirenberg.PaperV2.weighted_error_strict",
+      "JohnNirenberg.PaperV2.arbitrary_tensor",
+      "JohnNirenberg.PaperV2.arbitrary_tensor",
+      "JohnNirenberg.PaperV2.pairing_literal",
+      "JohnNirenberg.PaperV2.pairing_literal",
+      "JohnNirenberg.PaperV2.grid_remark",
+      "JohnNirenberg.PaperV2.grid_remark",
+      "JohnNirenberg.PaperV2.mask_literal",
+      "JohnNirenberg.PaperV2.mask_literal",
+      "JohnNirenberg.Masks.boolean_moment",
+      "JohnNirenberg.Masks.boolean_moment",
+      "JohnNirenberg.PaperV2.tangent_literal",
+      "JohnNirenberg.PaperV2.tangent_literal",
+      "JohnNirenberg.PaperV2.flow_literal",
+      "JohnNirenberg.PaperV2.flow_literal",
+      "JohnNirenberg.PaperV2.triple_literal",
+      "JohnNirenberg.PaperV2.triple_literal",
+      "JohnNirenberg.PaperV2.scalar_literal",
+      "JohnNirenberg.PaperV2.scalar_literal",
+      "JohnNirenberg.PaperV2.Product.weighted_product_variance_literal",
+      "JohnNirenberg.PaperV2.Product.weighted_product_variance_literal",
+      "JohnNirenberg.PaperV2.cut_literal",
+      "JohnNirenberg.PaperV2.cut_literal",
+      "JohnNirenberg.PaperV2.cut_outside",
+      "JohnNirenberg.PaperV2.cut_outside",
+      "JohnNirenberg.PaperV2.selected_union_volume",
+      "JohnNirenberg.PaperV2.selected_union_volume",
+      "JohnNirenberg.PaperV2.arbitrary_packing_unions",
+      "JohnNirenberg.PaperV2.arbitrary_packing_unions",
+      "JohnNirenberg.PaperV2.hold_erasePath",
+      "JohnNirenberg.PaperV2.hold_erasePath",
+      "JohnNirenberg.PaperV2.oneBasedSlice_succ",
+      "JohnNirenberg.PaperV2.oneBasedSlice_succ",
+      "JohnNirenberg.PaperV2.edge_literal",
+      "JohnNirenberg.PaperV2.edge_literal",
+      "JohnNirenberg.PaperV2.jump_energy_literal",
+      "JohnNirenberg.PaperV2.jump_energy_literal",
+      "JohnNirenberg.PaperV2.horizon_literal",
+      "JohnNirenberg.PaperV2.horizon_literal",
+      "JohnNirenberg.PaperV2.cut_stays_outside",
+      "JohnNirenberg.PaperV2.cut_stays_outside"
+    ],
+    "expected_axioms": [
+      {
+        "name": "JohnNirenbergStatement.explicit_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenbergStatement.answer",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.arbitrary_packing",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.Three.mass",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.Three.parent_energy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.weighted_error_strict",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.arbitrary_tensor",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.pairing_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.grid_remark",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.mask_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.Masks.boolean_moment",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.tangent_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.flow_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.triple_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.scalar_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.Product.weighted_product_variance_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.cut_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.cut_outside",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.selected_union_volume",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.arbitrary_packing_unions",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.hold_erasePath",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.oneBasedSlice_succ",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.edge_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.jump_energy_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.horizon_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "JohnNirenberg.PaperV2.cut_stays_outside",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  }
+]

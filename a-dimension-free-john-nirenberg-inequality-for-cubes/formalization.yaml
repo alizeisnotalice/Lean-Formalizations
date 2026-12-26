@@ -1,80 +1,98 @@
-title: A dimension-free John–Nirenberg inequality for cubes
-problem:
-  source: "https://arxiv.org/pdf/1702.00602#page=2"
-  label: "Question J-N"
-  scope: "Finite axis-parallel cubes in all positive dimensions with Lebesgue measure"
-  seminorm: "Supremum of mean absolute deviations on all positive-side subcubes"
-  tail: "Strict, two-sided, centered at the mean"
-  constants:
-    prefactor: 2
-    exponential_rate: "log(2)/2^20"
-  exclusions:
-    - Optimality of the constants
-    - Other geometric bases
-    - The separate John–Strömberg pair problem
-prover:
-  lean: "4.36.0"
-  mathlib: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
-  allowed_axioms: [propext, Classical.choice, Quot.sound]
-statement_module: JohnNirenbergStatement.Challenge
-solution_module: JohnNirenbergStatement.Solution
-results:
-  - statement: JohnNirenbergStatement.Explicit
-    proof: JohnNirenbergStatement.explicit_bound
-    library_theorem: JohnNirenberg.johnNirenberg
-  - statement: JohnNirenbergStatement.Question
-    proof: JohnNirenbergStatement.answer
-    library_theorem: JohnNirenberg.exists_constants
-  - statement: JohnNirenberg.DimensionFree
-    proof: JohnNirenberg.dimensionFree
-checks:
-  - lake build
-  - lake env lean Checks/Progress.lean
-  - lake env leanchecker --fresh JohnNirenbergStatement.Solution
-finite_data:
-  centered_moment_intervals: 352
-  grid_steps: 45
-  verification: "Lean kernel reduction on integer witnesses"
-assistance: "OpenAI Codex assisted with the mathematics and the Lean formalization."
-
-
-paper_v2:
-  source: "https://hexagonmath.org/2612.05986v2"
-  baseline_commit: "4f973a7be52bab38ecfd4513e39e006464e5b7c9"
-  numbered_results: 15
-  theorem_proposition_lemma_count: 14
-  numbered_remark_count: 1
-  scope_map: "RESULT_MAP.md"
-  verification_module: PaperV2
-  exact_rate: "log(2)/2^20"
-  prefactor: 2
-  additional_results:
-    - {label: "Proposition 2.1", proof: JohnNirenberg.PaperV2.arbitrary_packing}
-    - {label: "Proposition 3.1", proof: JohnNirenberg.Three.mass}
-    - {label: "Proposition 3.2", proof: JohnNirenberg.Three.parent_energy}
-    - {label: "Proposition 3.2 strict error", proof: JohnNirenberg.PaperV2.weighted_error_strict}
-    - {label: "Proposition 3.3", proof: JohnNirenberg.PaperV2.arbitrary_tensor}
-    - {label: "Lemma 3.4", proof: JohnNirenberg.PaperV2.pairing_literal}
-    - {label: "Remark 3.5", proof: JohnNirenberg.PaperV2.grid_remark}
-    - {label: "Lemma 4.1", proof: JohnNirenberg.PaperV2.mask_literal}
-    - {label: "Lemma 4.2", proof: JohnNirenberg.Masks.boolean_moment}
-    - {label: "Lemma 5.1", proof: JohnNirenberg.PaperV2.tangent_literal}
-    - {label: "Lemma 5.2", proof: JohnNirenberg.PaperV2.flow_literal}
-    - {label: "Lemma 6.1", proof: JohnNirenberg.PaperV2.triple_literal}
-    - {label: "Lemma 6.2", proof: JohnNirenberg.PaperV2.scalar_literal}
-    - {label: "Lemma 7.1", proof: JohnNirenberg.PaperV2.Product.weighted_product_variance_literal}
-    - {label: "Lemma 7.2", proof: JohnNirenberg.PaperV2.cut_literal}
-    - {label: "Lemma 7.2 exterior cuts", proof: JohnNirenberg.PaperV2.cut_outside}
-  literal_representation_checks:
-    - JohnNirenberg.PaperV2.selected_union_volume
-    - JohnNirenberg.PaperV2.arbitrary_packing_unions
-    - JohnNirenberg.PaperV2.hold_erasePath
-    - JohnNirenberg.PaperV2.oneBasedSlice_succ
-    - JohnNirenberg.PaperV2.edge_literal
-    - JohnNirenberg.PaperV2.jump_energy_literal
-    - JohnNirenberg.PaperV2.horizon_literal
-    - JohnNirenberg.PaperV2.cut_stays_outside
-  checks:
-    - lake build
-    - lake env lean PaperV2.lean
-    - python3 Tools/replay_v2_checked.py
+version: v0.4
+project:
+  name: A three-level proof of the dimension-free John–Nirenberg inequality for cubes
+  description: For every axis-parallel cube Q in dimension d ≥ 1 and real integrable f with 0 < B_Q(f)
+    < ∞, let B_Q(f) be the supremum of the mean absolute oscillation over all subcubes, including
+    Q. For every λ > 0 the target bound for the relative measure of |f−f_Q| > λ is 2 exp(−((log 2)/2^20)
+    λ/B_Q(f)), independently of d. The project includes a countable family of sufficient oscillation
+    tests, a packing estimate, random restriction inequalities and the parent energy estimates used
+    in the three-level argument.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+    - math.PR
+  msc2020:
+    - 42B35
+    - 42C10
+    - 60G42
+sources:
+  - title: A three-level proof of the dimension-free John–Nirenberg inequality for cubes
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.05986v2
+    location: https://hexagonmath.org/2612.05986v2
+    type: paper
+    relationship: formalizes
+    note: The comparison targets use the numbered statements in this version of the preprint. No separate
+      priority claim is made.
+  - title: On functions of bounded mean oscillation
+    authors:
+      - F. John
+      - L. Nirenberg
+    type: paper
+    location: Comm. Pure Appl. Math. 14 (1961), no. 3, 415–426
+    relationship: background
+    note: The original exponential tail estimate for bounded mean oscillation on cubes.
+  - title: Unions of cubes in ℝⁿ, combinatorics in ℤⁿ and the John–Nirenberg and John–Strömberg inequalities
+    authors:
+      - M. Cwikel
+    type: paper
+    id: https://arxiv.org/abs/1702.00602
+    location: Indag. Math. (N.S.) 31 (2020), no. 5, 767–790
+    relationship: background
+    note: The primary source identifies Question J-N as the dimension-free problem for cubes.
+  - title: A new look at the John–Nirenberg and John–Strömberg theorems for BMO
+    authors:
+      - M. Cwikel
+      - Y. Sagher
+      - P. Shvartsman
+    type: paper
+    location: J. Funct. Anal. 263 (2012), no. 1, 129–166
+    relationship: background
+    note: The source distinguishes its result from a geometric condition for general disjoint sets.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/john-nirenberg-lean/tree/2654e94e5a836340e56eef55e289d69620d6646a
+    relationship: builds-on
+    note: The project builds on the numbered results in the dedicated Lean repository at this revision.
+      This revision is later than the implementation linked in Appendix C of the paper.
+status:
+  scope: Comparison targets in Hexagon 2612.05986v2 include Theorem 1.1, Proposition 2.1,
+    Proposition 3.1, Proposition 3.2, Proposition 3.3, Lemma 3.4, Remark 3.5, Lemma 4.1, Lemma 4.2,
+    Lemma 5.1, Lemma 5.2, Lemma 6.1, Lemma 6.2, Lemma 7.1, Lemma 7.2. Remark 3.5 permits a common
+    positive oscillation bound on the dyadic subcubes and their ternary descendants. The theorem
+    gives explicit constants without asserting their optimality. The geometric question for
+    arbitrary pairs of sets is outside its scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The paper credits OpenAI Codex with help on mathematical arguments, the earlier
+        Lean formalization, generation of integer witnesses, drafting and typesetting.
+    - method: agent
+      models:
+        - GPT-6.3 Astra
+      framework: OpenAI Codex
+      tool_setup: OpenAI Codex and GPT-6.3 Astra agents support the current workflow for independent
+        Challenge statements, proof migration, version adaptation and automated checks.
+      prompting_notes: The statement task uses the versioned manuscript independently of the proof
+        code. The porting task uses the earlier Lean development.
+  notes: The available records do not establish a complete model history, cost or percentage allocation.
+    Automated checks do not establish human review.
+fidelity:
+  divergences: The tail comparison uses a strict inequality and mean oscillation on all subcubes.
+    Remark 3.5 has a separate countable grid condition. The packing statements concern finite
+    families. As described in Appendix C, the scalar proofs use integer witnesses. The exact
+    assumptions and constants are mapped in STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The authorship and statement map are documented. Automated proof checks do not constitute
+    human review or peer review. No human reviewer is listed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

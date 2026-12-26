@@ -1,7 +1,11 @@
-import JohnNirenberg.VarianceSum
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.Probability.Moments.Variance
+module
+
+public import JohnNirenberg.VarianceSum
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.Probability.Moments.Variance
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2.Product

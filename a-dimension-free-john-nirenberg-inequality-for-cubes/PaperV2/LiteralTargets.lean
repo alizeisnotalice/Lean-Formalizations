@@ -1,5 +1,9 @@
-import PaperV2.NumberedScalar
-import JohnNirenbergStatement.Solution
+module
+
+public import PaperV2.NumberedScalar
+public import JohnNirenbergStatement.Solution
+
+@[expose] public section
 
 noncomputable section
 namespace JohnNirenberg.PaperV2

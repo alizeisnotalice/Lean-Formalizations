@@ -1,4 +1,8 @@
-import PaperV2.AllDyadic
+module
+
+public import PaperV2.AllDyadic
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Set
