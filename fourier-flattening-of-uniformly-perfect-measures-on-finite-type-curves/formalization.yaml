@@ -1,0 +1,35 @@
+version: v0.4
+project:
+  name: Fourier flattening of uniformly perfect measures on finite-type curves
+  description: Uniform high local Fourier moments for arbitrary uniformly perfect image and parameter probabilities on compact finite-type curves, including stationary points and self-intersections. The smooth finite-first-motion converse gives a fixed Ahlfors-one probability failing every finite moment bound with loss below one.
+  authors:
+    - Zhihao Zheng
+  responsible_maintainers:
+    - Zhihao Zheng
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B10
+    - 28A80
+sources:
+  - title: Fourier flattening of uniformly perfect measures on finite-type curves
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08512v1
+    type: paper
+    location: https://hexagonmath.org/2612.08512v1
+    relationship: formalizes
+status:
+  scope: Seven comparison targets cover the two Main Theorem branches, the analytic corollary, grouped convolution principle, and both directions and fixed counterexample of the smooth-curve converse. The local proof replaces the cited ambient affine-non-concentration estimate with an actual finite inverse-flattening proof and genuine Euclidean/Fourier transport. Development Lean compilation covers all mathematical modules and all seven comparison statements; 507 auxiliary direct guards use only standard axioms. Independent local source-only replays passed; all seven targets and 507 auxiliaries have standard axioms, and sandboxed Comparator 0.2.0 accepted both statement comparers and all four kernels. No remote registry entry claimed.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted mathematical formalization, independent statements and verification.
+review:
+  status: not-reviewed
+  notes: No external human or registry review is claimed.

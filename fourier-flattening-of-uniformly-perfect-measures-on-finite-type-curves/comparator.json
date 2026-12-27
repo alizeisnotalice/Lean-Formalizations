@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR543.theorem_1_1_image",
+    "PalomarR543.theorem_1_1_parameter",
+    "PalomarR543.corollary_1_2",
+    "PalomarR543.proposition_grouped",
+    "PalomarR543.theorem_converse",
+    "PalomarR543.theorem_converse_counterexample",
+    "PalomarR543.theorem_common_order"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

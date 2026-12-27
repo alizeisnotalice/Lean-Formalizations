@@ -1,0 +1,2544 @@
+{
+  "schema": 1,
+  "source_id": "https://hexagonmath.org/2612.08512v1",
+  "source_tex_sha256": "7fca99887e11192be18691b41412cc7edca4248040173de798ebfae86b1787d8",
+  "query_occurrences": 507,
+  "unique_queries": 507,
+  "rows": [
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 4,
+      "name": "R543.Actual.gridSlab"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 5,
+      "name": "R543.Actual.gridSlab_measurable"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 6,
+      "name": "R543.Actual.supportedGridANC"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 7,
+      "name": "R543.Actual.wideGridANC"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 8,
+      "name": "R543.Actual.wideGridANC_of_supported"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 9,
+      "name": "R543.Actual.gridWeight"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 10,
+      "name": "R543.Actual.gridCarrier"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 11,
+      "name": "R543.Actual.gridCarrier_measurable"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 12,
+      "name": "R543.Actual.gridWeight_sum_eq"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 13,
+      "name": "R543.Actual.gridCarrier_point"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 14,
+      "name": "R543.Actual.gridBall_point_overlap"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 15,
+      "name": "R543.Actual.gridBall_measure_overlap"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.coarseSet"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.coarseMass"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.coarseMass_le"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.gridCarrier_le_coarseMass"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.dyScale_add'"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.coarseChild_fiber_maps"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.actual_common_step"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.ordered_chain_bound"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.common_good_card"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.common_residue_chain"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.actual_common_chain"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.commonSpread"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.ancModulus"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.exists_dyScale_small"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.common_card_exponential"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.actual_ANC_commonSpread"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.low_blocks_common_singular"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.actual_central_common_flattening"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.commonSpread_mono_constant"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.affine_commonSpread"
+    },
+    {
+      "source": "R543/ActualCommonAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.actual_all_dyadic_common_flattening"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 4,
+      "name": "R543.Actual.finiteConv_threshold_split"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 5,
+      "name": "R543.Actual.finiteConv_scale_first"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 6,
+      "name": "R543.Actual.probability_finiteL2_le_one"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 7,
+      "name": "R543.Actual.common_flattening_mass_compression"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 8,
+      "name": "R543.Actual.powerCarrier"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 9,
+      "name": "R543.Actual.powerWeight"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 10,
+      "name": "R543.Actual.powerWeight_nonneg"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 11,
+      "name": "R543.Actual.powerWeight_mass"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 12,
+      "name": "R543.Actual.powerCarrier_nonempty"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 13,
+      "name": "R543.Actual.powerCarrier_grid"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 14,
+      "name": "R543.Actual.powerCarrier_box"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 15,
+      "name": "R543.Actual.actual_common_power_flattening"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.actual_ANC_grid_power"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.actual_ANC_commonSpread_uniform_order"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.actual_common_power_uniform_order"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.actual_ANC_grid_power_uniform_order"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.atomLaw"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.atomLaw_finite"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.atomLaw_lintegral"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.atomLaw_conv"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.measurePower"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.measurePower_probability"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.measurePower_atomLaw"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.measurePower_map_addHom"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.snap_measurable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.snap_fiber_gridCell"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.gridCarrier_eq_preimage_snap"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.exists_full_grid_carrier"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.map_snap_atomLaw"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.gridCoupling"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.gridCoupling_map_measurable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.gridCoupling_probability"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.gridCoupling_fst"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.gridCoupling_snd"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.gridCoupling_power_err"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.CVec"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.EVec"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.coordGaussianPDF"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.coordGaussianPDF_nonneg"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.coordGaussianPDF_integrable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.coordGaussian_density"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.gaussianFloor"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.gaussianFloor_pos"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.coordGaussianPDF_lower"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.coordGaussian_lower"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.coordLift_norm_ge"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.stdGaussian_local_lower"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.frequencyGaussian"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.frequencyGaussian_probability"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.frequencyGaussian_lower"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 54,
+      "name": "R543.Actual.frequencyGaussian_char"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 55,
+      "name": "R543.Actual.frequencyGaussian_inverseKernel"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 56,
+      "name": "R543.Actual.gridExpKernel"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 57,
+      "name": "R543.Actual.gridRowSeries"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 58,
+      "name": "R543.Actual.gridRowSeries_summable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 59,
+      "name": "R543.Actual.gridRowConstant"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 60,
+      "name": "R543.Actual.gridRowConstant_pos"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 61,
+      "name": "R543.Actual.gridExpKernel_row"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 62,
+      "name": "R543.Actual.gridExpKernel_symmetric"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 63,
+      "name": "R543.Actual.gridExpKernel_quadratic"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 64,
+      "name": "R543.Actual.Gaussian_rounding_point_bound"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 65,
+      "name": "R543.Actual.coordLiftAdd"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 66,
+      "name": "R543.Actual.coordLiftAdd_measurable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 67,
+      "name": "R543.Actual.firstCoordAdd"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 68,
+      "name": "R543.Actual.secondCoordAdd"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 69,
+      "name": "R543.Actual.physicalGridLift"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 70,
+      "name": "R543.Actual.physicalGridLift_probability"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 71,
+      "name": "R543.Actual.gridCoupling_power_physical"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 72,
+      "name": "R543.Actual.gridCoupling_power_atomic"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 73,
+      "name": "R543.Actual.atomLaw_integral"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 74,
+      "name": "R543.Actual.atomLaw_pair_kernel"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 75,
+      "name": "R543.Actual.physical_power_weighted_energy"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 76,
+      "name": "R543.Actual.localFourierMoment"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 77,
+      "name": "R543.Actual.fourierMeasure_power"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 78,
+      "name": "R543.Actual.fourierMoment_power"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 79,
+      "name": "R543.Actual.norm_fourierMeasure_le_one"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 80,
+      "name": "R543.Actual.fourierSq_integrable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 81,
+      "name": "R543.Actual.localFourierMoment_le_gaussian"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 82,
+      "name": "R543.Actual.localFourierMoment_monotone"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 83,
+      "name": "R543.Actual.localFourierMoment_trivial"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 84,
+      "name": "R543.Actual.physical_grid_dyadic_moment"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 85,
+      "name": "R543.Actual.dyScale_inverse_ge_one"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 86,
+      "name": "R543.Actual.dyScale_inverse_succ"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 87,
+      "name": "R543.Actual.actual_dyadic_radius_cover"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 88,
+      "name": "R543.Actual.actual_wideANC_ambient_moment"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 89,
+      "name": "R543.Actual.euclideanSlab"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 90,
+      "name": "R543.Actual.euclideanSlab_measurable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 91,
+      "name": "R543.Actual.supportedEuclideanANC"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 92,
+      "name": "R543.Actual.wideEuclideanANC"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 93,
+      "name": "R543.Actual.wideEuclideanANC_of_supported"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 94,
+      "name": "R543.Actual.coordLift_norm_le"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 95,
+      "name": "R543.Actual.coordProject"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 96,
+      "name": "R543.Actual.coordProject_measurable"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 97,
+      "name": "R543.Actual.coordProject_norm_le"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 98,
+      "name": "R543.Actual.coordDot_eq_inner"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 99,
+      "name": "R543.Actual.unitL1_norm_lower"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 100,
+      "name": "R543.Actual.wideANC_grid_of_euclidean"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 101,
+      "name": "R543.Actual.physicalGridLift_coordProject"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 102,
+      "name": "R543.Actual.ancModulus_half"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 103,
+      "name": "R543.Actual.actual_euclidean_ANC_moment"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 104,
+      "name": "R543.Actual.translatedMeasure"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 105,
+      "name": "R543.Actual.translatedMeasure_probability"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 106,
+      "name": "R543.Actual.translate_ball_preimage"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 107,
+      "name": "R543.Actual.translate_slab_preimage"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 108,
+      "name": "R543.Actual.wideEuclideanANC_translation"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 109,
+      "name": "R543.Actual.fourierMeasure_translation_norm"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 110,
+      "name": "R543.Actual.localFourierMoment_translation"
+    },
+    {
+      "source": "R543/ActualAmbientAudit.lean",
+      "line": 111,
+      "name": "R543.Actual.actual_euclidean_ANC_bounded_diameter_moment"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 12,
+      "name": "R543.Actual.uniformlyPerfect"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 13,
+      "name": "R543.Actual.supportSeparated"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 14,
+      "name": "R543.Actual.reverseExponent"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 15,
+      "name": "R543.Actual.reverseExponent_pos"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.support_not_subset_small"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.uniformlyPerfect_iterate"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.reverseScale_power"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.uniformlyPerfect_power"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.uniformlyPerfect_ball_small"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.lineWideDecay"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.uniformlyPerfect_line_decay"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.perturbationSize"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.perturbationSize_nonneg"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.perturbationSize_le_half"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.perturbedRow"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.perturbedRow_sub"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.perturbedRow_upper"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.perturbedRow_lower"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.perturbedRow_continuous"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.unit_euclidean_large_coord"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.perturbedRow_normal_lower"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.line_perturbation_slice"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.perturbedProduct"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.perturbedProduct_continuous"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.perturbedSlice"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.perturbedProduct_slice_eq"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.perturbedSlice_diff"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.productANCModulus"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.productANCModulus_small"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.actual_perturbed_product_ANC"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.freqBall"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.freqBall_finite"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.freqMass"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.freqMass_pos"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.freqMass_ne_top"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.rawDifference"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.positiveFrequency"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.rawDifference_finite"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.positiveFrequency_finite"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.rawDifference_apply"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.volume_sub_left_preimage"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.rawDifference_lower"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 54,
+      "name": "R543.Actual.rawDifference_upper"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 55,
+      "name": "R543.Actual.positiveFrequency_lower"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 56,
+      "name": "R543.Actual.positiveFrequency_upper"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 57,
+      "name": "R543.Actual.rawDifference_inverseKernel"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 58,
+      "name": "R543.Actual.positiveFrequency_inverseKernel"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 59,
+      "name": "R543.Actual.positiveFrequency_kernel_nonneg"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 60,
+      "name": "R543.Actual.uniformSegmentInput"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 61,
+      "name": "R543.Actual.uniformSegmentInput_probability"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 62,
+      "name": "R543.Actual.uniformSegmentInput_ae"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 63,
+      "name": "R543.Actual.conditionalUniform"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 64,
+      "name": "R543.Actual.conditionalUniform_probability"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 65,
+      "name": "R543.Actual.affineLine_volume_map"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 66,
+      "name": "R543.Actual.affineLine_segment_preimage"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 67,
+      "name": "R543.Actual.conditionalUniform_apply"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 68,
+      "name": "R543.Actual.conditionalUniform_support"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 69,
+      "name": "R543.Actual.conditionalUniform_miss"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 70,
+      "name": "R543.Actual.conditionalUniform_big"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 71,
+      "name": "R543.Actual.line_intersection_volume_lower"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 72,
+      "name": "R543.Actual.conditionalUniform_far_ratio"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 73,
+      "name": "R543.Actual.scalarProjection"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 74,
+      "name": "R543.Actual.scalarProjection_continuous"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 75,
+      "name": "R543.Actual.scalarProjection_lipschitz"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 76,
+      "name": "R543.Actual.arcExtension"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 77,
+      "name": "R543.Actual.arcExtension_probability"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 78,
+      "name": "R543.Actual.arcExtension_map_measurable"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 79,
+      "name": "R543.Actual.arcExtension_apply"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 80,
+      "name": "R543.Actual.conditionalUniform_section_measurable"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 81,
+      "name": "R543.Actual.arcExtension_dominates"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 82,
+      "name": "R543.Actual.contributingNear"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 83,
+      "name": "R543.Actual.contributingNear_measurable"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 84,
+      "name": "R543.Actual.contributingNear_diameter"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 85,
+      "name": "R543.Actual.arcExtension_near_large"
+    },
+    {
+      "source": "R543/ActualArcAudit.lean",
+      "line": 86,
+      "name": "R543.Actual.arcExtension_line_decay"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 7,
+      "name": "R543.Actual.finiteMeasurePower"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 8,
+      "name": "R543.Actual.measureConv_mono"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 9,
+      "name": "R543.Actual.measurePower_mono"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 10,
+      "name": "R543.Actual.fourierMeasure_finitePower"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 11,
+      "name": "R543.Actual.measurePower_mul"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 12,
+      "name": "R543.Actual.fourierPhase_integrable"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 13,
+      "name": "R543.Actual.fourierMeasure_add"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 14,
+      "name": "R543.Actual.fourierMeasure_smul"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 15,
+      "name": "R543.Actual.fourierMoment_integrable"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.finite_measure_mass_real_le_one"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.positiveFourierMoment_mono"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.actual_group_split"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.affineMeasure"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.affineMeasure_finite"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.affineMeasure_fourier_norm"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.adjoint_determinant_real"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.adjoint_ball_image"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.adjoint_restricted_volume_map_le"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.affineMeasure_ball_moment"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.groupedPositiveSum"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.groupedPositiveSum_finite"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.fourierMeasure_groupedSum"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.fourierMeasure_groupedSum_norm"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.actual_grouped_sum_moment"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.ballFourierMoment"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.ballVolumeConstant"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.ballVolumeConstant_nonneg"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.ballVolume_real_scale"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.positiveFrequency_mass_bound"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.ballFourierMoment_bound"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.positiveFrequency_moment_lower"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.positiveFrequency_moment_upper"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.measurePower_univ"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.actual_grouped_one_scale"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.ActualGroupAt"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.groupKappa"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.groupCount"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.groupKappa_pos"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.group_loss_exponent"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.group_error_exponent"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.groupCount_ge"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.actual_group_affine_bound"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.group_scale_rpow"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.group_good_power"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.group_bad_power"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.actual_grouped_convolution_at_order"
+    },
+    {
+      "source": "R543/ActualGroupingAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.actual_grouped_convolution_principle"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 12,
+      "name": "R543.Actual.columnMap"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 13,
+      "name": "R543.Actual.columnMap_basis"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 14,
+      "name": "R543.Actual.columnMap_det"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 15,
+      "name": "R543.Actual.gram_residual_inner"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.columnMap_det_lower"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.gramSchmidt_measurable"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.unit_normal_to_other"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.gram_residual_normal"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.tangentResidualSet"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.tangentResidualSet_measurable"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.tangentResidual_slice"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.tangentResidual_mass"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.actual_transverse_determinant_bound"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.separatedRealSamples"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.separated_sample_cover"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.separated_derivative_step"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.separated_derivative_iterate"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.actual_derivative_sublevel_cover"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.curveJet"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.finiteTypeCurve"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.curveJet_continuousOn"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.curveJet_hasDerivWithinAt"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.curveJet_hasDerivAt"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.curveJet_zero"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.unit_normal_nonzero_jet"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.normalJetSum"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.normalJetSum_continuousOn"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.normalJetSum_pos"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.uniform_normal_jet"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.columnMap_apply_sum"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.columnMap_norm_bound"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.basisDet_Hadamard"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.columnEquiv"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.columnEquiv_coe"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.columnEquiv_cramer"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.columnEquiv_inverse_coordinate"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.columnEquiv_inverse_bound"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.normalJet"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.normalJet_continuous"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.normalJet_hasDerivAt"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.uniform_jet_modulus"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.sublevel_uniform_radius_gap"
+    },
+    {
+      "source": "R543/ActualFiniteTypeAudit.lean",
+      "line": 54,
+      "name": "R543.Actual.actual_normal_sublevel_cover"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.curveSum"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.curveSum_measurable"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.curveSum_cons"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.curveSum_map_power"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.productMeasure_mono"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.repeatedPi_mono"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.repeatedPi_supported"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.segmentPoint"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.segmentPoint_mem"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.segmentPoint_continuous"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.curve_segment_FTC"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.weightedFactor"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.weightedFactor_lipschitz"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.weightedFactor_center"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.continuousOn_of_real_lipschitz"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.stationary_factor_iterate"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.separated_of_support_diam"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.uniformlyPerfect_ball_all"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.lineWideDecay_weaken"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.arcExtension_ae_bounded"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.perturbedProduct_uniform_bounded"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.clampReal"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.clampReal_mem"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.clampReal_eq"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.clampReal_continuous"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.clampReal_ordered_diff"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.clampReal_lipschitz"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.clippedCurveJet"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.clippedCurveJet_continuous"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.curveJet_uniform_bound"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.curveJet_lipschitz"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.actual_normal_tangent_mass"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.curveCellCount"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.curveCell"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.curveCell_subset"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.curveCell_diameter"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.curveCell_cover"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.curveBox"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 54,
+      "name": "R543.Actual.curveBox_measurable"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 55,
+      "name": "R543.Actual.curveBox_cover"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 56,
+      "name": "R543.Actual.curveCellCount_le"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 57,
+      "name": "R543.Actual.chordControl"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 58,
+      "name": "R543.Actual.chordControl_of_derivative"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 59,
+      "name": "R543.Actual.cellClamp"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 60,
+      "name": "R543.Actual.cellClamp_mem"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 61,
+      "name": "R543.Actual.cellClamp_eq"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 62,
+      "name": "R543.Actual.cellClamp_lipschitz"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 63,
+      "name": "R543.Actual.PhysicalNormalizedBox"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 64,
+      "name": "R543.Actual.physical_normalized_box"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 65,
+      "name": "R543.Actual.goodCurveSet"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 66,
+      "name": "R543.Actual.curveDet_measurable"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 67,
+      "name": "R543.Actual.goodCurveSet_measurable"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 68,
+      "name": "R543.Actual.goodCurveMeasure"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 69,
+      "name": "R543.Actual.badCurveMeasure"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 70,
+      "name": "R543.Actual.goodCurveMeasure_finite"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 71,
+      "name": "R543.Actual.badCurveMeasure_finite"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 72,
+      "name": "R543.Actual.curveGroup_split"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 73,
+      "name": "R543.Actual.badCurveMeasure_mass"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 74,
+      "name": "R543.Actual.normalizedBoxLaw"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 75,
+      "name": "R543.Actual.normalizedBoxLaw_probability"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 76,
+      "name": "R543.Actual.curveGroup_domination"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 77,
+      "name": "R543.Actual.CurveGroupModel"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 78,
+      "name": "R543.Actual.curveModel_badMass"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 79,
+      "name": "R543.Actual.curveModelQ"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 80,
+      "name": "R543.Actual.curveModelCoeffC"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 81,
+      "name": "R543.Actual.curveModelGroupC"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 82,
+      "name": "R543.Actual.curveModelQ_pos"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 83,
+      "name": "R543.Actual.curveModel_rpow"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 84,
+      "name": "R543.Actual.curveModel_groups"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 85,
+      "name": "R543.Actual.actual_curve_model_uniform_moment"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 86,
+      "name": "R543.Actual.commonLineExponent"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 87,
+      "name": "R543.Actual.commonLineConstant"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 88,
+      "name": "R543.Actual.commonLineExponent_pos"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 89,
+      "name": "R543.Actual.commonLineConstant_pos"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 90,
+      "name": "R543.Actual.parameterCutoff"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 91,
+      "name": "R543.Actual.parameterCurve_model"
+    },
+    {
+      "source": "R543/ActualParameterAudit.lean",
+      "line": 92,
+      "name": "R543.Actual.actual_finite_type_parameter_flattening"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 15,
+      "name": "R543.Actual.finiteType_first_motion"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 16,
+      "name": "R543.Actual.finiteType_stationary_factor"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 17,
+      "name": "R543.Actual.interval_FTC_closed"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 18,
+      "name": "R543.Actual.halfPower_integral_lower"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 19,
+      "name": "R543.Actual.HalfMotionData"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 20,
+      "name": "R543.Actual.halfProjection"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.halfWeight"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.halfTangent"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.halfProjection_continuous"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.halfWeight_continuous"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.halfWeight_nonneg"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.halfProjection_hasDeriv"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.halfProjection_FTC"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.halfProjection_lower"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.halfProjection_strictMono"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.halfArc_inverseLip"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.unit_factor_projection"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.halfData_from_factor"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.local_half_motion"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.CurveHalfPiece"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.finite_half_curve_cover"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.halfLeft"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.halfRight"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.halfInterval_nontrivial"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.halfInverse_exists"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.halfInverse"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.halfInverse_mem"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.halfInverse_proj"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.halfProjection_mem"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.halfInverse_left"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.halfInverseConstant"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.halfInverseConstant_pos"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.halfProjection_abs_inverse"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.halfInverse_holder"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.halfInverse_continuous"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.halfGraph"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.halfGraphTangent"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.halfGraph_continuous"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.halfGraph_proj"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 54,
+      "name": "R543.Actual.halfGraph_image"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 55,
+      "name": "R543.Actual.halfGraph_lipschitz"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 56,
+      "name": "R543.Actual.halfTangent_bound"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 57,
+      "name": "R543.Actual.halfTangent_continuous"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 58,
+      "name": "R543.Actual.halfGraphTangent_continuous"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 59,
+      "name": "R543.Actual.halfTangent_lipschitz"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 60,
+      "name": "R543.Actual.halfWeight_tangent"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 61,
+      "name": "R543.Actual.halfChordConstant"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 62,
+      "name": "R543.Actual.halfTangent_holder_on_radius"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 63,
+      "name": "R543.Actual.halfGraph_chordControl"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 64,
+      "name": "R543.Actual.halfPieceArc"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 65,
+      "name": "R543.Actual.halfPieceProjected"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 66,
+      "name": "R543.Actual.halfPiecePullback"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 67,
+      "name": "R543.Actual.halfPieceArc_compact"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 68,
+      "name": "R543.Actual.halfPieceArc_nonempty"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 69,
+      "name": "R543.Actual.halfPieceArc_inverseLip"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 70,
+      "name": "R543.Actual.halfPiece_projected_support"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 71,
+      "name": "R543.Actual.halfPiece_projected_eq"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 72,
+      "name": "R543.Actual.halfPiece_pullback_support"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 73,
+      "name": "R543.Actual.halfPiece_projected_mass"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 74,
+      "name": "R543.Actual.halfPiece_pullback_mass"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 75,
+      "name": "R543.Actual.halfPiece_pullback_ball"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 76,
+      "name": "R543.Actual.halfPiece_tangent_eq"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 77,
+      "name": "R543.Actual.halfPiece_weight_bound"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 78,
+      "name": "R543.Actual.halfPiece_normal_mass"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 79,
+      "name": "R543.Actual.imageArc_model"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 80,
+      "name": "R543.Actual.finitePositiveCover_moment"
+    },
+    {
+      "source": "R543/ActualImageAudit.lean",
+      "line": 81,
+      "name": "R543.Actual.actual_finite_type_image_flattening"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 21,
+      "name": "R543.Actual.allNormals_span"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 22,
+      "name": "R543.Actual.span_allNormals"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 23,
+      "name": "R543.Actual.smooth_allJets_finiteType"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 24,
+      "name": "R543.Actual.finiteType_allJets"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 25,
+      "name": "R543.Actual.analytic_project_jet"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 26,
+      "name": "R543.Actual.analytic_flat_zero"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 27,
+      "name": "R543.Actual.actual_analytic_finite_type"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 28,
+      "name": "R543.Actual.actual_analytic_curve_flattening"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 29,
+      "name": "R543.Actual.slabDilation"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 30,
+      "name": "R543.Actual.slabDilation_apply"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 31,
+      "name": "R543.Actual.normal_orthonormal_basis"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 32,
+      "name": "R543.Actual.slabDilation_det"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 33,
+      "name": "R543.Actual.slabDilation_symmetry"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 34,
+      "name": "R543.Actual.slabDilation_norm_bound"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 35,
+      "name": "R543.Actual.slabDilation_small"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 36,
+      "name": "R543.Actual.measurePower_ball_support"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 37,
+      "name": "R543.Actual.positiveFrequency_kernel_near"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 38,
+      "name": "R543.Actual.actual_slab_transformed_lower"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 39,
+      "name": "R543.Actual.actual_thin_slab_bound"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 40,
+      "name": "R543.Actual.smooth_halfData_from_factor"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 41,
+      "name": "R543.Actual.smooth_stationary_factor"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 42,
+      "name": "R543.Actual.smooth_first_motion_half"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 43,
+      "name": "R543.Actual.halfArcLength"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 44,
+      "name": "R543.Actual.halfArcLength_pos"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 45,
+      "name": "R543.Actual.halfArcInput"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 46,
+      "name": "R543.Actual.halfArcInput_prob"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 47,
+      "name": "R543.Actual.halfArcLaw"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 48,
+      "name": "R543.Actual.halfArcLaw_prob"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 49,
+      "name": "R543.Actual.halfArcInput_apply"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 50,
+      "name": "R543.Actual.halfArcInput_ae"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 51,
+      "name": "R543.Actual.halfArcLaw_support_subset"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 52,
+      "name": "R543.Actual.halfArcLaw_ball_upper"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 53,
+      "name": "R543.Actual.halfArcLaw_ball_lower"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 54,
+      "name": "R543.Actual.halfArcLaw_support_eq"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 55,
+      "name": "R543.Actual.actualAhlforsOne"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 56,
+      "name": "R543.Actual.halfArcLaw_diam_bound"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 57,
+      "name": "R543.Actual.halfArcLaw_diam_pos"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 58,
+      "name": "R543.Actual.halfArcLaw_ahlfors"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 59,
+      "name": "R543.Actual.halfArcLaw_UP"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 60,
+      "name": "R543.Actual.actual_flat_normal_power"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 61,
+      "name": "R543.Actual.actual_flat_graph_power"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 62,
+      "name": "R543.Actual.halfArc_flat_slab_lower"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 63,
+      "name": "R543.Actual.realBallFourierMoment"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 64,
+      "name": "R543.Actual.actualFourierFlattening"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 65,
+      "name": "R543.Actual.realMoment_to_even"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 66,
+      "name": "R543.Actual.incompatible_small_powers"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 67,
+      "name": "R543.Actual.actual_nonflattening_smooth_arc"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 68,
+      "name": "R543.Actual.actualUniversalImageFlattening"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 69,
+      "name": "R543.Actual.actual_smooth_curve_flattening_iff"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 70,
+      "name": "R543.Actual.oneDim_span"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 71,
+      "name": "R543.Actual.oneDim_slab_ball"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 72,
+      "name": "R543.Actual.actual_oneDim_UP_ANC"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 73,
+      "name": "R543.Actual.actual_oneDim_UP_flattening"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 74,
+      "name": "R543.Actual.actual_smooth_curve_flattening_iff_all_dims"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 75,
+      "name": "R543.Actual.actual_smooth_curve_common_order_iff"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 76,
+      "name": "R543.SlabContact.mass_sq_le_weighted_fourier_energy"
+    },
+    {
+      "source": "R543/ActualConverseAudit.lean",
+      "line": 77,
+      "name": "R543.SlabContact.thin_slab_bound_of_kernel_and_moment"
+    }
+  ]
+}
