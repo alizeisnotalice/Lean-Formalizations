@@ -1,0 +1,1533 @@
+[
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      646,
+      647,
+      648,
+      649,
+      650,
+      651
+    ],
+    "names": [
+      "R245.heatPos_semigroup",
+      "R245.heatPos_reversible",
+      "R245.heatP_actual_coord_deriv",
+      "R245.heatDK_cross_integral",
+      "R245.heatKernel_twotime_deriv",
+      "R245.heatPos_jensen"
+    ],
+    "kind": "inherited",
+    "source_sha256": "6074c0b956758b91e51e1008cfdfa99323729da21cb62c0a4a66b5e9dfcccde7"
+  },
+  {
+    "module": "R245.ActualLowerComplete",
+    "source": "R245/ActualLowerComplete.lean",
+    "lines": [
+      922,
+      923,
+      924,
+      925
+    ],
+    "names": [
+      "R245.actual_critical_lower",
+      "R245.actual_supercritical_lower",
+      "R245.actualQ_gauss_exact",
+      "R245.gaussEnergyMeasure_shell"
+    ],
+    "kind": "inherited",
+    "source_sha256": "7fb80d0e6818e4755292ba4b9a76a0ff100ac50ecf2efc578d04c4fef04a4f1e"
+  },
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "names": [
+      "R245.aperture_energy_equal",
+      "R245.heat_energy_interval",
+      "R245.heat_l2_upper_actual",
+      "R245.gauss_l2_exact",
+      "R245.actual_p2_norm"
+    ],
+    "kind": "inherited",
+    "source_sha256": "6074c0b956758b91e51e1008cfdfa99323729da21cb62c0a4a66b5e9dfcccde7"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      180
+    ],
+    "names": [
+      "R248.Actual.actual_beta_mixture_scalar"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      112
+    ],
+    "names": [
+      "R248.Actual.sphereCut_partial"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      109
+    ],
+    "names": [
+      "R248.Actual.sphere_integral_partial_zero"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      71
+    ],
+    "names": [
+      "R248.Actual.sphere_nested_flux"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      115,
+      116
+    ],
+    "names": [
+      "R248.Actual.sphere_cut_flux_identity",
+      "R248.Actual.sphere_flux_polar"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      235
+    ],
+    "names": [
+      "R248.Actual.sphere_ball_flux"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereGaussianLaw",
+    "source": "R248/ActualSphereGaussianLaw.lean",
+    "lines": [
+      136
+    ],
+    "names": [
+      "R248.Actual.sphereGaussCoord_direction_law"
+    ],
+    "kind": "inherited",
+    "source_sha256": "4142f5f5fee20867cf673f06b88ae3a07ce3ff2e81db140869edeb0137b17a75"
+  },
+  {
+    "module": "R248.ActualSphereGaussianProduct",
+    "source": "R248/ActualSphereGaussianProduct.lean",
+    "lines": [
+      175,
+      176
+    ],
+    "names": [
+      "R248.Actual.sphereGaussCoordProb_eq_pi",
+      "R248.Actual.sphereNormalPi_radius_variance"
+    ],
+    "kind": "inherited",
+    "source_sha256": "e86429733b4f29617b8bc197de653531e8e313273f1c7d056e8d375c4249c547"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      63
+    ],
+    "names": [
+      "R248.Actual.sphereGreenField_divergence"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      116,
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereGreenReg_inner_point",
+      "R248.Actual.sphereGreenReg_inner_integral"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      94
+    ],
+    "names": [
+      "R248.Actual.sphereGreenReg_nested_flux"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      99
+    ],
+    "names": [
+      "R248.Actual.sphereHom_radial_decomp"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      88
+    ],
+    "names": [
+      "R248.Actual.sphereHarmSum_uniform_dense"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      190,
+      191
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonic_orthogonal",
+      "R248.Actual.sphereHarmonic_tangent_energy"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      89,
+      90
+    ],
+    "names": [
+      "R248.Actual.sphereHom_finiteDimensional",
+      "R248.Actual.sphereHarmonicSubspace_finiteDimensional"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      168,
+      169
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonicBasis_dense",
+      "R248.Actual.sphereHilbertBasis"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      119,
+      120
+    ],
+    "names": [
+      "R248.Actual.sphereHom_partial",
+      "R248.Actual.sphereHom_Euler"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereIsotropy",
+    "source": "R248/ActualSphereIsotropy.lean",
+    "lines": [
+      100
+    ],
+    "names": [
+      "R248.Actual.sphere_coord_pair_moment"
+    ],
+    "kind": "inherited",
+    "source_sha256": "a8f1c0c365e57c1f9048af3bf752c08d868a68e81f5db31e60f15af1d0e9fafd"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      116,
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereKelvinGreen_boundary_zero",
+      "R248.Actual.sphereKelvinGreen_normal_deriv"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      123,
+      124
+    ],
+    "names": [
+      "R248.Actual.sphere_polar_integral",
+      "R248.Actual.sphereRieszConstant_gamma"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereParamDeriv",
+    "source": "R248/ActualSphereParamDeriv.lean",
+    "lines": [
+      108,
+      109
+    ],
+    "names": [
+      "R248.Actual.spherePotentialIntegral_hasDeriv",
+      "R248.Actual.sphereInverseMassIntegral_hasDeriv"
+    ],
+    "kind": "inherited",
+    "source_sha256": "cea3c6de51001e578bf243e5a0ae93ba156ebb4aae837cdbecbda7b14cc2b14c"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      82
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_reproduces_pos"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereParamDeriv",
+    "source": "R248/ActualSphereParamDeriv.lean",
+    "lines": [
+      128
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_variance"
+    ],
+    "kind": "inherited",
+    "source_sha256": "cea3c6de51001e578bf243e5a0ae93ba156ebb4aae837cdbecbda7b14cc2b14c"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      57
+    ],
+    "names": [
+      "R248.Actual.sphere_polar_integral_radial_first"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      109
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonic_radial_laplacian"
+    ],
+    "kind": "inherited",
+    "source_sha256": "3018ed4e5a42eec19bc19e67dcf3c3c685bd5df1449f5b352bc7257ae784a354"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      110,
+      111
+    ],
+    "names": [
+      "R248.Actual.sphereRadialPower_laplacian",
+      "R248.Actual.sphereFundamental_harmonic_off_pole"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      72
+    ],
+    "names": [
+      "R248.Actual.sphereRegFundamental_harmonic"
+    ],
+    "kind": "inherited",
+    "source_sha256": "0249df44e436d8d2e62caaf6adf1129925bc006c45e98e6370db6a7a3c8822b5"
+  },
+  {
+    "module": "R356.ActualGammaAsymptotic",
+    "source": "R356/ActualGammaAsymptotic.lean",
+    "lines": [
+      108
+    ],
+    "names": [
+      "R356.weakLowerBound_asymptotic"
+    ],
+    "kind": "inherited",
+    "source_sha256": "9daba519aaf4c77f2e7a94d1fa417ad05298fe3e718cb7b81bfd6990dacab2ef"
+  },
+  {
+    "module": "R356.ActualGammaIntegral",
+    "source": "R356/ActualGammaIntegral.lean",
+    "lines": [
+      107
+    ],
+    "names": [
+      "R356.Actual.harmonic_gaussian_fourier"
+    ],
+    "kind": "inherited",
+    "source_sha256": "905037eb7b941709e6e919bbc820214b5cdedca4a7b8de090fa9102b0abb6cb6"
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      89
+    ],
+    "names": [
+      "R356.Actual.harmonicToLp_injective"
+    ],
+    "kind": "inherited",
+    "source_sha256": "79978c3872eb19a8a4da78435e92c1047b6a7a94e5b79140f6ec16fb50758c90"
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      97
+    ],
+    "names": [
+      "R356.Actual.paper_l2_isometry"
+    ],
+    "kind": "inherited",
+    "source_sha256": "79978c3872eb19a8a4da78435e92c1047b6a7a94e5b79140f6ec16fb50758c90"
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      102
+    ],
+    "names": [
+      "R356.Actual.physicalPV_eq_actualL2"
+    ],
+    "kind": "inherited",
+    "source_sha256": "79978c3872eb19a8a4da78435e92c1047b6a7a94e5b79140f6ec16fb50758c90"
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      72,
+      73
+    ],
+    "names": [
+      "R356.Actual.harmY_addition",
+      "R356.Actual.harmY_inner"
+    ],
+    "kind": "inherited",
+    "source_sha256": "79978c3872eb19a8a4da78435e92c1047b6a7a94e5b79140f6ec16fb50758c90"
+  },
+  {
+    "module": "R356.ActualGammaIntegral",
+    "source": "R356/ActualGammaIntegral.lean",
+    "lines": [
+      152
+    ],
+    "names": [
+      "R356.Actual.harmonic_gaussian_mean"
+    ],
+    "kind": "inherited",
+    "source_sha256": "905037eb7b941709e6e919bbc820214b5cdedca4a7b8de090fa9102b0abb6cb6"
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      74
+    ],
+    "names": [
+      "R356.Actual.actual_normalized_vector_norm"
+    ],
+    "kind": "inherited",
+    "source_sha256": "79978c3872eb19a8a4da78435e92c1047b6a7a94e5b79140f6ec16fb50758c90"
+  },
+  {
+    "kind": "new",
+    "source": "R450/ActualAtomicCB.lean",
+    "module": "R450.ActualAtomicCB",
+    "lines": [
+      33,
+      46,
+      66,
+      70,
+      76,
+      88,
+      101,
+      126,
+      148
+    ],
+    "names": [
+      "R450.atomic_amp_summable",
+      "R450.atomic_amp_limit_bound",
+      "R450.atomicAmpOperator_apply",
+      "R450.atomicAmpOperator_strong",
+      "R450.infiniteCB_le_bound",
+      "R450.finiteCB_le_bound",
+      "R450.finiteCB_le_infiniteCB",
+      "R450.infiniteCB_eq_finiteCB",
+      "R450.cbNorm_actual_operators"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/AffineSaddle.lean",
+    "module": "R450.AffineSaddle",
+    "lines": [
+      16
+    ],
+    "names": [
+      "R450.actual_affine_saddle"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/AmpPairing.lean",
+    "module": "R450.AmpPairing",
+    "lines": [
+      24,
+      29,
+      37,
+      58,
+      62,
+      66,
+      71,
+      81,
+      92,
+      122
+    ],
+    "names": [
+      "R450.flatten_unflatten",
+      "R450.flattenMatrix_norm_sq",
+      "R450.unit_flatten_density",
+      "R450.norm_starVector",
+      "R450.starVector_involution",
+      "R450.matCLM_star",
+      "R450.norm_matrix_star",
+      "R450.traceNorm_dual_abs_bound",
+      "R450.kronecker_pairing",
+      "R450.traceNorm_density_pair"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/AmplificationDensity.lean",
+    "module": "R450.AmplificationDensity",
+    "lines": [
+      19,
+      30,
+      61,
+      71,
+      90,
+      127
+    ],
+    "names": [
+      "R450.amp_pair_sum",
+      "R450.cbNorm_le_density_bound",
+      "R450.embeddingRows_gram",
+      "R450.density_flatten_padding",
+      "R450.densityMass_le_cbNorm",
+      "R450.actual_finite_balancing"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/AtomicSeries.lean",
+    "module": "R450.AtomicSeries",
+    "lines": [
+      33,
+      48,
+      58,
+      67,
+      75,
+      150,
+      218,
+      235
+    ],
+    "names": [
+      "R450.boundedPhase_summable",
+      "R450.atomic_phase_summable",
+      "R450.atomic_phase_tendsto_sum",
+      "R450.atomic_summable_of_pointwise_absolute",
+      "R450.phase_tsum_smul",
+      "R450.hilbert_phase_summable",
+      "R450.atomic_phase_summable_of_uniform_bound",
+      "R450.atomic_phase_tendsto_of_uniform_bound"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/CompactQuadrature.lean",
+    "module": "R450.CompactQuadrature",
+    "lines": [
+      19,
+      43,
+      53,
+      62,
+      80,
+      89
+    ],
+    "names": [
+      "R450.quadrature_cover",
+      "R450.quadCell_measurable",
+      "R450.quadCell_disjoint",
+      "R450.quadCell_cover",
+      "R450.quadCell_integral",
+      "R450.compact_quadrature"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/CountableActual.lean",
+    "module": "R450.CountableActual",
+    "lines": [
+      17,
+      26,
+      42,
+      78
+    ],
+    "names": [
+      "R450.actual_scalar_series",
+      "R450.atomicAmpOperator_entries",
+      "R450.actual_scalar_operator",
+      "R450.actual_countable_balancing"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/CountableWeights.lean",
+    "module": "R450.CountableWeights",
+    "lines": [
+      26,
+      34,
+      120
+    ],
+    "names": [
+      "R450.countablePhase_bound",
+      "R450.countable_matrix_selection",
+      "R450.selected_weight_square_sums"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/DensityStates.lean",
+    "module": "R450.DensityStates",
+    "lines": [
+      16,
+      29,
+      40,
+      50,
+      87
+    ],
+    "names": [
+      "R450.density_norm_le_one",
+      "R450.density_compact",
+      "R450.density_convex",
+      "R450.density_trace_attained",
+      "R450.density_nonempty"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/DualStateTrace.lean",
+    "module": "R450.DualStateTrace",
+    "lines": [
+      24,
+      28,
+      34,
+      40,
+      47,
+      58,
+      85,
+      108
+    ],
+    "names": [
+      "R450.compress_psd",
+      "R450.trace_compression",
+      "R450.trace_leftSum",
+      "R450.msqrt_inv_mul",
+      "R450.frobSq_compression_factor",
+      "R450.weighted_atom_trace_bound",
+      "R450.active_atom_trace_eq",
+      "R450.densityMass_le_cost"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/FinalConstants.lean",
+    "module": "R450.FinalConstants",
+    "lines": [
+      13,
+      19,
+      27,
+      41,
+      47
+    ],
+    "names": [
+      "R450.uniformConst_rankOne_real",
+      "R450.uniformConst_rankOne_complex",
+      "R450.uniformConst_asymptotic",
+      "R450.real_asymptotic_constant",
+      "R450.complex_asymptotic_constant"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/FiniteSharpness.lean",
+    "module": "R450.FiniteSharpness",
+    "lines": [
+      21,
+      29,
+      36,
+      47,
+      63
+    ],
+    "names": [
+      "R450.frameAvg_pos",
+      "R450.frameTrace_pos",
+      "R450.sharpConst_eq_trace_avg",
+      "R450.pair_lipschitz",
+      "R450.finite_sharp_witness"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GammaConstants.lean",
+    "module": "R450.GammaConstants",
+    "lines": [
+      16,
+      31,
+      53,
+      68,
+      81,
+      95,
+      112,
+      117,
+      124,
+      128,
+      134,
+      141
+    ],
+    "names": [
+      "R450.gaussExpectedNorm_second",
+      "R450.gaussExpectedNorm_le_sqrt",
+      "R450.gaussNorm_ratio_tendsto",
+      "R450.radialRatio_le_one",
+      "R450.radialRatio_limit",
+      "R450.uniform_finite_upper",
+      "R450.gammaMean_real",
+      "R450.gammaMean_complex",
+      "R450.gammaMean_real_one",
+      "R450.gammaMean_complex_one",
+      "R450.uniformConst_complex",
+      "R450.uniformConst_real"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GaussianDiagonal.lean",
+    "module": "R450.GaussianDiagonal",
+    "lines": [
+      20,
+      25,
+      29,
+      34,
+      41,
+      59,
+      62,
+      67,
+      98
+    ],
+    "names": [
+      "R450.diagLength_eq_sqrt",
+      "R450.diagLength_integrable",
+      "R450.embeddingRows_apply_vec",
+      "R450.gaussian_embedding_projection",
+      "R450.diagLength_shift",
+      "R450.sum_shift",
+      "R450.diagLength_one",
+      "R450.gaussian_diagonal_lower",
+      "R450.gaussian_diagonal_upper"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GaussianLaw.lean",
+    "module": "R450.GaussianLaw",
+    "lines": [
+      20,
+      61,
+      66,
+      71,
+      76,
+      81,
+      93,
+      119,
+      131,
+      146,
+      151
+    ],
+    "names": [
+      "R450.gaussCoeff_stdGaussian",
+      "R450.gaussianScale_pos",
+      "R450.matCLM_comp",
+      "R450.matCLM_one",
+      "R450.matCLM_adjoint",
+      "R450.coisometry_adjoint_norm",
+      "R450.gaussian_coisometry",
+      "R450.gaussian_norm_integrable",
+      "R450.gammaMean_radial",
+      "R450.gammaMean_pos",
+      "R450.gaussian_mat_integrable"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GaussianNormalization.lean",
+    "module": "R450.GaussianNormalization",
+    "lines": [
+      18,
+      27,
+      55,
+      64,
+      88
+    ],
+    "names": [
+      "R450.gaussian_integral_char",
+      "R450.gaussian_second_norm",
+      "R450.scalarGaussian_char",
+      "R450.gaussian_product_law",
+      "R450.scalarGaussian_second"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GaussianRank.lean",
+    "module": "R450.GaussianRank",
+    "lines": [
+      18,
+      38,
+      60,
+      83,
+      93,
+      132
+    ],
+    "names": [
+      "R450.gaussian_diag_supported",
+      "R450.extend_diagonal",
+      "R450.gaussian_diagonal_rank",
+      "R450.gram_norm_eq",
+      "R450.gaussian_spectral_length",
+      "R450.gaussian_rank_lower"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GaussianState.lean",
+    "module": "R450.GaussianState",
+    "lines": [
+      15,
+      33,
+      43,
+      49
+    ],
+    "names": [
+      "R450.gaussian_density_upper",
+      "R450.scalarRow_gram",
+      "R450.scalarRow_norm",
+      "R450.gaussian_scalar_moment"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/GaussianUpper.lean",
+    "module": "R450.GaussianUpper",
+    "lines": [
+      24,
+      32,
+      102
+    ],
+    "names": [
+      "R450.gaussian_pair_integrable",
+      "R450.gaussian_densities_mass_bound",
+      "R450.finite_sharp_upper"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HaarExactMean.lean",
+    "module": "R450.HaarExactMean",
+    "lines": [
+      23,
+      27,
+      36,
+      44,
+      53,
+      70,
+      88
+    ],
+    "names": [
+      "R450.gaussProd_norm_integrable",
+      "R450.framePair_integrable_joint",
+      "R450.prefix_rot_gram",
+      "R450.framePair_projection",
+      "R450.gaussian_product_inner",
+      "R450.frame_gaussian_mean",
+      "R450.actual_haar_mean"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HaarFrames.lean",
+    "module": "R450.HaarFrames",
+    "lines": [
+      32,
+      35,
+      42,
+      46,
+      71,
+      80,
+      86,
+      97
+    ],
+    "names": [
+      "R450.unitAxis_norm",
+      "R450.unitary_norm_map",
+      "R450.unitary_norm_map_one",
+      "R450.unitary_axis",
+      "R450.prefixRows_gram",
+      "R450.prefixRows_norm",
+      "R450.frameAtom_norm",
+      "R450.frameAtom_rank"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HaarMean.lean",
+    "module": "R450.HaarMean",
+    "lines": [
+      24,
+      29,
+      39,
+      47,
+      58,
+      69,
+      74,
+      86,
+      102,
+      109,
+      121
+    ],
+    "names": [
+      "R450.frameAtom_continuous",
+      "R450.continuous_matCLM",
+      "R450.framePair_continuous",
+      "R450.framePair_bound",
+      "R450.framePair_integrable_frame",
+      "R450.frameAtom_transform",
+      "R450.framePair_transform",
+      "R450.frameMean_invariant",
+      "R450.frameMean_unit",
+      "R450.frameMean_scale",
+      "R450.frameMean_norm_factor"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HaarTrace.lean",
+    "module": "R450.HaarTrace",
+    "lines": [
+      17,
+      21,
+      36,
+      44,
+      52,
+      57,
+      68,
+      77,
+      84
+    ],
+    "names": [
+      "R450.traceNorm_one",
+      "R450.traceNorm_nonneg_smul",
+      "R450.traceNorm_left_coisometry_adjoint",
+      "R450.traceNorm_left_unitary",
+      "R450.traceNorm_right_unitary_adjoint",
+      "R450.frameAtom_traceNorm",
+      "R450.uniformDensity_density",
+      "R450.uniformDensity_sqrt",
+      "R450.frameAtom_density_trace"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HilbertAmplification.lean",
+    "module": "R450.HilbertAmplification",
+    "lines": [
+      32,
+      37,
+      45,
+      50,
+      53,
+      65,
+      74,
+      95,
+      101,
+      114,
+      125
+    ],
+    "names": [
+      "R450.ampVector_add",
+      "R450.ampVector_smul",
+      "R450.ampVector_smul_matrix",
+      "R450.ampVector_zero_matrix",
+      "R450.ampVector_factor_pair",
+      "R450.scalarAction_slice",
+      "R450.scalarAction_contraction",
+      "R450.weightedFactor_adjoint",
+      "R450.weightedFactor_preserve",
+      "R450.tuple_weighted_bound",
+      "R450.finite_weighted_amplification"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HilbertCompression.lean",
+    "module": "R450.HilbertCompression",
+    "lines": [
+      26,
+      63,
+      72,
+      84,
+      90,
+      98,
+      107
+    ],
+    "names": [
+      "R450.factorCompression_exists",
+      "R450.compression_injective",
+      "R450.compression_dim_pos",
+      "R450.compression_adjoint",
+      "R450.compression_proj_norm",
+      "R450.compression_atom",
+      "R450.compression_phase_bound"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/HilbertWeights.lean",
+    "module": "R450.HilbertWeights",
+    "lines": [
+      23,
+      30,
+      33,
+      38,
+      43,
+      50,
+      59,
+      72,
+      84
+    ],
+    "names": [
+      "R450.quadratic_sqrt_norm",
+      "R450.quadratic_nonneg",
+      "R450.quadratic_continuous",
+      "R450.quadratic_weight_transport",
+      "R450.quadratic_sum",
+      "R450.quadratic_norm_bound",
+      "R450.psd_norm_le_quadratic",
+      "R450.compression_quadratic_norm_sum",
+      "R450.finite_hilbert_weights"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/LiteralAttainment.lean",
+    "module": "R450.LiteralAttainment",
+    "lines": [
+      18,
+      55
+    ],
+    "names": [
+      "R450.densityMass_attained_level",
+      "R450.finite_cb_attained_level"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/LiteralFinite.lean",
+    "module": "R450.LiteralFinite",
+    "lines": [
+      23,
+      36,
+      63,
+      92,
+      98
+    ],
+    "names": [
+      "R450.literalBalance_eq",
+      "R450.actual_finite_zero",
+      "R450.actual_finite_balancing_literal",
+      "R450.matrix_rank_eq_clm",
+      "R450.actual_matrix_minimal"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixBalanceDensity.lean",
+    "module": "R450.MatrixBalanceDensity",
+    "lines": [
+      20
+    ],
+    "names": [
+      "R450.actual_balance_density"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixCore.lean",
+    "module": "R450.MatrixCore",
+    "lines": [
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79,
+      82,
+      89,
+      95,
+      100,
+      110,
+      144,
+      152,
+      159,
+      162,
+      168,
+      172
+    ],
+    "names": [
+      "R450.rtrace_add",
+      "R450.rtrace_sub",
+      "R450.rtrace_smul",
+      "R450.rtrace_sum",
+      "R450.rtrace_conjTranspose",
+      "R450.rtrace_mul_comm",
+      "R450.rtrace_mul_cycle",
+      "R450.pos_rtrace_nonneg",
+      "R450.msqrt_psd",
+      "R450.msqrt_hermitian",
+      "R450.msqrt_sq",
+      "R450.msqrt_unique",
+      "R450.msqrt_posDef",
+      "R450.traceNorm_nonneg",
+      "R450.pos_mul_rtrace_nonneg",
+      "R450.rtrace_mul_mono",
+      "R450.norm_mul_self_left",
+      "R450.psd_norm_spectral",
+      "R450.psd_le_scalar_iff",
+      "R450.psd_le_norm_one",
+      "R450.psd_norm_le_of_le_smul",
+      "R450.psd_norm_mono",
+      "R450.density_trace_bound",
+      "R450.rtrace_diagonal",
+      "R450.norm_unitary_mul"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixDifferential.lean",
+    "module": "R450.MatrixDifferential",
+    "lines": [
+      26,
+      36,
+      39,
+      44,
+      60,
+      72,
+      88,
+      91,
+      102,
+      113
+    ],
+    "names": [
+      "R450.frobSq_eq_zero",
+      "R450.congrPath_zero",
+      "R450.congrPath_eq",
+      "R450.congrPath_hasDerivAt",
+      "R450.congrPath_eventually_posDef",
+      "R450.matrixInverse_hasDerivAt",
+      "R450.congrPath_continuousAt",
+      "R450.congrPath_inv_continuousAt",
+      "R450.congrPath_trace_objective_hasDerivAt",
+      "R450.congrPath_stationary"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixNorms.lean",
+    "module": "R450.MatrixNorms",
+    "lines": [
+      20,
+      38,
+      57,
+      85,
+      92,
+      95,
+      100,
+      125
+    ],
+    "names": [
+      "R450.norm_le_unit_re_inner",
+      "R450.opNorm_le_unit_re_pair",
+      "R450.unit_phase_alignment",
+      "R450.phaseNorm_fin",
+      "R450.matCLM_mulVec",
+      "R450.matCLM_linear_sum",
+      "R450.phase_pair_bound",
+      "R450.phaseNorm_le_of_pair_bound"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixPolar.lean",
+    "module": "R450.MatrixPolar",
+    "lines": [
+      20,
+      24,
+      27,
+      31,
+      37,
+      40,
+      52,
+      58,
+      73,
+      143,
+      175
+    ],
+    "names": [
+      "R450.rdiag_mul",
+      "R450.rdiag_hermitian",
+      "R450.rdiag_psd",
+      "R450.rdiag_norm_le",
+      "R450.rtrace_rdiag",
+      "R450.traceNorm_spectral",
+      "R450.right_unitary_norm",
+      "R450.zero_column_of_gram_diag",
+      "R450.matrix_svd_partial",
+      "R450.traceNorm_dual_bound",
+      "R450.traceNorm_dual_attained"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixRelaxation.lean",
+    "module": "R450.MatrixRelaxation",
+    "lines": [
+      24,
+      47,
+      52,
+      57,
+      63,
+      79,
+      89
+    ],
+    "names": [
+      "R450.schur_block_posDef",
+      "R450.schur_block_iff",
+      "R450.relaxed_of_admissible",
+      "R450.relaxed_closed",
+      "R450.relaxed_convex",
+      "R450.leftSum_mono",
+      "R450.inverse_cost_le_relaxed"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MatrixWeights.lean",
+    "module": "R450.MatrixWeights",
+    "lines": [
+      44,
+      48,
+      56,
+      62,
+      66,
+      74,
+      77,
+      83,
+      106,
+      116,
+      120,
+      127,
+      169
+    ],
+    "names": [
+      "R450.admissible_one",
+      "R450.admissible_posDef",
+      "R450.admissible_of_posDef",
+      "R450.leftSum_psd",
+      "R450.leftSum_atom_le",
+      "R450.costA_nonneg",
+      "R450.matrix_left_inverse",
+      "R450.factor_norm_bound",
+      "R450.admissible_closed",
+      "R450.costA_continuous",
+      "R450.costSum_continuous",
+      "R450.weight_sublevel_compact",
+      "R450.weight_minimum_sum"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/MinimalFactors.lean",
+    "module": "R450.MinimalFactors",
+    "lines": [
+      19,
+      60,
+      74,
+      84
+    ],
+    "names": [
+      "R450.actual_minimal_factors",
+      "R450.minimal_factor_rank",
+      "R450.minimal_factor_rank_bound",
+      "R450.actual_countable_minimal_existence"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/SharpSupremum.lean",
+    "module": "R450.SharpSupremum",
+    "lines": [
+      19,
+      38,
+      42,
+      63,
+      92,
+      99
+    ],
+    "names": [
+      "R450.phaseNorm_zero_iff",
+      "R450.finite_cb_lt_top",
+      "R450.sharp_witness_positive",
+      "R450.finite_ratios_lub",
+      "R450.finite_sharp_supremum",
+      "R450.uniform_sharp_supremum"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/TraceNorm.lean",
+    "module": "R450.TraceNorm",
+    "lines": [
+      17,
+      32,
+      35,
+      41,
+      68,
+      92,
+      95,
+      100,
+      107,
+      112,
+      134
+    ],
+    "names": [
+      "R450.traceNorm_adjoint",
+      "R450.traceNorm_eq_of_gram",
+      "R450.traceNorm_eq_of_leftGram",
+      "R450.traceNorm_product_adjoint",
+      "R450.active_traceNorm",
+      "R450.frobSq_nonneg",
+      "R450.frobSq_adjoint",
+      "R450.frobSq_eq_norm_sq",
+      "R450.trace_pair_frobSq",
+      "R450.frobSq_left_contraction",
+      "R450.traceNorm_mul_frobSq"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/WeightBalance.lean",
+    "module": "R450.WeightBalance",
+    "lines": [
+      21,
+      29,
+      34,
+      39,
+      45,
+      58,
+      72,
+      81
+    ],
+    "names": [
+      "R450.scaleWeight_admissible",
+      "R450.leftSum_smul",
+      "R450.costA_smul",
+      "R450.costSum_scale",
+      "R450.costA_pos",
+      "R450.balanced_scaling_real",
+      "R450.real_geom_le_half_add",
+      "R450.balance_attained"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/WeightCompactBox.lean",
+    "module": "R450.WeightCompactBox",
+    "lines": [
+      18,
+      35,
+      57,
+      77
+    ],
+    "names": [
+      "R450.adjoint_right_inverse",
+      "R450.norm_weight_bound",
+      "R450.atomBox_closed",
+      "R450.atomBox_compact"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/WeightSaddle.lean",
+    "module": "R450.WeightSaddle",
+    "lines": [
+      21
+    ],
+    "names": [
+      "R450.state_saddle_at_minimum"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/WeightSaddleBase.lean",
+    "module": "R450.WeightSaddleBase",
+    "lines": [
+      29,
+      34,
+      42,
+      49,
+      54,
+      59,
+      69,
+      76,
+      90,
+      93,
+      96,
+      106,
+      108,
+      110,
+      114
+    ],
+    "names": [
+      "R450.leftSum_add",
+      "R450.stateValue_affine_weight",
+      "R450.stateValue_affine_state",
+      "R450.stateValue_continuous_weight",
+      "R450.stateValue_continuous_state",
+      "R450.relaxed_sums_psd",
+      "R450.stateValue_le_costSum",
+      "R450.stateValue_attained_costSum",
+      "R450.weightBox_mem_self",
+      "R450.weightBox_compact",
+      "R450.weightBox_convex",
+      "R450.stateSet_compact",
+      "R450.stateSet_convex",
+      "R450.stateSet_nonempty",
+      "R450.weightBox_saddle"
+    ]
+  },
+  {
+    "kind": "new",
+    "source": "R450/WeightStationarity.lean",
+    "module": "R450.WeightStationarity",
+    "lines": [
+      25,
+      30,
+      44,
+      55,
+      70,
+      76,
+      97
+    ],
+    "names": [
+      "R450.varyAt_zero",
+      "R450.varyAt_eventually_admissible",
+      "R450.varyAt_continuousAt",
+      "R450.varyAt_norm_bound",
+      "R450.stateValue_sum_atoms",
+      "R450.varying_stateValue",
+      "R450.active_states_at_minimum"
+    ]
+  }
+]

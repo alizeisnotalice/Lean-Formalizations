@@ -65,6 +65,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Gaussian Gabor phase retrieval at critical density](https://hexagonmath.org/2612.07571v1) | [Paper directory](gaussian-gabor-phase-retrieval-at-critical-density/) · [Comparison targets](gaussian-gabor-phase-retrieval-at-critical-density/comparator.json) | Pending |
 
+| [Real phase-map constants and countable atomic matrix balancing](https://hexagonmath.org/2612.08445v1) | [Paper directory](real-phase-map-constants-and-countable-atomic-matrix-balancing/) · [Comparison targets](real-phase-map-constants-and-countable-atomic-matrix-balancing/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

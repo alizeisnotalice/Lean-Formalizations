@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR450.sharp_fixed",
+    "PalomarR450.sharp_uniform",
+    "PalomarR450.sharp_formula_real",
+    "PalomarR450.sharp_formula_complex",
+    "PalomarR450.sharp_rank_one_real",
+    "PalomarR450.sharp_rank_one_complex",
+    "PalomarR450.sharp_asymptotic_real",
+    "PalomarR450.sharp_asymptotic_complex",
+    "PalomarR450.finite_duality",
+    "PalomarR450.finite_minimal",
+    "PalomarR450.finite_amplification_attains",
+    "PalomarR450.gaussian_rank_lower",
+    "PalomarR450.gaussian_density_upper",
+    "PalomarR450.gaussian_scalar_moment",
+    "PalomarR450.gaussian_normalization",
+    "PalomarR450.countable_minimal",
+    "PalomarR450.countable_balancing"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

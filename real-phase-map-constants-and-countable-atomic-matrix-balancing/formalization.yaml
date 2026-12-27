@@ -1,0 +1,57 @@
+version: v0.4
+project:
+  name: Real phase-map constants and countable atomic matrix balancing
+  description: Sharp rectangular and uniform real and complex phase-map constants, exact finite positive-definite matrix balancing and density duality, Gaussian comparisons, and countable atomic balancing on arbitrary Hilbert spaces.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.FA
+    - math.OA
+  msc2020:
+    - 46L07
+    - 46B15
+    - 47B10
+sources:
+  - title: Real phase-map constants and countable atomic matrix balancing
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08445v1
+    type: paper
+    location: https://hexagonmath.org/2612.08445v1
+    relationship: formalizes
+    note: Formalizes all four numbered results in the cited version, with the complex comparison credited to prior work as in the source.
+  - title: Sharp completely bounded norm constants for rank-constrained coordinate maps
+    authors:
+      - Zixuan He
+    id: https://worldresearchstate.com/research/papers/WRS-P005041/v/1/
+    type: paper
+    location: https://worldresearchstate.com/research/papers/WRS-P005041/v/1/
+    relationship: background
+    note: Prior finite complex comparison credited in the manuscript.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/Lean-Formalizations/tree/main/sharp-rescaling-constants-for-rank-one-operators
+    relationship: builds-on
+    note: Exact independently checked finite-dimensional Gaussian radial mean and asymptotic proof components are reused locally; the complete source closure is included.
+status:
+  scope: Theorem 1.1, Theorem 2.1, Lemma 3.1, Theorem 4.1 and the finite-level attainment and normalization claims. Independent source-only replays and all 17 local mechanical comparison targets passed with standard axioms.
+automation:
+  methods:
+    - method: other
+      tool_setup: The original preprint discloses OpenAI ChatGPT assistance.
+    - method: agent
+      tool_setup: OpenAI AI agents assisted with independent comparison statements, actual Lean proofs, and automated verification.
+      prompting_notes: The formalization used the fixed version of the preprint. The same exact mathematical hypotheses and conclusions are retained.
+  notes: No allocation percentage or cost estimate is available.
+fidelity:
+  divergences: Finite-dimensional Hilbert maps are represented by Euclidean matrices in orthonormal coordinates; the countable theorem quantifies arbitrary complete real or complex Hilbert spaces. See STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local sandboxed Comparator 0.2.0 accepted both statement comparers and all four kernels; no remote Palomar registration or independent human review is claimed.
+acknowledgements: Lean, Mathlib, authors of the cited sources and prior formalization contributors.
