@@ -1,0 +1,43 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR112.counterexample",
+    "PalomarR112.characterization",
+    "PalomarR112.geometric_realization",
+    "PalomarR112.analytic_estimate",
+    "PalomarR112.coordinates_of_shadow",
+    "PalomarR112.annular_and_gaps",
+    "PalomarR112.scale_estimates",
+    "PalomarR112.first_order",
+    "PalomarR112.combine_groups",
+    "PalomarR112.failure_of_2014",
+    "PalomarR112.scalar_depth_bound",
+    "PalomarR112.weight_union",
+    "PalomarR112.precision",
+    "PalomarR112.simultaneous_selection",
+    "PalomarR112.rank_reduction",
+    "PalomarR112.bounded_complexity",
+    "PalomarR112.parent_survival",
+    "PalomarR112.phase_equidistribution",
+    "PalomarR112.thickening_after_transport",
+    "PalomarR112.kakeya_obstruction",
+    "PalomarR112.pair_square_function",
+    "PalomarR112.line_of_complexity",
+    "PalomarR112.orthogonal_complexity",
+    "PalomarR112.line_to_cylinder",
+    "PalomarR112.scalar_characterization",
+    "PalomarR112.fixed_observations",
+    "PalomarR112.strict_separation",
+    "PalomarR112.amended_implications",
+    "PalomarR112.closure_stability",
+    "PalomarR112.planar_lifting",
+    "PalomarR112.planar_continuity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

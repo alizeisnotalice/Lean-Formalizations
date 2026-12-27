@@ -1,0 +1,1777 @@
+{
+  "schema": 1,
+  "source_commit": "603c2d48d6995f7595feeb35959787a2165b6b46",
+  "prior_candidate_commit": "a7e2f437826e0da848eae7eeb5d2e97bf064feca",
+  "query_occurrences": 217,
+  "unique_queries": 217,
+  "rows": [
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 2,
+      "local_line": 6,
+      "name": "Directional.actual_theorem_A",
+      "original": "#print axioms Directional.actual_theorem_A",
+      "original_name": "Directional.actual_theorem_A"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 3,
+      "local_line": 7,
+      "name": "Directional.actual_theorem_A_explicit",
+      "original": "#print axioms Directional.actual_theorem_A_explicit",
+      "original_name": "Directional.actual_theorem_A_explicit"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 4,
+      "local_line": 8,
+      "name": "Directional.actual_geometric_realization",
+      "original": "#print axioms Directional.actual_geometric_realization",
+      "original_name": "Directional.actual_geometric_realization"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 5,
+      "local_line": 9,
+      "name": "Directional.actual_geometric_realization_precise",
+      "original": "#print axioms Directional.actual_geometric_realization_precise",
+      "original_name": "Directional.actual_geometric_realization_precise"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 6,
+      "local_line": 10,
+      "name": "Directional.Borsuk.actual_oddSphereZero",
+      "original": "#print axioms Directional.Borsuk.actual_oddSphereZero",
+      "original_name": "Directional.Borsuk.actual_oddSphereZero"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 7,
+      "local_line": 11,
+      "name": "Directional.Borsuk.no_small_odd_labels",
+      "original": "#print axioms Directional.Borsuk.no_small_odd_labels",
+      "original_name": "Directional.Borsuk.no_small_odd_labels"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 8,
+      "local_line": 12,
+      "name": "Directional.Borsuk.arbitrarily_fine_realized",
+      "original": "#print axioms Directional.Borsuk.arbitrarily_fine_realized",
+      "original_name": "Directional.Borsuk.arbitrarily_fine_realized"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 9,
+      "local_line": 13,
+      "name": "Directional.Borsuk.tower_top_not_invariant",
+      "original": "#print axioms Directional.Borsuk.tower_top_not_invariant",
+      "original_name": "Directional.Borsuk.tower_top_not_invariant"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 10,
+      "local_line": 14,
+      "name": "Directional.Borsuk.label_boundary",
+      "original": "#print axioms Directional.Borsuk.label_boundary",
+      "original_name": "Directional.Borsuk.label_boundary"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 11,
+      "local_line": 15,
+      "name": "Directional.Borsuk.subdivide_boundary",
+      "original": "#print axioms Directional.Borsuk.subdivide_boundary",
+      "original_name": "Directional.Borsuk.subdivide_boundary"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 12,
+      "local_line": 16,
+      "name": "Directional.actual_finite_complexity",
+      "original": "#print axioms Directional.actual_finite_complexity",
+      "original_name": "Directional.actual_finite_complexity"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 13,
+      "local_line": 17,
+      "name": "Directional.actual_dyadic_localization",
+      "original": "#print axioms Directional.actual_dyadic_localization",
+      "original_name": "Directional.actual_dyadic_localization"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 14,
+      "local_line": 18,
+      "name": "Directional.actual_positive_dyadic_localization",
+      "original": "#print axioms Directional.actual_positive_dyadic_localization",
+      "original_name": "Directional.actual_positive_dyadic_localization"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 15,
+      "local_line": 19,
+      "name": "Directional.actual_energy_bootstrap_strong",
+      "original": "#print axioms Directional.actual_energy_bootstrap_strong",
+      "original_name": "Directional.actual_energy_bootstrap_strong"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 16,
+      "local_line": 20,
+      "name": "Directional.actual_theorem_D_sphere",
+      "original": "#print axioms Directional.actual_theorem_D_sphere",
+      "original_name": "Directional.actual_theorem_D_sphere"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 17,
+      "local_line": 21,
+      "name": "Directional.actual_theorem_D",
+      "original": "#print axioms Directional.actual_theorem_D",
+      "original_name": "Directional.actual_theorem_D"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 18,
+      "local_line": 22,
+      "name": "Directional.actual_theorem_D_sum",
+      "original": "#print axioms Directional.actual_theorem_D_sum",
+      "original_name": "Directional.actual_theorem_D_sum"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 19,
+      "local_line": 23,
+      "name": "Directional.actual_theorem_B",
+      "original": "#print axioms Directional.actual_theorem_B",
+      "original_name": "Directional.actual_theorem_B"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 20,
+      "local_line": 24,
+      "name": "Directional.actual_finiteRank_tolerance_iff",
+      "original": "#print axioms Directional.actual_finiteRank_tolerance_iff",
+      "original_name": "Directional.actual_finiteRank_tolerance_iff"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 21,
+      "local_line": 25,
+      "name": "Directional.actual_single_weak_allStrong",
+      "original": "#print axioms Directional.actual_single_weak_allStrong",
+      "original_name": "Directional.actual_single_weak_allStrong"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 22,
+      "local_line": 26,
+      "name": "Directional.scalarVecH_one",
+      "original": "#print axioms Directional.scalarVecH_one",
+      "original_name": "Directional.scalarVecH_one"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 23,
+      "local_line": 27,
+      "name": "Directional.scalarVecL_eval",
+      "original": "#print axioms Directional.scalarVecL_eval",
+      "original_name": "Directional.scalarVecL_eval"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 24,
+      "local_line": 28,
+      "name": "Directional.scalarVec_form",
+      "original": "#print axioms Directional.scalarVec_form",
+      "original_name": "Directional.scalarVec_form"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 25,
+      "local_line": 29,
+      "name": "Directional.scalarVec_injective",
+      "original": "#print axioms Directional.scalarVec_injective",
+      "original_name": "Directional.scalarVec_injective"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 26,
+      "local_line": 30,
+      "name": "Directional.scalarVec_band",
+      "original": "#print axioms Directional.scalarVec_band",
+      "original_name": "Directional.scalarVec_band"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 27,
+      "local_line": 31,
+      "name": "Directional.scalarTree_euclidean_iff",
+      "original": "#print axioms Directional.scalarTree_euclidean_iff",
+      "original_name": "Directional.scalarTree_euclidean_iff"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 28,
+      "local_line": 32,
+      "name": "Directional.scalarWeight_euclidean_le",
+      "original": "#print axioms Directional.scalarWeight_euclidean_le",
+      "original_name": "Directional.scalarWeight_euclidean_le"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 29,
+      "local_line": 33,
+      "name": "Directional.scalarWeight_euclidean",
+      "original": "#print axioms Directional.scalarWeight_euclidean",
+      "original_name": "Directional.scalarWeight_euclidean"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 30,
+      "local_line": 34,
+      "name": "Directional.scalar_two_points_tree",
+      "original": "#print axioms Directional.scalar_two_points_tree",
+      "original_name": "Directional.scalar_two_points_tree"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 31,
+      "local_line": 35,
+      "name": "Directional.scalarWeight_subsingleton",
+      "original": "#print axioms Directional.scalarWeight_subsingleton",
+      "original_name": "Directional.scalarWeight_subsingleton"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 32,
+      "local_line": 36,
+      "name": "Directional.scalarVecSet_span",
+      "original": "#print axioms Directional.scalarVecSet_span",
+      "original_name": "Directional.scalarVecSet_span"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 33,
+      "local_line": 37,
+      "name": "Directional.scalarVec_form_nonconstant",
+      "original": "#print axioms Directional.scalarVec_form_nonconstant",
+      "original_name": "Directional.scalarVec_form_nonconstant"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 34,
+      "local_line": 38,
+      "name": "Directional.scalarWeight_nontrivial",
+      "original": "#print axioms Directional.scalarWeight_nontrivial",
+      "original_name": "Directional.scalarWeight_nontrivial"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 35,
+      "local_line": 39,
+      "name": "Directional.scalarWeight_of_subsingleton",
+      "original": "#print axioms Directional.scalarWeight_of_subsingleton",
+      "original_name": "Directional.scalarWeight_of_subsingleton"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 36,
+      "local_line": 40,
+      "name": "Directional.scalarWeight_span_of_gt_one",
+      "original": "#print axioms Directional.scalarWeight_span_of_gt_one",
+      "original_name": "Directional.scalarWeight_span_of_gt_one"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 37,
+      "local_line": 41,
+      "name": "Directional.scalarWeight_annular_drop",
+      "original": "#print axioms Directional.scalarWeight_annular_drop",
+      "original_name": "Directional.scalarWeight_annular_drop"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 38,
+      "local_line": 42,
+      "name": "Directional.scalar_annOrder_of_weight",
+      "original": "#print axioms Directional.scalar_annOrder_of_weight",
+      "original_name": "Directional.scalar_annOrder_of_weight"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 39,
+      "local_line": 43,
+      "name": "Directional.scalarTree_nonempty",
+      "original": "#print axioms Directional.scalarTree_nonempty",
+      "original_name": "Directional.scalarTree_nonempty"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 40,
+      "local_line": 44,
+      "name": "Directional.scalarTree_mono",
+      "original": "#print axioms Directional.scalarTree_mono",
+      "original_name": "Directional.scalarTree_mono"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 41,
+      "local_line": 45,
+      "name": "Directional.annulus_band_general",
+      "original": "#print axioms Directional.annulus_band_general",
+      "original_name": "Directional.annulus_band_general"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 42,
+      "local_line": 46,
+      "name": "Directional.scalar_annular_part_weight",
+      "original": "#print axioms Directional.scalar_annular_part_weight",
+      "original_name": "Directional.scalar_annular_part_weight"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 43,
+      "local_line": 47,
+      "name": "Directional.actual_annOrder_scalar_bound",
+      "original": "#print axioms Directional.actual_annOrder_scalar_bound",
+      "original_name": "Directional.actual_annOrder_scalar_bound"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 44,
+      "local_line": 48,
+      "name": "Directional.scalarTree_finite_witness",
+      "original": "#print axioms Directional.scalarTree_finite_witness",
+      "original_name": "Directional.scalarTree_finite_witness"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 45,
+      "local_line": 49,
+      "name": "Directional.boundedReal_finset",
+      "original": "#print axioms Directional.boundedReal_finset",
+      "original_name": "Directional.boundedReal_finset"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 46,
+      "local_line": 50,
+      "name": "Directional.scalarBand_affine_image",
+      "original": "#print axioms Directional.scalarBand_affine_image",
+      "original_name": "Directional.scalarBand_affine_image"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 47,
+      "local_line": 51,
+      "name": "Directional.scalarTree_affine_pull",
+      "original": "#print axioms Directional.scalarTree_affine_pull",
+      "original_name": "Directional.scalarTree_affine_pull"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 48,
+      "local_line": 52,
+      "name": "Directional.scalarWeight_affine_le",
+      "original": "#print axioms Directional.scalarWeight_affine_le",
+      "original_name": "Directional.scalarWeight_affine_le"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 49,
+      "local_line": 53,
+      "name": "Directional.scalarWeight_affine_eq",
+      "original": "#print axioms Directional.scalarWeight_affine_eq",
+      "original_name": "Directional.scalarWeight_affine_eq"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 50,
+      "local_line": 54,
+      "name": "Directional.two_forms_span",
+      "original": "#print axioms Directional.two_forms_span",
+      "original_name": "Directional.two_forms_span"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 51,
+      "local_line": 55,
+      "name": "Directional.tree_project_to_scalar",
+      "original": "#print axioms Directional.tree_project_to_scalar",
+      "original_name": "Directional.tree_project_to_scalar"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 52,
+      "local_line": 56,
+      "name": "Directional.actual_fixedWeight_eq_adaptive_two",
+      "original": "#print axioms Directional.actual_fixedWeight_eq_adaptive_two",
+      "original_name": "Directional.actual_fixedWeight_eq_adaptive_two"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 53,
+      "local_line": 57,
+      "name": "Directional.actual_strict_fixed_adaptive_separation",
+      "original": "#print axioms Directional.actual_strict_fixed_adaptive_separation",
+      "original_name": "Directional.actual_strict_fixed_adaptive_separation"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 54,
+      "local_line": 58,
+      "name": "Directional.formNormal_eval",
+      "original": "#print axioms Directional.formNormal_eval",
+      "original_name": "Directional.formNormal_eval"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 55,
+      "local_line": 59,
+      "name": "Directional.formNormal_injective",
+      "original": "#print axioms Directional.formNormal_injective",
+      "original_name": "Directional.formNormal_injective"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 56,
+      "local_line": 60,
+      "name": "Directional.formNormal_ne_zero",
+      "original": "#print axioms Directional.formNormal_ne_zero",
+      "original_name": "Directional.formNormal_ne_zero"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 57,
+      "local_line": 61,
+      "name": "Directional.actual_section_coordinate",
+      "original": "#print axioms Directional.actual_section_coordinate",
+      "original_name": "Directional.actual_section_coordinate"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 58,
+      "local_line": 62,
+      "name": "Directional.sectionObservation_bounded",
+      "original": "#print axioms Directional.sectionObservation_bounded",
+      "original_name": "Directional.sectionObservation_bounded"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 59,
+      "local_line": 63,
+      "name": "Directional.actual_form_orth_decomposition",
+      "original": "#print axioms Directional.actual_form_orth_decomposition",
+      "original_name": "Directional.actual_form_orth_decomposition"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 60,
+      "local_line": 64,
+      "name": "Directional.literalGap_mono",
+      "original": "#print axioms Directional.literalGap_mono",
+      "original_name": "Directional.literalGap_mono"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 61,
+      "local_line": 65,
+      "name": "Directional.geoPoint_extreme",
+      "original": "#print axioms Directional.geoPoint_extreme",
+      "original_name": "Directional.geoPoint_extreme"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 62,
+      "local_line": 66,
+      "name": "Directional.geom_strictSide_between",
+      "original": "#print axioms Directional.geom_strictSide_between",
+      "original_name": "Directional.geom_strictSide_between"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 63,
+      "local_line": 67,
+      "name": "Directional.gapClass_literal",
+      "original": "#print axioms Directional.gapClass_literal",
+      "original_name": "Directional.gapClass_literal"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 64,
+      "local_line": 68,
+      "name": "Directional.gapCover_literal",
+      "original": "#print axioms Directional.gapCover_literal",
+      "original_name": "Directional.gapCover_literal"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 65,
+      "local_line": 69,
+      "name": "Directional.lacunary_radius_iter",
+      "original": "#print axioms Directional.lacunary_radius_iter",
+      "original_name": "Directional.lacunary_radius_iter"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 66,
+      "local_line": 70,
+      "name": "Directional.literal_division_strip_cover",
+      "original": "#print axioms Directional.literal_division_strip_cover",
+      "original_name": "Directional.literal_division_strip_cover"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 67,
+      "local_line": 71,
+      "name": "Directional.divisionRank_le",
+      "original": "#print axioms Directional.divisionRank_le",
+      "original_name": "Directional.divisionRank_le"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 68,
+      "local_line": 72,
+      "name": "Directional.divisionRank_gap",
+      "original": "#print axioms Directional.divisionRank_gap",
+      "original_name": "Directional.divisionRank_gap"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 69,
+      "local_line": 73,
+      "name": "Directional.annOrder_of_card",
+      "original": "#print axioms Directional.annOrder_of_card",
+      "original_name": "Directional.annOrder_of_card"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 70,
+      "local_line": 74,
+      "name": "Directional.annOrder_division_strip",
+      "original": "#print axioms Directional.annOrder_division_strip",
+      "original_name": "Directional.annOrder_division_strip"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 71,
+      "local_line": 75,
+      "name": "Directional.literalGap_annOrder",
+      "original": "#print axioms Directional.literalGap_annOrder",
+      "original_name": "Directional.literalGap_annOrder"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 72,
+      "local_line": 76,
+      "name": "Directional.literalGapCover_annOrder",
+      "original": "#print axioms Directional.literalGapCover_annOrder",
+      "original_name": "Directional.literalGapCover_annOrder"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 73,
+      "local_line": 77,
+      "name": "Directional.scalarWeight_literalCover_equiv",
+      "original": "#print axioms Directional.scalarWeight_literalCover_equiv",
+      "original_name": "Directional.scalarWeight_literalCover_equiv"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 74,
+      "local_line": 78,
+      "name": "Directional.actual_fixed_finite_section_cover",
+      "original": "#print axioms Directional.actual_fixed_finite_section_cover",
+      "original_name": "Directional.actual_fixed_finite_section_cover"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 75,
+      "local_line": 79,
+      "name": "Directional.actual_signed_quotient_finite_section",
+      "original": "#print axioms Directional.actual_signed_quotient_finite_section",
+      "original_name": "Directional.actual_signed_quotient_finite_section"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 76,
+      "local_line": 80,
+      "name": "Directional.actual_section_cover_fixed_finite",
+      "original": "#print axioms Directional.actual_section_cover_fixed_finite",
+      "original_name": "Directional.actual_section_cover_fixed_finite"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 77,
+      "local_line": 81,
+      "name": "Directional.actual_section_cover_iff_fixed",
+      "original": "#print axioms Directional.actual_section_cover_iff_fixed",
+      "original_name": "Directional.actual_section_cover_iff_fixed"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 78,
+      "local_line": 82,
+      "name": "Directional.actual_section_failure_hasKakeya",
+      "original": "#print axioms Directional.actual_section_failure_hasKakeya",
+      "original_name": "Directional.actual_section_failure_hasKakeya"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 79,
+      "local_line": 83,
+      "name": "Directional.actual_section_characterization_two",
+      "original": "#print axioms Directional.actual_section_characterization_two",
+      "original_name": "Directional.actual_section_characterization_two"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 80,
+      "local_line": 84,
+      "name": "Directional.vectorForm_apply",
+      "original": "#print axioms Directional.vectorForm_apply",
+      "original_name": "Directional.vectorForm_apply"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 81,
+      "local_line": 85,
+      "name": "Directional.orth_empty",
+      "original": "#print axioms Directional.orth_empty",
+      "original_name": "Directional.orth_empty"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 82,
+      "local_line": 86,
+      "name": "Directional.orth_widen",
+      "original": "#print axioms Directional.orth_widen",
+      "original_name": "Directional.orth_widen"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 83,
+      "local_line": 87,
+      "name": "Directional.orth_hereditary",
+      "original": "#print axioms Directional.orth_hereditary",
+      "original_name": "Directional.orth_hereditary"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 84,
+      "local_line": 88,
+      "name": "Directional.orth_finset_union",
+      "original": "#print axioms Directional.orth_finset_union",
+      "original_name": "Directional.orth_finset_union"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 85,
+      "local_line": 89,
+      "name": "Directional.orth_fintype_cover",
+      "original": "#print axioms Directional.orth_fintype_cover",
+      "original_name": "Directional.orth_fintype_cover"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 86,
+      "local_line": 90,
+      "name": "Directional.orth_ratioInterval",
+      "original": "#print axioms Directional.orth_ratioInterval",
+      "original_name": "Directional.orth_ratioInterval"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 87,
+      "local_line": 91,
+      "name": "Directional.orth_ratioSlice_reverse",
+      "original": "#print axioms Directional.orth_ratioSlice_reverse",
+      "original_name": "Directional.orth_ratioSlice_reverse"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 88,
+      "local_line": 92,
+      "name": "Directional.gramSchmidt_prefix",
+      "original": "#print axioms Directional.gramSchmidt_prefix",
+      "original_name": "Directional.gramSchmidt_prefix"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 89,
+      "local_line": 93,
+      "name": "Directional.gramSchmidt_swapped_inner",
+      "original": "#print axioms Directional.gramSchmidt_swapped_inner",
+      "original_name": "Directional.gramSchmidt_swapped_inner"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 90,
+      "local_line": 94,
+      "name": "Directional.actual_pivot_exists",
+      "original": "#print axioms Directional.actual_pivot_exists",
+      "original_name": "Directional.actual_pivot_exists"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 91,
+      "local_line": 95,
+      "name": "Directional.pivot_upper",
+      "original": "#print axioms Directional.pivot_upper",
+      "original_name": "Directional.pivot_upper"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 92,
+      "local_line": 96,
+      "name": "Directional.gramExpansion_eq",
+      "original": "#print axioms Directional.gramExpansion_eq",
+      "original_name": "Directional.gramExpansion_eq"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 93,
+      "local_line": 97,
+      "name": "Directional.gramExpansion_upper_zero",
+      "original": "#print axioms Directional.gramExpansion_upper_zero",
+      "original_name": "Directional.gramExpansion_upper_zero"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 94,
+      "local_line": 98,
+      "name": "Directional.gramExpansion_diag",
+      "original": "#print axioms Directional.gramExpansion_diag",
+      "original_name": "Directional.gramExpansion_diag"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 95,
+      "local_line": 99,
+      "name": "Directional.gramExpansion_actual",
+      "original": "#print axioms Directional.gramExpansion_actual",
+      "original_name": "Directional.gramExpansion_actual"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 96,
+      "local_line": 100,
+      "name": "Directional.gramExpansion_eval",
+      "original": "#print axioms Directional.gramExpansion_eval",
+      "original_name": "Directional.gramExpansion_eval"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 97,
+      "local_line": 101,
+      "name": "Directional.gramCancellation_pair",
+      "original": "#print axioms Directional.gramCancellation_pair",
+      "original_name": "Directional.gramCancellation_pair"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 98,
+      "local_line": 102,
+      "name": "Directional.eval_ratio_comparison",
+      "original": "#print axioms Directional.eval_ratio_comparison",
+      "original_name": "Directional.eval_ratio_comparison"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 99,
+      "local_line": 103,
+      "name": "Directional.gramNormed_ratio",
+      "original": "#print axioms Directional.gramNormed_ratio",
+      "original_name": "Directional.gramNormed_ratio"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 100,
+      "local_line": 104,
+      "name": "Directional.orth_pivot_region",
+      "original": "#print axioms Directional.orth_pivot_region",
+      "original_name": "Directional.orth_pivot_region"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 101,
+      "local_line": 105,
+      "name": "Directional.orthStepCost_mono",
+      "original": "#print axioms Directional.orthStepCost_mono",
+      "original_name": "Directional.orthStepCost_mono"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 102,
+      "local_line": 106,
+      "name": "Directional.orthStepCost_pos",
+      "original": "#print axioms Directional.orthStepCost_pos",
+      "original_name": "Directional.orthStepCost_pos"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 103,
+      "local_line": 107,
+      "name": "Directional.actual_orthogonal_step",
+      "original": "#print axioms Directional.actual_orthogonal_step",
+      "original_name": "Directional.actual_orthogonal_step"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 104,
+      "local_line": 108,
+      "name": "Directional.actual_chart_vectors",
+      "original": "#print axioms Directional.actual_chart_vectors",
+      "original_name": "Directional.actual_chart_vectors"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 105,
+      "local_line": 109,
+      "name": "Directional.actual_complexity_orthogonal_embedded",
+      "original": "#print axioms Directional.actual_complexity_orthogonal_embedded",
+      "original_name": "Directional.actual_complexity_orthogonal_embedded"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 106,
+      "local_line": 110,
+      "name": "Directional.actual_complexity_orthogonal",
+      "original": "#print axioms Directional.actual_complexity_orthogonal",
+      "original_name": "Directional.actual_complexity_orthogonal"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 107,
+      "local_line": 111,
+      "name": "Directional.compact_thickening_volume",
+      "original": "#print axioms Directional.compact_thickening_volume",
+      "original_name": "Directional.compact_thickening_volume"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 108,
+      "local_line": 112,
+      "name": "Directional.actual_compact_segment_transport",
+      "original": "#print axioms Directional.actual_compact_segment_transport",
+      "original_name": "Directional.actual_compact_segment_transport"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 109,
+      "local_line": 113,
+      "name": "Directional.kernelBox_compact",
+      "original": "#print axioms Directional.kernelBox_compact",
+      "original_name": "Directional.kernelBox_compact"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 110,
+      "local_line": 114,
+      "name": "Directional.kernelBox_volume",
+      "original": "#print axioms Directional.kernelBox_volume",
+      "original_name": "Directional.kernelBox_volume"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 111,
+      "local_line": 115,
+      "name": "Directional.planarStrip_compact",
+      "original": "#print axioms Directional.planarStrip_compact",
+      "original_name": "Directional.planarStrip_compact"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 112,
+      "local_line": 116,
+      "name": "Directional.planarStripUnion_compact",
+      "original": "#print axioms Directional.planarStripUnion_compact",
+      "original_name": "Directional.planarStripUnion_compact"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 113,
+      "local_line": 117,
+      "name": "Directional.liftedStrip_compact",
+      "original": "#print axioms Directional.liftedStrip_compact",
+      "original_name": "Directional.liftedStrip_compact"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 114,
+      "local_line": 118,
+      "name": "Directional.liftedStripUnion_compact",
+      "original": "#print axioms Directional.liftedStripUnion_compact",
+      "original_name": "Directional.liftedStripUnion_compact"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 115,
+      "local_line": 119,
+      "name": "Directional.planarTwoMap_injective",
+      "original": "#print axioms Directional.planarTwoMap_injective",
+      "original_name": "Directional.planarTwoMap_injective"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 116,
+      "local_line": 120,
+      "name": "Directional.planarStrip_positive",
+      "original": "#print axioms Directional.planarStrip_positive",
+      "original_name": "Directional.planarStrip_positive"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 117,
+      "local_line": 121,
+      "name": "Directional.planarStripUnion_positive",
+      "original": "#print axioms Directional.planarStripUnion_positive",
+      "original_name": "Directional.planarStripUnion_positive"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 118,
+      "local_line": 122,
+      "name": "Directional.liftedStrip_lower",
+      "original": "#print axioms Directional.liftedStrip_lower",
+      "original_name": "Directional.liftedStrip_lower"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 119,
+      "local_line": 123,
+      "name": "Directional.liftedStrip_upper",
+      "original": "#print axioms Directional.liftedStrip_upper",
+      "original_name": "Directional.liftedStrip_upper"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 120,
+      "local_line": 124,
+      "name": "Directional.actual_lift_segment_relation",
+      "original": "#print axioms Directional.actual_lift_segment_relation",
+      "original_name": "Directional.actual_lift_segment_relation"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 121,
+      "local_line": 125,
+      "name": "Directional.exists_large_box_ratio",
+      "original": "#print axioms Directional.exists_large_box_ratio",
+      "original_name": "Directional.exists_large_box_ratio"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 122,
+      "local_line": 126,
+      "name": "Directional.actual_planar_lift_chart",
+      "original": "#print axioms Directional.actual_planar_lift_chart",
+      "original_name": "Directional.actual_planar_lift_chart"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 123,
+      "local_line": 127,
+      "name": "Directional.actual_rank_two_chart",
+      "original": "#print axioms Directional.actual_rank_two_chart",
+      "original_name": "Directional.actual_rank_two_chart"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 124,
+      "local_line": 128,
+      "name": "Directional.actual_planar_lift",
+      "original": "#print axioms Directional.actual_planar_lift",
+      "original_name": "Directional.actual_planar_lift"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 125,
+      "local_line": 129,
+      "name": "Directional.planeDet_ne_zero",
+      "original": "#print axioms Directional.planeDet_ne_zero",
+      "original_name": "Directional.planeDet_ne_zero"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 126,
+      "local_line": 130,
+      "name": "Directional.stripCoords_reconstruct",
+      "original": "#print axioms Directional.stripCoords_reconstruct",
+      "original_name": "Directional.stripCoords_reconstruct"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 127,
+      "local_line": 131,
+      "name": "Directional.stripCoords_on_param",
+      "original": "#print axioms Directional.stripCoords_on_param",
+      "original_name": "Directional.stripCoords_on_param"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 128,
+      "local_line": 132,
+      "name": "Directional.planarStrip_mem_iff",
+      "original": "#print axioms Directional.planarStrip_mem_iff",
+      "original_name": "Directional.planarStrip_mem_iff"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 129,
+      "local_line": 133,
+      "name": "Directional.stripS_continuousAt",
+      "original": "#print axioms Directional.stripS_continuousAt",
+      "original_name": "Directional.stripS_continuousAt"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 130,
+      "local_line": 134,
+      "name": "Directional.stripT_continuousAt",
+      "original": "#print axioms Directional.stripT_continuousAt",
+      "original_name": "Directional.stripT_continuousAt"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 131,
+      "local_line": 135,
+      "name": "Directional.planar_line_null",
+      "original": "#print axioms Directional.planar_line_null",
+      "original_name": "Directional.planar_line_null"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 132,
+      "local_line": 136,
+      "name": "Directional.stripS_level_null",
+      "original": "#print axioms Directional.stripS_level_null",
+      "original_name": "Directional.stripS_level_null"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 133,
+      "local_line": 137,
+      "name": "Directional.stripT_level_null",
+      "original": "#print axioms Directional.stripT_level_null",
+      "original_name": "Directional.stripT_level_null"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 134,
+      "local_line": 138,
+      "name": "Directional.eventually_interval_mem",
+      "original": "#print axioms Directional.eventually_interval_mem",
+      "original_name": "Directional.eventually_interval_mem"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 135,
+      "local_line": 139,
+      "name": "Directional.planarStrip_eventual_mem",
+      "original": "#print axioms Directional.planarStrip_eventual_mem",
+      "original_name": "Directional.planarStrip_eventual_mem"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 136,
+      "local_line": 140,
+      "name": "Directional.actual_planar_area_continuous",
+      "original": "#print axioms Directional.actual_planar_area_continuous",
+      "original_name": "Directional.actual_planar_area_continuous"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 137,
+      "local_line": 141,
+      "name": "Directional.planeDet_linearIndependent",
+      "original": "#print axioms Directional.planeDet_linearIndependent",
+      "original_name": "Directional.planeDet_linearIndependent"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 138,
+      "local_line": 142,
+      "name": "Directional.actual_planar_lift_approx",
+      "original": "#print axioms Directional.actual_planar_lift_approx",
+      "original_name": "Directional.actual_planar_lift_approx"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 139,
+      "local_line": 143,
+      "name": "Directional.actual_schwartz_dense_Lp",
+      "original": "#print axioms Directional.actual_schwartz_dense_Lp",
+      "original_name": "Directional.actual_schwartz_dense_Lp"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 140,
+      "local_line": 144,
+      "name": "Directional.fourier_add_actual",
+      "original": "#print axioms Directional.fourier_add_actual",
+      "original_name": "Directional.fourier_add_actual"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 141,
+      "local_line": 145,
+      "name": "Directional.fourier_smul_actual",
+      "original": "#print axioms Directional.fourier_smul_actual",
+      "original_name": "Directional.fourier_smul_actual"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 142,
+      "local_line": 146,
+      "name": "Directional.ifourier_add_actual",
+      "original": "#print axioms Directional.ifourier_add_actual",
+      "original_name": "Directional.ifourier_add_actual"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 143,
+      "local_line": 147,
+      "name": "Directional.ifourier_smul_actual",
+      "original": "#print axioms Directional.ifourier_smul_actual",
+      "original_name": "Directional.ifourier_smul_actual"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 144,
+      "local_line": 148,
+      "name": "Directional.ratioAct_add_schwartz",
+      "original": "#print axioms Directional.ratioAct_add_schwartz",
+      "original_name": "Directional.ratioAct_add_schwartz"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 145,
+      "local_line": 149,
+      "name": "Directional.ratioAct_smul_schwartz",
+      "original": "#print axioms Directional.ratioAct_smul_schwartz",
+      "original_name": "Directional.ratioAct_smul_schwartz"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 146,
+      "local_line": 150,
+      "name": "Directional.ratioVector_continuous",
+      "original": "#print axioms Directional.ratioVector_continuous",
+      "original_name": "Directional.ratioVector_continuous"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 147,
+      "local_line": 151,
+      "name": "Directional.ratioVector_add",
+      "original": "#print axioms Directional.ratioVector_add",
+      "original_name": "Directional.ratioVector_add"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 148,
+      "local_line": 152,
+      "name": "Directional.ratioVector_smul",
+      "original": "#print axioms Directional.ratioVector_smul",
+      "original_name": "Directional.ratioVector_smul"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 149,
+      "local_line": 153,
+      "name": "Directional.ratioVector_power",
+      "original": "#print axioms Directional.ratioVector_power",
+      "original_name": "Directional.ratioVector_power"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 150,
+      "local_line": 154,
+      "name": "Directional.ratioVector_energy",
+      "original": "#print axioms Directional.ratioVector_energy",
+      "original_name": "Directional.ratioVector_energy"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 151,
+      "local_line": 155,
+      "name": "Directional.ratioSchwartz_energy_finite",
+      "original": "#print axioms Directional.ratioSchwartz_energy_finite",
+      "original_name": "Directional.ratioSchwartz_energy_finite"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 152,
+      "local_line": 156,
+      "name": "Directional.ratioVector_memLp",
+      "original": "#print axioms Directional.ratioVector_memLp",
+      "original_name": "Directional.ratioVector_memLp"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 153,
+      "local_line": 157,
+      "name": "Directional.ratioVectorC_nonneg",
+      "original": "#print axioms Directional.ratioVectorC_nonneg",
+      "original_name": "Directional.ratioVectorC_nonneg"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 154,
+      "local_line": 158,
+      "name": "Directional.ratioVector_norm_bound",
+      "original": "#print axioms Directional.ratioVector_norm_bound",
+      "original_name": "Directional.ratioVector_norm_bound"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 155,
+      "local_line": 159,
+      "name": "Directional.actual_ratio_square_Lp",
+      "original": "#print axioms Directional.actual_ratio_square_Lp",
+      "original_name": "Directional.actual_ratio_square_Lp"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 156,
+      "local_line": 160,
+      "name": "Directional.actual_ratio_square_allLp_uniform",
+      "original": "#print axioms Directional.actual_ratio_square_allLp_uniform",
+      "original_name": "Directional.actual_ratio_square_allLp_uniform"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 157,
+      "local_line": 161,
+      "name": "Directional.actualRatioVectorOp_schwartz",
+      "original": "#print axioms Directional.actualRatioVectorOp_schwartz",
+      "original_name": "Directional.actualRatioVectorOp_schwartz"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 158,
+      "local_line": 162,
+      "name": "Directional.actualRatioVectorOp_norm",
+      "original": "#print axioms Directional.actualRatioVectorOp_norm",
+      "original_name": "Directional.actualRatioVectorOp_norm"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 159,
+      "local_line": 163,
+      "name": "Directional.ratioVector_coordinate_on_schwartz",
+      "original": "#print axioms Directional.ratioVector_coordinate_on_schwartz",
+      "original_name": "Directional.ratioVector_coordinate_on_schwartz"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 160,
+      "local_line": 164,
+      "name": "Directional.actual_ratio_coordinate_compat",
+      "original": "#print axioms Directional.actual_ratio_coordinate_compat",
+      "original_name": "Directional.actual_ratio_coordinate_compat"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 161,
+      "local_line": 165,
+      "name": "Directional.actual_ratio_square_norm_formula",
+      "original": "#print axioms Directional.actual_ratio_square_norm_formula",
+      "original_name": "Directional.actual_ratio_square_norm_formula"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 162,
+      "local_line": 166,
+      "name": "Directional.actual_literal_ratio_square_allLp",
+      "original": "#print axioms Directional.actual_literal_ratio_square_allLp",
+      "original_name": "Directional.actual_literal_ratio_square_allLp"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 163,
+      "local_line": 167,
+      "name": "Directional.actual_simultaneous_selection",
+      "original": "#print axioms Directional.actual_simultaneous_selection",
+      "original_name": "Directional.actual_simultaneous_selection"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 164,
+      "local_line": 168,
+      "name": "Directional.actual_rank_reduction",
+      "original": "#print axioms Directional.actual_rank_reduction",
+      "original_name": "Directional.actual_rank_reduction"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 165,
+      "local_line": 169,
+      "name": "Directional.actual_complexity_upper",
+      "original": "#print axioms Directional.actual_complexity_upper",
+      "original_name": "Directional.actual_complexity_upper"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 166,
+      "local_line": 170,
+      "name": "Directional.actual_fixed_observation_sections",
+      "original": "#print axioms Directional.actual_fixed_observation_sections",
+      "original_name": "Directional.actual_fixed_observation_sections"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 167,
+      "local_line": 171,
+      "name": "Directional.actual_fixed_section_counterexample",
+      "original": "#print axioms Directional.actual_fixed_section_counterexample",
+      "original_name": "Directional.actual_fixed_section_counterexample"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 168,
+      "local_line": 172,
+      "name": "Directional.actual_forward_implications",
+      "original": "#print axioms Directional.actual_forward_implications",
+      "original_name": "Directional.actual_forward_implications"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 169,
+      "local_line": 173,
+      "name": "Directional.actual_forward_equivalence_two",
+      "original": "#print axioms Directional.actual_forward_equivalence_two",
+      "original_name": "Directional.actual_forward_equivalence_two"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 170,
+      "local_line": 174,
+      "name": "Directional.actual_closure_boundedness",
+      "original": "#print axioms Directional.actual_closure_boundedness",
+      "original_name": "Directional.actual_closure_boundedness"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 171,
+      "local_line": 175,
+      "name": "Directional.actual_tree_iff",
+      "original": "#print axioms Directional.actual_tree_iff",
+      "original_name": "Directional.actual_tree_iff"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 172,
+      "local_line": 176,
+      "name": "Directional.finiteRank_iff_bounded_depth",
+      "original": "#print axioms Directional.finiteRank_iff_bounded_depth",
+      "original_name": "Directional.finiteRank_iff_bounded_depth"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 173,
+      "local_line": 177,
+      "name": "Directional.actual_chart_ratio",
+      "original": "#print axioms Directional.actual_chart_ratio",
+      "original_name": "Directional.actual_chart_ratio"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 174,
+      "local_line": 178,
+      "name": "Directional.annOrder_complete_gap",
+      "original": "#print axioms Directional.annOrder_complete_gap",
+      "original_name": "Directional.annOrder_complete_gap"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 175,
+      "local_line": 179,
+      "name": "Directional.annOrder_monoSet",
+      "original": "#print axioms Directional.annOrder_monoSet",
+      "original_name": "Directional.annOrder_monoSet"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 176,
+      "local_line": 180,
+      "name": "Directional.annOrder_union",
+      "original": "#print axioms Directional.annOrder_union",
+      "original_name": "Directional.annOrder_union"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 177,
+      "local_line": 181,
+      "name": "Directional.annOrder_finiteUnion",
+      "original": "#print axioms Directional.annOrder_finiteUnion",
+      "original_name": "Directional.annOrder_finiteUnion"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 178,
+      "local_line": 182,
+      "name": "Directional.annOrder_fractional",
+      "original": "#print axioms Directional.annOrder_fractional",
+      "original_name": "Directional.annOrder_fractional"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 179,
+      "local_line": 183,
+      "name": "Directional.actual_weight_union",
+      "original": "#print axioms Directional.actual_weight_union",
+      "original_name": "Directional.actual_weight_union"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 180,
+      "local_line": 184,
+      "name": "Directional.scalarWeight_union",
+      "original": "#print axioms Directional.scalarWeight_union",
+      "original_name": "Directional.scalarWeight_union"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 181,
+      "local_line": 185,
+      "name": "Directional.actual_partition_retain",
+      "original": "#print axioms Directional.actual_partition_retain",
+      "original_name": "Directional.actual_partition_retain"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 182,
+      "local_line": 186,
+      "name": "Directional.precise_depth_refinement",
+      "original": "#print axioms Directional.precise_depth_refinement",
+      "original_name": "Directional.precise_depth_refinement"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 183,
+      "local_line": 187,
+      "name": "Directional.precisionB_bound",
+      "original": "#print axioms Directional.precisionB_bound",
+      "original_name": "Directional.precisionB_bound"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 184,
+      "local_line": 188,
+      "name": "Directional.actual_precision",
+      "original": "#print axioms Directional.actual_precision",
+      "original_name": "Directional.actual_precision"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 185,
+      "local_line": 189,
+      "name": "Directional.actual_precision_geometric",
+      "original": "#print axioms Directional.actual_precision_geometric",
+      "original_name": "Directional.actual_precision_geometric"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 186,
+      "local_line": 190,
+      "name": "Directional.actual_survival_vertex",
+      "original": "#print axioms Directional.actual_survival_vertex",
+      "original_name": "Directional.actual_survival_vertex"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 187,
+      "local_line": 191,
+      "name": "Directional.actual_survival_rec",
+      "original": "#print axioms Directional.actual_survival_rec",
+      "original_name": "Directional.actual_survival_rec"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 188,
+      "local_line": 192,
+      "name": "Directional.indexed_survival_probability",
+      "original": "#print axioms Directional.indexed_survival_probability",
+      "original_name": "Directional.indexed_survival_probability"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 189,
+      "local_line": 193,
+      "name": "Directional.actual_survival_bounds",
+      "original": "#print axioms Directional.actual_survival_bounds",
+      "original_name": "Directional.actual_survival_bounds"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 190,
+      "local_line": 194,
+      "name": "Directional.actual_edgeOverlap_exact",
+      "original": "#print axioms Directional.actual_edgeOverlap_exact",
+      "original_name": "Directional.actual_edgeOverlap_exact"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 191,
+      "local_line": 195,
+      "name": "Directional.actual_late_mass",
+      "original": "#print axioms Directional.actual_late_mass",
+      "original_name": "Directional.actual_late_mass"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 192,
+      "local_line": 196,
+      "name": "Directional.actual_early_mass",
+      "original": "#print axioms Directional.actual_early_mass",
+      "original_name": "Directional.actual_early_mass"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 193,
+      "local_line": 197,
+      "name": "Directional.actual_survival_mass_gain",
+      "original": "#print axioms Directional.actual_survival_mass_gain",
+      "original_name": "Directional.actual_survival_mass_gain"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 194,
+      "local_line": 198,
+      "name": "Directional.actual_phaseFourier_average",
+      "original": "#print axioms Directional.actual_phaseFourier_average",
+      "original_name": "Directional.actual_phaseFourier_average"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 195,
+      "local_line": 199,
+      "name": "Directional.actual_phaseFourier_tendsto",
+      "original": "#print axioms Directional.actual_phaseFourier_tendsto",
+      "original_name": "Directional.actual_phaseFourier_tendsto"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 196,
+      "local_line": 200,
+      "name": "Directional.actual_phase_equidistribution",
+      "original": "#print axioms Directional.actual_phase_equidistribution",
+      "original_name": "Directional.actual_phase_equidistribution"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 197,
+      "local_line": 201,
+      "name": "Directional.actual_accessible_equidistribution",
+      "original": "#print axioms Directional.actual_accessible_equidistribution",
+      "original_name": "Directional.actual_accessible_equidistribution"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 198,
+      "local_line": 202,
+      "name": "Directional.actual_finite_thickening",
+      "original": "#print axioms Directional.actual_finite_thickening",
+      "original_name": "Directional.actual_finite_thickening"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 199,
+      "local_line": 203,
+      "name": "Directional.actual_thickening_transport",
+      "original": "#print axioms Directional.actual_thickening_transport",
+      "original_name": "Directional.actual_thickening_transport"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 200,
+      "local_line": 204,
+      "name": "Directional.actual_haar_image_scaling",
+      "original": "#print axioms Directional.actual_haar_image_scaling",
+      "original_name": "Directional.actual_haar_image_scaling"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 201,
+      "local_line": 205,
+      "name": "Directional.actual_infinite_rank_dyadic",
+      "original": "#print axioms Directional.actual_infinite_rank_dyadic",
+      "original_name": "Directional.actual_infinite_rank_dyadic"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 202,
+      "local_line": 206,
+      "name": "Directional.actual_infinite_rank_Kakeya",
+      "original": "#print axioms Directional.actual_infinite_rank_Kakeya",
+      "original_name": "Directional.actual_infinite_rank_Kakeya"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 203,
+      "local_line": 207,
+      "name": "Directional.actual_infinite_rank_no_weak",
+      "original": "#print axioms Directional.actual_infinite_rank_no_weak",
+      "original_name": "Directional.actual_infinite_rank_no_weak"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 204,
+      "local_line": 208,
+      "name": "Directional.actual_infinite_rank_hasKakeya",
+      "original": "#print axioms Directional.actual_infinite_rank_hasKakeya",
+      "original_name": "Directional.actual_infinite_rank_hasKakeya"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 205,
+      "local_line": 209,
+      "name": "Directional.actual_ratio_square",
+      "original": "#print axioms Directional.actual_ratio_square",
+      "original_name": "Directional.actual_ratio_square"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 206,
+      "local_line": 210,
+      "name": "Directional.actual_line_to_tube",
+      "original": "#print axioms Directional.actual_line_to_tube",
+      "original_name": "Directional.actual_line_to_tube"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 207,
+      "local_line": 211,
+      "name": "Directional.actual_strong_tube_of_line",
+      "original": "#print axioms Directional.actual_strong_tube_of_line",
+      "original_name": "Directional.actual_strong_tube_of_line"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 208,
+      "local_line": 212,
+      "name": "Directional.actual_rank_closure",
+      "original": "#print axioms Directional.actual_rank_closure",
+      "original_name": "Directional.actual_rank_closure"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 209,
+      "local_line": 213,
+      "name": "Directional.Example.amplitude_step",
+      "original": "#print axioms Directional.Example.amplitude_step",
+      "original_name": "Directional.Example.amplitude_step"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 210,
+      "local_line": 214,
+      "name": "Directional.Example.amplitude_sep",
+      "original": "#print axioms Directional.Example.amplitude_sep",
+      "original_name": "Directional.Example.amplitude_sep"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 211,
+      "local_line": 215,
+      "name": "Directional.Example.delta_sep",
+      "original": "#print axioms Directional.Example.delta_sep",
+      "original_name": "Directional.Example.delta_sep"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 212,
+      "local_line": 216,
+      "name": "Directional.Example.delta_ratio_bound",
+      "original": "#print axioms Directional.Example.delta_ratio_bound",
+      "original_name": "Directional.Example.delta_ratio_bound"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 213,
+      "local_line": 217,
+      "name": "Directional.Example.delta_iter_bound",
+      "original": "#print axioms Directional.Example.delta_iter_bound",
+      "original_name": "Directional.Example.delta_iter_bound"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 214,
+      "local_line": 218,
+      "name": "Directional.Example.tail_bound",
+      "original": "#print axioms Directional.Example.tail_bound",
+      "original_name": "Directional.Example.tail_bound"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 215,
+      "local_line": 219,
+      "name": "Directional.Example.z_lower",
+      "original": "#print axioms Directional.Example.z_lower",
+      "original_name": "Directional.Example.z_lower"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 216,
+      "local_line": 220,
+      "name": "Directional.Example.z_upper",
+      "original": "#print axioms Directional.Example.z_upper",
+      "original_name": "Directional.Example.z_upper"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 217,
+      "local_line": 221,
+      "name": "Directional.Example.first_difference_scale",
+      "original": "#print axioms Directional.Example.first_difference_scale",
+      "original_name": "Directional.Example.first_difference_scale"
+    },
+    {
+      "source": "Directional/AuditFullPaper.lean",
+      "original_line": 218,
+      "local_line": 222,
+      "name": "Directional.actual_ratio_square_source",
+      "original": "#print axioms Directional.actual_ratio_square_source",
+      "original_name": "Directional.actual_ratio_square_source"
+    }
+  ],
+  "additional_prior_candidate_queries": [
+    {
+      "name": "Directional.actual_complexity_of_oddZero",
+      "original_theorem_source": "Directional/ActualComplexityInduction.lean",
+      "original_theorem_line": 109,
+      "original_theorem_text": "theorem actual_complexity_of_oddZero {η:ℝ}(hη:0<η)(R:ℕ)",
+      "prior_ledger_line": 113,
+      "source": "Directional/ActualSchwartzDensityReceiver.lean",
+      "local_theorem_line": 738,
+      "local_theorem_text": "theorem actual_complexity_of_oddZero {η:ℝ}(hη:0<η)(R:ℕ)"
+    },
+    {
+      "name": "Directional.actual_combine_groups",
+      "original_theorem_source": "Directional/AnnularCombine.lean",
+      "original_theorem_line": 106,
+      "original_theorem_text": "theorem actual_combine_groups {I:Type*} (T e:I→ℝ) (g:I→ℕ)",
+      "prior_ledger_line": 110,
+      "source": "Directional/ActualTheoremA.lean",
+      "local_theorem_line": 114,
+      "local_theorem_text": "theorem actual_combine_groups {I:Type*} (T e:I→ℝ) (g:I→ℕ)"
+    },
+    {
+      "name": "Directional.actual_first_order_cover",
+      "original_theorem_source": "Directional/AnnularFirstCover.lean",
+      "original_theorem_line": 98,
+      "original_theorem_text": "theorem actual_first_order_cover {I:Type*} (T e:I→ℝ)",
+      "prior_ledger_line": 102,
+      "source": "Directional/AnnularCombineRegional.lean",
+      "local_theorem_line": 1830,
+      "local_theorem_text": "theorem actual_first_order_cover {I:Type*} (T e:I→ℝ)"
+    }
+  ]
+}

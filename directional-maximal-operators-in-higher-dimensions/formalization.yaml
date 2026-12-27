@@ -1,0 +1,87 @@
+version: v0.4
+project:
+  name: "Directional Maximal Operators in Higher Dimensions: A Counterexample and a Characterization"
+  description: In dimensions at least three the paper constructs a countable direction set that
+    passes uniform lacunarity tests on fixed projections yet admits Kakeya-type sets. In every
+    dimension at least two it characterizes boundedness of the line and tube maximal operators
+    by finite adaptive projective tree rank and by the absence of Kakeya-type sets.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 28A75
+sources:
+  - title: "Directional Maximal Operators in Higher Dimensions: A Counterexample and a Characterization"
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07154v2
+    type: paper
+    location: https://hexagonmath.org/2612.07154v2
+    relationship: formalizes
+    note: Page 1 gives the byline, affiliations and MSC codes. Section 1.4 states the main results.
+      Page 48 records the authors' disclosure of AI assistance and lists the background references.
+  - title: Lacunarity, Kakeya-type sets and directional maximal operators
+    authors:
+      - E. Kroc
+      - M. Pramanik
+    id: https://arxiv.org/abs/1404.6241v2
+    type: paper
+    location: https://arxiv.org/abs/1404.6241v2
+    relationship: background
+    note: The preprint cites this work as reference [6]. Theorem A challenges the sufficiency
+      of the projection tests discussed in Section 1.4.
+  - title: Directional maximal operators and lacunarity in higher dimensions
+    authors:
+      - J. Parcet
+      - K. M. Rogers
+    id: https://arxiv.org/abs/1205.3606v4
+    type: paper
+    location: https://arxiv.org/abs/1205.3606v4
+    relationship: background
+    note: The preprint cites this work as reference [10] for the question of dependence on the
+      exponent addressed by Theorem B.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/603c2d48d6995f7595feeb35959787a2165b6b46/Papers/directional-maximal-operators-in-higher-dimensions
+    relationship: builds-on
+    note: This revision identifies the earlier Lean development used as the source for proof migration.
+status:
+  scope: The mathematical targets are the counterexample and characterization in Theorems A and B,
+    the geometric realization in Theorem C and the analytic estimate in Theorem D of Hexagon
+    2612.07154v2, pages 3–4. Theorem 9.2 on page 37 explains the distinction between fixed and
+    adaptive observations. In total the comparison covers the four main results and all numbered
+    theorems, propositions, lemmas and corollaries. The 31 targets are mapped in STATEMENT-ALIGNMENT.md.
+    Independent cold source builds and sandboxed Comparator 0.2.0 accepted all 31 targets.
+    All 251 named axiom checks use only the standard Lean axioms.
+automation:
+  methods:
+    - method: other
+      tool_setup: On page 48 the authors credit OpenAI Codex with assistance in mathematical
+        reasoning, proof development, manuscript drafting and revision, figures and reference checks.
+        This disclosure concerns the paper. The full automation history of the earlier Lean work
+        is unavailable.
+    - method: agent
+      tool_setup: OpenAI AI agents prepared the independent comparison statements and adapted
+        the earlier formalization to the pinned Lean and Mathlib toolchain, with automated checking.
+      prompting_notes: The statement task used the cited manuscript; the porting task used the
+        fixed earlier proof source. The original manuscript's tool disclosure is listed separately.
+  notes: No cost estimate or percentage allocation is available. Automated metadata checks do not
+    constitute mathematical review.
+fidelity:
+  divergences: The numbered statements are mapped in STATEMENT-ALIGNMENT.md and machine-compared with the Solution. No independent human review is claimed. In
+    particular the paper tests bounds uniformly over finite subfamilies. Theorem B allows restricted
+    weak type for either operator at some 1 ≤ p < ∞ and requires strong bounds for both operators
+    at every 1 < p < ∞. Theorem A uses fixed projections while Theorem B permits adaptive tests.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Independent local machine comparison succeeded. No human review or Palomar registration is claimed.
+acknowledgements: This project uses Lean and Mathlib. The paper and earlier formalization are
+  credited separately.
