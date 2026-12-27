@@ -1,0 +1,22 @@
+[
+  {
+    "module": "R136.AuditEndpointBridge",
+    "source": "R136/AuditEndpointBridge.lean",
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "names": [
+      "R17.actual_smooth_symmetric_variation",
+      "R17.actual_positive_aperture_BV_after_smooth",
+      "R136.actual_R136_positive_aperture_global_BV",
+      "R136.actual_R136_theorem_1_1",
+      "R136.actual_R136_theorem_1_2_jump",
+      "R136.actual_R136_theorem_1_2_threshold"
+    ]
+  }
+]
