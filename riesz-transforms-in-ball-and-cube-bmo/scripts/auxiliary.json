@@ -1,0 +1,920 @@
+[
+  {
+    "module": "AuditR248Full",
+    "source": "AuditR248Full.lean",
+    "lines": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "names": [
+      "R248.Actual.paper_R248_actual_Linfty",
+      "R248.Actual.paper_R248_main_unconditional",
+      "R248.Actual.paper_R248_assemble",
+      "R248.Actual.fullRieszLinftyNorm_eq",
+      "R248.Actual.fullRieszLinftyVectorNorm_eq",
+      "R248.Actual.actualLinfty_has_boundedData",
+      "R248.Actual.localExtended_input_ae_congr",
+      "R248.Actual.fullLocalRep_ae_input_congr",
+      "R248.Actual.fullLocalRep_overlap_osc",
+      "R248.Actual.full_scalar_le_vector",
+      "R248.Actual.full_vector_of_truncated_two_bound",
+      "R248.Actual.supported_L2_actual_extension",
+      "R248.Actual.fixedDim_full_scalar_pos",
+      "R248.Actual.fixedDim_full_vector_upper",
+      "R248.Actual.finite_initial_dim_bounds",
+      "R248.Actual.finish_uniform_actual_bounds",
+      "R248.Actual.riesz_injective_at_zero",
+      "R248.Actual.riesz_multiplier_ae_nonzero",
+      "R248.Actual.cube_full_vector_sharp_upper",
+      "R248.Actual.cube_full_scalar_sharp_upper",
+      "R248.Actual.cube_truncated_vector_sharp_upper",
+      "R248.Actual.physical_clock_pointwise_tendsto",
+      "R248.Actual.cube_whole_time_budget",
+      "R248.Actual.cube_small_exterior_budget",
+      "R248.Actual.cubeDivergence_middle_budget",
+      "R248.Actual.cubeDivergence_large_budget",
+      "R248.Actual.truncatedCubeDivergence_time",
+      "R248.Actual.normalized_cube_classical_exterior",
+      "R248.Actual.correctedRealClip_energy",
+      "R248.Actual.normalized_cube_unbounded_classical_exterior",
+      "R248.Actual.cubeRegion_volume_formula",
+      "R248.Actual.normalizedAffineDatum_square",
+      "R248.Actual.normalized_affine_exterior_lintegral",
+      "R248.Actual.normalizedAtomComponent_actual",
+      "R248.Actual.complex_normalized_atom_exterior",
+      "R248.Actual.cubeAtom_actual_exterior",
+      "R248.Actual.cubeAtom_actual_L1",
+      "R248.Actual.fixedDim_truncated_vector_bound",
+      "R248.Actual.extendedLocalLp_tendsto",
+      "R248.Actual.localOscillation_ae_add_constant",
+      "R248.Actual.localLift_osc_two_continuous",
+      "R248.Actual.sphere_polar_integral_radial_first",
+      "R248.Actual.sphere_polar_lintegral_radial_first",
+      "R248.Actual.polar_lintegral_exterior_prob",
+      "R248.Actual.reciprocal_radial_clock",
+      "R248.Actual.spherePoisson_reproduces_pos",
+      "R248.Actual.sphereHom_radial_decomp",
+      "R248.Actual.sphereHarmonic_tangent_energy",
+      "R248.Actual.sphereBasisRadial_ortho",
+      "R248.Actual.sphereBasisGrad_ortho",
+      "R248.Actual.sphereDerivativeKernel_harmonic",
+      "R248.Actual.sphereTangent_energy",
+      "R248.Actual.sphereDBounded_diff_zero",
+      "R248.Actual.sphereD_integral_bound",
+      "R248.Actual.ballAtomQ_actual",
+      "R248.Actual.ballSlice_actual_L2_ae",
+      "R248.Actual.ballSliceEnergy_integral",
+      "R248.Actual.ballSliceNorm_budget",
+      "R248.Actual.ballVectorKernel_centered_polar",
+      "R248.Actual.ballPhysical_polar",
+      "R248.Actual.ballPhysical_polar_positive_bound",
+      "R248.Actual.ballAngularAbs_L2",
+      "R248.Actual.weighted_lintegral_swap",
+      "R248.Actual.positive_outer_receiver",
+      "R248.Actual.ballPhysical_polar_integrated_bound",
+      "R248.Actual.ballPolar_positive_transport",
+      "R248.Actual.ballRadialAngular_bound",
+      "R248.Actual.ballReal_exterior_upper",
+      "R248.Actual.ballActualRealBound_proved",
+      "R248.Actual.complex_ball_normalized_atom_exterior",
+      "R248.Actual.ballAtom_actual_exterior",
+      "R248.Actual.ballAtom_actual_L1",
+      "R248.Actual.ball_truncated_vector_sharp_upper",
+      "R248.Actual.ball_full_vector_sharp_upper",
+      "R248.Actual.sphereAngular_chain",
+      "R248.Actual.sphereAngular_shell_Dz",
+      "R248.Actual.sphereAngular_shell_B",
+      "R248.Actual.shellCoeff_bounds",
+      "R248.Actual.shellCoeff_lipschitz",
+      "R248.Actual.actual_shell_convolution_derivative",
+      "R248.Actual.actual_shell_uniform_response",
+      "R248.Actual.shell_large_error_absorb",
+      "R248.Actual.transverseGood_probability",
+      "R248.Actual.cube_transverse_freeze_geometry",
+      "R248.Actual.cube_actual_lacunary_receiver",
+      "R248.Actual.cubeShell_frozen_approx",
+      "R248.Actual.cube_full_scalar_large_lower",
+      "R248.Actual.cube_lower_eventually",
+      "R248.Actual.sphereScaledCoord_window_lower",
+      "R248.Actual.shellBall_lower_large",
+      "R248.Actual.ball_lower_eventually"
+    ]
+  },
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      646,
+      647,
+      648,
+      649,
+      650,
+      651
+    ],
+    "names": [
+      "R245.heatPos_semigroup",
+      "R245.heatPos_reversible",
+      "R245.heatP_actual_coord_deriv",
+      "R245.heatDK_cross_integral",
+      "R245.heatKernel_twotime_deriv",
+      "R245.heatPos_jensen"
+    ]
+  },
+  {
+    "module": "R245.ActualLowerComplete",
+    "source": "R245/ActualLowerComplete.lean",
+    "lines": [
+      922,
+      923,
+      924,
+      925
+    ],
+    "names": [
+      "R245.actual_critical_lower",
+      "R245.actual_supercritical_lower",
+      "R245.actualQ_gauss_exact",
+      "R245.gaussEnergyMeasure_shell"
+    ]
+  },
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "names": [
+      "R245.aperture_energy_equal",
+      "R245.heat_energy_interval",
+      "R245.heat_l2_upper_actual",
+      "R245.gauss_l2_exact",
+      "R245.actual_p2_norm"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      138,
+      139
+    ],
+    "names": [
+      "R248.Actual.normalized_ball_affine_exterior_lintegral",
+      "R248.Actual.ball_complex_sum_split"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      46,
+      47,
+      48
+    ],
+    "names": [
+      "R248.Actual.ballActualRealBound_proved",
+      "R248.Actual.ballAtom_actual_L1",
+      "R248.Actual.ball_full_vector_sharp_upper"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      168,
+      169
+    ],
+    "names": [
+      "R248.Actual.ballAtom_actual_L1_receiver",
+      "R248.Actual.ball_full_vector_sharp_upper_receiver"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      178
+    ],
+    "names": [
+      "R248.Actual.ball_lower_eventually"
+    ]
+  },
+  {
+    "module": "R248.ActualPaperMain",
+    "source": "R248/ActualPaperMain.lean",
+    "lines": [
+      93,
+      94
+    ],
+    "names": [
+      "R248.Actual.fullRieszLinftyNorm_eq",
+      "R248.Actual.fullRieszLinftyVectorNorm_eq"
+    ]
+  },
+  {
+    "module": "R248.ActualPaperMain",
+    "source": "R248/ActualPaperMain.lean",
+    "lines": [
+      36,
+      37
+    ],
+    "names": [
+      "R248.Actual.paper_R248_main_unconditional",
+      "R248.Actual.paper_R248_actual_Linfty"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      126,
+      127
+    ],
+    "names": [
+      "R248.Actual.sphereAngularB_lower",
+      "R248.Actual.sphereAngularB_hasDeriv"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      117,
+      118
+    ],
+    "names": [
+      "R248.Actual.sphereAngularFunction_hasDeriv",
+      "R248.Actual.sphereAngular_sin_reflect"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereAngularDz_error"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      134,
+      135
+    ],
+    "names": [
+      "R248.Actual.sphereAngularA_lower",
+      "R248.Actual.sphereAngular_gap_bound"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      114
+    ],
+    "names": [
+      "R248.Actual.sphereAngular_transverse_bound"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      180
+    ],
+    "names": [
+      "R248.Actual.actual_beta_mixture_scalar"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      68
+    ],
+    "names": [
+      "R248.Actual.betaSphere_first_moment"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      65,
+      66
+    ],
+    "names": [
+      "R248.Actual.sphereBetaProb_probability",
+      "R248.Actual.sphereTau_beta_prob"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      82
+    ],
+    "names": [
+      "R248.Actual.sphereRieszConstant_scaled_bounds"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      223,
+      224
+    ],
+    "names": [
+      "R248.Actual.sphereZMap_normal_lower",
+      "R248.Actual.sphereGaussCoord_direction_law_measurable"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      112
+    ],
+    "names": [
+      "R248.Actual.sphereCut_partial"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      109
+    ],
+    "names": [
+      "R248.Actual.sphere_integral_partial_zero"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      71
+    ],
+    "names": [
+      "R248.Actual.sphere_nested_flux"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      115,
+      116
+    ],
+    "names": [
+      "R248.Actual.sphere_cut_flux_identity",
+      "R248.Actual.sphere_flux_polar"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      235
+    ],
+    "names": [
+      "R248.Actual.sphere_ball_flux"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      136
+    ],
+    "names": [
+      "R248.Actual.sphereGaussCoord_direction_law"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      175,
+      176
+    ],
+    "names": [
+      "R248.Actual.sphereGaussCoordProb_eq_pi",
+      "R248.Actual.sphereNormalPi_radius_variance"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      63
+    ],
+    "names": [
+      "R248.Actual.sphereGreenField_divergence"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      116,
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereGreenReg_inner_point",
+      "R248.Actual.sphereGreenReg_inner_integral"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      94
+    ],
+    "names": [
+      "R248.Actual.sphereGreenReg_nested_flux"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      99
+    ],
+    "names": [
+      "R248.Actual.sphereHom_radial_decomp"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      88
+    ],
+    "names": [
+      "R248.Actual.sphereHarmSum_uniform_dense"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      190,
+      191
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonic_orthogonal",
+      "R248.Actual.sphereHarmonic_tangent_energy"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      89,
+      90
+    ],
+    "names": [
+      "R248.Actual.sphereHom_finiteDimensional",
+      "R248.Actual.sphereHarmonicSubspace_finiteDimensional"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      168,
+      169
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonicBasis_dense",
+      "R248.Actual.sphereHilbertBasis"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      119,
+      120
+    ],
+    "names": [
+      "R248.Actual.sphereHom_partial",
+      "R248.Actual.sphereHom_Euler"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      101
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_inverse_moment"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      100
+    ],
+    "names": [
+      "R248.Actual.sphere_coord_pair_moment"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      116,
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereKelvinGreen_boundary_zero",
+      "R248.Actual.sphereKelvinGreen_normal_deriv"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      109,
+      110
+    ],
+    "names": [
+      "R248.Actual.sphereKernelLp_pair",
+      "R248.Actual.sphereKernelLp_param_cont"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      186
+    ],
+    "names": [
+      "R248.Actual.sphereAngular_chain"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      123,
+      124
+    ],
+    "names": [
+      "R248.Actual.sphere_polar_integral",
+      "R248.Actual.sphereRieszConstant_gamma"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      108,
+      109
+    ],
+    "names": [
+      "R248.Actual.spherePotentialIntegral_hasDeriv",
+      "R248.Actual.sphereInverseMassIntegral_hasDeriv"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      82
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_reproduces_pos"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      128
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_variance"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      66,
+      67
+    ],
+    "names": [
+      "R248.Actual.spherePolar_outer_integrable",
+      "R248.Actual.spherePolar_slice_integrable"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      57
+    ],
+    "names": [
+      "R248.Actual.sphere_polar_integral_radial_first"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      109
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonic_radial_laplacian"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      144
+    ],
+    "names": [
+      "R248.Actual.spherePotential_harmonic_multiplier"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      145
+    ],
+    "names": [
+      "R248.Actual.spherePotentialRadial_L1"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      68
+    ],
+    "names": [
+      "R248.Actual.sphereBallPotential_curve_hasDeriv"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      99
+    ],
+    "names": [
+      "R248.Actual.sphereBallPotential_line_hasDeriv"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      110,
+      111
+    ],
+    "names": [
+      "R248.Actual.sphereRadialPower_laplacian",
+      "R248.Actual.sphereFundamental_harmonic_off_pole"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGreenRegular",
+    "source": "R248/ActualSphereGreenRegular.lean",
+    "lines": [
+      72
+    ],
+    "names": [
+      "R248.Actual.sphereRegFundamental_harmonic"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      120
+    ],
+    "names": [
+      "R248.Actual.sphereAngularFunction_eq"
+    ]
+  },
+  {
+    "module": "R248.ActualShellResponse",
+    "source": "R248/ActualShellResponse.lean",
+    "lines": [
+      187,
+      188,
+      189,
+      190
+    ],
+    "names": [
+      "R248.Actual.sphereAngular_shell_mass",
+      "R248.Actual.sphereAngular_shell_B",
+      "R248.Actual.sphereAngular_shell_Dz",
+      "R248.Actual.sphereAngular_shell_radial"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      189,
+      190
+    ],
+    "names": [
+      "R248.Actual.sphereDBounded_diff_zero",
+      "R248.Actual.sphereRBounded_large"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      122
+    ],
+    "names": [
+      "R248.Actual.sphereTangent_energy"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      115
+    ],
+    "names": [
+      "R248.Actual.sphereDerivativeKernel_harmonic"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      287
+    ],
+    "names": [
+      "R248.Actual.sphereD_integral_bound"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      214,
+      215,
+      216
+    ],
+    "names": [
+      "R248.Actual.sphereBasisGrad_ortho",
+      "R248.Actual.sphereKernel_radial_inner",
+      "R248.Actual.sphereKernel_tangent_inner"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereInverseMoment",
+    "source": "R248/ActualSphereInverseMoment.lean",
+    "lines": [
+      124
+    ],
+    "names": [
+      "R248.Actual.sphereTau_nonneg_le"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      64
+    ],
+    "names": [
+      "R248.Actual.sphereTau_hasDeriv"
+    ]
+  },
+  {
+    "module": "R248.ActualLinftyRepresentatives",
+    "source": "R248/ActualLinftyRepresentatives.lean",
+    "lines": [
+      258,
+      259,
+      260
+    ],
+    "names": [
+      "R248.Actual.sphereTauDr_large",
+      "R248.Actual.sphereTauDr_small",
+      "R248.Actual.sphereTau_div_small"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereBoundedKernel",
+    "source": "R248/ActualSphereBoundedKernel.lean",
+    "lines": [
+      139
+    ],
+    "names": [
+      "R248.Actual.sphereScaledCoord_window_lower"
+    ]
+  }
+]

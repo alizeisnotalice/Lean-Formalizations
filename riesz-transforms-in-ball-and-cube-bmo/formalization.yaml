@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Riesz Transforms in Ball and Cube BMO
+  description: For each coordinate Riesz transform and the full Euclidean Riesz vector, the target
+    L∞ to BMOₚ operator norm grows like √log(d+2) in dimension d. The comparison uses absolute constants
+    and covers p = 1 and 2 with both Euclidean balls and axis-parallel cubes.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B20
+    - 42B35
+sources:
+  - title: Riesz Transforms in Ball and Cube BMO
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07294v2
+    type: paper
+    location: https://hexagonmath.org/2612.07294v2
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: BMO spaces associated with semigroups of operators
+    authors:
+      - M. Junge
+      - T. Mei
+    type: paper
+    location: https://doi.org/10.1007/s00208-011-0657-0
+    relationship: background
+    note: The source discusses semigroup BMO in relation to the geometric mean oscillation norms considered
+      here.
+    id: https://doi.org/10.1007/s00208-011-0657-0
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/9e0dd39a8169014f6a64ccffc37dcaac0ad41794/Papers/riesz-transforms-in-ball-and-cube-bmo
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07294v2 include Theorem 1.1. The target and 178 auxiliary
+    axiom checks passed independent clean builds and local sandboxed Comparator v0.2.0. Coverage
+    of every argument in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: The present migration uses OpenAI AI agents to adapt the earlier pinned mathematical
+        proofs to the target Lean and Mathlib versions, maintain independent Challenge statements,
+        and conduct automated verification. The exact model identity has not been independently
+        established; the present migration is separate from the preprint's Codex disclosure.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. The exact pinned source candidate was subsequently prepared for additional AI-assisted migration and local build/Comparator. Automated checks do not establish human or peer review.
+fidelity:
+  divergences: Independent statement comparison succeeded; see STATEMENT-ALIGNMENT.md for the scope of
+    the target. Automated checking is not independent human review.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Independent local machine comparison succeeded on 2026-12-28. No human review
+    or Palomar registration is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
