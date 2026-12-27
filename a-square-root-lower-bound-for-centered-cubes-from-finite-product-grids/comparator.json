@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarQ21.centered_cube_lower_bound",
+    "PalomarQ21.finite_grid_lower_bound",
+    "PalomarQ21.transition_probability",
+    "PalomarQ21.short_range_ballot",
+    "PalomarQ21.long_range_tail"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

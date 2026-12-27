@@ -11,6 +11,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Sharp Exponential Concentration on the Boolean Cube](https://hexagonmath.org/2612.07288v2) | [Paper directory](sharp-exponential-concentration-on-the-boolean-cube/) · [Comparison targets](sharp-exponential-concentration-on-the-boolean-cube/comparator.json) | Pending |
 
+| [A Square-Root Lower Bound for Centered Cubes from Finite Product Grids](https://hexagonmath.org/2612.03476v1) | [Paper directory](a-square-root-lower-bound-for-centered-cubes-from-finite-product-grids/) · [Comparison targets](a-square-root-lower-bound-for-centered-cubes-from-finite-product-grids/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

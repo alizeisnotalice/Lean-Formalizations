@@ -1,0 +1,62 @@
+version: v0.4
+project:
+  name: A Square-Root Lower Bound for Centered Cubes from Finite Product Grids
+  description: The centered maximal operator on axis-parallel cubes has optimal weak (1,1) constant
+    Cₙ. The lower limit of Cₙ/√n is bounded below by L(2 − 1/log 2), which exceeds 0.28838. For each
+    fixed grid size m ≥ 4 the corresponding grid bound is L(Pₘ). At four sites per axis this
+    coefficient exceeds 0.09515.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 60C05
+sources:
+  - title: A Square-Root Lower Bound for Centered Cubes from Finite Product Grids
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.03476v1
+    type: paper
+    location: https://hexagonmath.org/2612.03476v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/ffa50f261c2032b4648293e370d160c8652bf1e3/Papers/a-square-root-lower-bound-for-centered-cubes-from-finite-product-grids
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: The five comparison targets cover Theorems 1.1 and 1.2 and Lemmas 3.1, 3.2 and 3.3 in
+    Hexagon 2612.03476v1. The proof code includes all five original numbered conclusions. The comparison is by separate
+    independently written statements; mechanical acceptance provides no human or registry review.
+automation:
+  methods:
+    - method: other
+      tool_setup: The paper credits OpenAI Codex for assistance with the proof, drafting and numerical
+        checks. A complete model history for the earlier development is unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: OpenAI AI agents worked on independent Challenge statements,
+        proof migration, adaptation to the target Lean and Mathlib versions, and automated checks.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The statement map in STATEMENT-ALIGNMENT.md records the original hypotheses, conclusions and quantifiers.
+    Integrable real functions suffice for the maximal-function inequality for either real or complex data
+    because the averages depend only on the absolute value. No optimal asymptotic constant is asserted.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No completed human or registry review is claimed. Local mechanical verification status is recorded separately.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
