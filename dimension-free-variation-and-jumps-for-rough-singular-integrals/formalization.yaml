@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Dimension-Free Variation and Jumps for Rough Singular Integrals
+  description: For homogeneous singular integrals with mean-zero angular kernels in L log L relative
+    to probability surface measure, the project targets dimension-independent Lᵖ bounds for 1 < p
+    < ∞. The estimates cover the integral, maximal radial truncations, q-variation for q > 2 and quadratic
+    jump counts.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B20
+    - 42B25
+sources:
+  - title: Dimension-Free Variation and Jumps for Rough Singular Integrals
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07289v2
+    type: paper
+    location: https://hexagonmath.org/2612.07289v2
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Jump and variational inequalities for rough operators
+    authors:
+      - Y. Ding
+      - G. Hong
+      - H. Liu
+    type: paper
+    location: https://arxiv.org/abs/1508.03872
+    relationship: background
+    note: Background on jumps and variation for rough operators. The target tracks independence of
+      dimension.
+    id: https://arxiv.org/abs/1508.03872
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/33e81b0da0f6455a48992ca3eca9141b96d01a57/Papers/dimension-free-variation-and-jumps-for-rough-singular-integrals
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07289v2 include Theorem 2.1. Includes the q-independent
+    bounds in Remark 2.2. The odd-kernel aside and the alternative jump convention in Remark 2.3 are
+    outside the separate targets. The selected target and 67 auxiliary declarations passed local mechanical verification with
+    standard axioms; all 25 modules, both statement comparers and four sandboxed Comparator kernels passed.
+    Coverage of every argument in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: The present migration uses OpenAI AI agents to adapt the earlier pinned mathematical
+        proofs to the target Lean and Mathlib versions, maintain independent Challenge statements,
+        and conduct automated verification. The exact model identity has not been independently
+        established; the present migration is separate from the preprint's Codex disclosure.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. The exact pinned source candidate was subsequently prepared for additional AI-assisted migration and local build/Comparator. Automated checks do not establish human or peer review.
+fidelity:
+  divergences: The independent selected statement and migrated proof passed both mechanical statement comparers.
+    Paper-to-formal-statement alignment and exclusions are documented in STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. The local mechanical proof comparison succeeded.
+    No completed human review or remote registry entry is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
