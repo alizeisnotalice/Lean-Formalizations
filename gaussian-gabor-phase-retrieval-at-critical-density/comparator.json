@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR366.latticeTrichotomy",
+    "PalomarR366.frameUniquenessGdelta",
+    "PalomarR366.zakSimpleZero",
+    "PalomarR366.heatBoundary"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

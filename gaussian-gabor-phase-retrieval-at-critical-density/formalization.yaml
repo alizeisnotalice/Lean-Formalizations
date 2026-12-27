@@ -1,0 +1,85 @@
+version: v0.4
+project:
+  name: Gaussian Gabor Phase Retrieval at Critical Density
+  description: Which nonzero L² signals do Gaussian Gabor magnitudes on a planar lattice identify
+    up to a global phase? The target at covolume one is an exact criterion requiring one sample magnitude
+    to equal the sum of the others. The uniqueness set is nontrivial, closed and nowhere dense there,
+    a dense Gδ below covolume one, and empty above it.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+    - math.CA
+    - math.FA
+  msc2020:
+    - 42C15
+    - 42A38
+    - 30H20
+sources:
+  - title: Gaussian Gabor Phase Retrieval at Critical Density
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07571v1
+    type: paper
+    location: https://hexagonmath.org/2612.07571v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: 'Phasebook: A survey of selected open problems in phase retrieval'
+    type: paper
+    location: https://doi.org/10.1007/s43670-025-00117-0
+    relationship: background
+    note: The primary source cites M. Allain et al. Section 8.3, Question 8.8 asks about density and
+      Baire category for rectangular lattices. The primary paper treats planar lattices.
+    id: https://doi.org/10.1007/s43670-025-00117-0
+    contributors:
+      - name: Iwen
+        role: problem-proposer
+      - name: Krahmer
+        role: problem-proposer
+      - name: Melnyk
+        role: problem-proposer
+      - name: Wellershoff
+        role: problem-proposer
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/ba6a81258a0e3c01134c361af99dfbe069417245/Papers/gaussian-gabor-phase-retrieval-at-critical-density
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07571v1 include Theorem 1.1, Lemma 2.1, Lemma 3.1, Lemma
+    4.1. Proof migration and comparison with the independent statements passed local mechanical verification.
+    All 62 Lean modules, 50 named standard-axiom checks, both statement comparers and all four sandboxed
+    Comparator kernels passed. Coverage of every argument in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: The present migration uses OpenAI AI agents to adapt the earlier pinned mathematical
+        proofs to the target Lean and Mathlib versions, maintain independent Challenge statements,
+        and conduct automated verification. The exact model identity has not been independently
+        established; the present migration is separate from the preprint's Codex disclosure.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. The exact pinned source candidate was subsequently prepared for additional AI-assisted migration and local build/Comparator. Automated checks do not establish human or peer review.
+fidelity:
+  divergences: The independent selected statements and migrated proofs passed both mechanical statement comparers.
+    Paper-to-target alignment is documented in STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. The local mechanical proof comparison succeeded.
+    No human review or remote registry entry is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

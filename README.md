@@ -63,6 +63,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Parabolic Hausdorff dimension of caloric measure](https://hexagonmath.org/2612.02317v1) | [Paper directory](parabolic-hausdorff-dimension-of-caloric-measure/) · [Comparison targets](parabolic-hausdorff-dimension-of-caloric-measure/comparator.json) | Pending |
 
+| [Gaussian Gabor phase retrieval at critical density](https://hexagonmath.org/2612.07571v1) | [Paper directory](gaussian-gabor-phase-retrieval-at-critical-density/) · [Comparison targets](gaussian-gabor-phase-retrieval-at-critical-density/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
