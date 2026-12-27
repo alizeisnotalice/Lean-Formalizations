@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Divergent logarithmic corrections and two-generator ideals in H∞
+  description: For every bounded nonnegative nonincreasing profile with divergent integral, the target
+    is a pair of bounded analytic generators and a target function satisfying the profile-corrected
+    quadratic bound but admitting no bounded analytic ideal representation. Further targets concern
+    factorization of radial rows, sharp growth for independent outputs and an obstruction for infinitely
+    many outputs under the stated structural hypotheses.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CV
+    - math.FA
+  msc2020:
+    - 30H05
+    - 46J15
+    - 47B35
+sources:
+  - title: Divergent logarithmic corrections and two-generator ideals in H∞
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07746v1
+    type: paper
+    location: https://hexagonmath.org/2612.07746v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: 'The problem of ideals of H∞: beyond the exponent 3/2'
+    authors:
+      - S. Treil
+    type: paper
+    location: https://arxiv.org/abs/math/0702806v1
+    relationship: background
+    note: Conjecture 4.1 concerns the logarithmic threshold. The present project targets the divergent
+      case.
+    id: https://arxiv.org/abs/math/0702806v1
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/6bc15593dfdf9baf5500d24d0b6151af8a45807f/Papers/divergent-logarithmic-corrections-and-two-generator-ideals-in-h-infinity
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07746v1 include Theorem 1.1, Lemma 3.1, Theorem 6.1, Theorem
+    7.1, Proposition 7.2. Proof migration and comparison with the independent statements remain unverified.
+    Coverage of every argument in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI ChatGPT. The earlier proof development
+        also involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: Earlier migration records describe OpenAI Codex-assisted statement preparation and proof
+        porting. The current migration uses OpenAI AI agents for source adaptation, independent
+        statement alignment, proof repair and mechanical verification, without invoking native Codex
+        inference. Exact model names and historical allocations are not independently established.
+      prompting_notes: The mathematical source is the cited public preprint and the exact previously
+        verified proof snapshot. Migration preserves the actual mathematical hypotheses, objects,
+        quantifiers and conclusions, and checks the new toolchain proof.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: Theorem 7.1 requires the finite and arbitrary Hilbert sums and the lower-bound examples
+    in the comparison model. Proposition 7.2 requires the coordinate isometry, column inequality and
+    passage from radial H² integrals to the circle estimate.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
+    human verification or successful proof comparison is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

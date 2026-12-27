@@ -27,6 +27,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Aperture Thresholds for Gaussian Heat Square Functions](https://hexagonmath.org/2612.07293v2) | [Paper directory](aperture-thresholds-for-gaussian-heat-square-functions/) · [Comparison targets](aperture-thresholds-for-gaussian-heat-square-functions/comparator.json) | Pending |
 
+| [Divergent logarithmic corrections and two-generator ideals in H∞](https://hexagonmath.org/2612.07746v1) | [Paper directory](divergent-logarithmic-corrections-and-two-generator-ideals-in-h-infinity/) · [Comparison targets](divergent-logarithmic-corrections-and-two-generator-ideals-in-h-infinity/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

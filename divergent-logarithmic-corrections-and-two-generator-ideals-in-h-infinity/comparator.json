@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R427.theorem_1_1",
+    "PTZ.R427.lemma_3_1",
+    "PTZ.R427.theorem_6_1",
+    "PTZ.R427.theorem_7_1",
+    "PTZ.R427.proposition_7_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
