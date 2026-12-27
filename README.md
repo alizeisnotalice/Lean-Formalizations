@@ -31,6 +31,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [The Critical Aperture for Poisson Maximal Functions](https://hexagonmath.org/2612.07291v2) | [Paper directory](the-critical-aperture-for-poisson-maximal-functions/) · [Comparison targets](the-critical-aperture-for-poisson-maximal-functions/comparator.json) | Pending |
 
+| [Weak Endpoint Lower Bounds for Higher Riesz Vectors](https://hexagonmath.org/2612.07585v1) | [Paper directory](weak-endpoint-lower-bounds-for-higher-riesz-vectors/) · [Comparison targets](weak-endpoint-lower-bounds-for-higher-riesz-vectors/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

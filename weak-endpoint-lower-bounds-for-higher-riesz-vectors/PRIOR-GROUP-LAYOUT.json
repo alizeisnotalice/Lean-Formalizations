@@ -1,0 +1,876 @@
+{
+  "id": "R356",
+  "baseline": "237beb644b9f1302f4b9443e9dbdb63209dcf41d",
+  "cap": 2250,
+  "original_modules": 103,
+  "grouped_modules": 27,
+  "fragments": {
+    "R493.FourierCore": {
+      "module": "R493.FourierCore",
+      "start": 5,
+      "end": 68,
+      "body_sha256": "b38b4c87f5f7885f17c22f07542e9575fa48dc1451d8d56c264d0e1b36133ad6",
+      "source_sha256": "43033eb60d3aaaa9411d147acc3f0091a2cf1acc648a8c089f6a526e6691a6f7"
+    },
+    "R248.ActualRieszCore": {
+      "module": "R248.ActualRieszCore",
+      "start": 5,
+      "end": 156,
+      "body_sha256": "7fd0f893dbb9dd6ebc6ba529f3dd632f6843c473982b21691bceb63e959814a9",
+      "source_sha256": "71de8c13dd079814524f0622c6ee188db944081f4b34434359f1bc8f422f72d3"
+    },
+    "R493.FourierInverse": {
+      "module": "R493.FourierInverse",
+      "start": 6,
+      "end": 105,
+      "body_sha256": "e828efd2bc7b02a1d726e683be07681a2250eb3cd462055c12a85e4b198eac2d",
+      "source_sha256": "e072753fcd8bb3636afd8a892d2b7e3217560d379fc6d4ceb3c90ee3d2b6875e"
+    },
+    "R248.ActualFourierCompat": {
+      "module": "R248.ActualConvolution",
+      "start": 8,
+      "end": 71,
+      "body_sha256": "9152f707043b07a0fc6c120e47d6cf99f2098ca3df3e99670b503d4a08870983",
+      "source_sha256": "802ec6a2e4d18cffa9cdc500b7500b7d615997e454415e5a7103dadbb0cf4481"
+    },
+    "R248.ActualConvolution": {
+      "module": "R248.ActualConvolution",
+      "start": 77,
+      "end": 191,
+      "body_sha256": "8308b0c8c74667afda85e1ee72fcc5db4ed6f6ba3fda361e0b78b74bae35669b",
+      "source_sha256": "dba08c4d3a07f797c7f01095dca78007a3e36b32e4c507d68aef203435d07031"
+    },
+    "R245.Subcaloric": {
+      "module": "R245.ActualLowerComplete",
+      "start": 7,
+      "end": 246,
+      "body_sha256": "a24a1980fa794e962f4b67ae7ef86af71443eac82210bb31891799eb5c3b3ced",
+      "source_sha256": "792751f7b20f93e1b1918947d0766db17a41c165826981cfd1ec63c706f67bef"
+    },
+    "R245.GaussianLower": {
+      "module": "R245.ActualLowerComplete",
+      "start": 252,
+      "end": 889,
+      "body_sha256": "50c747c49498b41eac9d7adcf1b8149914854b123c1c519bb7a3033b2b5ed562",
+      "source_sha256": "b1127b90f44f3a8639767faaa810b5bb5ad04159dd446a93fb6ea0ae2d5e7df9"
+    },
+    "R245.ActualHeatGaussian": {
+      "module": "R245.ActualLowerComplete",
+      "start": 895,
+      "end": 1057,
+      "body_sha256": "27f9f4f964c0f6f7b251e49f4b72e473bc32787ae3723ea69e89fcbda4119ae7",
+      "source_sha256": "bd75203abb92c1ff4610ce77f6c5659622ebdef21b397a6ec6af9bc9e148a920"
+    },
+    "R245.ActualLowerComplete": {
+      "module": "R245.ActualLowerComplete",
+      "start": 1063,
+      "end": 1983,
+      "body_sha256": "dbac456831c2a628b5fc5918d7fa716c2917a97a5d9f28ba48bd839bbd202fe1",
+      "source_sha256": "6b390340177d47ce3a7d762e85f55e4c81859132f912245ae2b2a5d3d5939496"
+    },
+    "R245.ActualCore": {
+      "module": "R245.ActualP2Complete",
+      "start": 7,
+      "end": 653,
+      "body_sha256": "67e257e4ae784a0e4d4d219c378e8d7b7d4f06d3904d3b4508b8ad05c786a024",
+      "source_sha256": "28aacd65e22d67f50d64df4da97f59cb55da743bce1955e4009e53e5ddffffb3"
+    },
+    "R245.ActualP2Complete": {
+      "module": "R245.ActualP2Complete",
+      "start": 659,
+      "end": 1665,
+      "body_sha256": "c5193838d360c859cb52c0acee056926f91d4fceb7f7ec51770808b341b0ac65",
+      "source_sha256": "ccb0b7d5753422eb849945d9da28bece22b3ef3528c0756eb2b4008d458ae29d"
+    },
+    "R248.ActualEuclideanHeat": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 25,
+      "end": 218,
+      "body_sha256": "dd72d99123d31307faebc485f28e4645b30ae214c8f50b48f348a46f8e42dcbf",
+      "source_sha256": "f743f7ab0a0fbdafb710f5824b9c29f7c16a08daf3f6d115125451c7846aaac8"
+    },
+    "R248.ActualHeatClock": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 224,
+      "end": 415,
+      "body_sha256": "86f615aae2f5e71e7a34201fc0344fc648ce9b5e104f1afc48002f24fb806b90",
+      "source_sha256": "a90165f913060cc0d1ab476930e443db62098890207e0d1bdd6ab2007bca1441"
+    },
+    "R248.ActualTruncatedKernel": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 421,
+      "end": 619,
+      "body_sha256": "9cee9b1880cf6983b905e85efec0db5d5ba8c8cc0fbfa32ee69f95f2099e5ca7",
+      "source_sha256": "cd3d24bfe7606d14f26c2e562a369d20a93d6b3f5af02ffe8c9d264ca139a440"
+    },
+    "R248.ActualClassicalKernel": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 625,
+      "end": 759,
+      "body_sha256": "cf8350a66f871139588adcbab79d8e7a72dba30c05950e0fcacabe96f64555e3",
+      "source_sha256": "f760601b7ac409f71933ee6277426811834f7c75ed4254441d1cb32cf20be2ca"
+    },
+    "R248.ActualExteriorKernel": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 765,
+      "end": 858,
+      "body_sha256": "dbb8e21cd6384e7fc8b858b54d20fc9025d30afc158526f46a0dce42657ea99b",
+      "source_sha256": "2735543669a97a30083b889f630aee9d5ae99e26aeabbca814e5660342dfaa60"
+    },
+    "R248.ActualKernelDecay": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 864,
+      "end": 996,
+      "body_sha256": "5c38aeeb4477d7c2b1be66c6a646eda769142f5cb54e6d7f949581b2946d1d83",
+      "source_sha256": "9cea75c118a8edb3752b489754cdfb73af1dc77fca0c6a50ec276d5987ea435e"
+    },
+    "R248.ActualSphereMeasure": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1002,
+      "end": 1121,
+      "body_sha256": "9e25818f4a443c9ce3248970d22405000dbdf53ac62cce5922fed1d017574f0a",
+      "source_sha256": "a9f50de061421766814286406c9be9978976640a3caec2d9d42e051f73c56384"
+    },
+    "R248.ActualSphereDifferential": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1127,
+      "end": 1230,
+      "body_sha256": "3d6e93ebc9bdfd5b06329808f5745379417d6796f240e8833cfef527ba818379",
+      "source_sha256": "e080235f3bd795e32f5e76d2a293e6d8f0ffc0c91085a76e195db82e94b59346"
+    },
+    "R248.ActualSphereCutoff": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1236,
+      "end": 1344,
+      "body_sha256": "3aa4095762b0026369f86166cd5c4098c4ecf0d4de17406eb7bec4a0d90874ab",
+      "source_sha256": "230c9e53ec04d64a179ce745863b6af994343e9b0e78251266d1b88bbae467bd"
+    },
+    "R248.ActualSphereRadialPower": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1350,
+      "end": 1457,
+      "body_sha256": "a09034a14ab5f3b956c60af176d9884f15a0d78c7742e8e59928921e477662bd",
+      "source_sha256": "169ba4c0a97e99b85a2db1068410a612984d784576ba5e3e25573e02a8421816"
+    },
+    "R248.ActualSphereRegularization": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1463,
+      "end": 1532,
+      "body_sha256": "04f13c1ae7ec7350331bc3389ec38d602a5cc5664ccc60a60f820aaa05213329",
+      "source_sha256": "5ab9cb4741deb07b2979d02a587434938c564e1a2feee47653f668d6c6e0f83d"
+    },
+    "R248.ActualSphereBetaAlgebra": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1538,
+      "end": 1661,
+      "body_sha256": "ba823957dc99859c603408331acf2221712e9b8dbda5c935733cdc128e8fc250",
+      "source_sha256": "f3b9f644859bc447b2f4f636b84bb40aa244ae48df2bcbb7c77ec5d7d8d77e45"
+    },
+    "R248.ActualSphereBeta": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1667,
+      "end": 1842,
+      "body_sha256": "9065844c782e3563a272972d5b5f1a5d36423737b4edf016c82315ddfb9756e8",
+      "source_sha256": "8ac8aec217afb84865a1112e322b8ac36e0fcc7844a4235d38efa2cbc90b6cd7"
+    },
+    "R248.ActualSphereKelvin": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1848,
+      "end": 1961,
+      "body_sha256": "8ebdfb2765b80d2b8f00b222cde619fe257f608dd30401c2ca80f65e095643bd",
+      "source_sha256": "432958dc02359f74a5ad87a50ee21736621b2a03e933c2aa2866facd7cc6a7b6"
+    },
+    "R248.ActualSpherePolarRadial": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 1967,
+      "end": 2021,
+      "body_sha256": "897caf61bfdd8eace9e5d309cafa001b0f523e4312e2e97615cf2f8cda8e0e07",
+      "source_sha256": "c0c438e6bb9a8e11ccaba06ebe9274c3a299ebcd510d27fc746218efa75bfc69"
+    },
+    "R248.ActualSphereFluxIdentity": {
+      "module": "R248.ActualSphereFluxIdentity",
+      "start": 2027,
+      "end": 2138,
+      "body_sha256": "ae28e52c14d64d9b9af4fa50229f0f081fba422cc10958d27e8444b1fab2e53b",
+      "source_sha256": "32c9c1e551b72fc1d1393e39189778430f8bd6aecdf90041e14619379f119da7"
+    },
+    "R248.ActualSphereFluxLimit": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 15,
+      "end": 246,
+      "body_sha256": "815777d8b8ed5bf931f69693108ff4bc2e3636485e69a45867eb09de8d287663",
+      "source_sha256": "6f91c1c1855992b5405cd297c9c23924bdfe19aa6a22fd743e9afed2664ab960"
+    },
+    "R248.ActualSphereFluxCenter": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 252,
+      "end": 320,
+      "body_sha256": "e83053121a39595b9c9a19126c7a5560410d9a719542e5916260b5eafb0e261f",
+      "source_sha256": "e5bdb1909453e42745d8efef02365b34e5100406cb98352ec7306737e2eda67c"
+    },
+    "R248.ActualSphereGreenField": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 326,
+      "end": 386,
+      "body_sha256": "eac2987856529ae2f80282a90e3516ff3db751b217c9e82c82f50c97ea43179e",
+      "source_sha256": "c0330310623d41001b04ba7056524c43f5f21fa348d84a5262a3bf31c28095d2"
+    },
+    "R248.ActualSphereLaplacianLinear": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 392,
+      "end": 432,
+      "body_sha256": "4342ed2384a57efab310e5ccccb1e56f3a6c1bf84c4a03954fd2e4ee365c785e",
+      "source_sha256": "a1e568c26a0434ee062ccedc968886841144775e463feb66e222d30af97557d3"
+    },
+    "R248.ActualSphereGreenRegular": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 438,
+      "end": 527,
+      "body_sha256": "9498c4e28ac715c0fb6d78622166c4fcd2bbd5e4297cdd1170649bfd1a26b32b",
+      "source_sha256": "fe9657eb85f815db638bfa3bc0e838cfc9659617e500614002bbfe9ecb4823f5"
+    },
+    "R248.ActualSphereParamIntegral": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 533,
+      "end": 571,
+      "body_sha256": "e210d98c8fe29ef7d7ce7ec9918f8b82c0d91ad55d31ffdab276e74fc635a587",
+      "source_sha256": "90d0b6836a18d7b0087e7113343ae4718a56370ac1bf95598f3cb155328297a3"
+    },
+    "R248.ActualSphereGreenInner": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 577,
+      "end": 690,
+      "body_sha256": "2095aa1d23bd78b84130c9d5a7e972f46778e447045533208feb66b2b918f097",
+      "source_sha256": "15d190757687e43a14f8a0c2492e5e2737c622493a5bdd4c80941a8e6e84a016"
+    },
+    "R248.ActualSpherePoisson": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 696,
+      "end": 775,
+      "body_sha256": "4c225fde5a4bbf9c6a7b6cb22b5902cd65b06caf04b20a4bed55d7b695a5efbb",
+      "source_sha256": "169226bb1a77dffdc7affe110d22b22ae7ed584dbf7fa875d25fd3aa46baa2b6"
+    },
+    "R248.ActualSphereHomogeneous": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 781,
+      "end": 898,
+      "body_sha256": "0be487126987bc32562e07cb7cbac4aae8fc74b4bd80b74e4b2b4d7e4bd7b2af",
+      "source_sha256": "05fc3e39d7fa29d7c94de51b756572cf90c5866ab42dd74d8a891f29c699af9d"
+    },
+    "R248.ActualSpherePolynomial": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 904,
+      "end": 1010,
+      "body_sha256": "c47645409ae94e1bfcc6f49c2406dbf4c9caf34f2e40a26ef41b57f514e0f103",
+      "source_sha256": "098e708186b3a9274b0c40ef9211f76cc86b018d3d55ccb72ec59dcd8c8c5703"
+    },
+    "R248.ActualSphereHarmonicDecomp": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 1016,
+      "end": 1112,
+      "body_sha256": "696f4d2aba65b7f2cf3c65da31c6c274acf76cf2d8efe70878f1b524025b2268",
+      "source_sha256": "c35b5309d0f14ab46ff1c6888ed092fe4f73610fefda074864d6ff640ccb4bad"
+    },
+    "R248.ActualSphereHarmonicEnergy": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 1118,
+      "end": 1304,
+      "body_sha256": "20a78f88090173b28488b84520baf957434d7be2652c7e51d4c99176751dfaee",
+      "source_sha256": "6e6b594540d2f215487e2ae14a6d66f28826576c1a9b5dfc642a5703e7610dd9"
+    },
+    "R248.ActualSphereHarmonicFinite": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 1310,
+      "end": 1396,
+      "body_sha256": "a6f35a46c1ab280d1977defc4e3d9506c598e872afdbda0ae9fa49a3c8d97264",
+      "source_sha256": "04696fe6089464928f559fb9785ac4cc8f4c7c82f6402aeb59b65b3def9d3e9d"
+    },
+    "R248.ActualSphereHarmonicDensity": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 1402,
+      "end": 1486,
+      "body_sha256": "42c745664ebcb1d9a15f0c44a4b31084f34633a3853b2d00e2bcf46978f5542e",
+      "source_sha256": "5a60591929e46f73e8dfee184c67e334d6034380141dc0def7060ab4d5a516af"
+    },
+    "R248.ActualSphereHilbertBasis": {
+      "module": "R248.ActualSphereHilbertBasis",
+      "start": 1492,
+      "end": 1654,
+      "body_sha256": "9d0d8633371274fdc68edd663e811a0332c3962cbe3b80f345032616646a3ca3",
+      "source_sha256": "8e7c32451f7ce168833153eef3fdf6719ad942e2351fcc1266540f81d888e4cf"
+    },
+    "R356.ActualHarmonicPolynomial": {
+      "module": "R356.ActualHarmonicPolynomial",
+      "start": 5,
+      "end": 60,
+      "body_sha256": "c45ce1489ef107ace4f730c11c343f59ccf07cf4f834d35c2f95371565664615",
+      "source_sha256": "d9d55f1b2c6fa17cceb3b7fcc8ee9712c84ada2e8e4143fcbde8346d0c338ce4"
+    },
+    "R248.ActualSpherePoissonMoments": {
+      "module": "R248.ActualSphereParamDeriv",
+      "start": 8,
+      "end": 133,
+      "body_sha256": "8553ea08c2c04c404b24b44c71b7774ecac6b05f7602788a04a0747f6ca329fc",
+      "source_sha256": "dae1ae119300a89f74af1d16c5fa623ef52c6396d7167989e50d18a5a59b2838"
+    },
+    "R248.ActualSphereParamDeriv": {
+      "module": "R248.ActualSphereParamDeriv",
+      "start": 139,
+      "end": 244,
+      "body_sha256": "25f49d2f4efae3412c5feffee52511e26cbfb5a886edf2df94e15940db6647d9",
+      "source_sha256": "23e1978b8415bad175ac4fa0746aaabeb257147d0b21a09e2de34c7e24b2cd13"
+    },
+    "R356.ActualHarmonicMean": {
+      "module": "R356.ActualGammaIntegral",
+      "start": 12,
+      "end": 84,
+      "body_sha256": "d93d6457ce70873eff2ebb848070b628fd425545a480162adb385a78a8de710c",
+      "source_sha256": "3d127ca5e60377f35edeeffa4dcc2a334cae67cdef62013c374745918f8efced"
+    },
+    "R356.ActualRadialIntegration": {
+      "module": "R356.ActualGammaIntegral",
+      "start": 90,
+      "end": 237,
+      "body_sha256": "7f4f0a7abbe2ed9d5b10f50302c8e05375d111f90b14a2d94519d99bbf2d026e",
+      "source_sha256": "b381d684d12f25a3814164c50cdaf9ffb7f87260354a55ba9a8d560e25b8a94f"
+    },
+    "R356.ActualHarmonicGaussianTilt": {
+      "module": "R356.ActualGammaIntegral",
+      "start": 243,
+      "end": 335,
+      "body_sha256": "b39cecad9eea2ad958b421a0c246a05e23dfb6e136dddf94df3704af42af7720",
+      "source_sha256": "d95eb39f5a5092a2060aadbae2e5b72446471ea5f9c5faf331092d7128516613"
+    },
+    "R356.ActualHarmonicGaussianFourier": {
+      "module": "R356.ActualGammaIntegral",
+      "start": 341,
+      "end": 443,
+      "body_sha256": "4131762154ec669e5356e26891d7317df55242f67856c34994f6e1b19daa370e",
+      "source_sha256": "84648698098e6b335d515faa3a2a8de45733a27fc83666a21f1fa1b3c3b397d8"
+    },
+    "R356.ActualGammaIntegral": {
+      "module": "R356.ActualGammaIntegral",
+      "start": 449,
+      "end": 519,
+      "body_sha256": "c0fe10d55b5b861ae43eab5df068dca7910ff7e3b617590544e2f38fad71f3be",
+      "source_sha256": "5ca69961c7492d55d8b722083546611307a49d58fed63e9ffb0167de267129e5"
+    },
+    "R248.ActualSphereInvariance": {
+      "module": "R248.ActualSphereIsotropy",
+      "start": 7,
+      "end": 79,
+      "body_sha256": "fbbbfa1b9f696c91e1a2ce4dcb2b70f78ccf57744758846a02177a6f29a4efde",
+      "source_sha256": "396ab3050e0309b9d467a46927879500d891024b6938656392d0dad670d46d24"
+    },
+    "R248.ActualSphereIsotropy": {
+      "module": "R248.ActualSphereIsotropy",
+      "start": 85,
+      "end": 182,
+      "body_sha256": "05ccdec3dc68570d2317b7f5ad9d8f772aaf0b8ccd0d0c207f964c470d0e4b31",
+      "source_sha256": "9f0b4aed18ca846c0d69f4f3d37994f5f87f4192d2c46a47db06b04efaf21b1f"
+    },
+    "R356.ActualHarmonicSupport": {
+      "module": "R356.ActualSphereNet",
+      "start": 16,
+      "end": 100,
+      "body_sha256": "f88b8eca5c1315adbaf35e9ef746369a108414707aa0de71e6a90f7c81193d62",
+      "source_sha256": "87e3ca9c4c5b740a52a15f7dc2195d0e85bbf86bd7032f5efbe09e89f05e2d07"
+    },
+    "R356.ActualHarmonicNonzero": {
+      "module": "R356.ActualSphereNet",
+      "start": 106,
+      "end": 199,
+      "body_sha256": "7752adcec4392ff35406eba72bd69d2e45e5709014e70da4e44a19e0f10cc18d",
+      "source_sha256": "a65baa14f6f485913abb07ff91ebedd9ee178165ebe4940cd0d6eac8156888d8"
+    },
+    "R356.ActualHarmonicRotation": {
+      "module": "R356.ActualSphereNet",
+      "start": 205,
+      "end": 291,
+      "body_sha256": "9ea531a327cc200c5d77aa56b3aaba2876ba53321e99722b601631c11281e909",
+      "source_sha256": "0a0706ea2834439e8d2db83b8973c2619199fa84123956bf9627c4ef21ad4a4e"
+    },
+    "R356.ActualAddition": {
+      "module": "R356.ActualSphereNet",
+      "start": 297,
+      "end": 456,
+      "body_sha256": "9e27988df55266a572e69494e0204b5fdc1c5fd3e1fe0f9eb2364fc3a9dcf96a",
+      "source_sha256": "97ee66da9c566aa42662d39bc79a0731760792f5590862af034fd5c391bbccd1"
+    },
+    "R356.ActualNormalizedBasis": {
+      "module": "R356.ActualSphereNet",
+      "start": 462,
+      "end": 532,
+      "body_sha256": "dbc6716857f5231411c1c764914ea56793b9e17c33f22e8d6e7095a291dd448e",
+      "source_sha256": "bf603202f37ae7453775c1ec8fa87f20f5fcd5a9568431be28474748dd1d18e1"
+    },
+    "R356.Constants": {
+      "module": "R356.ActualSphereNet",
+      "start": 538,
+      "end": 864,
+      "body_sha256": "3c6e40c9d8b25701ad465528560260bbfa645477636534fe4f729062513233f3",
+      "source_sha256": "55976c01a00ea88455f357140cad3a3c2829f2734c8b2a2174ae31befe40edbf"
+    },
+    "R356.ActualRieszKernel": {
+      "module": "R356.ActualSphereNet",
+      "start": 870,
+      "end": 940,
+      "body_sha256": "5149749ed5846050f4303a4431ccb378c0e246f49c5b6cca8a77d549cb1b205f",
+      "source_sha256": "a1a9c11600f00e1b698a374982e1160ac1143c7a9a22d3422fd5ae6b87023fc8"
+    },
+    "R356.ActualTimeKernel": {
+      "module": "R356.ActualSphereNet",
+      "start": 946,
+      "end": 1050,
+      "body_sha256": "fee5900a80ff8bd06a13f1b2c4131c97be42936a1aa328d619ba0af56631d1c6",
+      "source_sha256": "a65c0282cfee6c389c331968006ae72eeef9481fb7658bc8b0b2adeffe30b903"
+    },
+    "R356.ActualTimeFactor": {
+      "module": "R356.ActualSphereNet",
+      "start": 1056,
+      "end": 1136,
+      "body_sha256": "505da9a8b89b64143563cf7ef136763a1b63396b9e6920c73ecb1b643eb9159b",
+      "source_sha256": "ec1c1a1af4cd15c7fd84b689683d611243156f99d6b9e43fd00db38549f32771"
+    },
+    "R356.ActualTimeMultiplier": {
+      "module": "R356.ActualSphereNet",
+      "start": 1142,
+      "end": 1275,
+      "body_sha256": "bcd6a1e118335f4896b10e3ba6952f11e4e04726c84d2905e1e1d72db0a5728b",
+      "source_sha256": "ea22898cc05463d4fdb279bbde777ffd88147fddeeecece1c021689928032728"
+    },
+    "R356.ActualPVRadial": {
+      "module": "R356.ActualSphereNet",
+      "start": 1281,
+      "end": 1411,
+      "body_sha256": "c10f18eccf0c6c15bd412fba8bec7a4323d1ca965244512f70303b1fe73748f9",
+      "source_sha256": "d8f9940e764c88c4fed57a683597f0f7102ca904f73dcb01ae9b9124ae5805e2"
+    },
+    "R356.ActualPVIntegrable": {
+      "module": "R356.ActualSphereNet",
+      "start": 1417,
+      "end": 1491,
+      "body_sha256": "bfa28e2d6bac1096dc43e3664c8a84a720be48368b19a39b1886904dbebd348c",
+      "source_sha256": "1274a8eae49420cb7c80d8fed335a3ad74b5a8005e6f58f5ab426d9211077775"
+    },
+    "R356.ActualPVLimit": {
+      "module": "R356.ActualSphereNet",
+      "start": 1497,
+      "end": 1625,
+      "body_sha256": "e311db99b54be43eae0727a21d87da98d1c3e626fad39f4d426583031f790180",
+      "source_sha256": "eddece57b4cf36251c529f19af341586f0ad0e29833af8cb34839f13b8892af2"
+    },
+    "R356.ActualHigherL2": {
+      "module": "R356.ActualSphereNet",
+      "start": 1631,
+      "end": 1724,
+      "body_sha256": "404a899488dc461ba62047dc8af7ef9e262fc1de5bc41b8de1761b12823a87cc",
+      "source_sha256": "b4607d8f66294e133e8a2d4dbb2d93fdf510df3de3deb072bf591e410f82598c"
+    },
+    "R356.ActualL2PVBridge": {
+      "module": "R356.ActualSphereNet",
+      "start": 1730,
+      "end": 1828,
+      "body_sha256": "a2e3d22c8eaddb7d771a16598dd021323ace16f82f05b8239ade4f2e73b35633",
+      "source_sha256": "c46d659c3b38cbd697935c264174ad49e88bab4d7cc96762c5787c456c0a51f9"
+    },
+    "R356.ActualPolynomialGradient": {
+      "module": "R356.ActualSphereNet",
+      "start": 1834,
+      "end": 1955,
+      "body_sha256": "3479b9f4b43a4c5fa13374407a04419f7c46a22c74181410eb905131b4a9289b",
+      "source_sha256": "c640db54d01bcb1689094337ab280f1b7c016393572bc76949cf241a42d71f5b"
+    },
+    "R356.ActualSphereNet": {
+      "module": "R356.ActualSphereNet",
+      "start": 1961,
+      "end": 2051,
+      "body_sha256": "95a5c501df594351de5edfb73cf2b978858153154a3fed9171d690723dfb3b8b",
+      "source_sha256": "97d04073678d8e150b198d312ce62c11753b082bc5042e16bc83b9d42f29a699"
+    },
+    "R248.ActualSphereGaussianLaw": {
+      "module": "R248.ActualSphereGaussianLaw",
+      "start": 7,
+      "end": 138,
+      "body_sha256": "029ffa16755bce38a7acd4ded612eddc67762ddb20676d99a0fa9d0b3d7c495e",
+      "source_sha256": "594782347998cefd0134b1c202d31e6d7d4d4f64af85c0de26e88f63f657dd44"
+    },
+    "R245.ActualGaussianMoments": {
+      "module": "R245.ActualGaussianMoments",
+      "start": 5,
+      "end": 134,
+      "body_sha256": "94d2c9db047a7eb329fbfd4fbeadec5393f416746061908590925bfa02037fef",
+      "source_sha256": "076646d788b8fb6f50ac2a919eb8132573b3f83ccad5b608293d50c560d6c0dd"
+    },
+    "R248.ActualSphereGaussianProduct": {
+      "module": "R248.ActualSphereGaussianProduct",
+      "start": 6,
+      "end": 178,
+      "body_sha256": "42abd7e4f2ec75aceaec971229a0739ec9a81dae08f66b0a7117cbf6d02f9fca",
+      "source_sha256": "e86429733b4f29617b8bc197de653531e8e313273f1c7d056e8d375c4249c547"
+    },
+    "R356.ActualGaussianCoefficients": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 10,
+      "end": 147,
+      "body_sha256": "f0df9f923c02e257c86e3934db6bb4d1fc399af4b81dfc5fad50a8f54d0836fc",
+      "source_sha256": "e34fba061917dbb7a11dbefe4d64d8337c1745f0fd06b837023c005d221b215a"
+    },
+    "R356.ActualRandomHarmonic": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 153,
+      "end": 294,
+      "body_sha256": "3088ebfd3eb62984107ba9565c83906381ab6eef62b0651c4a0ef0083e2ce83a",
+      "source_sha256": "b7a8f6a24cbcadd15cdb9ccec0accc2cb14f03f161a4f8bf0f9d6984ddc5e046"
+    },
+    "R356.ActualGaussianTail": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 300,
+      "end": 355,
+      "body_sha256": "273ccc5e8b1f349db49622dc4cad59d1a41d339aec56b4f21bf0b01e38d26dff",
+      "source_sha256": "c5d06d2b8e6e5fb5068647dd94af13b5af1715c82d3fa4a1bc164f8bb1be4d46"
+    },
+    "R356.ActualScalarUpper": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 361,
+      "end": 477,
+      "body_sha256": "f704c1d2fa5413eb20c765437fd724da0d4ecc72e4a06a3fdd5cc9f2c2a0583b",
+      "source_sha256": "0536d14a76bc396a78290f68df46d84f072f5268478265839f8ca2c4d14b8cbb"
+    },
+    "R356.ActualGaussianGoodEvent": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 483,
+      "end": 562,
+      "body_sha256": "ee0c515a07f4d6cfc184d2fce5f27a8c86cf7192597af57b3d7f47bab0976c66",
+      "source_sha256": "95e9a70fe2f2e75cd82b4dfb3307c56d58111024c5bbf02d5777770e340bc968"
+    },
+    "R356.ActualZonal": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 568,
+      "end": 687,
+      "body_sha256": "33447e8c3fbedced9ce8606deee4ec41f82c69d055302b47f9929f97e7965c7a",
+      "source_sha256": "8e94c8c633ffdb32887c7596a155dca3e15e29836cb7ff299fb7aacc32409098"
+    },
+    "R356.ActualScalarLower": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 693,
+      "end": 851,
+      "body_sha256": "d40cc2f92e7de2283c125a536df0bb57097fd2794b58f9516093492e3bc4a57c",
+      "source_sha256": "0a85ad771dc3cd26727a26e3e0e98ad18f27c28993b75950f9395b74c673a4b6"
+    },
+    "R356.ActualGammaAsymptotic": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 857,
+      "end": 961,
+      "body_sha256": "9ee1e1b30401cba4f6ad6ba9eb4bbbd065de76495c9fd3b3331e2c8578477bb5",
+      "source_sha256": "a5817d46d1e8197dcf26867a3cb82529613cd2ffec3d42856b7a25ccd0fb9df3"
+    },
+    "R356.ActualWeakKernel": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 967,
+      "end": 1053,
+      "body_sha256": "7c649961624bed2666861467fdc2adf0a707b522a878468cd6ff6b1f49f9aaf6",
+      "source_sha256": "a87899aeb8f375b06c9a6ec80ae5c3a29eb92de280636d8fffd450c365ff64a5"
+    },
+    "R356.ActualWeakOperator": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 1059,
+      "end": 1222,
+      "body_sha256": "c9b548fe5bf3e4fcf6367eb66ef168a3e85529b10172e2c35454838f6957eb76",
+      "source_sha256": "1780a0b84d41dc9ad05f4d5ebd623eda44d985b76506365b7d7aaa35ba7d82e1"
+    },
+    "R356.ActualWeakLower": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 1228,
+      "end": 1281,
+      "body_sha256": "7ae8df24d453a00ceed38c9b270b516b29bb173cb57f990986e7943319234b68",
+      "source_sha256": "4ef247dd07be22cd81e4fd7c5cabb185ba0f618db4611707822de3660ddc5ab8"
+    },
+    "R356.ActualWeakOrdering": {
+      "module": "R356.ActualWeakOrdering",
+      "start": 1287,
+      "end": 1402,
+      "body_sha256": "3f807cb57679e3d6b64aeeb80d6be5b0deeab20c78e980a56173eacd3ddc6019",
+      "source_sha256": "c34d03486bd755b327dad736a5abffdaf5dc5365c45fc5dc45b763be5f7d1b88"
+    },
+    "R248.ActualSphereInverseMoment": {
+      "module": "R248.ActualSphereInverseMoment",
+      "start": 5,
+      "end": 103,
+      "body_sha256": "c675b7a7dc6e495a2c0642ff0960e82747b7ec372b562b76c6df64ac4332f9a4",
+      "source_sha256": "6f8ee79e9df631d2acfd06ae389b46663fb9dbfbb580e64df9cdb1280af80593"
+    },
+    "R356.ActualBallInverseMean": {
+      "module": "R356.ActualStrongEnergy",
+      "start": 9,
+      "end": 114,
+      "body_sha256": "1710f8120c1d2ce1f60a589fd8ccdaa174d392199984e499e54fdb91827f30ed",
+      "source_sha256": "1c5918cd0b5e8607fb3ea32721086f820e734250e306b7291e06d32acf2965d2"
+    },
+    "R356.ActualStrongPointwise": {
+      "module": "R356.ActualStrongEnergy",
+      "start": 120,
+      "end": 236,
+      "body_sha256": "e59d3c2d29a10c9e8a7f9d97d36f7653854359ed6d29e80e9d8d814cf6bc7b60",
+      "source_sha256": "72299a177bbc8fbc9c15d392a22aee3fe3b61e1510a342bc915fb5ec3830136a"
+    },
+    "R356.ActualStrongArithmetic": {
+      "module": "R356.ActualStrongEnergy",
+      "start": 242,
+      "end": 414,
+      "body_sha256": "cf73aa92c36c4daa8915727d1bc9712229f651462600ca67ac6c6b2b45e9b5ff",
+      "source_sha256": "bad519fa7a527fd33020ea505ca7f8ed9bac8155ca474e7add9d5542342f689f"
+    },
+    "R356.ActualStrongEnergy": {
+      "module": "R356.ActualStrongEnergy",
+      "start": 420,
+      "end": 578,
+      "body_sha256": "716d4f99b77ec4beaf320187c94cd524a7ac84395632c8aceb33397cc2da049d",
+      "source_sha256": "4a0ef5a91ac67529d50247871a017a14c2d86cdfdcd55339828fee6ec80a908c"
+    },
+    "R356PVCut": {
+      "module": "R356PVCut",
+      "start": 8,
+      "end": 192,
+      "body_sha256": "7dbfd188f4f76586b029c84079e9f7aaf8e07508e976adda3fa2c58d46cadc4f",
+      "source_sha256": "44d4737f53273dacdc23075cdcfff36cb510b43ded26bc4b9221724b80608401"
+    },
+    "R356PVLocal": {
+      "module": "R356PVLocal",
+      "start": 8,
+      "end": 217,
+      "body_sha256": "399b60396b8520cf56b2d24251c32ca0b46b1784b17f431294d7b3eb93b903ed",
+      "source_sha256": "a70a4c5c357179b59400b061ae99b46fcb04ff9a29058546834c417de78ecc8a"
+    },
+    "R356PVBound": {
+      "module": "R356PVBound",
+      "start": 9,
+      "end": 281,
+      "body_sha256": "2254ba5647bb4cca3abd9a57ddd817856156163eae714b044d0f9fc0776becb8",
+      "source_sha256": "e15b8698df86de3674839cd249602990d53308016ab74a78de6d97d9c2dd091b"
+    },
+    "Solution": {
+      "module": "Solution",
+      "start": 14,
+      "end": 760,
+      "body_sha256": "f75875f351d2522aa40024f738c2fb68a62faa2c5f6917e4c3c0dc43bf8a4c5b",
+      "source_sha256": "8b463580f09638fee10576ffb4884a6f28cbc7db816f69c9a7bee4415dafe0a0"
+    },
+    "R356.ActualConsequences": {
+      "module": "R356.ActualWeakScaling",
+      "start": 9,
+      "end": 100,
+      "body_sha256": "b15e1ad11475469c1e34456f4e9ecd51894a81c0c498506f9efd97251a82a2b3",
+      "source_sha256": "5add013c233e7cd32b54d6ef67995dd88ff88f7776c9539a5f491b509669ad82"
+    },
+    "R356.DistinctCoords": {
+      "module": "R356.ActualWeakScaling",
+      "start": 106,
+      "end": 469,
+      "body_sha256": "73ccc43e8d367770de2f53612457d9f0071c46ab11a967f3967e587cdb3e4a5a",
+      "source_sha256": "01dcfefb53d38949fd32ff93387c66cac7739711757ad8b53755883d469a9170"
+    },
+    "R356.ActualDistinctPolynomial": {
+      "module": "R356.ActualWeakScaling",
+      "start": 475,
+      "end": 601,
+      "body_sha256": "605d019acb16670c901250fae9080627fff34754faacd2b722556f395633f76f",
+      "source_sha256": "10510df0aeaabaef9694eeba590039d5a8b031eace1e45c0f33539516d26cb42"
+    },
+    "R356.ActualSphereFourth": {
+      "module": "R356.ActualWeakScaling",
+      "start": 607,
+      "end": 727,
+      "body_sha256": "3d5fb148897102041e8624a32498637907fa49a8a3a4773eff8bb8d8f7f0f0a5",
+      "source_sha256": "51fc5f36177506581329ed4e0a19fd806d0e865e3dd93cb134d86f2c98a5c76e"
+    },
+    "R356.ActualDistinctWeak": {
+      "module": "R356.ActualWeakScaling",
+      "start": 733,
+      "end": 789,
+      "body_sha256": "2cfa33a53898112adf36b579dbd886e43f41ecb9c17b910911c5a49b725d88aa",
+      "source_sha256": "89c42c84bd8f54b0bddf2bb27b301dd7df39cd298e33dcb7f83f26a7c0620487"
+    },
+    "R356.ActualOrderedScaling": {
+      "module": "R356.ActualWeakScaling",
+      "start": 795,
+      "end": 947,
+      "body_sha256": "f714f0fd5e1c2470fe2d184e97ad4d503cc267e27438b8d23e8a52d0be7a0cad",
+      "source_sha256": "f3157a6606e2d0bff58b6aa2c6c9a83f5bcbfa1d5a2ba90779c4f8ba784f3921"
+    },
+    "R356.ActualWeakScaling": {
+      "module": "R356.ActualWeakScaling",
+      "start": 953,
+      "end": 1009,
+      "body_sha256": "b0f0fdc35591c3abf7b238ae4b41e37c7ee723fa8055aa7df0a3cf10e3b6bcc0",
+      "source_sha256": "026c40f686e7f79524e5aa570d2335e0e32e654b41016a88fa5f060b9dc5b323"
+    },
+    "R356": {
+      "module": "R356",
+      "start": 9,
+      "end": 9,
+      "body_sha256": "2f47ad1a5993b49b356ad1f7d1184362eb2792ae2f5d8ccdc8b1b2e6bdfdde4e",
+      "source_sha256": "73bfceae3ee9b040af8058c591f8ae89dba7ecb8980b9be912f8acac44340ca4"
+    },
+    "AXIOM_AUDIT": {
+      "module": "AXIOM_AUDIT",
+      "start": 5,
+      "end": 51,
+      "body_sha256": "0fbe4b47bb9ae54836a4c57245a6c2f13df8b78f3d8b5ab02fcde1ca96fd0d9d",
+      "source_sha256": "553bdca4dde6fea9d2d0470b48f9ddc045bae44ea0c3121eb8198fd4ad9d1f56"
+    },
+    "Challenge": {
+      "module": "Challenge",
+      "start": 8,
+      "end": 152,
+      "body_sha256": "898c8b0c45c37701317a6a9a94172aa5eb1c8201cb17c634ec3d88daf05f13d9",
+      "source_sha256": "334bc0396e3be8b4b12b51fd1951ff60604ddfcf144761fda36ffcb242679600"
+    }
+  },
+  "old_manifest_hash": "f7d215dd44b8fe09338f0b6543ab2e3af21001b6c3ad1cc42c89040248e1802e",
+  "named_queries": [
+    "R356.Actual.harmonic_class_exact",
+    "R356.Actual.harmImage_nontrivial",
+    "R356.Actual.harmY_inner",
+    "R356.Actual.harmY_addition",
+    "R356.Actual.harmonic_mean_value",
+    "R356.Actual.harmonic_gaussian_fourier",
+    "R356.Actual.timeKernel_fourier_tendsto",
+    "R356.Actual.timeKernel_conv_tendsto_PV",
+    "R356.Actual.physicalScalarPV_tendsto",
+    "R356.Actual.physicalPV_eq_actualL2",
+    "R356.Actual.paper_l2_isometry",
+    "R356.Actual.higherPV_tendsto",
+    "R356.Actual.higherKernel_level_measure",
+    "R356.Actual.paper_lemma_2_1_weak",
+    "R356.Actual.actual_weak_ordering",
+    "R356.Actual.paper_theorem_1_1",
+    "R356.weakLowerBound_asymptotic",
+    "R356.Actual.weak_vector_diverges",
+    "R356.Actual.actualDistinct_harmonic",
+    "R356.Actual.distinct_vector_bounds",
+    "R356.Actual.sphereFourth_rotation",
+    "R356.Actual.sphereFourth_exact",
+    "R356.Actual.sphereFourth_sum",
+    "R356.Actual.actual_distinct_l2_contraction",
+    "R356.Actual.actual_distinct_angular_lower",
+    "R356.Actual.actual_distinct_weak_lower",
+    "R356.Actual.distinct_factor_tendsto",
+    "R356.Actual.ordered_fiber_card",
+    "R356.Actual.actual_ordered_l2_repeat",
+    "R356.Actual.actual_ordered_pv_repeat",
+    "R356.Actual.actual_ordered_M_repeat",
+    "R356.Actual.actual_ordered_sep_repeat",
+    "R356.Actual.actual_ordered_weak_scaling",
+    "R356.Actual.scalar_class_l1_upper",
+    "R356.Actual.gaussCoeff_unit_projection",
+    "R356.Actual.randomL1_expectation",
+    "R356.Actual.randomL2_expectation",
+    "R356.Actual.gaussian_projection_abs_tail",
+    "R356.Actual.goodGaussian_lower",
+    "R356.Actual.sphere_exists_net",
+    "R356.Actual.scalar_class_l1_lower",
+    "R356.Actual.paper_proposition_4_1",
+    "R356.Actual.scalar_kernel_pointmass_order",
+    "R356.Actual.ballConv_norm_lower",
+    "R356.Actual.fixedDim_strong_energy",
+    "R356.Actual.paper_proposition_5_1",
+    "R245.heatPos_semigroup",
+    "R245.heatPos_reversible",
+    "R245.heatP_actual_coord_deriv",
+    "R245.heatDK_cross_integral",
+    "R245.heatKernel_twotime_deriv",
+    "R245.heatPos_jensen",
+    "R245.actual_critical_lower",
+    "R245.actual_supercritical_lower",
+    "R245.actualQ_gauss_exact",
+    "R245.gaussEnergyMeasure_shell",
+    "R245.aperture_energy_equal",
+    "R245.heat_energy_interval",
+    "R245.heat_l2_upper_actual",
+    "R245.gauss_l2_exact",
+    "R245.actual_p2_norm",
+    "R248.Actual.actual_beta_mixture_scalar",
+    "R248.Actual.sphereCut_partial",
+    "R248.Actual.sphere_integral_partial_zero",
+    "R248.Actual.sphere_nested_flux",
+    "R248.Actual.sphere_cut_flux_identity",
+    "R248.Actual.sphere_flux_polar",
+    "R248.Actual.sphere_ball_flux",
+    "R248.Actual.sphereGaussCoord_direction_law",
+    "R248.Actual.sphereGaussCoordProb_eq_pi",
+    "R248.Actual.sphereNormalPi_radius_variance",
+    "R248.Actual.sphereGreenField_divergence",
+    "R248.Actual.sphereGreenReg_inner_point",
+    "R248.Actual.sphereGreenReg_inner_integral",
+    "R248.Actual.sphereGreenReg_nested_flux",
+    "R248.Actual.sphereHom_radial_decomp",
+    "R248.Actual.sphereHarmSum_uniform_dense",
+    "R248.Actual.sphereHarmonic_orthogonal",
+    "R248.Actual.sphereHarmonic_tangent_energy",
+    "R248.Actual.sphereHom_finiteDimensional",
+    "R248.Actual.sphereHarmonicSubspace_finiteDimensional",
+    "R248.Actual.sphereHarmonicBasis_dense",
+    "R248.Actual.sphereHilbertBasis",
+    "R248.Actual.sphereHom_partial",
+    "R248.Actual.sphereHom_Euler",
+    "R248.Actual.spherePoisson_inverse_moment",
+    "R248.Actual.sphere_coord_pair_moment",
+    "R248.Actual.sphereKelvinGreen_boundary_zero",
+    "R248.Actual.sphereKelvinGreen_normal_deriv",
+    "R248.Actual.sphere_polar_integral",
+    "R248.Actual.sphereRieszConstant_gamma",
+    "R248.Actual.spherePotentialIntegral_hasDeriv",
+    "R248.Actual.sphereInverseMassIntegral_hasDeriv",
+    "R248.Actual.spherePoisson_reproduces_pos",
+    "R248.Actual.spherePoisson_variance",
+    "R248.Actual.sphere_polar_integral_radial_first",
+    "R248.Actual.sphereHarmonic_radial_laplacian",
+    "R248.Actual.sphereRadialPower_laplacian",
+    "R248.Actual.sphereFundamental_harmonic_off_pole",
+    "R248.Actual.sphereRegFundamental_harmonic",
+    "R356.weakLowerBound_asymptotic",
+    "R356.Actual.harmonic_gaussian_fourier",
+    "R356.Actual.harmonicToLp_injective",
+    "R356.Actual.paper_l2_isometry",
+    "R356.Actual.physicalPV_eq_actualL2",
+    "R356.Actual.harmY_addition",
+    "R356.Actual.harmY_inner",
+    "R356.Actual.harmonic_gaussian_mean",
+    "R356.Actual.actual_normalized_vector_norm",
+    "R356.Actual.paper_proposition_5_1",
+    "R356.Actual.higherKernel_level_measure",
+    "R356.Actual.paper_lemma_2_1_weak",
+    "R356.Actual.paper_theorem_1_1_weak"
+  ],
+  "output_hashes": {
+    "R493/FourierCore.lean": "43033eb60d3aaaa9411d147acc3f0091a2cf1acc648a8c089f6a526e6691a6f7",
+    "R248/ActualRieszCore.lean": "71de8c13dd079814524f0622c6ee188db944081f4b34434359f1bc8f422f72d3",
+    "R493/FourierInverse.lean": "e072753fcd8bb3636afd8a892d2b7e3217560d379fc6d4ceb3c90ee3d2b6875e",
+    "R248/ActualConvolution.lean": "86391d418b6432492bb8a18414279833d593e28a2095a14760cf16cf66577b26",
+    "R245/ActualLowerComplete.lean": "68b54775741d4bde64f58d6c5e2c048ee6e02082c6237fe6e7f339fa97de3d18",
+    "R245/ActualP2Complete.lean": "4e81c6a67ceff3e60faf3fd549254a0d250037a28afb3261ca14aff5f0f73441",
+    "R248/ActualSphereFluxIdentity.lean": "b7482640b730a68e80497403b3c8f037c1359cd8132a9ab1c6f341b6b69fea59",
+    "R248/ActualSphereHilbertBasis.lean": "151384a15571d942a530cee5c509efe1bc58b61b3129aa4dd1acffdb61bc5654",
+    "R356/ActualHarmonicPolynomial.lean": "d9d55f1b2c6fa17cceb3b7fcc8ee9712c84ada2e8e4143fcbde8346d0c338ce4",
+    "R248/ActualSphereParamDeriv.lean": "bc54807d565e4ed60e8aaabf032ea5c82d5c64ba20779a67da6f5f32292378a5",
+    "R356/ActualGammaIntegral.lean": "29e5591a2c2bf6f9a92791d10efa8b5d34105e0c5f7d6dc0b45425e653e4d443",
+    "R248/ActualSphereIsotropy.lean": "cc9ee7dc7ffba67905069f40a5db64d25a86c913e90808a0d56598dd13a65be5",
+    "R356/ActualSphereNet.lean": "356c95b799d1c96495a3a3e2b5904c2aa856fdb89f53bad2f67f7565f3aa15c3",
+    "R248/ActualSphereGaussianLaw.lean": "658de11f06ea8f674700b631172ea921bc3f2c88306d0dbdcf4401c52d0b4760",
+    "R245/ActualGaussianMoments.lean": "0c9faaefbb5b89800dc97dde0bcf004caaba5acfcf4571738b285b0a86d0ba4c",
+    "R248/ActualSphereGaussianProduct.lean": "e86429733b4f29617b8bc197de653531e8e313273f1c7d056e8d375c4249c547",
+    "R356/ActualWeakOrdering.lean": "0a3d79949a33862ce8281bdfe2397897cc6bd7a48497ba2d1e396bd02f02ba20",
+    "R248/ActualSphereInverseMoment.lean": "6f8ee79e9df631d2acfd06ae389b46663fb9dbfbb580e64df9cdb1280af80593",
+    "R356/ActualStrongEnergy.lean": "3e7247bde6d7a5b7390bfc63eed68aad8d8e7263feaf266afdf53ba30f247197",
+    "R356PVCut.lean": "5811de774bffabfb7c1364e155e5a7230807c434245e47e1407f20b47a136db6",
+    "R356PVLocal.lean": "a70a4c5c357179b59400b061ae99b46fcb04ff9a29058546834c417de78ecc8a",
+    "R356PVBound.lean": "e15b8698df86de3674839cd249602990d53308016ab74a78de6d97d9c2dd091b",
+    "Solution.lean": "0840eaf6e6d276d6072c53a580bb2a647da6b2637598e539e728b0fd67ec46e5",
+    "R356/ActualWeakScaling.lean": "f39d5943fa652b71b3aceff221ee3f38f189555e5e1bbb47bb750eefbccc9c8d",
+    "R356.lean": "4ae895b256b9c769af44a03c1d34efcc91b70f41c958c8027b1c431938bcb3ed",
+    "AXIOM_AUDIT.lean": "553bdca4dde6fea9d2d0470b48f9ddc045bae44ea0c3121eb8198fd4ad9d1f56",
+    "Challenge.lean": "334bc0396e3be8b4b12b51fd1951ff60604ddfcf144761fda36ffcb242679600"
+  },
+  "new_manifest_hash": "7b0069a73e6295fd0190e5d2b771c7ce664faeb15e477be08f24159cd1ec9d5c"
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR356.vector_endpoint",
+    "PalomarR356.point_mass",
+    "PalomarR356.scalar_order",
+    "PalomarR356.strong_growth"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

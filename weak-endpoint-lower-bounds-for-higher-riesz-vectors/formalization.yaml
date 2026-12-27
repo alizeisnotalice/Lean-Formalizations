@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Weak Endpoint Lower Bounds for Higher Riesz Vectors
+  description: The targets include a weak (1,1) lower bound for degree-k orthogonal harmonic Riesz
+    vectors, ruling out dimension-free bounds at fixed k ≥ 3 even for the indicated maximal truncations.
+    Other targets quantify the largest scalar point-mass test and the growth of any dimension-uniform
+    strong Lᵖ bound as p decreases to one.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B20
+    - 42B25
+sources:
+  - title: Weak Endpoint Lower Bounds for Higher Riesz Vectors
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07585v1
+    type: paper
+    location: https://hexagonmath.org/2612.07585v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Dimension-free L^p estimates for higher-order maximal Riesz transforms in terms of the
+      Riesz transforms
+    authors:
+      - M. Kucharski
+      - B. Wróbel
+      - J. Zienkiewicz
+    type: paper
+    location: https://doi.org/10.2140/apde.2026.19.627
+    relationship: background
+    note: The primary source uses this normalization for the orthogonal harmonic vector.
+    id: https://doi.org/10.2140/apde.2026.19.627
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/9e4bca3441f9e0f2f921cec3dca064febfbeac17/Papers/weak-endpoint-lower-bounds-for-higher-riesz-vectors
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07585v1 include Theorem 1.1, Lemma 2.1, Proposition 4.1,
+    Proposition 5.1. Fresh local source build and sandboxed Comparator 0.2.0 accepted all four targets;
+    104 auxiliary named declarations also passed standard-only axiom checks. Coverage of every argument
+    in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: Earlier migration records describe OpenAI Codex-assisted statement preparation and proof
+        porting. The current migration uses OpenAI AI agents for source adaptation, independent
+        statement alignment, proof repair and mechanical verification, without invoking native Codex
+        inference. Exact model names and historical allocations are not independently established.
+      prompting_notes: The mathematical source is the cited public preprint and the exact previously
+        verified proof snapshot. Migration preserves the actual mathematical hypotheses, objects,
+        quantifiers and conclusions, and checks the new toolchain proof.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The basis normalization and complex principal values must be identified with the earlier
+    harmonic subspace and L² extension. The bump test, the truncation limit in Lemma 2.1 and the strong-norm
+    normalization in Proposition 5.1 also require transfer.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical proof comparison succeeded. No completed independent human or registry review
+    is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
