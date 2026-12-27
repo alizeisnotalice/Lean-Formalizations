@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR407.exact_realization",
+    "PalomarR407.failure",
+    "PalomarR407.local_overlap",
+    "PalomarR407.fundamental_domain",
+    "PalomarR407.trace_identification",
+    "PalomarR407.remark_4_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

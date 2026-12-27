@@ -51,6 +51,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Directional Maximal Operators in Higher Dimensions: A Counterexample and a Characterization](https://hexagonmath.org/2612.07154v2) | [Paper directory](directional-maximal-operators-in-higher-dimensions/) · [Comparison targets](directional-maximal-operators-in-higher-dimensions/comparator.json) | Pending |
 
+| [Exact Fourier–Schur realization and failure of noncommutative restriction](https://hexagonmath.org/2612.07739v1) | [Paper directory](exact-fourier-schur-realization-and-failure-of-noncommutative-restriction/) · [Comparison targets](exact-fourier-schur-realization-and-failure-of-noncommutative-restriction/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

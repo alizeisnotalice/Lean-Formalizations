@@ -1,0 +1,125 @@
+{
+  "prior_solution_sha256": "d773e41852fdd3b5653d66424b4f53c3daea8bbf35dff7faae28d6968e1c444a",
+  "original_total_lines": 7431,
+  "all_original_source_slices_reconstruct_exact": true,
+  "declaration_visibility": "dx_eq promoted for internal proof-only cross-module uses, all other prior private declarations retained",
+  "split_modules": [
+    {
+      "path": "Solution/Base.lean",
+      "original_lines": [
+        1,
+        410
+      ],
+      "original_slice_sha256": "6e293b72659fb5d65646be88ed50bdcc37115fb9d7fb846af3fefd87a6bf8853",
+      "split_initial_sha256": "359e5e42512844f2e573e8990e660e31da392c6ae685b7e6266958f38d6d535f"
+    },
+    {
+      "path": "Solution/FreeSchur.lean",
+      "original_lines": [
+        411,
+        977
+      ],
+      "original_slice_sha256": "2fd40f0b26dda533a3d86383962bbce3db2bbb7a8f526ff62bc6a373764ee100",
+      "split_initial_sha256": "53e8a7fb260d27575041917d14efa06ecd1ad6ded2a0da11b6c0c20d2326ba60"
+    },
+    {
+      "path": "Solution/CoordinateTrace.lean",
+      "original_lines": [
+        978,
+        1409
+      ],
+      "original_slice_sha256": "2598332829a0501dfe8aa189d56204e9733526964fe51465f2b4ecef1d37329a",
+      "split_initial_sha256": "77df2b5b343fcbd8eedfa08f3b48c1551008a210b024d4227e7d70ec2d17e7a1"
+    },
+    {
+      "path": "Solution/Discrete.lean",
+      "original_lines": [
+        1410,
+        1797
+      ],
+      "original_slice_sha256": "f6b8ef302d6890db42bd1b770f344e973c4127b2727d460bbcb6a351434c803b",
+      "split_initial_sha256": "686edf53fbe84a01f0b508f722cf4df977006c9445948ff01c07df61cb22b7c7"
+    },
+    {
+      "path": "Solution/BudgetAmbient.lean",
+      "original_lines": [
+        1798,
+        2298
+      ],
+      "original_slice_sha256": "bab0de63b3193fb8d583f83ecfa18c45322e65ad2248332f738c8ab8504e750c",
+      "split_initial_sha256": "338997c8c0b586080ab7f7ebdecd417f34f5caef0aac44770c033ef7320a2771"
+    },
+    {
+      "path": "Solution/Model.lean",
+      "original_lines": [
+        2299,
+        3288
+      ],
+      "original_slice_sha256": "4826388a9e75fa5090407a6be8a1061e46e41c2b378e69b214221954aa8ff416",
+      "split_initial_sha256": "fc6b0e2965f2aeb5e56c2ff582ab6204dcea02adf8b3f9aeda83398381cc156b"
+    },
+    {
+      "path": "Solution/ScalarGraphBand.lean",
+      "original_lines": [
+        3289,
+        4229
+      ],
+      "original_slice_sha256": "47dad52b502df58153ab57a299d45332bee3520186062146b126e3ebb28c5a65",
+      "split_initial_sha256": "faba48d4cc39169d30ef0a8decda9eac309c92ae9aef5f37a400b16c1a1e30a0"
+    },
+    {
+      "path": "Solution/CompactGraph.lean",
+      "original_lines": [
+        4230,
+        4651
+      ],
+      "original_slice_sha256": "5a6017e56dcd8b6f938bc02e0db21c31d7a193e23e44abfe47c4219912e74d34",
+      "split_initial_sha256": "531a0e537edca2b628383f00cc378beff181695b9777711b4885aa835b6f6a9f"
+    },
+    {
+      "path": "Solution/PlancherelCalculus.lean",
+      "original_lines": [
+        4652,
+        5528
+      ],
+      "original_slice_sha256": "7e8a9d76bc5cfe0e321bb6793de52de6f75a986a7ddb76f44e01802cbd6d1083",
+      "split_initial_sha256": "40d557eaff0c789e3e4b26fd203fec286066757b71a6a3f6636ea119a6b34075"
+    },
+    {
+      "path": "Solution/WeakConvolution.lean",
+      "original_lines": [
+        5529,
+        6142
+      ],
+      "original_slice_sha256": "42cd52e89e19091729161395d786e0eb6d68bd34f10f14295abc80ee385c2c90",
+      "split_initial_sha256": "59ee69aa12cce0c668800e66b4c297f72b0970c812c7d138d504afea866dc1d3"
+    },
+    {
+      "path": "Solution/KernelOne.lean",
+      "original_lines": [
+        6143,
+        6854
+      ],
+      "original_slice_sha256": "ad372f0d3dce1e4f4b1c8d9b19fa6848ee80063292e8f34c5a33b6434264588a",
+      "split_initial_sha256": "88fdaab809136aac28cf16dde29327a1411fc770722c4198dbb876457c3a053c"
+    },
+    {
+      "path": "Solution/KernelTwo.lean",
+      "original_lines": [
+        6855,
+        7342
+      ],
+      "original_slice_sha256": "227780099d9ce2dddc0504c60ad1c62f51f90e1c84950748476553b016649ce1",
+      "split_initial_sha256": "e82eb2d8b5eeae41c5b94604f6059a2e5781283a93a3691ee4d8434139efe04c"
+    },
+    {
+      "path": "Solution.lean",
+      "original_lines": [
+        7343,
+        7431
+      ],
+      "original_slice_sha256": "9c9fc47b74aa1a035c9b95a8d9a53e3fd00a5b1d4251e776afd8558e677c69cd",
+      "split_initial_sha256": "b1af9f6234e344c08c88729e537eac0313f62843ec5e1922c9fb3827fea05ae0"
+    }
+  ]
+}

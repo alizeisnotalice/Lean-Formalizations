@@ -1,0 +1,690 @@
+[
+  {
+    "module": "AuditMain",
+    "source": "AuditMain.lean",
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    "names": [
+      "R407.actualAmbientSchur",
+      "R407.actualAmbientSchur_norm_eq",
+      "R407.actualAmbientSchur_on_simple",
+      "R407.actualAmbient_phase_two_isometry",
+      "R407.actualAmplifiedAmbient_norm_eq",
+      "R407.actualCommonHaarTrace_functional",
+      "R407.actualCommonHaarTrace_schur",
+      "R407.actualFourierExtension_on_commonGraph",
+      "R407.actualFourierExtension_unique",
+      "R407.actualFreeGroupSymbol_continuous",
+      "R407.actualFreeGroupSymbol_norm",
+      "R407.actualFullAmplifiedBochner",
+      "R407.actualGroupFiberChart",
+      "R407.actualGroupFiber_open",
+      "R407.actualHaarCoreMap",
+      "R407.actualHaarCoreMap_schur",
+      "R407.actualHaar_both_invariant",
+      "R407.actualHaar_isHaar",
+      "R407.actualOrbitHilbertEquiv",
+      "R407.actualSchurCbBudget_iff_rectangular",
+      "R407.actualSchurCbNorm_attained",
+      "R407.actualTraceBochnerEquiv",
+      "R407.actualTraceBochnerEquiv_on_simple",
+      "R407.actualTraceCompletionFieldIso_surjective",
+      "R407.actualTraceCompletionFieldL_norm",
+      "R407.actualTraceCoreFieldL_norm",
+      "R407.actualTraceTwoHaarEquiv",
+      "R407.actualTraceTwoHaarIso",
+      "R407.actualTraceTwoHaarIso_on_simple",
+      "R407.actualTraceTwoHaarIso_surjective",
+      "R407.actualZeroEmbedding_closed",
+      "R407.actualZeroEmbedding_discrete",
+      "R407.actual_Borel_transversal",
+      "R407.actual_VN_tensor_bicommutant",
+      "R407.actual_VN_tensor_realization",
+      "R407.actual_bounded_commonHaarTrace",
+      "R407.actual_commutation_pairing",
+      "R407.actual_domain_exists",
+      "R407.actual_dual_orbit_isomorphism",
+      "R407.actual_euclidean_L1_fourier_zero",
+      "R407.actual_fourier_cell_test",
+      "R407.actual_fullOrbitCovariance",
+      "R407.actual_group_smooth_coordinates",
+      "R407.actual_joint_simple_density",
+      "R407.actual_local_adjoint_slice",
+      "R407.actual_matrix_L1_fourier_zero",
+      "R407.actual_orbit_centralizer_eq",
+      "R407.actual_real_smul_trace",
+      "R407.actual_regular_Fourier_covariance",
+      "R407.actual_restriction_cell_limit",
+      "R407.actual_restriction_finiteLabelSchurBound",
+      "R407.actual_scaled_basis",
+      "R407.actual_scaled_filter",
+      "R407.actual_wordBall_card",
+      "R407.actual_wordBall_expansion",
+      "R407.actual_wordBall_expansion_inf",
+      "R407.actual_wordBall_overlap_sup",
+      "R407.ae_det_ne_zero",
+      "R407.affineSchwartz",
+      "R407.affine_temperate",
+      "R407.alphaAct_measurePreserving",
+      "R407.ampActualFourierExtension_on_commonGraph",
+      "R407.ampActualFourierExtension_unique",
+      "R407.ampCommonGraph_localAverage",
+      "R407.ampHaarAverage_indicatorMatrix",
+      "R407.ampNarrow_indicator",
+      "R407.ampReassoc_preserving",
+      "R407.amp_actual_restriction_cell_limit",
+      "R407.amp_actual_restriction_finiteLabelSchurBound",
+      "R407.amp_constant_actualFourierExtension",
+      "R407.amp_matrixUnit_action",
+      "R407.betaAct_measurePreserving",
+      "R407.characters_generate_diagonals",
+      "R407.commonHaarTrace_localAverage",
+      "R407.commute_real_cfc",
+      "R407.conjugateRegular_eq",
+      "R407.constant_actualFourierExtension",
+      "R407.coreSimpleBochner_norm_eq",
+      "R407.coreSimpleFieldMap",
+      "R407.coreSimpleFieldMap_denseRange",
+      "R407.coreSimpleOfCorner_operator",
+      "R407.coreSimpleOpLinear",
+      "R407.coreSimpleOp_as_blocks",
+      "R407.coreSimpleOp_moment_eq",
+      "R407.coreSimpleOp_moment_finite",
+      "R407.coreSimpleTraceMap",
+      "R407.coreSimple_Haar_localAverage",
+      "R407.everyAmplifiedSimplePNorm_eq",
+      "R407.explicit_rep_range_discrete",
+      "R407.fieldSchur_sparseSimple",
+      "R407.finiteLabelSchurBound_symbol",
+      "R407.finiteOrbitProjection_trace",
+      "R407.finiteOrbit_trace_Plancherel",
+      "R407.fourier_groupCoreLp_two_isometric",
+      "R407.fullOrbitCoords_embedding",
+      "R407.fullOrbitCoords_measurePreserving",
+      "R407.geometric_overlap_approx",
+      "R407.geometric_overlap_upper",
+      "R407.gppwBlockPinch_contract",
+      "R407.gppwCodeWord_sign_product",
+      "R407.gppwEnergy",
+      "R407.gppwJ_geometric",
+      "R407.gppwP_rec",
+      "R407.gppwP_trig",
+      "R407.gppwP_weight_moment",
+      "R407.gppwPolarPower_norm",
+      "R407.gppwPolarPower_one",
+      "R407.gppwQ_aeval",
+      "R407.gppwQ_span",
+      "R407.gppwRadialCoeffs_phase",
+      "R407.gppwRadial_trace",
+      "R407.gppwSeriesLp",
+      "R407.gppwSeriesLp_limit",
+      "R407.gppwSeries_phase",
+      "R407.gppwSignSchur_all",
+      "R407.gppwSignSchur_cotlar",
+      "R407.gppwSignSchur_double",
+      "R407.gppwSignSchur_two",
+      "R407.gppw_actual_FourierCoreUnbounded",
+      "R407.gppw_actual_SchurCoreCbBounded",
+      "R407.gppw_actual_finiteLabelSchurBound",
+      "R407.gppw_actual_free_separation_at_i",
+      "R407.gppw_actual_kesten",
+      "R407.gppw_actual_product_finiteLabelSchurBound",
+      "R407.gppw_adj_norm_le",
+      "R407.gppw_adjacency_star",
+      "R407.gppw_finite_witness_from_energy_ratio",
+      "R407.gppw_i_phase",
+      "R407.gppw_imag_energy_lower",
+      "R407.gppw_imag_energy_upper",
+      "R407.gppw_integral_exponent_comparison",
+      "R407.gppw_integral_imag_neg",
+      "R407.gppw_interpolate",
+      "R407.gppw_norm_lcp",
+      "R407.gppw_norming_matrix",
+      "R407.gppw_product_holder",
+      "R407.gppw_radial_recurrence",
+      "R407.gppw_real_energy_lower",
+      "R407.gppw_real_energy_upper",
+      "R407.gppw_scalar_ratio_gt_two",
+      "R407.gppw_scalar_ratio_lt_two",
+      "R407.gppw_tail_integral",
+      "R407.gppw_trace_from_moments",
+      "R407.gppw_trace_pair_bound",
+      "R407.haarGeneralMul_narrow",
+      "R407.haarGeneralMul_rescaled_limit",
+      "R407.haarNarrow_coeff",
+      "R407.haarNarrow_indicator",
+      "R407.homogeneous_dual_domain",
+      "R407.homogeneous_dual_orbit_equiv",
+      "R407.indicatorMatrixCore_trace_norm",
+      "R407.localHaarAverageL_bound",
+      "R407.localHaarAverage_indicatorMatrix",
+      "R407.localOverlap_eq_finite",
+      "R407.localOverlap_eq_inv_expansion",
+      "R407.localOverlap_upper_filter",
+      "R407.localTraceAverageL_bound",
+      "R407.localTraceAverage_separates",
+      "R407.localizedTraceWeight_add",
+      "R407.localizedTraceWeight_corner",
+      "R407.localizedTraceWeight_faithful",
+      "R407.localizedTraceWeight_faithful_positive",
+      "R407.localizedTraceWeight_normal",
+      "R407.localizedTraceWeight_semifinite",
+      "R407.localizedTraceWeight_tracial",
+      "R407.localizedTraceWeight_tracial_general",
+      "R407.lpPullbackEmbedding",
+      "R407.matDilation_covariance",
+      "R407.orbitDomain_sigmaFinite",
+      "R407.orbitFiniteP_strong",
+      "R407.orbitMatrixUnit_ae",
+      "R407.orbitQ_jointly_separate",
+      "R407.orbit_characters_generate_diagonals",
+      "R407.paperR407_constant_cb",
+      "R407.paperR407_failure",
+      "R407.paperR407_free_ambient_cb",
+      "R407.paperR407_free_geometry",
+      "R407.paperR407_optimal_cb_attained",
+      "R407.paperR407_ordinary",
+      "R407.paperR407_phase_two",
+      "R407.paperR407_quotient",
+      "R407.paperRealizationDomain",
+      "R407.paper_R407_overlap",
+      "R407.partitionAvgMoment_budget",
+      "R407.partitionAvgMoment_recovers",
+      "R407.product_labels_to_rectangular_cb",
+      "R407.rankTwoRealCoordinates_closed",
+      "R407.rankTwo_not_minus_identity",
+      "R407.realRankTwoEmbedding_injective",
+      "R407.rectangular_cb_to_product_labels",
+      "R407.scalarFourier_covariance",
+      "R407.signedUnion_exact_overlap",
+      "R407.sparseSchur_indicatorMatrixCore",
+      "R407.tensor_commutes_diagonal",
+      "R407.tensor_commutes_shift",
+      "R407.tensor_positive_sqrt",
+      "R407.traceSimpleIsometry",
+      "R407.traceSimpleRange_dense",
+      "R407.traceTwoHaar_ambient_intertwine"
+    ]
+  },
+  {
+    "module": "AuditTraceIntegral",
+    "source": "AuditTraceIntegral.lean",
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "names": [
+      "R407.actual_local_diagonal_integrable",
+      "R407.actual_local_diagonal_inner",
+      "R407.actual_local_diagonal_nonnegative",
+      "R407.actualPositiveDiagonal_local",
+      "R407.actual_integrated_diagonal_trace"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      67,
+      68
+    ],
+    "names": [
+      "R407.gppw_actual_FourierCoreUnbounded",
+      "R407.gppw_actual_free_separation_at_i"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      48,
+      49
+    ],
+    "names": [
+      "R407.gppw_integral_exponent_comparison",
+      "R407.gppw_integral_imag_neg"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      32
+    ],
+    "names": [
+      "R407.gppw_finite_witness_from_energy_ratio"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      148,
+      149
+    ],
+    "names": [
+      "R407.gppw_norm_lcp",
+      "R407.gppw_i_phase"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      271
+    ],
+    "names": [
+      "R407.gppw_interpolate"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      89
+    ],
+    "names": [
+      "R407.gppw_actual_kesten"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      203,
+      204
+    ],
+    "names": [
+      "R407.gppwJ_geometric",
+      "R407.gppwP_weight_moment"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      84,
+      85
+    ],
+    "names": [
+      "R407.gppwP_rec",
+      "R407.gppwP_trig"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      157,
+      158,
+      159
+    ],
+    "names": [
+      "R407.gppw_actual_product_finiteLabelSchurBound",
+      "R407.gppw_actual_SchurCoreCbBounded",
+      "R407.gppw_actual_finiteLabelSchurBound"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      107
+    ],
+    "names": [
+      "R407.gppwBlockPinch_contract"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      183,
+      184
+    ],
+    "names": [
+      "R407.gppwPolarPower_norm",
+      "R407.gppwPolarPower_one"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      94
+    ],
+    "names": [
+      "R407.gppw_norming_matrix"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      159,
+      160,
+      161,
+      162,
+      163
+    ],
+    "names": [
+      "R407.gppw_radial_recurrence",
+      "R407.gppw_adjacency_star",
+      "R407.gppw_adj_norm_le",
+      "R407.gppwRadialCoeffs_phase",
+      "R407.gppwRadial_trace"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      142,
+      143
+    ],
+    "names": [
+      "R407.gppwSeries_phase",
+      "R407.gppwSeriesLp"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      89,
+      90
+    ],
+    "names": [
+      "R407.gppwQ_span",
+      "R407.gppwQ_aeval"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      68,
+      69
+    ],
+    "names": [
+      "R407.gppw_scalar_ratio_lt_two",
+      "R407.gppw_scalar_ratio_gt_two"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      184
+    ],
+    "names": [
+      "R407.gppw_product_holder"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      107
+    ],
+    "names": [
+      "R407.gppwSeriesLp_limit"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      121
+    ],
+    "names": [
+      "R407.gppwSignSchur_all"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      102
+    ],
+    "names": [
+      "R407.gppw_trace_from_moments"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      91
+    ],
+    "names": [
+      "R407.gppw_trace_pair_bound"
+    ]
+  },
+  {
+    "module": "R407.GPPWResolventBounds",
+    "source": "R407/GPPWResolventBounds.lean",
+    "lines": [
+      175,
+      176,
+      177
+    ],
+    "names": [
+      "R407.gppwSignSchur_cotlar",
+      "R407.gppwSignSchur_two",
+      "R407.gppwSignSchur_double"
+    ]
+  },
+  {
+    "module": "R407.GPPWActualFourier",
+    "source": "R407/GPPWActualFourier.lean",
+    "lines": [
+      125
+    ],
+    "names": [
+      "R407.gppwCodeWord_sign_product"
+    ]
+  }
+]
