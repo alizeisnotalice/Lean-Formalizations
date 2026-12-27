@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R551.theorem_1_1",
+    "PTZ.R551.theorem_1_2_exists",
+    "PTZ.R551.theorem_1_2_category",
+    "PTZ.R551.proposition_4_1_guarantee",
+    "PTZ.R551.proposition_4_1_optimal",
+    "PTZ.R551.theorem_5_1",
+    "PTZ.R551.theorem_5_1_null",
+    "PTZ.R551.proposition_5_2",
+    "PTZ.R551.proposition_5_2_countable_family"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

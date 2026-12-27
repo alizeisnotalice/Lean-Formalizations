@@ -69,6 +69,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Fourier flattening of uniformly perfect measures on finite-type curves](https://hexagonmath.org/2612.08512v1) | [Paper directory](fourier-flattening-of-uniformly-perfect-measures-on-finite-type-curves/) · [Comparison targets](fourier-flattening-of-uniformly-perfect-measures-on-finite-type-curves/comparator.json) | Pending |
 
+| [A single window for STFT phase retrieval on every affine lattice](https://hexagonmath.org/2612.08525v1) | [Paper directory](a-single-window-for-stft-phase-retrieval-on-every-affine-lattice/) · [Comparison targets](a-single-window-for-stft-phase-retrieval-on-every-affine-lattice/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

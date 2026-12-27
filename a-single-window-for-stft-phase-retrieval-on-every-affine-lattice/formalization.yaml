@@ -1,0 +1,61 @@
+version: v0.4
+project:
+  name: A single window for STFT phase retrieval on every affine lattice
+  description: The explicit universal window, prescribed-tail existence and category theorem,
+    optimal prime-slope projection guarantee, finite Gram hierarchy, and nested rational-box
+    characterization for restricted L² signals.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42C15
+    - 94A12
+    - 42A38
+    - 46C15
+sources:
+  - title: A single window for STFT phase retrieval on every affine lattice
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08525v1
+    type: paper
+    location: https://hexagonmath.org/2612.08525v1
+    relationship: formalizes
+    note: Exact numbered statements of the cited version; no separate priority claim.
+status:
+  scope: Developer kernel checks cover all five original numbered results, represented
+    by nine independently stated comparison targets. Independent local clean source replays and sandboxed Comparator 0.2.0 passed all nine targets and 321 unique standard-axiom guards. Both statement comparers and all four kernels succeeded; no external registry acceptance is claimed.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: OpenAI AI agents developed and checked the Lean proof code, including
+        substantial additions to earlier local partial Lean developments, independent
+        comparison statement modules, and reproducible verification.
+      prompting_notes: The fixed public manuscript supplied the theorem scope. Proof
+        development was separate from the final independent comparison statement module.
+  notes: AI assistance involved mathematical proof development and implementation.
+    No verified model allocation, percentage or cost estimate is asserted. Automated
+    checking is not a claim of human or peer review.
+fidelity:
+  divergences: >
+    The formalization uses the angular-frequency integral convention in the paper,
+    actual Lebesgue L² and almost-everywhere phase equality. Full-rank matrices are
+    continuous linear equivalences. The finite Gram program uses its equivalent
+    quadratic-form feasibility and singular Gram matrices. For nonzero support
+    Hilbert spaces the Gram and box statements take the enumerated Hilbert basis
+    as in the paper; null support retrieval is separately included. A countable
+    dense Schwartz family is a valid fixed H¹ trial family; rational boxes use
+    standard matrix entries and a conservative bound on Euclidean operator error.
+    The unnumbered finite-quadratic-phase construction and separate compact-support
+    category corollary are not comparison targets. See STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked

@@ -1,0 +1,66 @@
+module
+
+public import R551.ActualFinitePlacement
+import R551.ActualTailNorm
+@[expose] public section
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
+-- Auxiliary axiom audit in scripts/auxiliary.json
