@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R466.theorem_1_1",
+    "PTZ.R466.lemma_2_1",
+    "PTZ.R466.lemma_3_1",
+    "PTZ.R466.proposition_5_1",
+    "PTZ.R466.remark_5_2",
+    "PTZ.R466.remark_5_2_threshold",
+    "PTZ.R466.proposition_6_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

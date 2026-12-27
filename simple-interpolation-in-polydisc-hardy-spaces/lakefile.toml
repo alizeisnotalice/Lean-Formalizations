@@ -1,0 +1,86 @@
+name = "R466Palomar"
+version = "0.1.0"
+defaultTargets = ["R466", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "b388042a3844422c2f0c29bb40a8c3c0595befce"
+
+[[lean_lib]]
+name = "R466"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "AuditAllR466"
+
+[[lean_lib]]
+name = "AuditR466"
+
+[[lean_lib]]
+name = "AuditR466Bergman"
+
+[[lean_lib]]
+name = "R466Transfer"
+
+[[lean_lib]]
+name = "AuditBaseAll"
+
+[[lean_lib]]
+name = "AuditCDAnalyticPartial"
+
+[[lean_lib]]
+name = "AuditCDCrossScale"
+
+[[lean_lib]]
+name = "AuditCDFejerKernel"
+
+[[lean_lib]]
+name = "AuditCDFejerPolynomials"
+
+[[lean_lib]]
+name = "AuditCDFejerProjectionBound"
+
+[[lean_lib]]
+name = "AuditCDGlobalRows"
+
+[[lean_lib]]
+name = "AuditCDHardyReceiver"
+
+[[lean_lib]]
+name = "AuditCDNoEmbedding"
+
+[[lean_lib]]
+name = "AuditCDPoissonQuiltTest"
+
+[[lean_lib]]
+name = "AuditCDPolydiscAtoms"
+
+[[lean_lib]]
+name = "AuditCDPolydiscSynthesis"
+
+[[lean_lib]]
+name = "AuditCDQuiltActual"
+
+[[lean_lib]]
+name = "AuditCDQuiltGramActual"
+
+[[lean_lib]]
+name = "AuditCDScaleChoice"
+
+[[lean_lib]]
+name = "AuditCDSymmetricQuilt"
+
+[[lean_lib]]
+name = "AuditCDSynthesisAndBox"
+
+[[lean_lib]]
+name = "AuditPaperNormHelpers"
+
+[[lean_lib]]
+name = "AuditSevenTargets"

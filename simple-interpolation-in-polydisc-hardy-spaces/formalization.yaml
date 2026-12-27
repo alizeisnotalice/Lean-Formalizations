@@ -1,0 +1,78 @@
+version: v0.4
+project:
+  name: Simple interpolation in polydisc Hardy spaces
+  description: For every fixed polydisc dimension and finite p > 2, the project targets the implication
+    from simple to universal interpolation in Hᵖ. It includes an open-set product Carleson condition,
+    analytic embeddings for every positive exponent, separately harmonic embeddings above exponent
+    one and a Bergman-space variant. The two Remark 5.2 targets require the subunit power reduction and the unconditional threshold for every d ≥ 2.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CV
+    - math.CA
+  msc2020:
+    - 32A35
+    - 42B25
+    - 32E30
+sources:
+  - title: Simple interpolation in polydisc Hardy spaces
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08010v1
+    type: paper
+    location: https://hexagonmath.org/2612.08010v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Simply interpolating and Carleson sequences for Hardy spaces in the polydisc
+    authors:
+      - N. Chalmoukis
+      - A. Dayan
+    type: paper
+    location: https://doi.org/10.1007/s12220-025-02155-5
+    relationship: background
+    note: The earlier source discusses the range 2 < p < 4. The cited negative construction is credited; the current formalization develops its actual compressed symmetric bidisc witness, including polynomial non-embedding and countable interpolation.
+    id: https://doi.org/10.1007/s12220-025-02155-5
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/8ffdec1ae5883e61fe7d375d686cfecc0be67418/Papers/simple-interpolation-in-polydisc-hardy-spaces
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.08010v1 include Theorem 1.1, Lemma 2.1, Lemma 3.1, Proposition
+    5.1, Proposition 6.1 and Remark 5.2. The threshold is unconditional and requires the actual cited bidisc counterexample. Two independent clean source exports were verified locally; all 56 Lean source modules, 881 named standard-axiom checks and the sandboxed Comparator v0.2.0 passed, including both statement comparers and all four kernels. The new source develops the complete witness rather than relying on an unproved hypothesis.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI ChatGPT. The earlier proof development
+        also involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: Earlier migration records describe OpenAI Codex-assisted statement preparation and proof
+        porting. The current migration uses OpenAI AI agents for source adaptation, independent
+        statement alignment, proof repair and mechanical verification, without invoking native Codex
+        inference. Exact model names and historical allocations are not independently established.
+      prompting_notes: The mathematical source is the cited public preprint and the exact previously
+        verified proof snapshot. Migration preserves the actual mathematical hypotheses, objects,
+        quantifiers and conclusions, and checks the new toolchain proof.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The earlier localization estimate uses a nonempty finite index type. The correspondence
+    for Lemma 3.1 must include the empty family, the restriction to a finite subset and the precise
+    measurability and integrability assumptions. The comparison statement uses nonnegative size and
+    tail constants.
+review:
+  status: unchecked
+  reviewers: []
+  notes: All seven comparison targets passed local mechanical proof comparison, including the actual
+    unconditional threshold. No human review or remote Palomar registration is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

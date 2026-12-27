@@ -57,6 +57,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Riesz Transforms in Ball and Cube BMO](https://hexagonmath.org/2612.07294v2) | [Paper directory](riesz-transforms-in-ball-and-cube-bmo/) · [Comparison targets](riesz-transforms-in-ball-and-cube-bmo/comparator.json) | Pending |
 
+| [Simple interpolation in polydisc Hardy spaces](https://hexagonmath.org/2612.08010v1) | [Paper directory](simple-interpolation-in-polydisc-hardy-spaces/) · [Comparison targets](simple-interpolation-in-polydisc-hardy-spaces/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
