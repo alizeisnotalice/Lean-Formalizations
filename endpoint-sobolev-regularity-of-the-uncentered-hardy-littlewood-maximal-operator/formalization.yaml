@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Endpoint Sobolev regularity of the uncentered Hardy–Littlewood maximal operator
+  description: The targets concern maximal averages over Euclidean balls in dimensions d ≥ 2, including
+    the uncentered Hardy–Littlewood maximal operator. They include variation bounds for BV inputs,
+    an L¹ gradient estimate for W^(1,1) inputs at positive apertures, joint continuity in the input
+    and aperture, and a more general result for families of averaging kernels and intervals of radii.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 46E35
+    - 26B30
+sources:
+  - title: Endpoint Sobolev regularity of the uncentered Hardy–Littlewood maximal operator
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07139v2
+    type: paper
+    location: https://hexagonmath.org/2612.07139v2
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: 'Regularity of maximal operators: recent progress and some open problems'
+    authors:
+      - E. Carneiro
+    type: paper
+    location: https://arxiv.org/abs/1912.04625
+    relationship: background
+    note: Question 1 supplies the uncentered endpoint problem in the primary paper.
+    id: https://arxiv.org/abs/1912.04625
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/084c94d8892cf2afff008c6cd15c1acab53069c9/Papers/endpoint-sobolev-regularity-of-the-uncentered-hardy-littlewood-maximal-operator
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07139v2 include Theorem 1.1, Theorem 1.2, Theorem 2.1,
+    Lemma 3.1, Lemma 4.1, Proposition 5.1, Lemma 5.2. Applications in Section 8 have no separate targets.
+    All seven numbered comparison targets and 25 original auxiliary guards passed the clean
+    build and independent sandboxed Comparator v0.2.0. Coverage of every argument in the
+    paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of AI tools without identifying a model. The earlier
+        proof development also involved AI assistance. Its full model history and allocation of work
+        are unavailable.
+    - method: agent
+      tool_setup: OpenAI AI agents prepared the independent comparison statements and adapted
+        the earlier formalization to the pinned Lean and Mathlib toolchain, with automated checking.
+      prompting_notes: The statement task used the cited manuscript; the porting task used the
+        fixed earlier proof source. The original manuscript's tool disclosure is listed separately.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The BV parts of Theorems 1.1 and 2.1 require matching vector measures with polar representations
+    while preserving variation and the singular part. Lemmas 3.1 and 4.1 allow singular data where
+    the earlier estimates use densities. The statements retain linear dependence on B, simultaneous
+    transition bounds, and the mollifier and neighboring sets in Lemma 5.2. See STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Independent local machine comparison succeeded on 2026-12-28. No human review
+    or Palomar registration is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

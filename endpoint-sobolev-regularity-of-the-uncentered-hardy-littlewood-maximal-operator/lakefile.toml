@@ -1,0 +1,59 @@
+name = "R132Palomar"
+version = "0.1.0"
+defaultTargets = ["R17", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "b388042a3844422c2f0c29bb40a8c3c0595befce"
+
+[[lean_lib]]
+name = "R136"
+
+[[lean_lib]]
+name = "R17"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "R132Cancellation"
+
+[[lean_lib]]
+name = "R132Data"
+
+[[lean_lib]]
+name = "R132Dual"
+
+[[lean_lib]]
+name = "R132Grid"
+
+[[lean_lib]]
+name = "R132Local"
+
+[[lean_lib]]
+name = "R132Markov"
+
+[[lean_lib]]
+name = "R132Oscillation"
+
+[[lean_lib]]
+name = "R132Receiver"
+
+[[lean_lib]]
+name = "R132Signed"
+
+[[lean_lib]]
+name = "R132Sweep"
+
+[[lean_lib]]
+name = "R132VectorMeasure"
+
+[[lean_lib]]
+name = "R132Weights"

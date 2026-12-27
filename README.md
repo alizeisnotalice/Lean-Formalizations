@@ -53,6 +53,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Exact Fourier–Schur realization and failure of noncommutative restriction](https://hexagonmath.org/2612.07739v1) | [Paper directory](exact-fourier-schur-realization-and-failure-of-noncommutative-restriction/) · [Comparison targets](exact-fourier-schur-realization-and-failure-of-noncommutative-restriction/comparator.json) | Pending |
 
+| [Endpoint Sobolev regularity of the uncentered Hardy–Littlewood maximal operator](https://hexagonmath.org/2612.07139v2) | [Paper directory](endpoint-sobolev-regularity-of-the-uncentered-hardy-littlewood-maximal-operator/) · [Comparison targets](endpoint-sobolev-regularity-of-the-uncentered-hardy-littlewood-maximal-operator/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

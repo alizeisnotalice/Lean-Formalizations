@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R132.theorem_1_1",
+    "PTZ.R132.theorem_1_2",
+    "PTZ.R132.theorem_2_1",
+    "PTZ.R132.lemma_3_1",
+    "PTZ.R132.lemma_4_1",
+    "PTZ.R132.proposition_5_1",
+    "PTZ.R132.lemma_5_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

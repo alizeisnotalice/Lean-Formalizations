@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "source_commit": "084c94d8892cf2afff008c6cd15c1acab53069c9",
+  "query_occurrences": 25,
+  "unique_queries": 25,
+  "rows": [
+    {
+      "source": "Audit.lean",
+      "original_line": 3,
+      "local_line": 7,
+      "name": "R17.actual_aperture_BV",
+      "original": "#print axioms R17.actual_aperture_BV",
+      "original_name": "R17.actual_aperture_BV"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 4,
+      "local_line": 8,
+      "name": "R17.actual_positive_aperture_BV",
+      "original": "#print axioms R17.actual_positive_aperture_BV",
+      "original_name": "R17.actual_positive_aperture_BV"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 5,
+      "local_line": 9,
+      "name": "R17.actual_ball_W11_endpoint",
+      "original": "#print axioms R17.actual_ball_W11_endpoint",
+      "original_name": "R17.actual_ball_W11_endpoint"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 6,
+      "local_line": 10,
+      "name": "R17.actual_ball_singular_domination",
+      "original": "#print axioms R17.actual_ball_singular_domination",
+      "original_name": "R17.actual_ball_singular_domination"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 7,
+      "local_line": 11,
+      "name": "R17.original_theorem_1_2",
+      "original": "#print axioms R17.original_theorem_1_2",
+      "original_name": "R17.original_theorem_1_2"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 8,
+      "local_line": 12,
+      "name": "R17.actual_joint_W11",
+      "original": "#print axioms R17.actual_joint_W11",
+      "original_name": "R17.actual_joint_W11"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 9,
+      "local_line": 13,
+      "name": "R17.actual_joint_signed_gradient_limit",
+      "original": "#print axioms R17.actual_joint_signed_gradient_limit",
+      "original_name": "R17.actual_joint_signed_gradient_limit"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 10,
+      "local_line": 14,
+      "name": "R17.actual_W11_max_difference_finite",
+      "original": "#print axioms R17.actual_W11_max_difference_finite",
+      "original_name": "R17.actual_W11_max_difference_finite"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 11,
+      "local_line": 15,
+      "name": "R17.actual_joint_gradient_ae_subsequence",
+      "original": "#print axioms R17.actual_joint_gradient_ae_subsequence",
+      "original_name": "R17.actual_joint_gradient_ae_subsequence"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 12,
+      "local_line": 16,
+      "name": "R17.actual_max_every_pair_gradient",
+      "original": "#print axioms R17.actual_max_every_pair_gradient",
+      "original_name": "R17.actual_max_every_pair_gradient"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 13,
+      "local_line": 17,
+      "name": "R17.actual_max_gradient_selection",
+      "original": "#print axioms R17.actual_max_gradient_selection",
+      "original_name": "R17.actual_max_gradient_selection"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 14,
+      "local_line": 18,
+      "name": "R17.actual_max_contact_gradient_zero",
+      "original": "#print axioms R17.actual_max_contact_gradient_zero",
+      "original_name": "R17.actual_max_contact_gradient_zero"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 15,
+      "local_line": 19,
+      "name": "R17.actual_strong_abs_gradient",
+      "original": "#print axioms R17.actual_strong_abs_gradient",
+      "original_name": "R17.actual_strong_abs_gradient"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 16,
+      "local_line": 20,
+      "name": "R17.actual_weakGradient_abs",
+      "original": "#print axioms R17.actual_weakGradient_abs",
+      "original_name": "R17.actual_weakGradient_abs"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 17,
+      "local_line": 21,
+      "name": "R17.JointConcentrationData.actual_gradient_L1",
+      "original": "#print axioms R17.JointConcentrationData.actual_gradient_L1",
+      "original_name": "R17.JointConcentrationData.actual_gradient_L1"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 18,
+      "local_line": 22,
+      "name": "R17.actual_tail_gradient_estimate",
+      "original": "#print axioms R17.actual_tail_gradient_estimate",
+      "original_name": "R17.actual_tail_gradient_estimate"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 19,
+      "local_line": 23,
+      "name": "R17.actual_whitney_strict_gap_charge",
+      "original": "#print axioms R17.actual_whitney_strict_gap_charge",
+      "original_name": "R17.actual_whitney_strict_gap_charge"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 20,
+      "local_line": 24,
+      "name": "R17.deterministic_local_concentration",
+      "original": "#print axioms R17.deterministic_local_concentration",
+      "original_name": "R17.deterministic_local_concentration"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 21,
+      "local_line": 25,
+      "name": "R17.actual_general_full_BV",
+      "original": "#print axioms R17.actual_general_full_BV",
+      "original_name": "R17.actual_general_full_BV"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 22,
+      "local_line": 26,
+      "name": "R17.general_actual_global_BV",
+      "original": "#print axioms R17.general_actual_global_BV",
+      "original_name": "R17.general_actual_global_BV"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 23,
+      "local_line": 27,
+      "name": "R17.general_actual_strong_endpoint",
+      "original": "#print axioms R17.general_actual_strong_endpoint",
+      "original_name": "R17.general_actual_strong_endpoint"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 24,
+      "local_line": 28,
+      "name": "R17.general_density_of_ae",
+      "original": "#print axioms R17.general_density_of_ae",
+      "original_name": "R17.general_density_of_ae"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 25,
+      "local_line": 29,
+      "name": "R17.source_density_actual_average",
+      "original": "#print axioms R17.source_density_actual_average",
+      "original_name": "R17.source_density_actual_average"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 26,
+      "local_line": 30,
+      "name": "R17.actual_smallBand_source_local_BV",
+      "original": "#print axioms R17.actual_smallBand_source_local_BV",
+      "original_name": "R17.actual_smallBand_source_local_BV"
+    },
+    {
+      "source": "Audit.lean",
+      "original_line": 27,
+      "local_line": 31,
+      "name": "R17.rawGeneralBand_clean",
+      "original": "#print axioms R17.rawGeneralBand_clean",
+      "original_name": "R17.rawGeneralBand_clean"
+    }
+  ]
+}
