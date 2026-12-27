@@ -33,6 +33,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Weak Endpoint Lower Bounds for Higher Riesz Vectors](https://hexagonmath.org/2612.07585v1) | [Paper directory](weak-endpoint-lower-bounds-for-higher-riesz-vectors/) · [Comparison targets](weak-endpoint-lower-bounds-for-higher-riesz-vectors/comparator.json) | Pending |
 
+| [Sharp Rescaling Constants for Rank-One Operators](https://hexagonmath.org/2612.07580v1) | [Paper directory](sharp-rescaling-constants-for-rank-one-operators/) · [Comparison targets](sharp-rescaling-constants-for-rank-one-operators/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

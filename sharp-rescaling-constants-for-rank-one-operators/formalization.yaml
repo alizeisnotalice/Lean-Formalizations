@@ -1,0 +1,69 @@
+version: v0.4
+project:
+  name: Sharp Rescaling Constants for Rank-One Operators
+  description: The project targets the optimal cost of rescaling rank-one expansions to a common upper
+    Bessel bound relative to their unconditional norm. The universal ratios are 4/π over the complex
+    field and π/2 over the real field. Further targets give the exact constants for positive finite
+    dimensions and identify the balancing cost of finite complex families with a completely bounded
+    norm.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.FA
+  msc2020:
+    - 42C15
+    - 47L25
+sources:
+  - title: Sharp Rescaling Constants for Rank-One Operators
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07580v1
+    type: paper
+    location: https://hexagonmath.org/2612.07580v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Rescaling of unconditional Schauder frames in Hilbert spaces and completely bounded maps
+    authors:
+      - A. Tselishchev
+    type: paper
+    location: https://arxiv.org/abs/2508.02802
+    relationship: background
+    note: The primary paper identifies the optimal rescaling constant as the quantitative problem.
+    id: https://arxiv.org/abs/2508.02802
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/aa7c819d3d2903b03e35401e2d115cc1a43b59cf/Papers/sharp-rescaling-constants-for-rank-one-operators
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07580v1 include Theorem 1.1, Lemma 2.1, Proposition 4.1.
+    The series and frame consequences in Section 5 have no separate targets. The fixed original source includes the actual countable and frame consequences as auxiliary proof declarations. The distinct comparison targets are the three numbered statements; 119 auxiliary direct guard queries passed standard-only checks. The three independent targets passed a fresh source build and sandboxed Comparator 0.2.0.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted with independent Challenge statements, proof migration,
+        adaptation to the target Lean and Mathlib versions, and automated checks. The current migration
+        did not use native Codex inference.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The statement alignment records the manuscript quantifiers and the precise mathematical conventions. The migration retains the fixed original proof source with compatibility repairs; its distinct clean verification is recorded separately.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

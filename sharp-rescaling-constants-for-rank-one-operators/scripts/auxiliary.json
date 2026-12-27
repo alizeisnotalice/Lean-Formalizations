@@ -1,0 +1,552 @@
+[
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      646,
+      647,
+      648,
+      649,
+      650,
+      651
+    ],
+    "names": [
+      "R245.heatPos_semigroup",
+      "R245.heatPos_reversible",
+      "R245.heatP_actual_coord_deriv",
+      "R245.heatDK_cross_integral",
+      "R245.heatKernel_twotime_deriv",
+      "R245.heatPos_jensen"
+    ]
+  },
+  {
+    "module": "R245.ActualLowerComplete",
+    "source": "R245/ActualLowerComplete.lean",
+    "lines": [
+      922,
+      923,
+      924,
+      925
+    ],
+    "names": [
+      "R245.actual_critical_lower",
+      "R245.actual_supercritical_lower",
+      "R245.actualQ_gauss_exact",
+      "R245.gaussEnergyMeasure_shell"
+    ]
+  },
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "names": [
+      "R245.aperture_energy_equal",
+      "R245.heat_energy_interval",
+      "R245.heat_l2_upper_actual",
+      "R245.gauss_l2_exact",
+      "R245.actual_p2_norm"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      180
+    ],
+    "names": [
+      "R248.Actual.actual_beta_mixture_scalar"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      112
+    ],
+    "names": [
+      "R248.Actual.sphereCut_partial"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      109
+    ],
+    "names": [
+      "R248.Actual.sphere_integral_partial_zero"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      71
+    ],
+    "names": [
+      "R248.Actual.sphere_nested_flux"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      115,
+      116
+    ],
+    "names": [
+      "R248.Actual.sphere_cut_flux_identity",
+      "R248.Actual.sphere_flux_polar"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      235
+    ],
+    "names": [
+      "R248.Actual.sphere_ball_flux"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGaussianLaw",
+    "source": "R248/ActualSphereGaussianLaw.lean",
+    "lines": [
+      136
+    ],
+    "names": [
+      "R248.Actual.sphereGaussCoord_direction_law"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereGaussianProduct",
+    "source": "R248/ActualSphereGaussianProduct.lean",
+    "lines": [
+      175,
+      176
+    ],
+    "names": [
+      "R248.Actual.sphereGaussCoordProb_eq_pi",
+      "R248.Actual.sphereNormalPi_radius_variance"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      63
+    ],
+    "names": [
+      "R248.Actual.sphereGreenField_divergence"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      116,
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereGreenReg_inner_point",
+      "R248.Actual.sphereGreenReg_inner_integral"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      94
+    ],
+    "names": [
+      "R248.Actual.sphereGreenReg_nested_flux"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      99
+    ],
+    "names": [
+      "R248.Actual.sphereHom_radial_decomp"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      88
+    ],
+    "names": [
+      "R248.Actual.sphereHarmSum_uniform_dense"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      190,
+      191
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonic_orthogonal",
+      "R248.Actual.sphereHarmonic_tangent_energy"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      89,
+      90
+    ],
+    "names": [
+      "R248.Actual.sphereHom_finiteDimensional",
+      "R248.Actual.sphereHarmonicSubspace_finiteDimensional"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      168,
+      169
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonicBasis_dense",
+      "R248.Actual.sphereHilbertBasis"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      119,
+      120
+    ],
+    "names": [
+      "R248.Actual.sphereHom_partial",
+      "R248.Actual.sphereHom_Euler"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereIsotropy",
+    "source": "R248/ActualSphereIsotropy.lean",
+    "lines": [
+      100
+    ],
+    "names": [
+      "R248.Actual.sphere_coord_pair_moment"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      116,
+      117
+    ],
+    "names": [
+      "R248.Actual.sphereKelvinGreen_boundary_zero",
+      "R248.Actual.sphereKelvinGreen_normal_deriv"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      123,
+      124
+    ],
+    "names": [
+      "R248.Actual.sphere_polar_integral",
+      "R248.Actual.sphereRieszConstant_gamma"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereParamDeriv",
+    "source": "R248/ActualSphereParamDeriv.lean",
+    "lines": [
+      108,
+      109
+    ],
+    "names": [
+      "R248.Actual.spherePotentialIntegral_hasDeriv",
+      "R248.Actual.sphereInverseMassIntegral_hasDeriv"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      82
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_reproduces_pos"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereParamDeriv",
+    "source": "R248/ActualSphereParamDeriv.lean",
+    "lines": [
+      128
+    ],
+    "names": [
+      "R248.Actual.spherePoisson_variance"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      57
+    ],
+    "names": [
+      "R248.Actual.sphere_polar_integral_radial_first"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereHilbertBasis",
+    "source": "R248/ActualSphereHilbertBasis.lean",
+    "lines": [
+      109
+    ],
+    "names": [
+      "R248.Actual.sphereHarmonic_radial_laplacian"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      110,
+      111
+    ],
+    "names": [
+      "R248.Actual.sphereRadialPower_laplacian",
+      "R248.Actual.sphereFundamental_harmonic_off_pole"
+    ]
+  },
+  {
+    "module": "R248.ActualSphereFluxIdentity",
+    "source": "R248/ActualSphereFluxIdentity.lean",
+    "lines": [
+      72
+    ],
+    "names": [
+      "R248.Actual.sphereRegFundamental_harmonic"
+    ]
+  },
+  {
+    "module": "R356.ActualGammaAsymptotic",
+    "source": "R356/ActualGammaAsymptotic.lean",
+    "lines": [
+      108
+    ],
+    "names": [
+      "R356.weakLowerBound_asymptotic"
+    ]
+  },
+  {
+    "module": "R356.ActualGammaIntegral",
+    "source": "R356/ActualGammaIntegral.lean",
+    "lines": [
+      107
+    ],
+    "names": [
+      "R356.Actual.harmonic_gaussian_fourier"
+    ]
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      89
+    ],
+    "names": [
+      "R356.Actual.harmonicToLp_injective"
+    ]
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      97
+    ],
+    "names": [
+      "R356.Actual.paper_l2_isometry"
+    ]
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      102
+    ],
+    "names": [
+      "R356.Actual.physicalPV_eq_actualL2"
+    ]
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      72,
+      73
+    ],
+    "names": [
+      "R356.Actual.harmY_addition",
+      "R356.Actual.harmY_inner"
+    ]
+  },
+  {
+    "module": "R356.ActualGammaIntegral",
+    "source": "R356/ActualGammaIntegral.lean",
+    "lines": [
+      152
+    ],
+    "names": [
+      "R356.Actual.harmonic_gaussian_mean"
+    ]
+  },
+  {
+    "module": "R356.ActualSphereNet",
+    "source": "R356/ActualSphereNet.lean",
+    "lines": [
+      74
+    ],
+    "names": [
+      "R356.Actual.actual_normalized_vector_norm"
+    ]
+  },
+  {
+    "module": "R369.Audit",
+    "source": "R369/Audit.lean",
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "names": [
+      "R369.Actual.rankOne_factorization",
+      "R369.Actual.uncondNorm_le_rescalingCost",
+      "R369.Actual.actual_dual",
+      "R369.Actual.actual_sphere_dual",
+      "R369.Actual.finite_cost_attained",
+      "R369.Actual.exactSphereHull_compact",
+      "R369.Actual.exactDensityHull",
+      "R369.Actual.covariance_square_root",
+      "R369.Actual.actual_finite_upper",
+      "R369.Actual.actual_sphere_quadrature",
+      "R369.Actual.sharp_family",
+      "R369.Actual.sharpConstant_le",
+      "R369.Actual.gaussExpectedNorm_gamma",
+      "R369.Actual.complex_gaussNorm_gamma",
+      "R369.Actual.real_gaussNorm_one",
+      "R369.Actual.complex_gaussNorm_one",
+      "R369.Actual.realLaw_mu_formula",
+      "R369.Actual.complex_mu_formula_exact",
+      "R369.Actual.real_mu_limit",
+      "R369.Actual.complex_mu_limit",
+      "R369.Actual.realDimension_le_universal",
+      "R369.Actual.complexDimension_le_universal",
+      "R369.Actual.finite_real_universal_sharp",
+      "R369.Actual.finite_complex_universal_sharp",
+      "R369.Actual.finiteCompression",
+      "R369.Actual.finite_real_upper_universal",
+      "R369.Actual.finite_complex_upper_universal",
+      "R369.Actual.positiveBox_selection",
+      "R369.Actual.active_weights",
+      "R369.Actual.extend_active_weights",
+      "R369.Actual.seriesCost_eq_finiteCostSup",
+      "R369.Actual.seriesC_le_cost",
+      "R369.Actual.countable_real_upper",
+      "R369.Actual.countable_complex_upper",
+      "R369.Actual.fixed_dimension_finite_upper",
+      "R369.Actual.fixed_dimension_countable_upper",
+      "R369.Actual.fixed_dimension_sharp",
+      "R369.Actual.actual_real_Hilbert_dimension",
+      "R369.Actual.actual_complex_Hilbert_dimension",
+      "R369.Actual.seriesBessel_eq_original",
+      "R369.Actual.seriesC_eq_original",
+      "R369.Actual.finiteCB_eq_cost",
+      "R369.Actual.seriesCBFinite_eq_cost",
+      "R369.Actual.seriesC_eq_signedC",
+      "R369.Actual.unconditional_seriesC_finite",
+      "R369.Actual.synthesis_summable",
+      "R369.Actual.factored_multiplier_summable",
+      "R369.Actual.factor_multiplier_norm_bound",
+      "R369.Actual.actualMultiplier_norm_le",
+      "R369.Actual.ampTerm_pair",
+      "R369.Actual.ampTerm_series_summable",
+      "R369.Actual.seriesCBActual_eq_cost",
+      "R369.Actual.actualAmplifiedNorm_eq_cost",
+      "R369.Actual.actual_lower_frames",
+      "R369.Actual.theorem_1_1_real",
+      "R369.Actual.theorem_1_1_complex",
+      "R369.Actual.proposition_4_1_countable"
+    ]
+  }
+]
