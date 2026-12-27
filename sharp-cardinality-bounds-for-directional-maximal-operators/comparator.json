@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR411.theorem_1_1",
+    "PalomarR411.theorem_1_2",
+    "PalomarR411.theorem_1_3",
+    "PalomarR411.lemma_3_1",
+    "PalomarR411.fixed_offsets",
+    "PalomarR411.common_bv"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

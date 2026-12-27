@@ -1,0 +1,67 @@
+version: v0.4
+project:
+  name: Sharp Cardinality Bounds for Directional Maximal Operators
+  description: The paper gives sharp cardinality bounds for directional line averages, Hilbert
+    transforms and maximal truncations in dimension at least three. It also treats
+    direction-dependent Mikhlin multipliers and thin k-plane averages in codimension at least two.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 42B20
+    - 52B55
+sources:
+  - title: Sharp Cardinality Bounds for Directional Maximal Operators
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07740v1
+    type: paper
+    location: https://hexagonmath.org/2612.07740v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/451734d37e3afd7b5876ddc6ccdf1a86535c758f/Papers/sharp-cardinality-bounds-for-directional-maximal-operators
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: The comparison covers Theorems 1.1, 1.2 and 1.3, Lemma 3.1, and the fixed offset and common
+    bounded variation multiplier statements of Section 8. Fresh local build and sandboxed Comparator
+    0.2.0 accepted all six targets; 288 auxiliary named declarations passed standard-only checks.
+automation:
+  methods:
+    - method: other
+      tool_setup: The authors credit OpenAI ChatGPT for mathematical reasoning, proof development,
+        computational checks, literature verification, editing and typesetting. The earlier Lean
+        work also used AI assistance. A complete model history for the earlier work is unavailable.
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: Earlier migration records describe OpenAI Codex-assisted statement preparation and proof
+        porting. The current migration uses OpenAI AI agents for source adaptation, independent
+        statement alignment, proof repair and mechanical verification, without invoking native Codex
+        inference. Exact model names and historical allocations are not independently established.
+      prompting_notes: The mathematical source is the cited public preprint and the exact previously
+        verified proof snapshot. Migration preserves the actual mathematical hypotheses, objects,
+        quantifiers and conclusions, and checks the new toolchain proof.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: Independent comparison statements retain original hypotheses, conclusions and quantifiers
+    including the complete Section 8, as specified in STATEMENT-ALIGNMENT.md. Mechanical comparison
+    was accepted locally.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
