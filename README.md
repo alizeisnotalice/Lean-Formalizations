@@ -37,6 +37,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Endpoint Bounds for Regular Polygon Multipliers](https://hexagonmath.org/2612.07290v2) | [Paper directory](endpoint-bounds-for-regular-polygon-multipliers/) · [Comparison targets](endpoint-bounds-for-regular-polygon-multipliers/comparator.json) | Pending |
 
+| [Density of Riesz Wavelets](https://hexagonmath.org/2612.07145v2) | [Paper directory](density-of-riesz-wavelets/) · [Comparison targets](density-of-riesz-wavelets/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

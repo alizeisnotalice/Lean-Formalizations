@@ -1,0 +1,49 @@
+version: v0.4
+project:
+  name: Density of Riesz Wavelets
+  description: Density for each prescribed expansive real dilation and full lattice, symmetric double tiles, exact cut synthesis bounds, weighted and positive-detail approximation, and Hardy-matrix criteria, closure, completion and distance.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.FA
+    - math.CA
+  msc2020:
+    - 42C40
+    - 42C15
+    - 30H10
+sources:
+  - title: Density of Riesz Wavelets
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07145v2
+    type: paper
+    location: https://hexagonmath.org/2612.07145v2
+    relationship: formalizes
+    note: All ten numbered results, in eighteen comparison targets and the associated historical checks.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/c5eface762f3dc662b765873ef9358cb80a51c21/Papers/density-of-riesz-wavelets
+    relationship: builds-on
+    note: Earlier independently replayed Lean proof at the original fixed toolchain, including the precise active translate/gauge strengthening.
+status:
+  scope: The comparison statements cover every numbered result in the cited version. Fresh local source build passed all 196 modules; the 18 independent targets and 220 historical distinct guards passed standard-only axiom checks, and sandboxed Comparator 0.2.0 accepted all targets. No registry admission or independent human review is claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The manuscript discloses AI use in developing and checking the mathematics and OpenAI Codex use for drafting the English manuscript.
+    - method: agent
+      tool_setup: OpenAI AI agents prepared the comparison statements, adapted module structure, and constructed proof adapters to the fixed earlier source.
+      prompting_notes: The migration preserves the mathematical hypotheses and conclusions of the cited version.
+  notes: AI assistance included mathematical and implementation work. No reliable percentage allocation or cost estimate is available.
+fidelity:
+  divergences: The statement map gives concrete hypothesis and conclusion correspondence, including the exact active-translation count and arbitrary contracting-gauge bound. In the cut-synthesis statements the Fourier coefficient chart is represented by an actual synthesis isometry and its relative bounded endomorphism.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No human review, external registry admission or rendering is claimed.
+acknowledgements: The project uses Lean and Mathlib. The manuscript authors and earlier formalization are credited separately.

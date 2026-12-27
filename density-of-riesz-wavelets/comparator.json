@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR157.theorem_1_1",
+    "PalomarR157.theorem_4_2",
+    "PalomarR157.theorem_5_1",
+    "PalomarR157.theorem_5_1_real",
+    "PalomarR157.theorem_6_1_rectangular",
+    "PalomarR157.theorem_6_1_square",
+    "PalomarR157.theorem_6_1_sharp_bounds",
+    "PalomarR157.theorem_6_2_square",
+    "PalomarR157.theorem_6_2_rectangular",
+    "PalomarR157.proposition_6_3_completion",
+    "PalomarR157.proposition_6_3_extension",
+    "PalomarR157.proposition_6_3_parseval",
+    "PalomarR157.corollary_6_4_physical",
+    "PalomarR157.corollary_6_4_scalar",
+    "PalomarR157.lemma_2_1",
+    "PalomarR157.proposition_4_1_active_count",
+    "PalomarR157.proposition_3_1",
+    "PalomarR157.proposition_4_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

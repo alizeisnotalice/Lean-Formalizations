@@ -1,0 +1,1492 @@
+{
+  "schema": 1,
+  "source_before": "c0054d9c1677dac26a5884bea76fa47c25643bd1",
+  "query_occurrences": 238,
+  "unique_queries": 220,
+  "rows": [
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 5,
+      "name": "R157.activeTranslations_exact",
+      "original": "#print axioms R157.activeTranslations_exact"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 6,
+      "name": "R157.periodic_integral_active_bound",
+      "original": "#print axioms R157.periodic_integral_active_bound"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 7,
+      "name": "R157.finite_tile_active_row_energy",
+      "original": "#print axioms R157.finite_tile_active_row_energy"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 8,
+      "name": "R157.shiftActiveRowEnergy",
+      "original": "#print axioms R157.shiftActiveRowEnergy"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 9,
+      "name": "R157.actualNilpotentChart_active_bound",
+      "original": "#print axioms R157.actualNilpotentChart_active_bound"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 10,
+      "name": "R157.actualNilpotentChart_exact_annular_bound",
+      "original": "#print axioms R157.actualNilpotentChart_exact_annular_bound"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 11,
+      "name": "R157.actualNilpotentChart_real_exact_bound",
+      "original": "#print axioms R157.actualNilpotentChart_real_exact_bound"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 12,
+      "name": "R157.activeGauge_power",
+      "original": "#print axioms R157.activeGauge_power"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 13,
+      "name": "R157.activeGauge_growth_gap",
+      "original": "#print axioms R157.activeGauge_growth_gap"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 14,
+      "name": "R157.activeGauge_diameter",
+      "original": "#print axioms R157.activeGauge_diameter"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 15,
+      "name": "R157.activeGauge_count",
+      "original": "#print axioms R157.activeGauge_count"
+    },
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "line": 16,
+      "name": "R157.actualNilpotentChart_arbitraryGauge_bound",
+      "original": "#print axioms R157.actualNilpotentChart_arbitraryGauge_bound"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 17,
+      "name": "R157.actual_source_Riesz_density",
+      "original": "#print axioms R157.actual_source_Riesz_density"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 18,
+      "name": "R157.actual_lemma_2_1",
+      "original": "#print axioms R157.actual_lemma_2_1"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 19,
+      "name": "R157.actualNilpotentChart_square_zero",
+      "original": "#print axioms R157.actualNilpotentChart_square_zero"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 20,
+      "name": "R157.actual_cut_synthesis_sharp",
+      "original": "#print axioms R157.actual_cut_synthesis_sharp"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 21,
+      "name": "R157.exact_shear_Riesz_bounds",
+      "original": "#print axioms R157.exact_shear_Riesz_bounds"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 22,
+      "name": "R157.actualNilpotentChart_annular_bound",
+      "original": "#print axioms R157.actualNilpotentChart_annular_bound"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 23,
+      "name": "R157.actual_source_weighted_density",
+      "original": "#print axioms R157.actual_source_weighted_density"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 24,
+      "name": "R157.actual_source_weighted_countable",
+      "original": "#print axioms R157.actual_source_weighted_countable"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 25,
+      "name": "R157.actual_source_weighted_real_weights",
+      "original": "#print axioms R157.actual_source_weighted_real_weights"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 26,
+      "name": "R157.actual_source_positive_detail_tuple_norm_dense",
+      "original": "#print axioms R157.actual_source_positive_detail_tuple_norm_dense"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 27,
+      "name": "R157.actual_source_real_Hilbert_positive_detail_dense",
+      "original": "#print axioms R157.actual_source_real_Hilbert_positive_detail_dense"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 28,
+      "name": "R157.actual_source_hardy_generator_series",
+      "original": "#print axioms R157.actual_source_hardy_generator_series"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 29,
+      "name": "R157.actual_Hardy_tuple_difference_energy",
+      "original": "#print axioms R157.actual_Hardy_tuple_difference_energy"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 30,
+      "name": "R157.actual_source_full_Hardy_criterion",
+      "original": "#print axioms R157.actual_source_full_Hardy_criterion"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 31,
+      "name": "R157.actual_source_square_Hardy_criterion",
+      "original": "#print axioms R157.actual_source_square_Hardy_criterion"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 32,
+      "name": "R157.actual_source_square_Hardy_inverse_iff",
+      "original": "#print axioms R157.actual_source_square_Hardy_inverse_iff"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 33,
+      "name": "R157.actual_source_square_Hardy_sharp_bounds",
+      "original": "#print axioms R157.actual_source_square_Hardy_sharp_bounds"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 34,
+      "name": "R157.actual_source_square_Hardy_closure",
+      "original": "#print axioms R157.actual_source_square_Hardy_closure"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 35,
+      "name": "R157.actual_source_square_Hardy_polynomial_dense",
+      "original": "#print axioms R157.actual_source_square_Hardy_polynomial_dense"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 36,
+      "name": "R157.actual_source_rectangular_Hardy_polynomial_dense",
+      "original": "#print axioms R157.actual_source_rectangular_Hardy_polynomial_dense"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 37,
+      "name": "R157.actual_source_Hardy_completion_minimum",
+      "original": "#print axioms R157.actual_source_Hardy_completion_minimum"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 38,
+      "name": "R157.actual_Hardy_near_disk_extension",
+      "original": "#print axioms R157.actual_Hardy_near_disk_extension"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 39,
+      "name": "R157.actual_source_Hardy_completion_of_extension",
+      "original": "#print axioms R157.actual_source_Hardy_completion_of_extension"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 40,
+      "name": "R157.actual_source_Hardy_completion_iff",
+      "original": "#print axioms R157.actual_source_Hardy_completion_iff"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 41,
+      "name": "R157.actual_source_Hardy_completion_small_polynomial",
+      "original": "#print axioms R157.actual_source_Hardy_completion_small_polynomial"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 42,
+      "name": "R157.actual_source_parseval_completion_exact",
+      "original": "#print axioms R157.actual_source_parseval_completion_exact"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 43,
+      "name": "R157.actual_source_scalar_Hardy_distance",
+      "original": "#print axioms R157.actual_source_scalar_Hardy_distance"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 44,
+      "name": "R157.actual_zeroFree_Hardy_first_distance",
+      "original": "#print axioms R157.actual_zeroFree_Hardy_first_distance"
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "line": 45,
+      "name": "R157.cutWaveletData_exists",
+      "original": "#print axioms R157.cutWaveletData_exists"
+    },
+    {
+      "source": "R157/HardyParsevalScopeAudit.lean",
+      "line": 7,
+      "name": "R157.actual_row_contraction_iff_positive",
+      "original": "#print axioms R157.actual_row_contraction_iff_positive"
+    },
+    {
+      "source": "R157/HardyParsevalScopeAudit.lean",
+      "line": 8,
+      "name": "R157.actualSpatialAffine_zero",
+      "original": "#print axioms R157.actualSpatialAffine_zero"
+    },
+    {
+      "source": "R157/HardyParsevalScopeAudit.lean",
+      "line": 9,
+      "name": "R157.actual_source_hardy_generator_series",
+      "original": "#print axioms R157.actual_source_hardy_generator_series"
+    },
+    {
+      "source": "R157/HardyParsevalScopeAudit.lean",
+      "line": 10,
+      "name": "R157.sourceHardyParseval_iff",
+      "original": "#print axioms R157.sourceHardyParseval_iff"
+    },
+    {
+      "source": "R157/HardyParsevalScopeAudit.lean",
+      "line": 11,
+      "name": "R157.actual_source_parseval_completion_exact",
+      "original": "#print axioms R157.actual_source_parseval_completion_exact"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 7,
+      "name": "R157.scalarHardyDataCoeffs",
+      "original": "#print axioms R157.scalarHardyDataCoeffs"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 8,
+      "name": "R157.scalarHardyData_symbol",
+      "original": "#print axioms R157.scalarHardyData_symbol"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 9,
+      "name": "R157.scalarSourceGenerator_is_data",
+      "original": "#print axioms R157.scalarSourceGenerator_is_data"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 10,
+      "name": "R157.scalarSourceGenerator_monomial",
+      "original": "#print axioms R157.scalarSourceGenerator_monomial"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 11,
+      "name": "R157.scalarSourceRiesz_zero_free",
+      "original": "#print axioms R157.scalarSourceRiesz_zero_free"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 12,
+      "name": "R157.scalarSourcePolynomial_Riesz",
+      "original": "#print axioms R157.scalarSourcePolynomial_Riesz"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 13,
+      "name": "R157.actual_scalar_zero_free_polynomial_dense",
+      "original": "#print axioms R157.actual_scalar_zero_free_polynomial_dense"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 14,
+      "name": "R157.actual_scalar_polynomial_distance",
+      "original": "#print axioms R157.actual_scalar_polynomial_distance"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 15,
+      "name": "R157.actual_source_scalar_Hardy_distance",
+      "original": "#print axioms R157.actual_source_scalar_Hardy_distance"
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "line": 16,
+      "name": "R157.actual_zeroFree_Hardy_first_distance",
+      "original": "#print axioms R157.actual_zeroFree_Hardy_first_distance"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 8,
+      "name": "R157.chainDelay_iff",
+      "original": "#print axioms R157.chainDelay_iff"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 9,
+      "name": "R157.chartToeplitzEntry_delay",
+      "original": "#print axioms R157.chartToeplitzEntry_delay"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 10,
+      "name": "R157.boundedHardyWholeChain",
+      "original": "#print axioms R157.boundedHardyWholeChain"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 11,
+      "name": "R157.boundedHardyWholeChain_norm",
+      "original": "#print axioms R157.boundedHardyWholeChain_norm"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 12,
+      "name": "R157.boundedHardyPhysicalSynthesis",
+      "original": "#print axioms R157.boundedHardyPhysicalSynthesis"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 13,
+      "name": "R157.boundedHardyPhysicalSynthesis_norm",
+      "original": "#print axioms R157.boundedHardyPhysicalSynthesis_norm"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 14,
+      "name": "R157.chainAffine_coordinate",
+      "original": "#print axioms R157.chainAffine_coordinate"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 15,
+      "name": "R157.boundedHardyPhysicalSynthesis_chart",
+      "original": "#print axioms R157.boundedHardyPhysicalSynthesis_chart"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 16,
+      "name": "R157.boundedHardyWholeChain_column",
+      "original": "#print axioms R157.boundedHardyWholeChain_column"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 17,
+      "name": "R157.boundedHardyPhysical_column_chart",
+      "original": "#print axioms R157.boundedHardyPhysical_column_chart"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 18,
+      "name": "R157.boundedHardyPhysicalSynthesis_actual",
+      "original": "#print axioms R157.boundedHardyPhysicalSynthesis_actual"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 19,
+      "name": "R157.boundedHardyWholeChain_right",
+      "original": "#print axioms R157.boundedHardyWholeChain_right"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 20,
+      "name": "R157.boundedHardyPhysicalRight",
+      "original": "#print axioms R157.boundedHardyPhysicalRight"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 21,
+      "name": "R157.boundedHardyPhysicalRight_norm",
+      "original": "#print axioms R157.boundedHardyPhysicalRight_norm"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 22,
+      "name": "R157.boundedHardyPhysical_right",
+      "original": "#print axioms R157.boundedHardyPhysical_right"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 23,
+      "name": "R157.boundedHardyPhysical_left",
+      "original": "#print axioms R157.boundedHardyPhysical_left"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 24,
+      "name": "R157.actual_Hardy_frame_from_right_inverse",
+      "original": "#print axioms R157.actual_Hardy_frame_from_right_inverse"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 25,
+      "name": "R157.actual_square_Hardy_Riesz",
+      "original": "#print axioms R157.actual_square_Hardy_Riesz"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 26,
+      "name": "R157.actual_square_Hardy_criterion",
+      "original": "#print axioms R157.actual_square_Hardy_criterion"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 27,
+      "name": "R157.actualWholeChainOperator_fiber_lower",
+      "original": "#print axioms R157.actualWholeChainOperator_fiber_lower"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 28,
+      "name": "R157.actualWholeChainOperator_lower",
+      "original": "#print axioms R157.actualWholeChainOperator_lower"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 29,
+      "name": "R157.boundedHardyWholeChain_norm_lower",
+      "original": "#print axioms R157.boundedHardyWholeChain_norm_lower"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 30,
+      "name": "R157.boundedHardyPhysical_norm_exact",
+      "original": "#print axioms R157.boundedHardyPhysical_norm_exact"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 31,
+      "name": "R157.boundedHardyPhysicalRight_norm_exact",
+      "original": "#print axioms R157.boundedHardyPhysicalRight_norm_exact"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 32,
+      "name": "R157.actual_Hardy_physical_norm_characterization",
+      "original": "#print axioms R157.actual_Hardy_physical_norm_characterization"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 33,
+      "name": "R157.actual_squared_operator_upper_iff",
+      "original": "#print axioms R157.actual_squared_operator_upper_iff"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 34,
+      "name": "R157.actual_squared_operator_lower_iff",
+      "original": "#print axioms R157.actual_squared_operator_lower_iff"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 35,
+      "name": "R157.sourceHardyFrame_iff",
+      "original": "#print axioms R157.sourceHardyFrame_iff"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 36,
+      "name": "R157.actual_row_lower_iff_positive",
+      "original": "#print axioms R157.actual_row_lower_iff_positive"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 37,
+      "name": "R157.actual_source_square_Hardy_criterion",
+      "original": "#print axioms R157.actual_source_square_Hardy_criterion"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 38,
+      "name": "R157.hardySymbolSup_bounds",
+      "original": "#print axioms R157.hardySymbolSup_bounds"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 39,
+      "name": "R157.actual_Hardy_physical_right_norm_characterization",
+      "original": "#print axioms R157.actual_Hardy_physical_right_norm_characterization"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 40,
+      "name": "R157.actual_source_square_Hardy_sharp_bounds",
+      "original": "#print axioms R157.actual_source_square_Hardy_sharp_bounds"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 42,
+      "name": "R157.SourceSquareSymbolInvertible",
+      "original": "#print axioms R157.SourceSquareSymbolInvertible"
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "line": 43,
+      "name": "R157.actual_source_square_Hardy_inverse_iff",
+      "original": "#print axioms R157.actual_source_square_Hardy_inverse_iff"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 9,
+      "name": "R157.actual_cut_support",
+      "original": "#print axioms R157.actual_cut_support"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 10,
+      "name": "R157.actual_cut_finite_levels",
+      "original": "#print axioms R157.actual_cut_finite_levels"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 11,
+      "name": "R157.periodic_integral_bound",
+      "original": "#print axioms R157.periodic_integral_bound"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 12,
+      "name": "R157.bounded_compact_memLp",
+      "original": "#print axioms R157.bounded_compact_memLp"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 13,
+      "name": "R157.waveletReference_memLp",
+      "original": "#print axioms R157.waveletReference_memLp"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 14,
+      "name": "R157.waveletReferenceL2_norm",
+      "original": "#print axioms R157.waveletReferenceL2_norm"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 15,
+      "name": "R157.editFrequencyL2_error",
+      "original": "#print axioms R157.editFrequencyL2_error"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 16,
+      "name": "R157.boundedFreqTrunc_error_tendsto",
+      "original": "#print axioms R157.boundedFreqTrunc_error_tendsto"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 17,
+      "name": "R157.spatial_expansive_adjoint_data",
+      "original": "#print axioms R157.spatial_expansive_adjoint_data"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 18,
+      "name": "R157.actual_adjoint_inverse_pairing",
+      "original": "#print axioms R157.actual_adjoint_inverse_pairing"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 19,
+      "name": "R157.fourier_linear_change",
+      "original": "#print axioms R157.fourier_linear_change"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 20,
+      "name": "R157.fourier_lattice_translate",
+      "original": "#print axioms R157.fourier_lattice_translate"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 21,
+      "name": "R157.aut_scaled_measure_preserving",
+      "original": "#print axioms R157.aut_scaled_measure_preserving"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 22,
+      "name": "R157.normalizedLinearAct",
+      "original": "#print axioms R157.normalizedLinearAct"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 23,
+      "name": "R157.normalizedLinearAct_ae",
+      "original": "#print axioms R157.normalizedLinearAct_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 24,
+      "name": "R157.unitPhaseAct",
+      "original": "#print axioms R157.unitPhaseAct"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 25,
+      "name": "R157.actualSpatialAffine_ae",
+      "original": "#print axioms R157.actualSpatialAffine_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 26,
+      "name": "R157.shiftFun_square_zero",
+      "original": "#print axioms R157.shiftFun_square_zero"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 27,
+      "name": "R157.shiftFun_pointwise_energy",
+      "original": "#print axioms R157.shiftFun_pointwise_energy"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 28,
+      "name": "R157.shiftFun_energy",
+      "original": "#print axioms R157.shiftFun_energy"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 29,
+      "name": "R157.shiftFun_ae_congr",
+      "original": "#print axioms R157.shiftFun_ae_congr"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 30,
+      "name": "R157.shiftOperator",
+      "original": "#print axioms R157.shiftOperator"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 31,
+      "name": "R157.shiftOperator_square_zero",
+      "original": "#print axioms R157.shiftOperator_square_zero"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 32,
+      "name": "R157.shiftOperator_bound",
+      "original": "#print axioms R157.shiftOperator_bound"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 33,
+      "name": "R157.dilateTile_measurePreserving",
+      "original": "#print axioms R157.dilateTile_measurePreserving"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 34,
+      "name": "R157.positive_tile_pairwise_disjoint",
+      "original": "#print axioms R157.positive_tile_pairwise_disjoint"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 35,
+      "name": "R157.finite_tile_row_energy",
+      "original": "#print axioms R157.finite_tile_row_energy"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 36,
+      "name": "R157.shiftCoeff_gate",
+      "original": "#print axioms R157.shiftCoeff_gate"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 37,
+      "name": "R157.shiftRowEnergy",
+      "original": "#print axioms R157.shiftRowEnergy"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 38,
+      "name": "R157.actualNilpotentChart",
+      "original": "#print axioms R157.actualNilpotentChart"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 39,
+      "name": "R157.actualNilpotentChart_square_zero",
+      "original": "#print axioms R157.actualNilpotentChart_square_zero"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 40,
+      "name": "R157.actualNilpotentChart_annular_bound",
+      "original": "#print axioms R157.actualNilpotentChart_annular_bound"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 41,
+      "name": "R157.chartAtom_orthonormal",
+      "original": "#print axioms R157.chartAtom_orthonormal"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 42,
+      "name": "R157.chartAtom_complete",
+      "original": "#print axioms R157.chartAtom_complete"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 43,
+      "name": "R157.chartBasis",
+      "original": "#print axioms R157.chartBasis"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 44,
+      "name": "R157.waveletReference_chart_identity",
+      "original": "#print axioms R157.waveletReference_chart_identity"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 45,
+      "name": "R157.shiftFun_chartAtom",
+      "original": "#print axioms R157.shiftFun_chartAtom"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 46,
+      "name": "R157.physicalTileL2Equiv_ae",
+      "original": "#print axioms R157.physicalTileL2Equiv_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 47,
+      "name": "R157.chart_reference_affine",
+      "original": "#print axioms R157.chart_reference_affine"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 48,
+      "name": "R157.chart_edited_affine",
+      "original": "#print axioms R157.chart_edited_affine"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 49,
+      "name": "R157.actualCutSynthesis",
+      "original": "#print axioms R157.actualCutSynthesis"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 50,
+      "name": "R157.actual_cut_synthesis_atoms",
+      "original": "#print axioms R157.actual_cut_synthesis_atoms"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 51,
+      "name": "R157.actual_cut_wavelet_riesz",
+      "original": "#print axioms R157.actual_cut_wavelet_riesz"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 52,
+      "name": "R157.actual_cut_synthesis_sharp",
+      "original": "#print axioms R157.actual_cut_synthesis_sharp"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 53,
+      "name": "R157.ActualFourierRieszWavelet",
+      "original": "#print axioms R157.ActualFourierRieszWavelet"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 54,
+      "name": "R157.actualNilpotentChart_real_bound",
+      "original": "#print axioms R157.actualNilpotentChart_real_bound"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 55,
+      "name": "R157.actual_L2_affine_fourier_covariance",
+      "original": "#print axioms R157.actual_L2_affine_fourier_covariance"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 56,
+      "name": "R157.fourier_schwartz_spatialAffine",
+      "original": "#print axioms R157.fourier_schwartz_spatialAffine"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 57,
+      "name": "R157.realLp_iff_ae",
+      "original": "#print axioms R157.realLp_iff_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 58,
+      "name": "R157.symmetricLp_iff_ae",
+      "original": "#print axioms R157.symmetricLp_iff_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 59,
+      "name": "R157.actualFourier_real_iff",
+      "original": "#print axioms R157.actualFourier_real_iff"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 60,
+      "name": "R157.actualFourier_conj",
+      "original": "#print axioms R157.actualFourier_conj"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 61,
+      "name": "R157.spatial_fourier_riesz_equiv",
+      "original": "#print axioms R157.spatial_fourier_riesz_equiv"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 62,
+      "name": "R157.physical_reference_synthesis_atoms",
+      "original": "#print axioms R157.physical_reference_synthesis_atoms"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 63,
+      "name": "R157.physical_cut_operator_atoms",
+      "original": "#print axioms R157.physical_cut_operator_atoms"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 64,
+      "name": "R157.physical_N_is_reference_inverse",
+      "original": "#print axioms R157.physical_N_is_reference_inverse"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 65,
+      "name": "R157.physical_N_square_zero",
+      "original": "#print axioms R157.physical_N_square_zero"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 66,
+      "name": "R157.physical_N_norm_exact",
+      "original": "#print axioms R157.physical_N_norm_exact"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 67,
+      "name": "R157.actual_physical_nilpotent_synthesis",
+      "original": "#print axioms R157.actual_physical_nilpotent_synthesis"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 68,
+      "name": "R157.actual_physical_N_annular_bound",
+      "original": "#print axioms R157.actual_physical_N_annular_bound"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 69,
+      "name": "R157.physical_cut_synthesis_atoms",
+      "original": "#print axioms R157.physical_cut_synthesis_atoms"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 70,
+      "name": "R157.actual_physical_synthesis_exact_bounds",
+      "original": "#print axioms R157.actual_physical_synthesis_exact_bounds"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 71,
+      "name": "R157.expansive_similarity",
+      "original": "#print axioms R157.expansive_similarity"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 72,
+      "name": "R157.actual_lattice_conjugacy",
+      "original": "#print axioms R157.actual_lattice_conjugacy"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 73,
+      "name": "R157.actual_lattice_riesz_conjugacy",
+      "original": "#print axioms R157.actual_lattice_riesz_conjugacy"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 74,
+      "name": "R157.symmetricFreqRep_symmetric",
+      "original": "#print axioms R157.symmetricFreqRep_symmetric"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 75,
+      "name": "R157.symmetricFreqRep_ae",
+      "original": "#print axioms R157.symmetricFreqRep_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 76,
+      "name": "R157.truncated_target_close",
+      "original": "#print axioms R157.truncated_target_close"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 77,
+      "name": "R157.cutWaveletData_exists",
+      "original": "#print axioms R157.cutWaveletData_exists"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 78,
+      "name": "R157.edited_plus_reference_annulus",
+      "original": "#print axioms R157.edited_plus_reference_annulus"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 79,
+      "name": "R157.actual_standard_Riesz_density_real_aware",
+      "original": "#print axioms R157.actual_standard_Riesz_density_real_aware"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 80,
+      "name": "R157.actual_standard_Riesz_density",
+      "original": "#print axioms R157.actual_standard_Riesz_density"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 81,
+      "name": "R157.normalizedLinearAct_inv",
+      "original": "#print axioms R157.normalizedLinearAct_inv"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 82,
+      "name": "R157.normalizedLinearAct_symm",
+      "original": "#print axioms R157.normalizedLinearAct_symm"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 83,
+      "name": "R157.normalizedLinearAct_fourier",
+      "original": "#print axioms R157.normalizedLinearAct_fourier"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 84,
+      "name": "R157.CompactFourierAnnulus_linear",
+      "original": "#print axioms R157.CompactFourierAnnulus_linear"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 85,
+      "name": "R157.normalizedLinearAct_real",
+      "original": "#print axioms R157.normalizedLinearAct_real"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 86,
+      "name": "R157.actual_lattice_Riesz_density_real_aware",
+      "original": "#print axioms R157.actual_lattice_Riesz_density_real_aware"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 87,
+      "name": "R157.lpReindex",
+      "original": "#print axioms R157.lpReindex"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 88,
+      "name": "R157.lpReindex_single",
+      "original": "#print axioms R157.lpReindex_single"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 89,
+      "name": "R157.sourceLatticeAffine_ae",
+      "original": "#print axioms R157.sourceLatticeAffine_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 90,
+      "name": "R157.source_translation_Riesz_equiv",
+      "original": "#print axioms R157.source_translation_Riesz_equiv"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 91,
+      "name": "R157.actual_source_Riesz_density",
+      "original": "#print axioms R157.actual_source_Riesz_density"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 92,
+      "name": "R157.sqrt_inv_mul_complex",
+      "original": "#print axioms R157.sqrt_inv_mul_complex"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 93,
+      "name": "R157.normalizedLinearAct_comp_ae",
+      "original": "#print axioms R157.normalizedLinearAct_comp_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 94,
+      "name": "R157.normalizedLinearAct_inv_ae",
+      "original": "#print axioms R157.normalizedLinearAct_inv_ae"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 95,
+      "name": "R157.normalizedLinearAct",
+      "original": "#print axioms R157.normalizedLinearAct"
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "line": 96,
+      "name": "R157.SourceLatticeRieszWavelet",
+      "original": "#print axioms R157.SourceLatticeRieszWavelet"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 8,
+      "name": "R157.actual_equivariant_simple_mask_approx",
+      "original": "#print axioms R157.actual_equivariant_simple_mask_approx"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 9,
+      "name": "R157.actual_CLM_scalar_spectral_unit",
+      "original": "#print axioms R157.actual_CLM_scalar_spectral_unit"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 10,
+      "name": "R157.finite_CLM_real_shift_units",
+      "original": "#print axioms R157.finite_CLM_real_shift_units"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 11,
+      "name": "R157.channelConj",
+      "original": "#print axioms R157.channelConj"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 12,
+      "name": "R157.channelEndConj",
+      "original": "#print axioms R157.channelEndConj"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 13,
+      "name": "R157.channelEndConj_real_shift",
+      "original": "#print axioms R157.channelEndConj_real_shift"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 14,
+      "name": "R157.actual_symmetric_invertible_simple_channel_mask",
+      "original": "#print axioms R157.actual_symmetric_invertible_simple_channel_mask"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 15,
+      "name": "R157.actualSpatialAffine_real",
+      "original": "#print axioms R157.actualSpatialAffine_real"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 16,
+      "name": "R157.chartConjugation_ae",
+      "original": "#print axioms R157.chartConjugation_ae"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 17,
+      "name": "R157.actual_realReference_chart_conjugation",
+      "original": "#print axioms R157.actual_realReference_chart_conjugation"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 18,
+      "name": "R157.actual_realReference_chart_real_iff",
+      "original": "#print axioms R157.actual_realReference_chart_real_iff"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 19,
+      "name": "R157.actual_real_tupleMask_symmetry",
+      "original": "#print axioms R157.actual_real_tupleMask_symmetry"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 20,
+      "name": "R157.actual_symmetric_maskGenerator_real",
+      "original": "#print axioms R157.actual_symmetric_maskGenerator_real"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 21,
+      "name": "R157.actual_finite_symmetric_torus_mask_approx",
+      "original": "#print axioms R157.actual_finite_symmetric_torus_mask_approx"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 22,
+      "name": "R157.real_reference_conj_repr",
+      "original": "#print axioms R157.real_reference_conj_repr"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 23,
+      "name": "R157.realProjectionLp_real",
+      "original": "#print axioms R157.realProjectionLp_real"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 24,
+      "name": "R157.realProjectionLp_finite",
+      "original": "#print axioms R157.realProjectionLp_finite"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 25,
+      "name": "R157.realProjectionLp_error",
+      "original": "#print axioms R157.realProjectionLp_error"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 26,
+      "name": "R157.real_positiveTuple_finite_approx",
+      "original": "#print axioms R157.real_positiveTuple_finite_approx"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 27,
+      "name": "R157.actual_finite_real_positive_detail_Riesz_dense",
+      "original": "#print axioms R157.actual_finite_real_positive_detail_Riesz_dense"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 28,
+      "name": "R157.actual_real_positive_detail_Riesz_dense",
+      "original": "#print axioms R157.actual_real_positive_detail_Riesz_dense"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 29,
+      "name": "R157.actual_source_real_positive_detail_tuple_dense",
+      "original": "#print axioms R157.actual_source_real_positive_detail_tuple_dense"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 30,
+      "name": "R157.actual_real_synthesis_commutes",
+      "original": "#print axioms R157.actual_real_synthesis_commutes"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 31,
+      "name": "R157.actual_real_Riesz_iff_real_coefficients",
+      "original": "#print axioms R157.actual_real_Riesz_iff_real_coefficients"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 32,
+      "name": "R157.actual_real_Riesz_restriction",
+      "original": "#print axioms R157.actual_real_Riesz_restriction"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 33,
+      "name": "R157.actualRealSeqIso",
+      "original": "#print axioms R157.actualRealSeqIso"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 34,
+      "name": "R157.actualRealL2Iso",
+      "original": "#print axioms R157.actualRealL2Iso"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 35,
+      "name": "R157.actualRealRieszSynthesis",
+      "original": "#print axioms R157.actualRealRieszSynthesis"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 36,
+      "name": "R157.actualRealRieszSynthesis_single",
+      "original": "#print axioms R157.actualRealRieszSynthesis_single"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 37,
+      "name": "R157.actualRealSpatialAffine_ae",
+      "original": "#print axioms R157.actualRealSpatialAffine_ae"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 38,
+      "name": "R157.actual_source_complex_Riesz_real_receiver",
+      "original": "#print axioms R157.actual_source_complex_Riesz_real_receiver"
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "line": 39,
+      "name": "R157.actual_source_real_Hilbert_positive_detail_dense",
+      "original": "#print axioms R157.actual_source_real_Hilbert_positive_detail_dense"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 246,
+      "name": "R157.shear_scalar_upper",
+      "original": "#print axioms R157.shear_scalar_upper"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 247,
+      "name": "R157.shear_scalar_attained",
+      "original": "#print axioms R157.shear_scalar_attained"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 248,
+      "name": "R157.nilpotent_shear_norm_upper",
+      "original": "#print axioms R157.nilpotent_shear_norm_upper"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 249,
+      "name": "R157.nilpotent_shear_bound_unit_direction",
+      "original": "#print axioms R157.nilpotent_shear_bound_unit_direction"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 250,
+      "name": "R157.nilpotent_shear_norm",
+      "original": "#print axioms R157.nilpotent_shear_norm"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 251,
+      "name": "R157.shear_inverse_left",
+      "original": "#print axioms R157.shear_inverse_left"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 252,
+      "name": "R157.shear_inverse_right",
+      "original": "#print axioms R157.shear_inverse_right"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 253,
+      "name": "R157.inverseShear_norm",
+      "original": "#print axioms R157.inverseShear_norm"
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "line": 254,
+      "name": "R157.exact_shear_Riesz_bounds",
+      "original": "#print axioms R157.exact_shear_Riesz_bounds"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 8,
+      "name": "R157.weighted_trunc_tendsto",
+      "original": "#print axioms R157.weighted_trunc_tendsto"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 9,
+      "name": "R157.weighted_edit_error_tendsto",
+      "original": "#print axioms R157.weighted_edit_error_tendsto"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 10,
+      "name": "R157.positive_inverse_nat_limit",
+      "original": "#print axioms R157.positive_inverse_nat_limit"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 11,
+      "name": "R157.positive_inverse_nat_ofReal_limit",
+      "original": "#print axioms R157.positive_inverse_nat_ofReal_limit"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 12,
+      "name": "R157.actual_weighted_tile_budget",
+      "original": "#print axioms R157.actual_weighted_tile_budget"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 13,
+      "name": "R157.actual_weighted_reference_budget",
+      "original": "#print axioms R157.actual_weighted_reference_budget"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 14,
+      "name": "R157.weighted_three_error",
+      "original": "#print axioms R157.weighted_three_error"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 15,
+      "name": "R157.actual_weighted_finite_standard_real_aware",
+      "original": "#print axioms R157.actual_weighted_finite_standard_real_aware"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 16,
+      "name": "R157.actual_weighted_countable_standard_real_aware",
+      "original": "#print axioms R157.actual_weighted_countable_standard_real_aware"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 17,
+      "name": "R157.weighted_map_aut",
+      "original": "#print axioms R157.weighted_map_aut"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 18,
+      "name": "R157.weighted_linear_comp_norm",
+      "original": "#print axioms R157.weighted_linear_comp_norm"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 19,
+      "name": "R157.weighted_transformed_locally_finite",
+      "original": "#print axioms R157.weighted_transformed_locally_finite"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 20,
+      "name": "R157.actual_weighted_lattice_density",
+      "original": "#print axioms R157.actual_weighted_lattice_density"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 21,
+      "name": "R157.actual_source_weighted_density",
+      "original": "#print axioms R157.actual_source_weighted_density"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 22,
+      "name": "R157.actual_source_weighted_countable",
+      "original": "#print axioms R157.actual_source_weighted_countable"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 23,
+      "name": "R157.locally_integrable_weight_density",
+      "original": "#print axioms R157.locally_integrable_weight_density"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 24,
+      "name": "R157.source_weighted_integral_memLp",
+      "original": "#print axioms R157.source_weighted_integral_memLp"
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "line": 25,
+      "name": "R157.actual_source_weighted_real_weights",
+      "original": "#print axioms R157.actual_source_weighted_real_weights"
+    }
+  ],
+  "source_byte_deltas": [
+    {
+      "source": "R157/ActiveTranslateAudit.lean",
+      "before_sha256": "452e37dd970c810e7e257235343ae7d6a74a9622b3108144733d6e883285478d",
+      "after_sha256": "07ea4bf817ae1fa08feba0a63e6c06d9ee20e2f58adc27809035adfe72729aa8",
+      "queries_moved": 12
+    },
+    {
+      "source": "R157/AllPublicV2Audit.lean",
+      "before_sha256": "4a3dc99b34692f91471f8be099791832e74d69707f9a4a24078086dc5720eaed",
+      "after_sha256": "17dbfba02a1ada9ec263e8e482ef0b5fe8ede2b664346e283e9f17d3c43c30ed",
+      "queries_moved": 29
+    },
+    {
+      "source": "R157/HardyParsevalScopeAudit.lean",
+      "before_sha256": "074ea50cd8d9343936afe49c8c88afe16ec3561004955a09a65bb8808a370d2c",
+      "after_sha256": "e2bd270f109fb3386857b3a9e2b22023182b9a148928fab73cf6ec30164bfd3e",
+      "queries_moved": 5
+    },
+    {
+      "source": "R157/HardyScalarPhysicalAudit.lean",
+      "before_sha256": "a71abce3b329f12a637301fc76d89fc714ce4d473295ef1087fda11c2e973ee4",
+      "after_sha256": "6df01b9315f579e7853a7705592f7e89ce590a26f504dac1e79a907430940eb7",
+      "queries_moved": 10
+    },
+    {
+      "source": "R157/HardySourceSquareAudit.lean",
+      "before_sha256": "04c8bbe94e9e0590c8537baaa8c4d6a7e5401b849c2fa8e93882eb62b8fd01ad",
+      "after_sha256": "046b041e3810b3592ecb562c633abdd72e9dc52338b81c97328ea36c2f1913f4",
+      "queries_moved": 35
+    },
+    {
+      "source": "R157/MainDensityAudit.lean",
+      "before_sha256": "9f650ad42722423baccfeaabc4f9e599b12d794bd2cac9698249854deb8ce60c",
+      "after_sha256": "ff5e44063d402ef043ad34ada19d421e48764846e7dc6a9d7719493069a62cd9",
+      "queries_moved": 88
+    },
+    {
+      "source": "R157/RealPositiveDetailAudit.lean",
+      "before_sha256": "c6b1c136d9c7d2294db9db157a6d9d8ce84dbf19f449b7c7551dc7aee59f83f3",
+      "after_sha256": "d238df607908bbba45e6bb7a28650be08504f04c9be84e096d73d3e1c4c97789",
+      "queries_moved": 32
+    },
+    {
+      "source": "R157/ReceiverFoundations.lean",
+      "before_sha256": "c86d576dffbcd4aaa9040d4de754fb71b348dc467de4cbc80c3c68c6ee302dc8",
+      "after_sha256": "8dca3c1c903cca892e436bb3874d936e5f2918d5ea06d44f43728c7ff3945bc2",
+      "queries_moved": 9
+    },
+    {
+      "source": "R157/WeightedDensityAudit.lean",
+      "before_sha256": "e57a94c4facaa7db51d2b7620f3e8c10cc129dc505fcd5533ca047604e022c81",
+      "after_sha256": "c27af29e69cc2a6594713ef38cb8a5c2e4845362a1c1ad5bdc7789e214f421c7",
+      "queries_moved": 18
+    }
+  ]
+}

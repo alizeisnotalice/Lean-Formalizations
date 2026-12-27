@@ -1,0 +1,45 @@
+module
+
+public import R157.WeightedDensityAudit
+public import R157.RealPositiveDetailAudit
+public import R157.HardySourceSquareAudit
+public import R157.HardyClosureFull
+public import R157.HardyCompletionExtensionScope
+public import R157.HardyParsevalScopeAudit
+public import R157.HardyScalarPhysicalAudit
+public import R157.HardySourceRectangularCriterion
+
+@[expose] public section
+
+
+-- Source 2612.07145v2: exact ten numbered statements (plus separate
+-- real-Hilbert, sharp bounds, actual coordinate and physical interfaces).
+-- #print axioms R157.actual_source_Riesz_density
+-- #print axioms R157.actual_lemma_2_1
+-- #print axioms R157.actualNilpotentChart_square_zero
+-- #print axioms R157.actual_cut_synthesis_sharp
+-- #print axioms R157.exact_shear_Riesz_bounds
+-- #print axioms R157.actualNilpotentChart_annular_bound
+-- #print axioms R157.actual_source_weighted_density
+-- #print axioms R157.actual_source_weighted_countable
+-- #print axioms R157.actual_source_weighted_real_weights
+-- #print axioms R157.actual_source_positive_detail_tuple_norm_dense
+-- #print axioms R157.actual_source_real_Hilbert_positive_detail_dense
+-- #print axioms R157.actual_source_hardy_generator_series
+-- #print axioms R157.actual_Hardy_tuple_difference_energy
+-- #print axioms R157.actual_source_full_Hardy_criterion
+-- #print axioms R157.actual_source_square_Hardy_criterion
+-- #print axioms R157.actual_source_square_Hardy_inverse_iff
+-- #print axioms R157.actual_source_square_Hardy_sharp_bounds
+-- #print axioms R157.actual_source_square_Hardy_closure
+-- #print axioms R157.actual_source_square_Hardy_polynomial_dense
+-- #print axioms R157.actual_source_rectangular_Hardy_polynomial_dense
+-- #print axioms R157.actual_source_Hardy_completion_minimum
+-- #print axioms R157.actual_Hardy_near_disk_extension
+-- #print axioms R157.actual_source_Hardy_completion_of_extension
+-- #print axioms R157.actual_source_Hardy_completion_iff
+-- #print axioms R157.actual_source_Hardy_completion_small_polynomial
+-- #print axioms R157.actual_source_parseval_completion_exact
+-- #print axioms R157.actual_source_scalar_Hardy_distance
+-- #print axioms R157.actual_zeroFree_Hardy_first_distance
+-- #print axioms R157.cutWaveletData_exists
