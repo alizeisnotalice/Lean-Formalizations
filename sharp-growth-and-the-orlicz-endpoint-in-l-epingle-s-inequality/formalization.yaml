@@ -1,0 +1,71 @@
+version: v0.4
+project:
+  name: Sharp Growth and the Orlicz Endpoint in Lépingle's Inequality
+  description: For Hilbert-valued martingales the target growth of the optimal unweighted strong Lᵖ
+    and weak (1,1) variation constants as r decreases to 2 is √log(2+1/(r−2)), with 1 < p < ∞. The
+    project includes weighted upper bounds, the critical Orlicz gauge near zero and sharpness of its
+    logarithmic power.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.PR
+    - math.CA
+  msc2020:
+    - 60G42
+    - 60G46
+    - 42B25
+sources:
+  - title: Sharp Growth and the Orlicz Endpoint in Lépingle's Inequality
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07283v3
+    type: paper
+    location: https://hexagonmath.org/2612.07283v3
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Weighted Lépingle inequality
+    authors:
+      - P. Zorin-Kranich
+    type: paper
+    location: https://doi.org/10.3150/20-BEJ1194
+    relationship: background
+    note: The primary source attributes the endpoint questions to Zorin-Kranich.
+    id: https://doi.org/10.3150/20-BEJ1194
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/63c8dec5dc296227a64e89e3e19e40b59f5cc648/Papers/sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07283v3 include Theorems 1.1 and 1.2. Fresh local source build
+    and sandboxed Comparator 0.2.0 accepted both targets; 401 historical named declarations passed
+    standard-only axiom checks. Coverage of every argument in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex and OpenAI ChatGPT. The earlier proof
+        development also involved AI assistance. Its full model history and allocation of work are
+        unavailable.
+    - method: agent
+      tool_setup: OpenAI AI agents prepared the independent comparison statements and adapted
+        the earlier formalization to the pinned Lean and Mathlib toolchain, with automated checking.
+      prompting_notes: The statement task used the cited manuscript; the porting task used the
+        fixed earlier proof source. The original manuscript's tool disclosure is listed separately.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: Independent comparison statements retain the original hypotheses, conclusions and
+    quantifiers as specified in STATEMENT-ALIGNMENT.md. Mechanical comparison was accepted locally.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

@@ -41,6 +41,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Sharp Cardinality Bounds for Directional Maximal Operators](https://hexagonmath.org/2612.07740v1) | [Paper directory](sharp-cardinality-bounds-for-directional-maximal-operators/) · [Comparison targets](sharp-cardinality-bounds-for-directional-maximal-operators/comparator.json) | Pending |
 
+| [Sharp Growth and the Orlicz Endpoint in Lépingle’s Inequality](https://hexagonmath.org/2612.07283v3) | [Paper directory](sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/) · [Comparison targets](sharp-growth-and-the-orlicz-endpoint-in-l-epingle-s-inequality/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

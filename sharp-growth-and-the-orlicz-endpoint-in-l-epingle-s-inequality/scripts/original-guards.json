@@ -1,0 +1,3368 @@
+{
+  "schema": 1,
+  "source_commit": "63c8dec5dc296227a64e89e3e19e40b59f5cc648",
+  "query_occurrences": 420,
+  "unique_queries": 401,
+  "rows": [
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 33,
+      "local_line": 37,
+      "name": "R256.Actual.actual_gaussian_lower_growth",
+      "original": "#print axioms actual_gaussian_lower_growth",
+      "original_name": "actual_gaussian_lower_growth"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 34,
+      "local_line": 38,
+      "name": "R256.Actual.gaussian_terminal_eLpNorm",
+      "original": "#print axioms gaussian_terminal_eLpNorm",
+      "original_name": "gaussian_terminal_eLpNorm"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 35,
+      "local_line": 39,
+      "name": "R256.Actual.actual_gaussian_orlicz_failure",
+      "original": "#print axioms actual_gaussian_orlicz_failure",
+      "original_name": "actual_gaussian_orlicz_failure"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 36,
+      "local_line": 40,
+      "name": "R256.Actual.actual_gaussian_orlicz_norm_failure",
+      "original": "#print axioms actual_gaussian_orlicz_norm_failure",
+      "original_name": "actual_gaussian_orlicz_norm_failure"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 37,
+      "local_line": 41,
+      "name": "R256.Actual.g_partial_condExp",
+      "original": "#print axioms g_partial_condExp",
+      "original_name": "g_partial_condExp"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 38,
+      "local_line": 42,
+      "name": "R256.Actual.g_coordinates_independent",
+      "original": "#print axioms g_coordinates_independent",
+      "original_name": "g_coordinates_independent"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 39,
+      "local_line": 43,
+      "name": "R256.Actual.g_sum_law",
+      "original": "#print axioms g_sum_law",
+      "original_name": "g_sum_law"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 40,
+      "local_line": 44,
+      "name": "R256.Actual.gauss_tree_bad",
+      "original": "#print axioms gauss_tree_bad",
+      "original_name": "gauss_tree_bad"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 41,
+      "local_line": 45,
+      "name": "R256.Actual.lower_variation_from_goodCount",
+      "original": "#print axioms lower_variation_from_goodCount",
+      "original_name": "lower_variation_from_goodCount"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 42,
+      "local_line": 46,
+      "name": "R256.Actual.length_all_partitions",
+      "original": "#print axioms length_all_partitions",
+      "original_name": "length_all_partitions"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 43,
+      "local_line": 47,
+      "name": "R256.Actual.luxPartition_eq_rat",
+      "original": "#print axioms luxPartition_eq_rat",
+      "original_name": "luxPartition_eq_rat"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 44,
+      "local_line": 48,
+      "name": "R256.Actual.measurable_variationLux_PsiAlpha",
+      "original": "#print axioms measurable_variationLux_PsiAlpha",
+      "original_name": "measurable_variationLux_PsiAlpha"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 45,
+      "local_line": 49,
+      "name": "R256.Actual.actual_endpoint_controls_all_variation",
+      "original": "#print axioms actual_endpoint_controls_all_variation",
+      "original_name": "actual_endpoint_controls_all_variation"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 46,
+      "local_line": 50,
+      "name": "R256.Actual.positiveCondExp_setLIntegral",
+      "original": "#print axioms positiveCondExp_setLIntegral",
+      "original_name": "positiveCondExp_setLIntegral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 47,
+      "local_line": 51,
+      "name": "R256.Actual.actualAp_one",
+      "original": "#print axioms actualAp_one",
+      "original_name": "actualAp_one"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 48,
+      "local_line": 52,
+      "name": "R256.Actual.lengthPhi_all_partitions",
+      "original": "#print axioms lengthPhi_all_partitions",
+      "original_name": "lengthPhi_all_partitions"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 49,
+      "local_line": 53,
+      "name": "R256.Actual.actual_orlicz_envelope",
+      "original": "#print axioms actual_orlicz_envelope",
+      "original_name": "actual_orlicz_envelope"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 50,
+      "local_line": 54,
+      "name": "R256.Actual.actual_continuousLux_unit",
+      "original": "#print axioms actual_continuousLux_unit",
+      "original_name": "actual_continuousLux_unit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 51,
+      "local_line": 55,
+      "name": "R256.Actual.windowSq_joint_measurable",
+      "original": "#print axioms windowSq_joint_measurable",
+      "original_name": "windowSq_joint_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 52,
+      "local_line": 56,
+      "name": "R256.Actual.lintegral_le_tsum_integer_tails",
+      "original": "#print axioms lintegral_le_tsum_integer_tails",
+      "original_name": "lintegral_le_tsum_integer_tails"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 53,
+      "local_line": 57,
+      "name": "R256.Actual.low_tail_bound",
+      "original": "#print axioms low_tail_bound",
+      "original_name": "low_tail_bound"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 54,
+      "local_line": 58,
+      "name": "R256.Actual.high_tail_bound",
+      "original": "#print axioms high_tail_bound",
+      "original_name": "high_tail_bound"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 55,
+      "local_line": 59,
+      "name": "R256.Actual.actual_window_second_moment",
+      "original": "#print axioms actual_window_second_moment",
+      "original_name": "actual_window_second_moment"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 56,
+      "local_line": 60,
+      "name": "R256.Actual.actualWindowSecondMomentBound_finite",
+      "original": "#print axioms actualWindowSecondMomentBound_finite",
+      "original_name": "actualWindowSecondMomentBound_finite"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 57,
+      "local_line": 61,
+      "name": "R256.Actual.psi_convex",
+      "original": "#print axioms psi_convex",
+      "original_name": "psi_convex"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 58,
+      "local_line": 62,
+      "name": "R256.Actual.psi_modular_triangle",
+      "original": "#print axioms psi_modular_triangle",
+      "original_name": "psi_modular_triangle"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 60,
+      "local_line": 64,
+      "name": "R256.Actual.intervalLux_mono",
+      "original": "#print axioms R256.Actual.intervalLux_mono",
+      "original_name": "R256.Actual.intervalLux_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 62,
+      "local_line": 66,
+      "name": "R256.Actual.psi_modular_nonstrict_of_intervalLux_lt",
+      "original": "#print axioms R256.Actual.psi_modular_nonstrict_of_intervalLux_lt",
+      "original_name": "R256.Actual.psi_modular_nonstrict_of_intervalLux_lt"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 64,
+      "local_line": 68,
+      "name": "R256.Actual.clamped_increment_split",
+      "original": "#print axioms R256.Actual.clamped_increment_split",
+      "original_name": "R256.Actual.clamped_increment_split"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 66,
+      "local_line": 70,
+      "name": "R256.Actual.intervalLux_subadditive",
+      "original": "#print axioms R256.Actual.intervalLux_subadditive",
+      "original_name": "R256.Actual.intervalLux_subadditive"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 68,
+      "local_line": 72,
+      "name": "R256.Actual.psi_all_scale",
+      "original": "#print axioms R256.Actual.psi_all_scale",
+      "original_name": "R256.Actual.psi_all_scale"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 70,
+      "local_line": 74,
+      "name": "R256.Actual.actual_lintegral_small_set",
+      "original": "#print axioms R256.Actual.actual_lintegral_small_set",
+      "original_name": "R256.Actual.actual_lintegral_small_set"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 72,
+      "local_line": 76,
+      "name": "R256.Actual.actual_short_intervalLux",
+      "original": "#print axioms R256.Actual.actual_short_intervalLux",
+      "original_name": "R256.Actual.actual_short_intervalLux"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 74,
+      "local_line": 78,
+      "name": "R256.Actual.actual_accumulated_intervalLux_continuous",
+      "original": "#print axioms R256.Actual.actual_accumulated_intervalLux_continuous",
+      "original_name": "R256.Actual.actual_accumulated_intervalLux_continuous"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 76,
+      "local_line": 80,
+      "name": "R256.Actual.intervalLux_eq_rational",
+      "original": "#print axioms R256.Actual.intervalLux_eq_rational",
+      "original_name": "R256.Actual.intervalLux_eq_rational"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 78,
+      "local_line": 82,
+      "name": "R256.Actual.measurable_intervalLux_psi",
+      "original": "#print axioms R256.Actual.measurable_intervalLux_psi",
+      "original_name": "R256.Actual.measurable_intervalLux_psi"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 80,
+      "local_line": 84,
+      "name": "R256.Actual.firstCrossing_le_iff",
+      "original": "#print axioms R256.Actual.firstCrossing_le_iff",
+      "original_name": "R256.Actual.firstCrossing_le_iff"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 82,
+      "local_line": 86,
+      "name": "R256.Actual.firstCrossing_eq_level",
+      "original": "#print axioms R256.Actual.firstCrossing_eq_level",
+      "original_name": "R256.Actual.firstCrossing_eq_level"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 84,
+      "local_line": 88,
+      "name": "R256.Actual.isStoppingTime_firstCrossing",
+      "original": "#print axioms R256.Actual.isStoppingTime_firstCrossing",
+      "original_name": "R256.Actual.isStoppingTime_firstCrossing"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 86,
+      "local_line": 90,
+      "name": "R256.Actual.actual_lux_crossing_tail",
+      "original": "#print axioms R256.Actual.actual_lux_crossing_tail",
+      "original_name": "R256.Actual.actual_lux_crossing_tail"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 88,
+      "local_line": 92,
+      "name": "R256.Actual.actual_lux_firstCrossing_isStoppingTime",
+      "original": "#print axioms R256.Actual.actual_lux_firstCrossing_isStoppingTime",
+      "original_name": "R256.Actual.actual_lux_firstCrossing_isStoppingTime"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 90,
+      "local_line": 94,
+      "name": "R256.Actual.actual_goodLambda_integrated",
+      "original": "#print axioms R256.Actual.actual_goodLambda_integrated",
+      "original_name": "R256.Actual.actual_goodLambda_integrated"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 92,
+      "local_line": 96,
+      "name": "R256.Actual.actual_goodLambda_moment",
+      "original": "#print axioms R256.Actual.actual_goodLambda_moment",
+      "original_name": "R256.Actual.actual_goodLambda_moment"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 94,
+      "local_line": 98,
+      "name": "R256.Actual.measurable_intervalLux_random",
+      "original": "#print axioms R256.Actual.measurable_intervalLux_random",
+      "original_name": "R256.Actual.measurable_intervalLux_random"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 96,
+      "local_line": 100,
+      "name": "R256.Actual.measurable_stopped_accumulatedLux",
+      "original": "#print axioms R256.Actual.measurable_stopped_accumulatedLux",
+      "original_name": "R256.Actual.measurable_stopped_accumulatedLux"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 98,
+      "local_line": 102,
+      "name": "R256.Actual.actual_stoppedLux_goodLambda",
+      "original": "#print axioms R256.Actual.actual_stoppedLux_goodLambda",
+      "original_name": "R256.Actual.actual_stoppedLux_goodLambda"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 100,
+      "local_line": 104,
+      "name": "R256.Actual.actual_stoppedLux_moment_from_conditional_windows",
+      "original": "#print axioms R256.Actual.actual_stoppedLux_moment_from_conditional_windows",
+      "original_name": "R256.Actual.actual_stoppedLux_moment_from_conditional_windows"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 102,
+      "local_line": 106,
+      "name": "R256.Actual.monotone_partition_remove_repetitions",
+      "original": "#print axioms R256.Actual.monotone_partition_remove_repetitions",
+      "original_name": "R256.Actual.monotone_partition_remove_repetitions"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 104,
+      "local_line": 108,
+      "name": "R256.Actual.discreteIntervalLux_mono",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_mono",
+      "original_name": "R256.Actual.discreteIntervalLux_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 106,
+      "local_line": 110,
+      "name": "R256.Actual.discreteIntervalLux_mono_modular",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_mono_modular",
+      "original_name": "R256.Actual.discreteIntervalLux_mono_modular"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 108,
+      "local_line": 112,
+      "name": "R256.Actual.discreteIntervalLux_le_of_modular",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_le_of_modular",
+      "original_name": "R256.Actual.discreteIntervalLux_le_of_modular"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 110,
+      "local_line": 114,
+      "name": "R256.Actual.discreteIntervalLux_subadditive",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_subadditive",
+      "original_name": "R256.Actual.discreteIntervalLux_subadditive"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 112,
+      "local_line": 116,
+      "name": "R256.Actual.discreteIntervalLux_same",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_same",
+      "original_name": "R256.Actual.discreteIntervalLux_same"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 114,
+      "local_line": 118,
+      "name": "R256.Actual.psi_one_le",
+      "original": "#print axioms R256.Actual.psi_one_le",
+      "original_name": "R256.Actual.psi_one_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 116,
+      "local_line": 120,
+      "name": "R256.Actual.discreteIntervalLux_adjacent_le",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_adjacent_le",
+      "original_name": "R256.Actual.discreteIntervalLux_adjacent_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 118,
+      "local_line": 122,
+      "name": "R256.Actual.discreteIntervalLux_sum_blocks",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_sum_blocks",
+      "original_name": "R256.Actual.discreteIntervalLux_sum_blocks"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 120,
+      "local_line": 124,
+      "name": "R256.Actual.actual_sparse_path_bound",
+      "original": "#print axioms R256.Actual.actual_sparse_path_bound",
+      "original_name": "R256.Actual.actual_sparse_path_bound"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 122,
+      "local_line": 126,
+      "name": "R256.Actual.sparseNext_le_sentinel",
+      "original": "#print axioms R256.Actual.sparseNext_le_sentinel",
+      "original_name": "R256.Actual.sparseNext_le_sentinel"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 124,
+      "local_line": 128,
+      "name": "R256.Actual.sparseNext_gt_of_active",
+      "original": "#print axioms R256.Actual.sparseNext_gt_of_active",
+      "original_name": "R256.Actual.sparseNext_gt_of_active"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 126,
+      "local_line": 130,
+      "name": "R256.Actual.sparseNext_sentinel_fixed",
+      "original": "#print axioms R256.Actual.sparseNext_sentinel_fixed",
+      "original_name": "R256.Actual.sparseNext_sentinel_fixed"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 128,
+      "local_line": 132,
+      "name": "R256.Actual.sparseNext_le_iff",
+      "original": "#print axioms R256.Actual.sparseNext_le_iff",
+      "original_name": "R256.Actual.sparseNext_le_iff"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 130,
+      "local_line": 134,
+      "name": "R256.Actual.sparseStop_le_sentinel",
+      "original": "#print axioms R256.Actual.sparseStop_le_sentinel",
+      "original_name": "R256.Actual.sparseStop_le_sentinel"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 132,
+      "local_line": 136,
+      "name": "R256.Actual.sparseStop_succ_gt_of_active",
+      "original": "#print axioms R256.Actual.sparseStop_succ_gt_of_active",
+      "original_name": "R256.Actual.sparseStop_succ_gt_of_active"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 134,
+      "local_line": 138,
+      "name": "R256.Actual.sparseStop_ge_index",
+      "original": "#print axioms R256.Actual.sparseStop_ge_index",
+      "original_name": "R256.Actual.sparseStop_ge_index"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 136,
+      "local_line": 140,
+      "name": "R256.Actual.sparseStop_sentinel",
+      "original": "#print axioms R256.Actual.sparseStop_sentinel",
+      "original_name": "R256.Actual.sparseStop_sentinel"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 138,
+      "local_line": 142,
+      "name": "R256.Actual.discreteIntervalLux_zero_path",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_zero_path",
+      "original_name": "R256.Actual.discreteIntervalLux_zero_path"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 140,
+      "local_line": 144,
+      "name": "R256.Actual.sparse_next_prebound",
+      "original": "#print axioms R256.Actual.sparse_next_prebound",
+      "original_name": "R256.Actual.sparse_next_prebound"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 142,
+      "local_line": 146,
+      "name": "R256.Actual.discreteIntervalLux_measurable_at",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_measurable_at",
+      "original_name": "R256.Actual.discreteIntervalLux_measurable_at"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 144,
+      "local_line": 148,
+      "name": "R256.Actual.sparseCrossing_measurable_at",
+      "original": "#print axioms R256.Actual.sparseCrossing_measurable_at",
+      "original_name": "R256.Actual.sparseCrossing_measurable_at"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 146,
+      "local_line": 150,
+      "name": "R256.Actual.sparseNext_isStoppingTime",
+      "original": "#print axioms R256.Actual.sparseNext_isStoppingTime",
+      "original_name": "R256.Actual.sparseNext_isStoppingTime"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 148,
+      "local_line": 152,
+      "name": "R256.Actual.sparseStop_isStoppingTime",
+      "original": "#print axioms R256.Actual.sparseStop_isStoppingTime",
+      "original_name": "R256.Actual.sparseStop_isStoppingTime"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 150,
+      "local_line": 154,
+      "name": "R256.Actual.actual_sparseDomination_path",
+      "original": "#print axioms R256.Actual.actual_sparseDomination_path",
+      "original_name": "R256.Actual.actual_sparseDomination_path"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 152,
+      "local_line": 156,
+      "name": "R256.Actual.actual_variationLux_eq_iSup_interval",
+      "original": "#print axioms R256.Actual.actual_variationLux_eq_iSup_interval",
+      "original_name": "R256.Actual.actual_variationLux_eq_iSup_interval"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 154,
+      "local_line": 158,
+      "name": "R256.Actual.sparseActive_succ_subset",
+      "original": "#print axioms R256.Actual.sparseActive_succ_subset",
+      "original_name": "R256.Actual.sparseActive_succ_subset"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 156,
+      "local_line": 160,
+      "name": "R256.Actual.sparseActive_antitone",
+      "original": "#print axioms R256.Actual.sparseActive_antitone",
+      "original_name": "R256.Actual.sparseActive_antitone"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 158,
+      "local_line": 162,
+      "name": "R256.Actual.sparseGood_pairwiseDisjoint",
+      "original": "#print axioms R256.Actual.sparseGood_pairwiseDisjoint",
+      "original_name": "R256.Actual.sparseGood_pairwiseDisjoint"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 160,
+      "local_line": 164,
+      "name": "R256.Actual.sparse_random_conditional_budget",
+      "original": "#print axioms R256.Actual.sparse_random_conditional_budget",
+      "original_name": "R256.Actual.sparse_random_conditional_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 162,
+      "local_line": 166,
+      "name": "R256.Actual.sparse_good_conditional_budget",
+      "original": "#print axioms R256.Actual.sparse_good_conditional_budget",
+      "original_name": "R256.Actual.sparse_good_conditional_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 164,
+      "local_line": 168,
+      "name": "R256.Actual.actual_doob_condExp_weak",
+      "original": "#print axioms R256.Actual.actual_doob_condExp_weak",
+      "original_name": "R256.Actual.actual_doob_condExp_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 166,
+      "local_line": 170,
+      "name": "R256.Actual.discreteIntervalLux_congr_on",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_congr_on",
+      "original_name": "R256.Actual.discreteIntervalLux_congr_on"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 168,
+      "local_line": 172,
+      "name": "R256.Actual.discreteIntervalLux_le_all",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_le_all",
+      "original_name": "R256.Actual.discreteIntervalLux_le_all"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 170,
+      "local_line": 174,
+      "name": "R256.Actual.actual_sparse_local_bin",
+      "original": "#print axioms R256.Actual.actual_sparse_local_bin",
+      "original_name": "R256.Actual.actual_sparse_local_bin"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 172,
+      "local_line": 176,
+      "name": "R256.Actual.actual_sparse_local_weak",
+      "original": "#print axioms R256.Actual.actual_sparse_local_weak",
+      "original_name": "R256.Actual.actual_sparse_local_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 174,
+      "local_line": 178,
+      "name": "R256.Actual.actual_condExp_clm",
+      "original": "#print axioms R256.Actual.actual_condExp_clm",
+      "original_name": "R256.Actual.actual_condExp_clm"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 176,
+      "local_line": 180,
+      "name": "R256.Actual.actual_hilbert_condExp_norm_le",
+      "original": "#print axioms R256.Actual.actual_hilbert_condExp_norm_le",
+      "original_name": "R256.Actual.actual_hilbert_condExp_norm_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 178,
+      "local_line": 182,
+      "name": "R256.Actual.actual_condExp_norm_zero_future",
+      "original": "#print axioms R256.Actual.actual_condExp_norm_zero_future",
+      "original_name": "R256.Actual.actual_condExp_norm_zero_future"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 180,
+      "local_line": 184,
+      "name": "R256.Actual.actual_sparseDomination_condExp",
+      "original": "#print axioms R256.Actual.actual_sparseDomination_condExp",
+      "original_name": "R256.Actual.actual_sparseDomination_condExp"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 182,
+      "local_line": 186,
+      "name": "R256.Actual.actual_sparseGood_condExp",
+      "original": "#print axioms R256.Actual.actual_sparseGood_condExp",
+      "original_name": "R256.Actual.actual_sparseGood_condExp"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 184,
+      "local_line": 188,
+      "name": "R256.Actual.actual_condExp_density_prod",
+      "original": "#print axioms R256.Actual.actual_condExp_density_prod",
+      "original_name": "R256.Actual.actual_condExp_density_prod"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 186,
+      "local_line": 190,
+      "name": "R256.Actual.actual_convexOn_negative_rpow",
+      "original": "#print axioms R256.Actual.actual_convexOn_negative_rpow",
+      "original_name": "R256.Actual.actual_convexOn_negative_rpow"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 188,
+      "local_line": 192,
+      "name": "R256.Actual.actual_negative_rpow_tangent",
+      "original": "#print axioms R256.Actual.actual_negative_rpow_tangent",
+      "original_name": "R256.Actual.actual_negative_rpow_tangent"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 190,
+      "local_line": 194,
+      "name": "R256.Actual.actual_condExp_masked_negpow",
+      "original": "#print axioms R256.Actual.actual_condExp_masked_negpow",
+      "original_name": "R256.Actual.actual_condExp_masked_negpow"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 192,
+      "local_line": 196,
+      "name": "R256.Actual.actual_condExp_masked_pos",
+      "original": "#print axioms R256.Actual.actual_condExp_masked_pos",
+      "original_name": "R256.Actual.actual_condExp_masked_pos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 194,
+      "local_line": 198,
+      "name": "R256.Actual.actual_sparse_negpow_half",
+      "original": "#print axioms R256.Actual.actual_sparse_negpow_half",
+      "original_name": "R256.Actual.actual_sparse_negpow_half"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 196,
+      "local_line": 200,
+      "name": "R256.Actual.actual_condExp_half_of_budget",
+      "original": "#print axioms R256.Actual.actual_condExp_half_of_budget",
+      "original_name": "R256.Actual.actual_condExp_half_of_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 198,
+      "local_line": 202,
+      "name": "R256.Actual.actual_weighted_condExp_bdd",
+      "original": "#print axioms R256.Actual.actual_weighted_condExp_bdd",
+      "original_name": "R256.Actual.actual_weighted_condExp_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 200,
+      "local_line": 204,
+      "name": "R256.Actual.actual_sparse_weighted_node",
+      "original": "#print axioms R256.Actual.actual_sparse_weighted_node",
+      "original_name": "R256.Actual.actual_sparse_weighted_node"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 202,
+      "local_line": 206,
+      "name": "R256.Actual.actualDoobMax_nonneg",
+      "original": "#print axioms R256.Actual.actualDoobMax_nonneg",
+      "original_name": "R256.Actual.actualDoobMax_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 204,
+      "local_line": 208,
+      "name": "R256.Actual.actualDoobMax_measurable",
+      "original": "#print axioms R256.Actual.actualDoobMax_measurable",
+      "original_name": "R256.Actual.actualDoobMax_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 206,
+      "local_line": 210,
+      "name": "R256.Actual.actualDoobMax_ge",
+      "original": "#print axioms R256.Actual.actualDoobMax_ge",
+      "original_name": "R256.Actual.actualDoobMax_ge"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 208,
+      "local_line": 212,
+      "name": "R256.Actual.actualDoobMax_tail",
+      "original": "#print axioms R256.Actual.actualDoobMax_tail",
+      "original_name": "R256.Actual.actualDoobMax_tail"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 210,
+      "local_line": 214,
+      "name": "R256.Actual.actualDoobMax_trunc_weak",
+      "original": "#print axioms R256.Actual.actualDoobMax_trunc_weak",
+      "original_name": "R256.Actual.actualDoobMax_trunc_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 212,
+      "local_line": 216,
+      "name": "R256.Actual.actual_power_layercake",
+      "original": "#print axioms R256.Actual.actual_power_layercake",
+      "original_name": "R256.Actual.actual_power_layercake"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 214,
+      "local_line": 218,
+      "name": "R256.Actual.actual_doob_strong_rpow",
+      "original": "#print axioms R256.Actual.actual_doob_strong_rpow",
+      "original_name": "R256.Actual.actual_doob_strong_rpow"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 216,
+      "local_line": 220,
+      "name": "R256.Actual.actual_weighted_doob_holder",
+      "original": "#print axioms R256.Actual.actual_weighted_doob_holder",
+      "original_name": "R256.Actual.actual_weighted_doob_holder"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 218,
+      "local_line": 222,
+      "name": "R256.Actual.actual_condExp_nonneg_pullout",
+      "original": "#print axioms R256.Actual.actual_condExp_nonneg_pullout",
+      "original_name": "R256.Actual.actual_condExp_nonneg_pullout"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 220,
+      "local_line": 224,
+      "name": "R256.Actual.actual_sparse_node_pairing",
+      "original": "#print axioms R256.Actual.actual_sparse_node_pairing",
+      "original_name": "R256.Actual.actual_sparse_node_pairing"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 222,
+      "local_line": 226,
+      "name": "R256.Actual.actual_sparse_weighted_family_pge2",
+      "original": "#print axioms R256.Actual.actual_sparse_weighted_family_pge2",
+      "original_name": "R256.Actual.actual_sparse_weighted_family_pge2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 224,
+      "local_line": 228,
+      "name": "R256.Actual.actual_positive_Lp_from_pairing",
+      "original": "#print axioms R256.Actual.actual_positive_Lp_from_pairing",
+      "original_name": "R256.Actual.actual_positive_Lp_from_pairing"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 226,
+      "local_line": 230,
+      "name": "R256.Actual.actual_sigma_negative_power_integrable",
+      "original": "#print axioms R256.Actual.actual_sigma_negative_power_integrable",
+      "original_name": "R256.Actual.actual_sigma_negative_power_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 228,
+      "local_line": 232,
+      "name": "R256.Actual.actualSparseAveraging_measurable",
+      "original": "#print axioms R256.Actual.actualSparseAveraging_measurable",
+      "original_name": "R256.Actual.actualSparseAveraging_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 230,
+      "local_line": 234,
+      "name": "R256.Actual.actualSparseAveraging_nonneg_ae",
+      "original": "#print axioms R256.Actual.actualSparseAveraging_nonneg_ae",
+      "original_name": "R256.Actual.actualSparseAveraging_nonneg_ae"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 232,
+      "local_line": 236,
+      "name": "R256.Actual.actual_nonneg_weighted_pair",
+      "original": "#print axioms R256.Actual.actual_nonneg_weighted_pair",
+      "original_name": "R256.Actual.actual_nonneg_weighted_pair"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 234,
+      "local_line": 238,
+      "name": "R256.Actual.actual_sparse_weighted_norm_pge2_bounded",
+      "original": "#print axioms R256.Actual.actual_sparse_weighted_norm_pge2_bounded",
+      "original_name": "R256.Actual.actual_sparse_weighted_norm_pge2_bounded"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 236,
+      "local_line": 240,
+      "name": "R256.Actual.actual_sparse_pairing_sum",
+      "original": "#print axioms R256.Actual.actual_sparse_pairing_sum",
+      "original_name": "R256.Actual.actual_sparse_pairing_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 238,
+      "local_line": 242,
+      "name": "R256.Actual.actual_sparse_pairing_symm",
+      "original": "#print axioms R256.Actual.actual_sparse_pairing_symm",
+      "original_name": "R256.Actual.actual_sparse_pairing_symm"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 240,
+      "local_line": 244,
+      "name": "R256.Actual.actual_dual_power_weight",
+      "original": "#print axioms R256.Actual.actual_dual_power_weight",
+      "original_name": "R256.Actual.actual_dual_power_weight"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 242,
+      "local_line": 246,
+      "name": "R256.Actual.actual_Ap_dual_receiver",
+      "original": "#print axioms R256.Actual.actual_Ap_dual_receiver",
+      "original_name": "R256.Actual.actual_Ap_dual_receiver"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 244,
+      "local_line": 248,
+      "name": "R256.Actual.actual_sparse_weighted_norm_plt2_bounded",
+      "original": "#print axioms R256.Actual.actual_sparse_weighted_norm_plt2_bounded",
+      "original_name": "R256.Actual.actual_sparse_weighted_norm_plt2_bounded"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 246,
+      "local_line": 250,
+      "name": "R256.Actual.actual_condExp_pos_mono_limit",
+      "original": "#print axioms R256.Actual.actual_condExp_pos_mono_limit",
+      "original_name": "R256.Actual.actual_condExp_pos_mono_limit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 248,
+      "local_line": 252,
+      "name": "R256.Actual.actual_sparseAveraging_mono_limit",
+      "original": "#print axioms R256.Actual.actual_sparseAveraging_mono_limit",
+      "original_name": "R256.Actual.actual_sparseAveraging_mono_limit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 250,
+      "local_line": 254,
+      "name": "R256.Actual.actual_ennreal_rpow_iSup_pos",
+      "original": "#print axioms R256.Actual.actual_ennreal_rpow_iSup_pos",
+      "original_name": "R256.Actual.actual_ennreal_rpow_iSup_pos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 252,
+      "local_line": 256,
+      "name": "R256.Actual.actual_sparseAveraging_moment_limit",
+      "original": "#print axioms R256.Actual.actual_sparseAveraging_moment_limit",
+      "original_name": "R256.Actual.actual_sparseAveraging_moment_limit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 254,
+      "local_line": 258,
+      "name": "R256.Actual.actual_sparse_relative_trunc_extend",
+      "original": "#print axioms R256.Actual.actual_sparse_relative_trunc_extend",
+      "original_name": "R256.Actual.actual_sparse_relative_trunc_extend"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 256,
+      "local_line": 260,
+      "name": "R256.Actual.actual_sparse_weighted_norm_finite",
+      "original": "#print axioms R256.Actual.actual_sparse_weighted_norm_finite",
+      "original_name": "R256.Actual.actual_sparse_weighted_norm_finite"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 258,
+      "local_line": 262,
+      "name": "R256.Actual.actual_positiveCondExp_finite_eq",
+      "original": "#print axioms R256.Actual.actual_positiveCondExp_finite_eq",
+      "original_name": "R256.Actual.actual_positiveCondExp_finite_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 260,
+      "local_line": 264,
+      "name": "R256.Actual.actual_dualWeight_finite_eq",
+      "original": "#print axioms R256.Actual.actual_dualWeight_finite_eq",
+      "original_name": "R256.Actual.actual_dualWeight_finite_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 262,
+      "local_line": 266,
+      "name": "R256.Actual.actual_Ap_finite_conditional",
+      "original": "#print axioms R256.Actual.actual_Ap_finite_conditional",
+      "original_name": "R256.Actual.actual_Ap_finite_conditional"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 264,
+      "local_line": 268,
+      "name": "R256.Actual.actual_relative_weight_moment",
+      "original": "#print axioms R256.Actual.actual_relative_weight_moment",
+      "original_name": "R256.Actual.actual_relative_weight_moment"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 266,
+      "local_line": 270,
+      "name": "R256.Actual.actual_nonneg_integrable_of_moment",
+      "original": "#print axioms R256.Actual.actual_nonneg_integrable_of_moment",
+      "original_name": "R256.Actual.actual_nonneg_integrable_of_moment"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 268,
+      "local_line": 272,
+      "name": "R256.Actual.actual_sparse_weighted_norm_physical",
+      "original": "#print axioms R256.Actual.actual_sparse_weighted_norm_physical",
+      "original_name": "R256.Actual.actual_sparse_weighted_norm_physical"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 270,
+      "local_line": 274,
+      "name": "R256.Actual.sparseLabelA_subset_active",
+      "original": "#print axioms R256.Actual.sparseLabelA_subset_active",
+      "original_name": "R256.Actual.sparseLabelA_subset_active"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 272,
+      "local_line": 276,
+      "name": "R256.Actual.sparseLabelE_pairwiseDisjoint",
+      "original": "#print axioms R256.Actual.sparseLabelE_pairwiseDisjoint",
+      "original_name": "R256.Actual.sparseLabelE_pairwiseDisjoint"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 274,
+      "local_line": 278,
+      "name": "R256.Actual.sparseLabelA_measurable",
+      "original": "#print axioms R256.Actual.sparseLabelA_measurable",
+      "original_name": "R256.Actual.sparseLabelA_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 276,
+      "local_line": 280,
+      "name": "R256.Actual.sparseLabelE_measurable",
+      "original": "#print axioms R256.Actual.sparseLabelE_measurable",
+      "original_name": "R256.Actual.sparseLabelE_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 278,
+      "local_line": 282,
+      "name": "R256.Actual.sparseLabel_half_budget",
+      "original": "#print axioms R256.Actual.sparseLabel_half_budget",
+      "original_name": "R256.Actual.sparseLabel_half_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 280,
+      "local_line": 284,
+      "name": "R256.Actual.actual_sparse_label_sum",
+      "original": "#print axioms R256.Actual.actual_sparse_label_sum",
+      "original_name": "R256.Actual.actual_sparse_label_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 282,
+      "local_line": 286,
+      "name": "R256.Actual.actual_weightedCritical_finite",
+      "original": "#print axioms R256.Actual.actual_weightedCritical_finite",
+      "original_name": "R256.Actual.actual_weightedCritical_finite"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 284,
+      "local_line": 288,
+      "name": "R256.Actual.actual_weightedCritical_all_horizons",
+      "original": "#print axioms R256.Actual.actual_weightedCritical_all_horizons",
+      "original_name": "R256.Actual.actual_weightedCritical_all_horizons"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 286,
+      "local_line": 290,
+      "name": "R256.Actual.actual_positiveCondExp_strict_pos",
+      "original": "#print axioms R256.Actual.actual_positiveCondExp_strict_pos",
+      "original_name": "R256.Actual.actual_positiveCondExp_strict_pos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 288,
+      "local_line": 292,
+      "name": "R256.Actual.actual_Ap_finite_means",
+      "original": "#print axioms R256.Actual.actual_Ap_finite_means",
+      "original_name": "R256.Actual.actual_Ap_finite_means"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 290,
+      "local_line": 294,
+      "name": "R256.Actual.actualWeightGate_measurable",
+      "original": "#print axioms R256.Actual.actualWeightGate_measurable",
+      "original_name": "R256.Actual.actualWeightGate_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 292,
+      "local_line": 296,
+      "name": "R256.Actual.actualWeightGate_mono",
+      "original": "#print axioms R256.Actual.actualWeightGate_mono",
+      "original_name": "R256.Actual.actualWeightGate_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 294,
+      "local_line": 298,
+      "name": "R256.Actual.actualWeightGate_ae_cover",
+      "original": "#print axioms R256.Actual.actualWeightGate_ae_cover",
+      "original_name": "R256.Actual.actualWeightGate_ae_cover"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 296,
+      "local_line": 300,
+      "name": "R256.Actual.actual_integrable_weight_on_gate",
+      "original": "#print axioms R256.Actual.actual_integrable_weight_on_gate",
+      "original_name": "R256.Actual.actual_integrable_weight_on_gate"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 298,
+      "local_line": 302,
+      "name": "R256.Actual.actual_positiveCondExp_restrict",
+      "original": "#print axioms R256.Actual.actual_positiveCondExp_restrict",
+      "original_name": "R256.Actual.actual_positiveCondExp_restrict"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 300,
+      "local_line": 304,
+      "name": "R256.Actual.actual_Ap_restrict_le",
+      "original": "#print axioms R256.Actual.actual_Ap_restrict_le",
+      "original_name": "R256.Actual.actual_Ap_restrict_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 302,
+      "local_line": 306,
+      "name": "R256.Actual.actualWeightGateIndex_le",
+      "original": "#print axioms R256.Actual.actualWeightGateIndex_le",
+      "original_name": "R256.Actual.actualWeightGateIndex_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 304,
+      "local_line": 308,
+      "name": "R256.Actual.actualWeightGateIndex_mem",
+      "original": "#print axioms R256.Actual.actualWeightGateIndex_mem",
+      "original_name": "R256.Actual.actualWeightGateIndex_mem"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 306,
+      "local_line": 310,
+      "name": "R256.Actual.actualWeightGateIndex_measurable",
+      "original": "#print axioms R256.Actual.actualWeightGateIndex_measurable",
+      "original_name": "R256.Actual.actualWeightGateIndex_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 308,
+      "local_line": 312,
+      "name": "R256.Actual.measurable_select_nat_value",
+      "original": "#print axioms R256.Actual.measurable_select_nat_value",
+      "original_name": "R256.Actual.measurable_select_nat_value"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 310,
+      "local_line": 314,
+      "name": "R256.Actual.actualLocalCondExp_measurable",
+      "original": "#print axioms R256.Actual.actualLocalCondExp_measurable",
+      "original_name": "R256.Actual.actualLocalCondExp_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 312,
+      "local_line": 316,
+      "name": "R256.Actual.actualLocalCondExp_agrees_gate",
+      "original": "#print axioms R256.Actual.actualLocalCondExp_agrees_gate",
+      "original_name": "R256.Actual.actualLocalCondExp_agrees_gate"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 314,
+      "local_line": 318,
+      "name": "R256.Actual.actual_hilbert_integrable_of_weightMoment",
+      "original": "#print axioms R256.Actual.actual_hilbert_integrable_of_weightMoment",
+      "original_name": "R256.Actual.actual_hilbert_integrable_of_weightMoment"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 316,
+      "local_line": 320,
+      "name": "R256.Actual.actual_weightedCritical_generalWeights",
+      "original": "#print axioms R256.Actual.actual_weightedCritical_generalWeights",
+      "original_name": "R256.Actual.actual_weightedCritical_generalWeights"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 318,
+      "local_line": 322,
+      "name": "R256.Actual.actual_weightedR_generalWeights",
+      "original": "#print axioms R256.Actual.actual_weightedR_generalWeights",
+      "original_name": "R256.Actual.actual_weightedR_generalWeights"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 320,
+      "local_line": 324,
+      "name": "R256.Actual.actualLocalCondExp_agrees_global",
+      "original": "#print axioms R256.Actual.actualLocalCondExp_agrees_global",
+      "original_name": "R256.Actual.actualLocalCondExp_agrees_global"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 322,
+      "local_line": 326,
+      "name": "R256.Actual.discreteIntervalLux_add_paths",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_add_paths",
+      "original_name": "R256.Actual.discreteIntervalLux_add_paths"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 324,
+      "local_line": 328,
+      "name": "R256.Actual.discreteIntervalLux_translate",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_translate",
+      "original_name": "R256.Actual.discreteIntervalLux_translate"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 326,
+      "local_line": 330,
+      "name": "R256.Actual.discreteIntervalLux_le_totalVariation",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_le_totalVariation",
+      "original_name": "R256.Actual.discreteIntervalLux_le_totalVariation"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 328,
+      "local_line": 332,
+      "name": "R256.Actual.gundyGood_measurable",
+      "original": "#print axioms R256.Actual.gundyGood_measurable",
+      "original_name": "R256.Actual.gundyGood_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 330,
+      "local_line": 334,
+      "name": "R256.Actual.gundyGood_antitone",
+      "original": "#print axioms R256.Actual.gundyGood_antitone",
+      "original_name": "R256.Actual.gundyGood_antitone"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 332,
+      "local_line": 336,
+      "name": "R256.Actual.gundyCross_measurable",
+      "original": "#print axioms R256.Actual.gundyCross_measurable",
+      "original_name": "R256.Actual.gundyCross_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 334,
+      "local_line": 338,
+      "name": "R256.Actual.gundyCross_pairwiseDisjoint",
+      "original": "#print axioms R256.Actual.gundyCross_pairwiseDisjoint",
+      "original_name": "R256.Actual.gundyCross_pairwiseDisjoint"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 336,
+      "local_line": 340,
+      "name": "R256.Actual.gundyCross_subset_bad",
+      "original": "#print axioms R256.Actual.gundyCross_subset_bad",
+      "original_name": "R256.Actual.gundyCross_subset_bad"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 338,
+      "local_line": 342,
+      "name": "R256.Actual.gundyBad_weak",
+      "original": "#print axioms R256.Actual.gundyBad_weak",
+      "original_name": "R256.Actual.gundyBad_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 340,
+      "local_line": 344,
+      "name": "R256.Actual.gundyBad_real_measure",
+      "original": "#print axioms R256.Actual.gundyBad_real_measure",
+      "original_name": "R256.Actual.gundyBad_real_measure"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 342,
+      "local_line": 346,
+      "name": "R256.Actual.gundyCross_jump_budget",
+      "original": "#print axioms R256.Actual.gundyCross_jump_budget",
+      "original_name": "R256.Actual.gundyCross_jump_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 344,
+      "local_line": 348,
+      "name": "R256.Actual.actual_inner_integrable_bdd",
+      "original": "#print axioms R256.Actual.actual_inner_integrable_bdd",
+      "original_name": "R256.Actual.actual_inner_integrable_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 346,
+      "local_line": 350,
+      "name": "R256.Actual.actual_condExp_integral_inner_simple",
+      "original": "#print axioms R256.Actual.actual_condExp_integral_inner_simple",
+      "original_name": "R256.Actual.actual_condExp_integral_inner_simple"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 348,
+      "local_line": 352,
+      "name": "R256.Actual.actual_condExp_integral_inner_bdd",
+      "original": "#print axioms R256.Actual.actual_condExp_integral_inner_bdd",
+      "original_name": "R256.Actual.actual_condExp_integral_inner_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 350,
+      "local_line": 354,
+      "name": "R256.Actual.gundyDiff_integrable",
+      "original": "#print axioms R256.Actual.gundyDiff_integrable",
+      "original_name": "R256.Actual.gundyDiff_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 352,
+      "local_line": 356,
+      "name": "R256.Actual.gundyDiff_condExp_zero",
+      "original": "#print axioms R256.Actual.gundyDiff_condExp_zero",
+      "original_name": "R256.Actual.gundyDiff_condExp_zero"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 354,
+      "local_line": 358,
+      "name": "R256.Actual.gundyClipped_integrable",
+      "original": "#print axioms R256.Actual.gundyClipped_integrable",
+      "original_name": "R256.Actual.gundyClipped_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 356,
+      "local_line": 360,
+      "name": "R256.Actual.gundyClipped_stronglyMeasurable",
+      "original": "#print axioms R256.Actual.gundyClipped_stronglyMeasurable",
+      "original_name": "R256.Actual.gundyClipped_stronglyMeasurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 358,
+      "local_line": 362,
+      "name": "R256.Actual.gundyClipped_ae_bdd",
+      "original": "#print axioms R256.Actual.gundyClipped_ae_bdd",
+      "original_name": "R256.Actual.gundyClipped_ae_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 360,
+      "local_line": 364,
+      "name": "R256.Actual.gundyComp_ae_bdd",
+      "original": "#print axioms R256.Actual.gundyComp_ae_bdd",
+      "original_name": "R256.Actual.gundyComp_ae_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 362,
+      "local_line": 366,
+      "name": "R256.Actual.gundyGoodInc_condExp_zero",
+      "original": "#print axioms R256.Actual.gundyGoodInc_condExp_zero",
+      "original_name": "R256.Actual.gundyGoodInc_condExp_zero"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 364,
+      "local_line": 368,
+      "name": "R256.Actual.gundyGoodInc_integrable",
+      "original": "#print axioms R256.Actual.gundyGoodInc_integrable",
+      "original_name": "R256.Actual.gundyGoodInc_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 366,
+      "local_line": 370,
+      "name": "R256.Actual.gundyGoodInc_stronglyMeasurable",
+      "original": "#print axioms R256.Actual.gundyGoodInc_stronglyMeasurable",
+      "original_name": "R256.Actual.gundyGoodInc_stronglyMeasurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 368,
+      "local_line": 372,
+      "name": "R256.Actual.gundyGoodInc_ae_bdd",
+      "original": "#print axioms R256.Actual.gundyGoodInc_ae_bdd",
+      "original_name": "R256.Actual.gundyGoodInc_ae_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 370,
+      "local_line": 374,
+      "name": "R256.Actual.gundyComp_eq_neg_cross",
+      "original": "#print axioms R256.Actual.gundyComp_eq_neg_cross",
+      "original_name": "R256.Actual.gundyComp_eq_neg_cross"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 372,
+      "local_line": 376,
+      "name": "R256.Actual.gundyComp_L1_budget",
+      "original": "#print axioms R256.Actual.gundyComp_L1_budget",
+      "original_name": "R256.Actual.gundyComp_L1_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 374,
+      "local_line": 378,
+      "name": "R256.Actual.actual_sq_integrable_bdd",
+      "original": "#print axioms R256.Actual.actual_sq_integrable_bdd",
+      "original_name": "R256.Actual.actual_sq_integrable_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 376,
+      "local_line": 380,
+      "name": "R256.Actual.gundyBoundedValue_stronglyMeasurable",
+      "original": "#print axioms R256.Actual.gundyBoundedValue_stronglyMeasurable",
+      "original_name": "R256.Actual.gundyBoundedValue_stronglyMeasurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 378,
+      "local_line": 382,
+      "name": "R256.Actual.gundyBoundedValue_ae_bdd",
+      "original": "#print axioms R256.Actual.gundyBoundedValue_ae_bdd",
+      "original_name": "R256.Actual.gundyBoundedValue_ae_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 380,
+      "local_line": 384,
+      "name": "R256.Actual.gundyClipped_energy_step",
+      "original": "#print axioms R256.Actual.gundyClipped_energy_step",
+      "original_name": "R256.Actual.gundyClipped_energy_step"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 382,
+      "local_line": 386,
+      "name": "R256.Actual.gundyComp_corrected_energy",
+      "original": "#print axioms R256.Actual.gundyComp_corrected_energy",
+      "original_name": "R256.Actual.gundyComp_corrected_energy"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 384,
+      "local_line": 388,
+      "name": "R256.Actual.actual_gundy_good_energy",
+      "original": "#print axioms R256.Actual.actual_gundy_good_energy",
+      "original_name": "R256.Actual.actual_gundy_good_energy"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 386,
+      "local_line": 390,
+      "name": "R256.Actual.gundyGoodPath_integrable",
+      "original": "#print axioms R256.Actual.gundyGoodPath_integrable",
+      "original_name": "R256.Actual.gundyGoodPath_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 388,
+      "local_line": 392,
+      "name": "R256.Actual.gundyGoodPath_stronglyMeasurable",
+      "original": "#print axioms R256.Actual.gundyGoodPath_stronglyMeasurable",
+      "original_name": "R256.Actual.gundyGoodPath_stronglyMeasurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 390,
+      "local_line": 394,
+      "name": "R256.Actual.gundyGoodPath_ae_bdd",
+      "original": "#print axioms R256.Actual.gundyGoodPath_ae_bdd",
+      "original_name": "R256.Actual.gundyGoodPath_ae_bdd"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 392,
+      "local_line": 396,
+      "name": "R256.Actual.gundyGoodPath_energy_identity",
+      "original": "#print axioms R256.Actual.gundyGoodPath_energy_identity",
+      "original_name": "R256.Actual.gundyGoodPath_energy_identity"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 394,
+      "local_line": 398,
+      "name": "R256.Actual.gundyGoodPath_condExp_terminal",
+      "original": "#print axioms R256.Actual.gundyGoodPath_condExp_terminal",
+      "original_name": "R256.Actual.gundyGoodPath_condExp_terminal"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 396,
+      "local_line": 400,
+      "name": "R256.Actual.gundyPath_identity_good",
+      "original": "#print axioms R256.Actual.gundyPath_identity_good",
+      "original_name": "R256.Actual.gundyPath_identity_good"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 398,
+      "local_line": 402,
+      "name": "R256.Actual.gundyPath_variation_good",
+      "original": "#print axioms R256.Actual.gundyPath_variation_good",
+      "original_name": "R256.Actual.gundyPath_variation_good"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 400,
+      "local_line": 404,
+      "name": "R256.Actual.actual_gundy_weak_finite",
+      "original": "#print axioms R256.Actual.actual_gundy_weak_finite",
+      "original_name": "R256.Actual.actual_gundy_weak_finite"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 402,
+      "local_line": 406,
+      "name": "R256.Actual.actual_gundy_weak_all",
+      "original": "#print axioms R256.Actual.actual_gundy_weak_all",
+      "original_name": "R256.Actual.actual_gundy_weak_all"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 404,
+      "local_line": 408,
+      "name": "R256.Actual.actual_weightedCritical_generalWeights_from_strong2",
+      "original": "#print axioms R256.Actual.actual_weightedCritical_generalWeights_from_strong2",
+      "original_name": "R256.Actual.actual_weightedCritical_generalWeights_from_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 406,
+      "local_line": 410,
+      "name": "R256.Actual.actual_weightedR_generalWeights_from_strong2",
+      "original": "#print axioms R256.Actual.actual_weightedR_generalWeights_from_strong2",
+      "original_name": "R256.Actual.actual_weightedR_generalWeights_from_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 408,
+      "local_line": 412,
+      "name": "R256.Actual.actual_cosh_sqrt_convex",
+      "original": "#print axioms R256.Actual.actual_cosh_sqrt_convex",
+      "original_name": "R256.Actual.actual_cosh_sqrt_convex"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 410,
+      "local_line": 414,
+      "name": "R256.Actual.actual_hilbert_cosh_binary_one",
+      "original": "#print axioms R256.Actual.actual_hilbert_cosh_binary_one",
+      "original_name": "R256.Actual.actual_hilbert_cosh_binary_one"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 412,
+      "local_line": 416,
+      "name": "R256.Actual.actual_hilbert_cosh_binary",
+      "original": "#print axioms R256.Actual.actual_hilbert_cosh_binary",
+      "original_name": "R256.Actual.actual_hilbert_cosh_binary"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 414,
+      "local_line": 418,
+      "name": "R256.Actual.binaryAverage_const",
+      "original": "#print axioms R256.Actual.binaryAverage_const",
+      "original_name": "R256.Actual.binaryAverage_const"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 416,
+      "local_line": 420,
+      "name": "R256.Actual.binaryAverage_congr",
+      "original": "#print axioms R256.Actual.binaryAverage_congr",
+      "original_name": "R256.Actual.binaryAverage_congr"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 418,
+      "local_line": 422,
+      "name": "R256.Actual.binaryAverage_mono",
+      "original": "#print axioms R256.Actual.binaryAverage_mono",
+      "original_name": "R256.Actual.binaryAverage_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 420,
+      "local_line": 424,
+      "name": "R256.Actual.binaryProbability_nonneg",
+      "original": "#print axioms R256.Actual.binaryProbability_nonneg",
+      "original_name": "R256.Actual.binaryProbability_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 422,
+      "local_line": 426,
+      "name": "R256.Actual.binaryProbability_le_one",
+      "original": "#print axioms R256.Actual.binaryProbability_le_one",
+      "original_name": "R256.Actual.binaryProbability_le_one"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 424,
+      "local_line": 428,
+      "name": "R256.Actual.binaryProbability_congr",
+      "original": "#print axioms R256.Actual.binaryProbability_congr",
+      "original_name": "R256.Actual.binaryProbability_congr"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 426,
+      "local_line": 430,
+      "name": "R256.Actual.binaryProbability_const",
+      "original": "#print axioms R256.Actual.binaryProbability_const",
+      "original_name": "R256.Actual.binaryProbability_const"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 428,
+      "local_line": 432,
+      "name": "R256.Actual.binaryProbability_succ",
+      "original": "#print axioms R256.Actual.binaryProbability_succ",
+      "original_name": "R256.Actual.binaryProbability_succ"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 430,
+      "local_line": 434,
+      "name": "R256.Actual.binaryEnergy_nonneg",
+      "original": "#print axioms R256.Actual.binaryEnergy_nonneg",
+      "original_name": "R256.Actual.binaryEnergy_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 432,
+      "local_line": 436,
+      "name": "R256.Actual.binaryHits_iff",
+      "original": "#print axioms R256.Actual.binaryHits_iff",
+      "original_name": "R256.Actual.binaryHits_iff"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 434,
+      "local_line": 438,
+      "name": "R256.Actual.binaryHitsProbability_of_hit",
+      "original": "#print axioms R256.Actual.binaryHitsProbability_of_hit",
+      "original_name": "R256.Actual.binaryHitsProbability_of_hit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 436,
+      "local_line": 440,
+      "name": "R256.Actual.binaryHitsProbability_zero",
+      "original": "#print axioms R256.Actual.binaryHitsProbability_zero",
+      "original_name": "R256.Actual.binaryHitsProbability_zero"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 438,
+      "local_line": 442,
+      "name": "R256.Actual.binaryHitsProbability_succ_of_budget",
+      "original": "#print axioms R256.Actual.binaryHitsProbability_succ_of_budget",
+      "original_name": "R256.Actual.binaryHitsProbability_succ_of_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 440,
+      "local_line": 444,
+      "name": "R256.Actual.binaryHitsProbability_succ_over_budget",
+      "original": "#print axioms R256.Actual.binaryHitsProbability_succ_over_budget",
+      "original_name": "R256.Actual.binaryHitsProbability_succ_over_budget"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 442,
+      "local_line": 446,
+      "name": "R256.Actual.actual_binary_cosh_hitting",
+      "original": "#print axioms R256.Actual.actual_binary_cosh_hitting",
+      "original_name": "R256.Actual.actual_binary_cosh_hitting"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 444,
+      "local_line": 448,
+      "name": "R256.Actual.actual_binary_clock_tail",
+      "original": "#print axioms R256.Actual.actual_binary_clock_tail",
+      "original_name": "R256.Actual.actual_binary_clock_tail"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 446,
+      "local_line": 450,
+      "name": "R256.Actual.binaryStep_norm",
+      "original": "#print axioms R256.Actual.binaryStep_norm",
+      "original_name": "R256.Actual.binaryStep_norm"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 448,
+      "local_line": 452,
+      "name": "R256.Actual.binaryWalk_translate",
+      "original": "#print axioms R256.Actual.binaryWalk_translate",
+      "original_name": "R256.Actual.binaryWalk_translate"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 450,
+      "local_line": 454,
+      "name": "R256.Actual.binaryClockClip_nonpos",
+      "original": "#print axioms R256.Actual.binaryClockClip_nonpos",
+      "original_name": "R256.Actual.binaryClockClip_nonpos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 452,
+      "local_line": 456,
+      "name": "R256.Actual.binaryClockClip_before",
+      "original": "#print axioms R256.Actual.binaryClockClip_before",
+      "original_name": "R256.Actual.binaryClockClip_before"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 454,
+      "local_line": 458,
+      "name": "R256.Actual.binaryClockClip_after",
+      "original": "#print axioms R256.Actual.binaryClockClip_after",
+      "original_name": "R256.Actual.binaryClockClip_after"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 456,
+      "local_line": 460,
+      "name": "R256.Actual.binaryInterp_continuous",
+      "original": "#print axioms R256.Actual.binaryInterp_continuous",
+      "original_name": "R256.Actual.binaryInterp_continuous"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 458,
+      "local_line": 462,
+      "name": "R256.Actual.binaryInterp_nonpos",
+      "original": "#print axioms R256.Actual.binaryInterp_nonpos",
+      "original_name": "R256.Actual.binaryInterp_nonpos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 460,
+      "local_line": 464,
+      "name": "R256.Actual.binaryInterp_before",
+      "original": "#print axioms R256.Actual.binaryInterp_before",
+      "original_name": "R256.Actual.binaryInterp_before"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 462,
+      "local_line": 466,
+      "name": "R256.Actual.binaryInterp_after",
+      "original": "#print axioms R256.Actual.binaryInterp_after",
+      "original_name": "R256.Actual.binaryInterp_after"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 464,
+      "local_line": 468,
+      "name": "R256.Actual.binaryInterp_endpoint",
+      "original": "#print axioms R256.Actual.binaryInterp_endpoint",
+      "original_name": "R256.Actual.binaryInterp_endpoint"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 466,
+      "local_line": 470,
+      "name": "R256.Actual.binaryInterp_short_first_dist",
+      "original": "#print axioms R256.Actual.binaryInterp_short_first_dist",
+      "original_name": "R256.Actual.binaryInterp_short_first_dist"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 468,
+      "local_line": 472,
+      "name": "R256.Actual.binaryInterp_prefix_approx",
+      "original": "#print axioms R256.Actual.binaryInterp_prefix_approx",
+      "original_name": "R256.Actual.binaryInterp_prefix_approx"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 470,
+      "local_line": 474,
+      "name": "R256.Actual.binaryProbability_mono",
+      "original": "#print axioms R256.Actual.binaryProbability_mono",
+      "original_name": "R256.Actual.binaryProbability_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 472,
+      "local_line": 476,
+      "name": "R256.Actual.binaryWindowEvent_shift",
+      "original": "#print axioms R256.Actual.binaryWindowEvent_shift",
+      "original_name": "R256.Actual.binaryWindowEvent_shift"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 474,
+      "local_line": 478,
+      "name": "R256.Actual.binaryWindowEvent_boundary_to_hit",
+      "original": "#print axioms R256.Actual.binaryWindowEvent_boundary_to_hit",
+      "original_name": "R256.Actual.binaryWindowEvent_boundary_to_hit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 476,
+      "local_line": 480,
+      "name": "R256.Actual.actual_binary_window_tail_large",
+      "original": "#print axioms R256.Actual.actual_binary_window_tail_large",
+      "original_name": "R256.Actual.actual_binary_window_tail_large"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 478,
+      "local_line": 482,
+      "name": "R256.Actual.actual_binary_window_tail",
+      "original": "#print axioms R256.Actual.actual_binary_window_tail",
+      "original_name": "R256.Actual.actual_binary_window_tail"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 480,
+      "local_line": 484,
+      "name": "R256.Actual.binaryAverage_eq_sum",
+      "original": "#print axioms R256.Actual.binaryAverage_eq_sum",
+      "original_name": "R256.Actual.binaryAverage_eq_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 482,
+      "local_line": 486,
+      "name": "R256.Actual.binaryLeafMeasure_event",
+      "original": "#print axioms R256.Actual.binaryLeafMeasure_event",
+      "original_name": "R256.Actual.binaryLeafMeasure_event"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 484,
+      "local_line": 488,
+      "name": "R256.Actual.actual_binary_windowSq_tail",
+      "original": "#print axioms R256.Actual.actual_binary_windowSq_tail",
+      "original_name": "R256.Actual.actual_binary_windowSq_tail"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 486,
+      "local_line": 490,
+      "name": "R256.Actual.actual_binary_unit_window_L2",
+      "original": "#print axioms R256.Actual.actual_binary_unit_window_L2",
+      "original_name": "R256.Actual.actual_binary_unit_window_L2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 488,
+      "local_line": 492,
+      "name": "R256.Actual.binaryWalk_append",
+      "original": "#print axioms R256.Actual.binaryWalk_append",
+      "original_name": "R256.Actual.binaryWalk_append"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 490,
+      "local_line": 494,
+      "name": "R256.Actual.binaryEnergy_append",
+      "original": "#print axioms R256.Actual.binaryEnergy_append",
+      "original_name": "R256.Actual.binaryEnergy_append"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 492,
+      "local_line": 496,
+      "name": "R256.Actual.binaryEnergy_take_mono",
+      "original": "#print axioms R256.Actual.binaryEnergy_take_mono",
+      "original_name": "R256.Actual.binaryEnergy_take_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 494,
+      "local_line": 498,
+      "name": "R256.Actual.binaryEnergy_take_le",
+      "original": "#print axioms R256.Actual.binaryEnergy_take_le",
+      "original_name": "R256.Actual.binaryEnergy_take_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 496,
+      "local_line": 500,
+      "name": "R256.Actual.binaryPath_interp",
+      "original": "#print axioms R256.Actual.binaryPath_interp",
+      "original_name": "R256.Actual.binaryPath_interp"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 498,
+      "local_line": 502,
+      "name": "R256.Actual.binaryPath_prefix",
+      "original": "#print axioms R256.Actual.binaryPath_prefix",
+      "original_name": "R256.Actual.binaryPath_prefix"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 500,
+      "local_line": 504,
+      "name": "R256.Actual.binaryPath_suffix",
+      "original": "#print axioms R256.Actual.binaryPath_suffix",
+      "original_name": "R256.Actual.binaryPath_suffix"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 502,
+      "local_line": 506,
+      "name": "R256.Actual.binaryVariation_empty",
+      "original": "#print axioms R256.Actual.binaryVariation_empty",
+      "original_name": "R256.Actual.binaryVariation_empty"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 504,
+      "local_line": 508,
+      "name": "R256.Actual.binaryVariation_prefix_mono",
+      "original": "#print axioms R256.Actual.binaryVariation_prefix_mono",
+      "original_name": "R256.Actual.binaryVariation_prefix_mono"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 506,
+      "local_line": 510,
+      "name": "R256.Actual.discreteIntervalLux_shift_le",
+      "original": "#print axioms R256.Actual.discreteIntervalLux_shift_le",
+      "original_name": "R256.Actual.discreteIntervalLux_shift_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 508,
+      "local_line": 512,
+      "name": "R256.Actual.binaryVariation_append_le",
+      "original": "#print axioms R256.Actual.binaryVariation_append_le",
+      "original_name": "R256.Actual.binaryVariation_append_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 510,
+      "local_line": 514,
+      "name": "R256.Actual.binaryVariation_single_le",
+      "original": "#print axioms R256.Actual.binaryVariation_single_le",
+      "original_name": "R256.Actual.binaryVariation_single_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 512,
+      "local_line": 516,
+      "name": "R256.Actual.binaryVariation_lt_top",
+      "original": "#print axioms R256.Actual.binaryVariation_lt_top",
+      "original_name": "R256.Actual.binaryVariation_lt_top"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 514,
+      "local_line": 518,
+      "name": "R256.Actual.binaryVariation_le_continuous_unit",
+      "original": "#print axioms R256.Actual.binaryVariation_le_continuous_unit",
+      "original_name": "R256.Actual.binaryVariation_le_continuous_unit"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 516,
+      "local_line": 520,
+      "name": "R256.Actual.binaryStep_smul",
+      "original": "#print axioms R256.Actual.binaryStep_smul",
+      "original_name": "R256.Actual.binaryStep_smul"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 518,
+      "local_line": 522,
+      "name": "R256.Actual.binaryWalk_smul",
+      "original": "#print axioms R256.Actual.binaryWalk_smul",
+      "original_name": "R256.Actual.binaryWalk_smul"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 520,
+      "local_line": 524,
+      "name": "R256.Actual.binaryEnergy_smul",
+      "original": "#print axioms R256.Actual.binaryEnergy_smul",
+      "original_name": "R256.Actual.binaryEnergy_smul"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 522,
+      "local_line": 526,
+      "name": "R256.Actual.binaryPath_smul",
+      "original": "#print axioms R256.Actual.binaryPath_smul",
+      "original_name": "R256.Actual.binaryPath_smul"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 524,
+      "local_line": 528,
+      "name": "R256.Actual.actual_discreteLux_smul_le",
+      "original": "#print axioms R256.Actual.actual_discreteLux_smul_le",
+      "original_name": "R256.Actual.actual_discreteLux_smul_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 526,
+      "local_line": 530,
+      "name": "R256.Actual.binaryVariation_smul_le",
+      "original": "#print axioms R256.Actual.binaryVariation_smul_le",
+      "original_name": "R256.Actual.binaryVariation_smul_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 528,
+      "local_line": 532,
+      "name": "R256.Actual.binaryWindowD_nonneg",
+      "original": "#print axioms R256.Actual.binaryWindowD_nonneg",
+      "original_name": "R256.Actual.binaryWindowD_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 530,
+      "local_line": 534,
+      "name": "R256.Actual.binaryWindowD_eq",
+      "original": "#print axioms R256.Actual.binaryWindowD_eq",
+      "original_name": "R256.Actual.binaryWindowD_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 532,
+      "local_line": 536,
+      "name": "R256.Actual.actual_binary_energy_variation_tail",
+      "original": "#print axioms R256.Actual.actual_binary_energy_variation_tail",
+      "original_name": "R256.Actual.actual_binary_energy_variation_tail"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 534,
+      "local_line": 538,
+      "name": "R256.Actual.binaryProbability_first_crossing",
+      "original": "#print axioms R256.Actual.binaryProbability_first_crossing",
+      "original_name": "R256.Actual.binaryProbability_first_crossing"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 536,
+      "local_line": 540,
+      "name": "R256.Actual.binaryVariation_crossing_local",
+      "original": "#print axioms R256.Actual.binaryVariation_crossing_local",
+      "original_name": "R256.Actual.binaryVariation_crossing_local"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 538,
+      "local_line": 542,
+      "name": "R256.Actual.actual_binary_goodLambda_probability",
+      "original": "#print axioms R256.Actual.actual_binary_goodLambda_probability",
+      "original_name": "R256.Actual.actual_binary_goodLambda_probability"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 540,
+      "local_line": 544,
+      "name": "R256.Actual.actual_binary_goodLambda_distribution",
+      "original": "#print axioms R256.Actual.actual_binary_goodLambda_distribution",
+      "original_name": "R256.Actual.actual_binary_goodLambda_distribution"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 542,
+      "local_line": 546,
+      "name": "R256.Actual.binaryAverage_add",
+      "original": "#print axioms R256.Actual.binaryAverage_add",
+      "original_name": "R256.Actual.binaryAverage_add"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 544,
+      "local_line": 548,
+      "name": "R256.Actual.binaryAverage_const_add",
+      "original": "#print axioms R256.Actual.binaryAverage_const_add",
+      "original_name": "R256.Actual.binaryAverage_const_add"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 546,
+      "local_line": 550,
+      "name": "R256.Actual.binaryLeafMeasure_singleton",
+      "original": "#print axioms R256.Actual.binaryLeafMeasure_singleton",
+      "original_name": "R256.Actual.binaryLeafMeasure_singleton"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 548,
+      "local_line": 552,
+      "name": "R256.Actual.actual_binaryAverage_lintegral",
+      "original": "#print axioms R256.Actual.actual_binaryAverage_lintegral",
+      "original_name": "R256.Actual.actual_binaryAverage_lintegral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 550,
+      "local_line": 554,
+      "name": "R256.Actual.binaryAverage_energy_identity",
+      "original": "#print axioms R256.Actual.binaryAverage_energy_identity",
+      "original_name": "R256.Actual.binaryAverage_energy_identity"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 552,
+      "local_line": 556,
+      "name": "R256.Actual.actual_binary_energy_lintegral",
+      "original": "#print axioms R256.Actual.actual_binary_energy_lintegral",
+      "original_name": "R256.Actual.actual_binary_energy_lintegral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 554,
+      "local_line": 558,
+      "name": "R256.Actual.binaryGoodDelta_pos",
+      "original": "#print axioms R256.Actual.binaryGoodDelta_pos",
+      "original_name": "R256.Actual.binaryGoodDelta_pos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 556,
+      "local_line": 560,
+      "name": "R256.Actual.binaryGoodDelta_le",
+      "original": "#print axioms R256.Actual.binaryGoodDelta_le",
+      "original_name": "R256.Actual.binaryGoodDelta_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 558,
+      "local_line": 562,
+      "name": "R256.Actual.binaryGoodA_nonneg",
+      "original": "#print axioms R256.Actual.binaryGoodA_nonneg",
+      "original_name": "R256.Actual.binaryGoodA_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 560,
+      "local_line": 564,
+      "name": "R256.Actual.binaryGoodA_small",
+      "original": "#print axioms R256.Actual.binaryGoodA_small",
+      "original_name": "R256.Actual.binaryGoodA_small"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 562,
+      "local_line": 566,
+      "name": "R256.Actual.binaryCriticalD_nonneg",
+      "original": "#print axioms R256.Actual.binaryCriticalD_nonneg",
+      "original_name": "R256.Actual.binaryCriticalD_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 564,
+      "local_line": 568,
+      "name": "R256.Actual.actual_binary_critical_strong2",
+      "original": "#print axioms R256.Actual.actual_binary_critical_strong2",
+      "original_name": "R256.Actual.actual_binary_critical_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 567,
+      "local_line": 571,
+      "name": "R256.Actual.binaryNodeMean_terminal",
+      "original": "#print axioms R256.Actual.binaryNodeMean_terminal",
+      "original_name": "R256.Actual.binaryNodeMean_terminal"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 570,
+      "local_line": 574,
+      "name": "R256.Actual.binaryNodeMean_children",
+      "original": "#print axioms R256.Actual.binaryNodeMean_children",
+      "original_name": "R256.Actual.binaryNodeMean_children"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 573,
+      "local_line": 577,
+      "name": "R256.Actual.binaryNodeMean_step",
+      "original": "#print axioms R256.Actual.binaryNodeMean_step",
+      "original_name": "R256.Actual.binaryNodeMean_step"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 576,
+      "local_line": 580,
+      "name": "R256.Actual.binaryWalk_mean",
+      "original": "#print axioms R256.Actual.binaryWalk_mean",
+      "original_name": "R256.Actual.binaryWalk_mean"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 579,
+      "local_line": 583,
+      "name": "R256.Actual.binaryPath_mean",
+      "original": "#print axioms R256.Actual.binaryPath_mean",
+      "original_name": "R256.Actual.binaryPath_mean"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 582,
+      "local_line": 586,
+      "name": "R256.Actual.binaryTerminalVariation_eq",
+      "original": "#print axioms R256.Actual.binaryTerminalVariation_eq",
+      "original_name": "R256.Actual.binaryTerminalVariation_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 585,
+      "local_line": 589,
+      "name": "R256.Actual.actual_binary_terminal_energy",
+      "original": "#print axioms R256.Actual.actual_binary_terminal_energy",
+      "original_name": "R256.Actual.actual_binary_terminal_energy"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 588,
+      "local_line": 592,
+      "name": "R256.Actual.actual_binary_terminal_strong2",
+      "original": "#print axioms R256.Actual.actual_binary_terminal_strong2",
+      "original_name": "R256.Actual.actual_binary_terminal_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 591,
+      "local_line": 595,
+      "name": "R256.Actual.binaryVectorAverage_congr",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_congr",
+      "original_name": "R256.Actual.binaryVectorAverage_congr"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 594,
+      "local_line": 598,
+      "name": "R256.Actual.binaryVectorAverage_add",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_add",
+      "original_name": "R256.Actual.binaryVectorAverage_add"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 597,
+      "local_line": 601,
+      "name": "R256.Actual.binaryVectorAverage_zero",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_zero",
+      "original_name": "R256.Actual.binaryVectorAverage_zero"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 600,
+      "local_line": 604,
+      "name": "R256.Actual.binaryVectorAverage_sum",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_sum",
+      "original_name": "R256.Actual.binaryVectorAverage_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 603,
+      "local_line": 607,
+      "name": "R256.Actual.binaryVectorAverage_indicator",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_indicator",
+      "original_name": "R256.Actual.binaryVectorAverage_indicator"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 606,
+      "local_line": 610,
+      "name": "R256.Actual.binaryVectorAverage_real",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_real",
+      "original_name": "R256.Actual.binaryVectorAverage_real"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 609,
+      "local_line": 613,
+      "name": "R256.Actual.binaryVectorAverage_block",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_block",
+      "original_name": "R256.Actual.binaryVectorAverage_block"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 612,
+      "local_line": 616,
+      "name": "R256.Actual.binaryVectorAverage_decode",
+      "original": "#print axioms R256.Actual.binaryVectorAverage_decode",
+      "original_name": "R256.Actual.binaryVectorAverage_decode"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 615,
+      "local_line": 619,
+      "name": "R256.Actual.decodeBlocks_append",
+      "original": "#print axioms R256.Actual.decodeBlocks_append",
+      "original_name": "R256.Actual.decodeBlocks_append"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 618,
+      "local_line": 622,
+      "name": "R256.Actual.decodeBlocks_length",
+      "original": "#print axioms R256.Actual.decodeBlocks_length",
+      "original_name": "R256.Actual.decodeBlocks_length"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 621,
+      "local_line": 625,
+      "name": "R256.Actual.decodeBlocks_concat",
+      "original": "#print axioms R256.Actual.decodeBlocks_concat",
+      "original_name": "R256.Actual.decodeBlocks_concat"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 624,
+      "local_line": 628,
+      "name": "R256.Actual.kernelAverage_binary_blocks",
+      "original": "#print axioms R256.Actual.kernelAverage_binary_blocks",
+      "original_name": "R256.Actual.kernelAverage_binary_blocks"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 627,
+      "local_line": 631,
+      "name": "R256.Actual.kernelTerminalVariation_lt_top",
+      "original": "#print axioms R256.Actual.kernelTerminalVariation_lt_top",
+      "original_name": "R256.Actual.kernelTerminalVariation_lt_top"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 630,
+      "local_line": 634,
+      "name": "R256.Actual.binaryTerminalVariation_lt_top",
+      "original": "#print axioms R256.Actual.binaryTerminalVariation_lt_top",
+      "original_name": "R256.Actual.binaryTerminalVariation_lt_top"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 633,
+      "local_line": 637,
+      "name": "R256.Actual.decodeBlocks_prefix",
+      "original": "#print axioms R256.Actual.decodeBlocks_prefix",
+      "original_name": "R256.Actual.decodeBlocks_prefix"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 636,
+      "local_line": 640,
+      "name": "R256.Actual.binaryNodeMean_block",
+      "original": "#print axioms R256.Actual.binaryNodeMean_block",
+      "original_name": "R256.Actual.binaryNodeMean_block"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 639,
+      "local_line": 643,
+      "name": "R256.Actual.actual_discreteLux_subsequence_le",
+      "original": "#print axioms R256.Actual.actual_discreteLux_subsequence_le",
+      "original_name": "R256.Actual.actual_discreteLux_subsequence_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 642,
+      "local_line": 646,
+      "name": "R256.Actual.kernelVariation_binary_block_le",
+      "original": "#print axioms R256.Actual.kernelVariation_binary_block_le",
+      "original_name": "R256.Actual.kernelVariation_binary_block_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 645,
+      "local_line": 649,
+      "name": "R256.Actual.actual_kernel_dyadic_strong2",
+      "original": "#print axioms R256.Actual.actual_kernel_dyadic_strong2",
+      "original_name": "R256.Actual.actual_kernel_dyadic_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 648,
+      "local_line": 652,
+      "name": "R256.Actual.finiteLuxReal_nonneg",
+      "original": "#print axioms R256.Actual.finiteLuxReal_nonneg",
+      "original_name": "R256.Actual.finiteLuxReal_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 651,
+      "local_line": 655,
+      "name": "R256.Actual.finiteLux_ne_top",
+      "original": "#print axioms R256.Actual.finiteLux_ne_top",
+      "original_name": "R256.Actual.finiteLux_ne_top"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 654,
+      "local_line": 658,
+      "name": "R256.Actual.finiteLuxReal_diff_one",
+      "original": "#print axioms R256.Actual.finiteLuxReal_diff_one",
+      "original_name": "R256.Actual.finiteLuxReal_diff_one"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 657,
+      "local_line": 661,
+      "name": "R256.Actual.finiteLuxReal_tendsto",
+      "original": "#print axioms R256.Actual.finiteLuxReal_tendsto",
+      "original_name": "R256.Actual.finiteLuxReal_tendsto"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 660,
+      "local_line": 664,
+      "name": "R256.Actual.actual_integer_probability_counts",
+      "original": "#print axioms R256.Actual.actual_integer_probability_counts",
+      "original_name": "R256.Actual.actual_integer_probability_counts"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 663,
+      "local_line": 667,
+      "name": "R256.Actual.actual_binary_decoder_counts",
+      "original": "#print axioms R256.Actual.actual_binary_decoder_counts",
+      "original_name": "R256.Actual.actual_binary_decoder_counts"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 666,
+      "local_line": 670,
+      "name": "R256.Actual.actual_binary_kernel_approx",
+      "original": "#print axioms R256.Actual.actual_binary_kernel_approx",
+      "original_name": "R256.Actual.actual_binary_kernel_approx"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 669,
+      "local_line": 673,
+      "name": "R256.Actual.kernelAverage_tendsto",
+      "original": "#print axioms R256.Actual.kernelAverage_tendsto",
+      "original_name": "R256.Actual.kernelAverage_tendsto"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 672,
+      "local_line": 676,
+      "name": "R256.Actual.kernelNodeMean_tendsto",
+      "original": "#print axioms R256.Actual.kernelNodeMean_tendsto",
+      "original_name": "R256.Actual.kernelNodeMean_tendsto"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 675,
+      "local_line": 679,
+      "name": "R256.Actual.kernelTerminalVariation_tendsto",
+      "original": "#print axioms R256.Actual.kernelTerminalVariation_tendsto",
+      "original_name": "R256.Actual.kernelTerminalVariation_tendsto"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 678,
+      "local_line": 682,
+      "name": "R256.Actual.actual_kernel_strong2",
+      "original": "#print axioms R256.Actual.actual_kernel_strong2",
+      "original_name": "R256.Actual.actual_kernel_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 681,
+      "local_line": 685,
+      "name": "R256.Actual.actualAtom_empty",
+      "original": "#print axioms R256.Actual.actualAtom_empty",
+      "original_name": "R256.Actual.actualAtom_empty"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 684,
+      "local_line": 688,
+      "name": "R256.Actual.actualAtom_child_subset",
+      "original": "#print axioms R256.Actual.actualAtom_child_subset",
+      "original_name": "R256.Actual.actualAtom_child_subset"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 687,
+      "local_line": 691,
+      "name": "R256.Actual.actualAtom_children_disjoint",
+      "original": "#print axioms R256.Actual.actualAtom_children_disjoint",
+      "original_name": "R256.Actual.actualAtom_children_disjoint"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 690,
+      "local_line": 694,
+      "name": "R256.Actual.actualAtom_children_union",
+      "original": "#print axioms R256.Actual.actualAtom_children_union",
+      "original_name": "R256.Actual.actualAtom_children_union"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 693,
+      "local_line": 697,
+      "name": "R256.Actual.actualAtomMass_nonneg",
+      "original": "#print axioms R256.Actual.actualAtomMass_nonneg",
+      "original_name": "R256.Actual.actualAtomMass_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 696,
+      "local_line": 700,
+      "name": "R256.Actual.actualAtomMass_children_sum",
+      "original": "#print axioms R256.Actual.actualAtomMass_children_sum",
+      "original_name": "R256.Actual.actualAtomMass_children_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 699,
+      "local_line": 703,
+      "name": "R256.Actual.actualAtomIntegral_children_sum",
+      "original": "#print axioms R256.Actual.actualAtomIntegral_children_sum",
+      "original_name": "R256.Actual.actualAtomIntegral_children_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 702,
+      "local_line": 706,
+      "name": "R256.Actual.actualAtomKernel_nonneg",
+      "original": "#print axioms R256.Actual.actualAtomKernel_nonneg",
+      "original_name": "R256.Actual.actualAtomKernel_nonneg"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 705,
+      "local_line": 709,
+      "name": "R256.Actual.actualAtomKernel_sum",
+      "original": "#print axioms R256.Actual.actualAtomKernel_sum",
+      "original_name": "R256.Actual.actualAtomKernel_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 708,
+      "local_line": 712,
+      "name": "R256.Actual.actualAtomMass_zero_measure",
+      "original": "#print axioms R256.Actual.actualAtomMass_zero_measure",
+      "original_name": "R256.Actual.actualAtomMass_zero_measure"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 711,
+      "local_line": 715,
+      "name": "R256.Actual.actualAtomMean_mass",
+      "original": "#print axioms R256.Actual.actualAtomMean_mass",
+      "original_name": "R256.Actual.actualAtomMean_mass"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 714,
+      "local_line": 718,
+      "name": "R256.Actual.actualAtomKernel_weighted_average_eq_integral",
+      "original": "#print axioms R256.Actual.actualAtomKernel_weighted_average_eq_integral",
+      "original_name": "R256.Actual.actualAtomKernel_weighted_average_eq_integral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 717,
+      "local_line": 721,
+      "name": "R256.Actual.actualAtomKernel_mean",
+      "original": "#print axioms R256.Actual.actualAtomKernel_mean",
+      "original_name": "R256.Actual.actualAtomKernel_mean"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 720,
+      "local_line": 724,
+      "name": "R256.Actual.actualAtom_prefix_partition",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_partition",
+      "original_name": "R256.Actual.actualAtom_prefix_partition"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 723,
+      "local_line": 727,
+      "name": "R256.Actual.actualAtom_prefix_disjoint",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_disjoint",
+      "original_name": "R256.Actual.actualAtom_prefix_disjoint"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 726,
+      "local_line": 730,
+      "name": "R256.Actual.actualAtom_prefix_eq_sum",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_eq_sum",
+      "original_name": "R256.Actual.actualAtom_prefix_eq_sum"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 729,
+      "local_line": 733,
+      "name": "R256.Actual.actualAtom_prefix_integrable",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_integrable",
+      "original_name": "R256.Actual.actualAtom_prefix_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 732,
+      "local_line": 736,
+      "name": "R256.Actual.actualAtom_prefix_integral",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_integral",
+      "original_name": "R256.Actual.actualAtom_prefix_integral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 735,
+      "local_line": 739,
+      "name": "R256.Actual.actualAtom_prefix_mass_pos_ae",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_mass_pos_ae",
+      "original_name": "R256.Actual.actualAtom_prefix_mass_pos_ae"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 738,
+      "local_line": 742,
+      "name": "R256.Actual.actualAtomKernel_integral_label",
+      "original": "#print axioms R256.Actual.actualAtomKernel_integral_label",
+      "original_name": "R256.Actual.actualAtomKernel_integral_label"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 741,
+      "local_line": 745,
+      "name": "R256.Actual.actualAtomMean_sq_weight_le",
+      "original": "#print axioms R256.Actual.actualAtomMean_sq_weight_le",
+      "original_name": "R256.Actual.actualAtomMean_sq_weight_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 744,
+      "local_line": 748,
+      "name": "R256.Actual.actualAtomMean_sq_integral_le",
+      "original": "#print axioms R256.Actual.actualAtomMean_sq_integral_le",
+      "original_name": "R256.Actual.actualAtomMean_sq_integral_le"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 747,
+      "local_line": 751,
+      "name": "R256.Actual.actual_atom_strong2",
+      "original": "#print axioms R256.Actual.actual_atom_strong2",
+      "original_name": "R256.Actual.actual_atom_strong2"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 750,
+      "local_line": 754,
+      "name": "R256.Actual.simpleLabelPath_length",
+      "original": "#print axioms R256.Actual.simpleLabelPath_length",
+      "original_name": "R256.Actual.simpleLabelPath_length"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 753,
+      "local_line": 757,
+      "name": "R256.Actual.simpleLabelAt_value",
+      "original": "#print axioms R256.Actual.simpleLabelAt_value",
+      "original_name": "R256.Actual.simpleLabelAt_value"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 756,
+      "local_line": 760,
+      "name": "R256.Actual.simpleLabelAt_measurable_eq",
+      "original": "#print axioms R256.Actual.simpleLabelAt_measurable_eq",
+      "original_name": "R256.Actual.simpleLabelAt_measurable_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 759,
+      "local_line": 763,
+      "name": "R256.Actual.simpleLabelAtom_eq_iInter",
+      "original": "#print axioms R256.Actual.simpleLabelAtom_eq_iInter",
+      "original_name": "R256.Actual.simpleLabelAtom_eq_iInter"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 762,
+      "local_line": 766,
+      "name": "R256.Actual.simpleLabelAtom_measurable",
+      "original": "#print axioms R256.Actual.simpleLabelAtom_measurable",
+      "original_name": "R256.Actual.simpleLabelAtom_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 765,
+      "local_line": 769,
+      "name": "R256.Actual.simpleLabelAt_constant_on_prefix",
+      "original": "#print axioms R256.Actual.simpleLabelAt_constant_on_prefix",
+      "original_name": "R256.Actual.simpleLabelAt_constant_on_prefix"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 768,
+      "local_line": 772,
+      "name": "R256.Actual.actual_L2_lintegral",
+      "original": "#print axioms R256.Actual.actual_L2_lintegral",
+      "original_name": "R256.Actual.actual_L2_lintegral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 771,
+      "local_line": 775,
+      "name": "R256.Actual.actual_L2_square_integral",
+      "original": "#print axioms R256.Actual.actual_L2_square_integral",
+      "original_name": "R256.Actual.actual_L2_square_integral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 774,
+      "local_line": 778,
+      "name": "R256.Actual.actual_condExp_simple_L2_approx",
+      "original": "#print axioms R256.Actual.actual_condExp_simple_L2_approx",
+      "original_name": "R256.Actual.actual_condExp_simple_L2_approx"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 777,
+      "local_line": 781,
+      "name": "R256.Actual.actualAtomMean_memLp",
+      "original": "#print axioms R256.Actual.actualAtomMean_memLp",
+      "original_name": "R256.Actual.actualAtomMean_memLp"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 780,
+      "local_line": 784,
+      "name": "R256.Actual.actualAtomMean_sub",
+      "original": "#print axioms R256.Actual.actualAtomMean_sub",
+      "original_name": "R256.Actual.actualAtomMean_sub"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 783,
+      "local_line": 787,
+      "name": "R256.Actual.actualAtomMean_of_constant",
+      "original": "#print axioms R256.Actual.actualAtomMean_of_constant",
+      "original_name": "R256.Actual.actualAtomMean_of_constant"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 786,
+      "local_line": 790,
+      "name": "R256.Actual.actual_atom_projection_error",
+      "original": "#print axioms R256.Actual.actual_atom_projection_error",
+      "original_name": "R256.Actual.actual_atom_projection_error"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 789,
+      "local_line": 793,
+      "name": "R256.Actual.finiteLuxReal_measurable",
+      "original": "#print axioms R256.Actual.finiteLuxReal_measurable",
+      "original_name": "R256.Actual.finiteLuxReal_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 792,
+      "local_line": 796,
+      "name": "R256.Actual.finiteLuxReal_le_total",
+      "original": "#print axioms R256.Actual.finiteLuxReal_le_total",
+      "original_name": "R256.Actual.finiteLuxReal_le_total"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 795,
+      "local_line": 799,
+      "name": "R256.Actual.finiteLuxReal_memLp",
+      "original": "#print axioms R256.Actual.finiteLuxReal_memLp",
+      "original_name": "R256.Actual.finiteLuxReal_memLp"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 798,
+      "local_line": 802,
+      "name": "R256.Actual.finiteLuxReal_diff_sq_integral",
+      "original": "#print axioms R256.Actual.finiteLuxReal_diff_sq_integral",
+      "original_name": "R256.Actual.finiteLuxReal_diff_sq_integral"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 801,
+      "local_line": 805,
+      "name": "R256.Actual.actual_square_with_error",
+      "original": "#print axioms R256.Actual.actual_square_with_error",
+      "original_name": "R256.Actual.actual_square_with_error"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 804,
+      "local_line": 808,
+      "name": "R256.Actual.actual_remove_two_error_parameters",
+      "original": "#print axioms R256.Actual.actual_remove_two_error_parameters",
+      "original_name": "R256.Actual.actual_remove_two_error_parameters"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 807,
+      "local_line": 811,
+      "name": "R256.Actual.actualAtom_prefix_measurable",
+      "original": "#print axioms R256.Actual.actualAtom_prefix_measurable",
+      "original_name": "R256.Actual.actualAtom_prefix_measurable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 810,
+      "local_line": 814,
+      "name": "R256.Actual.actual_condExp_finite_simple_receiver",
+      "original": "#print axioms R256.Actual.actual_condExp_finite_simple_receiver",
+      "original_name": "R256.Actual.actual_condExp_finite_simple_receiver"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 813,
+      "local_line": 817,
+      "name": "R256.Actual.actual_critical_strong2_finite_real",
+      "original": "#print axioms R256.Actual.actual_critical_strong2_finite_real",
+      "original_name": "R256.Actual.actual_critical_strong2_finite_real"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 816,
+      "local_line": 820,
+      "name": "R256.Actual.actual_critical_strong2_all",
+      "original": "#print axioms R256.Actual.actual_critical_strong2_all",
+      "original_name": "R256.Actual.actual_critical_strong2_all"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 819,
+      "local_line": 823,
+      "name": "R256.Actual.actual_critical_weak",
+      "original": "#print axioms R256.Actual.actual_critical_weak",
+      "original_name": "R256.Actual.actual_critical_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 822,
+      "local_line": 826,
+      "name": "R256.Actual.actual_r_weak",
+      "original": "#print axioms R256.Actual.actual_r_weak",
+      "original_name": "R256.Actual.actual_r_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 825,
+      "local_line": 829,
+      "name": "R256.Actual.actual_weighted_critical_integrable",
+      "original": "#print axioms R256.Actual.actual_weighted_critical_integrable",
+      "original_name": "R256.Actual.actual_weighted_critical_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 828,
+      "local_line": 832,
+      "name": "R256.Actual.actual_weighted_r_integrable",
+      "original": "#print axioms R256.Actual.actual_weighted_r_integrable",
+      "original_name": "R256.Actual.actual_weighted_r_integrable"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 831,
+      "local_line": 835,
+      "name": "R256.Actual.positiveCondExp_congr_ae",
+      "original": "#print axioms R256.Actual.positiveCondExp_congr_ae",
+      "original_name": "R256.Actual.positiveCondExp_congr_ae"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 834,
+      "local_line": 838,
+      "name": "R256.Actual.actualAp_congr_ae",
+      "original": "#print axioms R256.Actual.actualAp_congr_ae",
+      "original_name": "R256.Actual.actualAp_congr_ae"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 837,
+      "local_line": 841,
+      "name": "R256.Actual.actual_weight_representative",
+      "original": "#print axioms R256.Actual.actual_weight_representative",
+      "original_name": "R256.Actual.actual_weight_representative"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 840,
+      "local_line": 844,
+      "name": "R256.Actual.actualSparseFactor_power",
+      "original": "#print axioms R256.Actual.actualSparseFactor_power",
+      "original_name": "R256.Actual.actualSparseFactor_power"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 843,
+      "local_line": 847,
+      "name": "R256.Actual.actualCriticalStrongFactor_power",
+      "original": "#print axioms R256.Actual.actualCriticalStrongFactor_power",
+      "original_name": "R256.Actual.actualCriticalStrongFactor_power"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 846,
+      "local_line": 850,
+      "name": "R256.Actual.actual_weighted_critical_ae",
+      "original": "#print axioms R256.Actual.actual_weighted_critical_ae",
+      "original_name": "R256.Actual.actual_weighted_critical_ae"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 849,
+      "local_line": 853,
+      "name": "R256.Actual.actual_weighted_r_ae",
+      "original": "#print axioms R256.Actual.actual_weighted_r_ae",
+      "original_name": "R256.Actual.actual_weighted_r_ae"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 852,
+      "local_line": 856,
+      "name": "R256.Actual.actual_critical_weakNorm",
+      "original": "#print axioms R256.Actual.actual_critical_weakNorm",
+      "original_name": "R256.Actual.actual_critical_weakNorm"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 855,
+      "local_line": 859,
+      "name": "R256.Actual.actual_r_weakNorm",
+      "original": "#print axioms R256.Actual.actual_r_weakNorm",
+      "original_name": "R256.Actual.actual_r_weakNorm"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 858,
+      "local_line": 862,
+      "name": "R256.Actual.gaussianGrowthLowerC_pos",
+      "original": "#print axioms R256.Actual.gaussianGrowthLowerC_pos",
+      "original_name": "R256.Actual.gaussianGrowthLowerC_pos"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 861,
+      "local_line": 865,
+      "name": "R256.Actual.actual_gaussian_growth_scaled_input",
+      "original": "#print axioms R256.Actual.actual_gaussian_growth_scaled_input",
+      "original_name": "R256.Actual.actual_gaussian_growth_scaled_input"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 864,
+      "local_line": 868,
+      "name": "R256.Actual.actual_gaussian_growth_norm_lower",
+      "original": "#print axioms R256.Actual.actual_gaussian_growth_norm_lower",
+      "original_name": "R256.Actual.actual_gaussian_growth_norm_lower"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 867,
+      "local_line": 871,
+      "name": "R256.Actual.actualCriticalStrongFactor_finite",
+      "original": "#print axioms R256.Actual.actualCriticalStrongFactor_finite",
+      "original_name": "R256.Actual.actualCriticalStrongFactor_finite"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 870,
+      "local_line": 874,
+      "name": "R256.Actual.actualR256Cp_eq",
+      "original": "#print axioms R256.Actual.actualR256Cp_eq",
+      "original_name": "R256.Actual.actualR256Cp_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 873,
+      "local_line": 877,
+      "name": "R256.Actual.actual_R256_input_LpNorm_eq",
+      "original": "#print axioms R256.Actual.actual_R256_input_LpNorm_eq",
+      "original_name": "R256.Actual.actual_R256_input_LpNorm_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 876,
+      "local_line": 880,
+      "name": "R256.Actual.actual_R256_endpoint_weighted",
+      "original": "#print axioms R256.Actual.actual_R256_endpoint_weighted",
+      "original_name": "R256.Actual.actual_R256_endpoint_weighted"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 879,
+      "local_line": 883,
+      "name": "R256.Actual.actual_R256_growth_weighted",
+      "original": "#print axioms R256.Actual.actual_R256_growth_weighted",
+      "original_name": "R256.Actual.actual_R256_growth_weighted"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 882,
+      "local_line": 886,
+      "name": "R256.Actual.actual_R256_L1_norm_eq",
+      "original": "#print axioms R256.Actual.actual_R256_L1_norm_eq",
+      "original_name": "R256.Actual.actual_R256_L1_norm_eq"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 885,
+      "local_line": 889,
+      "name": "R256.Actual.actual_R256_endpoint_weak",
+      "original": "#print axioms R256.Actual.actual_R256_endpoint_weak",
+      "original_name": "R256.Actual.actual_R256_endpoint_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 888,
+      "local_line": 892,
+      "name": "R256.Actual.actual_R256_growth_weak",
+      "original": "#print axioms R256.Actual.actual_R256_growth_weak",
+      "original_name": "R256.Actual.actual_R256_growth_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 891,
+      "local_line": 895,
+      "name": "R256.Actual.actual_R256_complex_endpoint_weighted",
+      "original": "#print axioms R256.Actual.actual_R256_complex_endpoint_weighted",
+      "original_name": "R256.Actual.actual_R256_complex_endpoint_weighted"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 894,
+      "local_line": 898,
+      "name": "R256.Actual.actual_R256_complex_growth_weighted",
+      "original": "#print axioms R256.Actual.actual_R256_complex_growth_weighted",
+      "original_name": "R256.Actual.actual_R256_complex_growth_weighted"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 897,
+      "local_line": 901,
+      "name": "R256.Actual.actual_R256_complex_endpoint_weak",
+      "original": "#print axioms R256.Actual.actual_R256_complex_endpoint_weak",
+      "original_name": "R256.Actual.actual_R256_complex_endpoint_weak"
+    },
+    {
+      "source": "audits/R256ActualCheck.lean",
+      "original_line": 900,
+      "local_line": 904,
+      "name": "R256.Actual.actual_R256_complex_growth_weak",
+      "original": "#print axioms R256.Actual.actual_R256_complex_growth_weak",
+      "original_name": "R256.Actual.actual_R256_complex_growth_weak"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 32,
+      "local_line": 36,
+      "name": "R256.Actual.actual_R256_growth_weighted",
+      "original": "#print axioms actual_R256_growth_weighted",
+      "original_name": "actual_R256_growth_weighted"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 33,
+      "local_line": 37,
+      "name": "R256.Actual.actual_R256_growth_weak",
+      "original": "#print axioms actual_R256_growth_weak",
+      "original_name": "actual_R256_growth_weak"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 34,
+      "local_line": 38,
+      "name": "R256.Actual.actual_R256_complex_growth_weighted",
+      "original": "#print axioms actual_R256_complex_growth_weighted",
+      "original_name": "actual_R256_complex_growth_weighted"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 35,
+      "local_line": 39,
+      "name": "R256.Actual.actual_R256_complex_growth_weak",
+      "original": "#print axioms actual_R256_complex_growth_weak",
+      "original_name": "actual_R256_complex_growth_weak"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 36,
+      "local_line": 40,
+      "name": "R256.Actual.actual_R256_endpoint_weighted",
+      "original": "#print axioms actual_R256_endpoint_weighted",
+      "original_name": "actual_R256_endpoint_weighted"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 37,
+      "local_line": 41,
+      "name": "R256.Actual.actual_R256_endpoint_weak",
+      "original": "#print axioms actual_R256_endpoint_weak",
+      "original_name": "actual_R256_endpoint_weak"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 38,
+      "local_line": 42,
+      "name": "R256.Actual.actual_R256_complex_endpoint_weighted",
+      "original": "#print axioms actual_R256_complex_endpoint_weighted",
+      "original_name": "actual_R256_complex_endpoint_weighted"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 39,
+      "local_line": 43,
+      "name": "R256.Actual.actual_R256_complex_endpoint_weak",
+      "original": "#print axioms actual_R256_complex_endpoint_weak",
+      "original_name": "actual_R256_complex_endpoint_weak"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 40,
+      "local_line": 44,
+      "name": "R256.Actual.actual_public_growth_lower",
+      "original": "#print axioms actual_public_growth_lower",
+      "original_name": "actual_public_growth_lower"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 41,
+      "local_line": 45,
+      "name": "R256.Actual.actual_R256_endpoint_unweighted",
+      "original": "#print axioms actual_R256_endpoint_unweighted",
+      "original_name": "actual_R256_endpoint_unweighted"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 42,
+      "local_line": 46,
+      "name": "R256.Actual.actual_R256_growth_unweighted",
+      "original": "#print axioms actual_R256_growth_unweighted",
+      "original_name": "actual_R256_growth_unweighted"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 43,
+      "local_line": 47,
+      "name": "R256.Actual.standardGaussian_eLpNorm_pos",
+      "original": "#print axioms standardGaussian_eLpNorm_pos",
+      "original_name": "standardGaussian_eLpNorm_pos"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 44,
+      "local_line": 48,
+      "name": "R256.Actual.gaussian_terminal_eLpNorm_nonzero",
+      "original": "#print axioms gaussian_terminal_eLpNorm_nonzero",
+      "original_name": "gaussian_terminal_eLpNorm_nonzero"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 45,
+      "local_line": 49,
+      "name": "R256.Actual.gaussian_terminal_eLpNorm_finite",
+      "original": "#print axioms gaussian_terminal_eLpNorm_finite",
+      "original_name": "gaussian_terminal_eLpNorm_finite"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 46,
+      "local_line": 50,
+      "name": "R256.Actual.actual_gaussian_growth_norm_lower",
+      "original": "#print axioms actual_gaussian_growth_norm_lower",
+      "original_name": "actual_gaussian_growth_norm_lower"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 47,
+      "local_line": 51,
+      "name": "R256.Actual.actual_gaussian_orlicz_norm_failure",
+      "original": "#print axioms actual_gaussian_orlicz_norm_failure",
+      "original_name": "actual_gaussian_orlicz_norm_failure"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 48,
+      "local_line": 52,
+      "name": "R256.Actual.actual_R256_input_LpNorm_eq",
+      "original": "#print axioms actual_R256_input_LpNorm_eq",
+      "original_name": "actual_R256_input_LpNorm_eq"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 49,
+      "local_line": 53,
+      "name": "R256.Actual.actual_R256_L1_norm_eq",
+      "original": "#print axioms actual_R256_L1_norm_eq",
+      "original_name": "actual_R256_L1_norm_eq"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 50,
+      "local_line": 54,
+      "name": "R256.Actual.g_coordinates_independent",
+      "original": "#print axioms g_coordinates_independent",
+      "original_name": "g_coordinates_independent"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 51,
+      "local_line": 55,
+      "name": "R256.Actual.g_coordinate_law",
+      "original": "#print axioms g_coordinate_law",
+      "original_name": "g_coordinate_law"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 52,
+      "local_line": 56,
+      "name": "R256.Actual.g_partial_condExp",
+      "original": "#print axioms g_partial_condExp",
+      "original_name": "g_partial_condExp"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 53,
+      "local_line": 57,
+      "name": "R256.Actual.actualAp_one",
+      "original": "#print axioms actualAp_one",
+      "original_name": "actualAp_one"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 54,
+      "local_line": 58,
+      "name": "R256.orliczPsi_ge",
+      "original": "#print axioms orliczPsi_ge",
+      "original_name": "orliczPsi_ge"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 55,
+      "local_line": 59,
+      "name": "R256.orliczPsi_le",
+      "original": "#print axioms orliczPsi_le",
+      "original_name": "orliczPsi_le"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 56,
+      "local_line": 60,
+      "name": "R256.Actual.psiAlpha_one_eq",
+      "original": "#print axioms psiAlpha_one_eq",
+      "original_name": "psiAlpha_one_eq"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 57,
+      "local_line": 61,
+      "name": "R256.Actual.actual_critical_strong2_finite_real",
+      "original": "#print axioms actual_critical_strong2_finite_real",
+      "original_name": "actual_critical_strong2_finite_real"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 58,
+      "local_line": 62,
+      "name": "R256.Actual.actual_critical_weak",
+      "original": "#print axioms actual_critical_weak",
+      "original_name": "actual_critical_weak"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 59,
+      "local_line": 63,
+      "name": "R256.Actual.actual_weighted_critical_ae",
+      "original": "#print axioms actual_weighted_critical_ae",
+      "original_name": "actual_weighted_critical_ae"
+    },
+    {
+      "source": "audits/R256PublicV3Check.lean",
+      "original_line": 60,
+      "local_line": 64,
+      "name": "R256.Actual.actual_weighted_r_ae",
+      "original": "#print axioms actual_weighted_r_ae",
+      "original_name": "actual_weighted_r_ae"
+    }
+  ]
+}
