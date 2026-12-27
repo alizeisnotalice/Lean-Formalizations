@@ -1,0 +1,73 @@
+module
+
+public import Caloric.ActualSelectionOriginalDelay
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionTailOpen_mono
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionTailOpen_domain
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_selected_tail_real_hazard
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_experiment_delay_fixed_section
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_experiment_delay_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_actual_experiment_next_choice
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_actual_chain_append_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOpenInput_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOpenInput_adapted
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOpenInput_zero
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionExperiment_zero_if_tail_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionCorrection_prefix_weight_open
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionChainMass_open_eq
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_experiment_first_newly_open
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionTail_actual_delay
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_experiment_first_hazard_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_actual_experiment_first_choice
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_actual_chain_single_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionActualChainMass_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_visit_descending
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_visit_enumeration
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionVisits_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionVisit_weight_le_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionVisit_power_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionActualVisit_L1_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionPrefixMassSum_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionForgetTail_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionForgetTail_commonPast
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderAllClosed_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderAllClosed_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderInputDensity_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderInputDensity_adapted
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderInputDensity_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderLocationKernel_markov
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderLocationKernel_adapted
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderInputDensity_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOlderInput_joint_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionMixedPrevious_inputs
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionMixedPrevious_joint_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionMixedPrevious_physical_state_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionHazard_le_one
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_sqrt_payment
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_first_run_payment
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_prefix_run_payment_open
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionHazard_add_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_terminal_elapsed_eq
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionLast_append
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionLast_mem
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_trace_exists
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_trace_charge
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_actual_pointwise_charge
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionActualPrefixCharge_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionActualPrefixCharge_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_geometric_term
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_finite_geometric_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_actual_finite_delay
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionOldDomain_subset
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionPhysicalDelayTest_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_same_path_delay_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_same_path_delay_entrance
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionPhysicalDelay_fixed_environment
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionForgetTail_measurePreserving
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selectionPhysicalHit_mass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_original_finite_delay
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_source_row_geometric
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.selection_original_rows_finite_delay

@@ -1,0 +1,75 @@
+module
+
+public import Caloric.ActualRenewalPreviousSource
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalDensityLeft_lt
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalDensityLeft_tendsto
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalDensityRatio_tendsto_rnDeriv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalLeftDensity_ae_rnDeriv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalKernel_cdf_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalKernel_leftRatio_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalKernel_leftDensity_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.adaptedKernel_leftDensity
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalKernel_leftDensity_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalLocationRestricted_apply
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTimeMarginal_apply
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalRatLocationCDF_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalRatLocationCDF_ae_preCDF
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalRatLocationCDF_isCDF
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCondLocation_disintegrates
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalStieltjes_through_id
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.adaptedCondLocation_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCondLocation_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalGroupLocation_markov
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalGroupLocation_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCondLocation_ae_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalGroupLocation_ae_eq
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalGroupLocation_disintegrates
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.adaptedGroupLocation_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalRatLocationCDF_const_at
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCondLocation_const_at
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCondLocation_disintegrates_at
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCondLocation_disintegrates_ae
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalGroupLocation_disintegrates_at
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalGroupLocation_disintegrates_ae
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalHitKernel_apply
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalHitKernel_fst_Iic
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalHitKernel_restricted_Iic
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.integratedHitEvent_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualHitKernel_CDF_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalHitKernel_CDF_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailHitElapsed_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailDomain_reconstruct_before
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailHit_sublevel_reconstruct
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailHit_record_reconstruct
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailHitSuccess_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailHitRecord_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalHitKernel_CDF_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalHitKernel_closed_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalHitKernel_group_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForgetNewest_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForgetNewest_commonPast
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderAllClosed_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderAllClosed_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderInputDensity_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderInputDensity_adapted
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderInputDensity_independent
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderInputDensity_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderLocationKernel_markov
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderLocationKernel_adapted
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderLocationKernel_independent
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalInput_transform
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderInputDensity_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalOlderInput_joint_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalHitKernel_group_eq
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualHitKernel_group_CDF_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalGroupedHitKernel_CDF_past
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalGroupedHitKernel_time_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalGroupedHitKernel_closed_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalTailPhysicalGroupedHitKernel_group_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalPreviousPhysical_inputs
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalPreviousPhysical_joint_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalPreviousPhysical_correction_L1

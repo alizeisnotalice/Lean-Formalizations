@@ -1,0 +1,176 @@
+module
+
+public import Caloric.ActualEntropyChunk47
+public import Caloric.ActualEntropyChunk48
+public import Caloric.ActualEntropyChunk49
+public import Caloric.ActualEntropyChunk50
+public import Caloric.ActualEntropyChunk51
+public import Caloric.ActualEntropyChunk52
+public import Caloric.ActualEntropyChunk53
+public import Caloric.ActualEntropyChunk54
+public import Caloric.ActualEntropyChunk55
+public import Caloric.ActualEntropyChunk56
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6016
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6032
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6048
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6048
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6064
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6064
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6080
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6080
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6096
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6096
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6112
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6112
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6128
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6128
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6144
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_47
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6144
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6160
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6176
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6176
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6192
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6192
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6208
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6208
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6224
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6224
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6240
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6240
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6256
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6256
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6272
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_48
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6272
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6288
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6304
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6304
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6320
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6320
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6336
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6336
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6352
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6352
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6368
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6368
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6384
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6384
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6400
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_49
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6400
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6416
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6432
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6432
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6448
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6448
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6464
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6464
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6480
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6480
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6496
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6496
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6512
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6512
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6528
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_50
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6528
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6544
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6560
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6560
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6576
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6576
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6592
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6592
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6608
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6608
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6624
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6624
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6640
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6640
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6656
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_51
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6656
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6672
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6688
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6688
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6704
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6704
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6720
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6720
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6736
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6736
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6752
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6752
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6768
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6768
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6784
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_52
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6784
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6800
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6816
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6816
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6832
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6832
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6848
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6848
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6864
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6864
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6880
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6880
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6896
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6896
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6912
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_53
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6912
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6928
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6944
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6944
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6960
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6960
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6976
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6976
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_6992
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_6992
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7008
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7008
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7024
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7024
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7040
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_54
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7040
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7056
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7072
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7072
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7088
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7088
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7104
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7104
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7120
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7120
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7136
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7136
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7152
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7152
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7168
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_55
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7168
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7184
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7200
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7200
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7216
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7216
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7232
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7232
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7248
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7248
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7264
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7264
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7280
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_block_7280
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_until_7296
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.entropy_full_chunk_56

@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarQ22.actual_wiener_spec",
+    "PalomarQ22.theorem_1",
+    "PalomarQ22.theorem_2",
+    "PalomarQ22.corollary_gap",
+    "PalomarQ22.theorem_3",
+    "PalomarQ22.lemma_1",
+    "PalomarQ22.lemma_2",
+    "PalomarQ22.lemma_3",
+    "PalomarQ22.lemma_4",
+    "PalomarQ22.proposition_1",
+    "PalomarQ22.lemma_5",
+    "PalomarQ22.lemma_6",
+    "PalomarQ22.lemma_7",
+    "PalomarQ22.lemma_8",
+    "PalomarQ22.lemma_9",
+    "PalomarQ22.proposition_2",
+    "PalomarQ22.lemma_10",
+    "PalomarQ22.lemma_11",
+    "PalomarQ22.normalized_contact_remark",
+    "PalomarQ22.halfspace_benchmark",
+    "PalomarQ22.parameter_exponents"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

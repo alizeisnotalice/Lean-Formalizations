@@ -61,6 +61,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Dimension-Free Variation and Jumps for Rough Singular Integrals](https://hexagonmath.org/2612.07289v2) | [Paper directory](dimension-free-variation-and-jumps-for-rough-singular-integrals/) · [Comparison targets](dimension-free-variation-and-jumps-for-rough-singular-integrals/comparator.json) | Pending |
 
+| [Parabolic Hausdorff dimension of caloric measure](https://hexagonmath.org/2612.02317v1) | [Paper directory](parabolic-hausdorff-dimension-of-caloric-measure/) · [Comparison targets](parabolic-hausdorff-dimension-of-caloric-measure/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

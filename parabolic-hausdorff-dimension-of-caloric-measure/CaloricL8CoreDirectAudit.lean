@@ -1,0 +1,124 @@
+module
+
+public import Caloric.ActualRenewalForeignTV
+public import Caloric.ActualGapAlignedInputLaw
+public import Caloric.ActualMatchedReleaseTV
+public import Caloric.ActualSteadyReleaseCap
+public import Caloric.ActualFiniteGapPartition
+public import Caloric.ActualTVFiniteFamily
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_releaseGaussian_hasDerivAt
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_releaseGaussian_derivative_abs
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_releaseGaussian_abs_weight_integrable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_releaseGaussian_abs_weight_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_releaseGaussian_derivative_integrable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_releaseGaussian_derivative_L1
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_Gaussian_shift_envelope
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_Gaussian_shift_envelope_lintegral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.earlyForeignContact_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.intervalEnd_left_probability
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.intervalEnd_right_probability
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_early_foreign_probability
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_isolated_full_early_contact
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_isolated_full_Gaussian_error
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignLeg_probability
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalStatic_enlarge
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalAccepted_enlarge
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignRunBad_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignLegBad_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignRunBad_le_one
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_foreign_run_bad_split
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignStateLegBound_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignStateLegBound_uniform
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignRunMass_le_mass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignLegMass_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignRunMass_step
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignRunMass_iterate
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignRunMass_geometric
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_partial_coupled_output_tv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_signed_tv_map_contract
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_residual_sqrt_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_inverse_sqrt_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_L8_b1_strict_constant
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_L8_gap_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_L8_b2_margin
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignPointBadMass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignPointOutput_tv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalForeignPointOutput_phase_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.literal_L8_b1_point_output
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.literal_L8_b1_labels
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_compact_gap_exit
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_compact_left_ray_exit
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_static_group_left_gap_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_static_group_right_gap_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_input_bind_add
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_input_bind_mass_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_subprobability_bind_tv_contract
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_two_input_kernel_tv_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_withDensity_tv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.GaussianBand_transport
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_Gaussian_band_union_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_cantor_Gaussian_bands
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_batch_Gaussian_alignment_error
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualStaticPairLaw_subprobability
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualStaticLeftKernel_subprob
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualStaticRightKernel_subprob
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualStaticLeftKernel_inside
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualStaticRightKernel_inside
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_left_aligned_gap_input_change
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_right_aligned_gap_input_change
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualMatchedLocationKernel_fst
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualCommonKernel_le_left
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualCommonKernel_le_right
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualMatchedLocationKernel_left
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualMatchedLocationKernel_right
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualMatchedLocationKernel_defect
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.matchedReleaseLoss_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.matchedReleaseLoss_mass_identity
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_matchedRelease_prefix_mass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_matchedRelease_infinite_mass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_projected_bind_domination
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_matched_iterate_projection
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_matched_terminal_domination
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_matched_loss_domination
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_common_submeasure_tv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_matched_regenerative_tv
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.staticLateContactTest_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.staticLateContactTest_eq_group
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_staticLateContact_split
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_static_late_test_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalWindow_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalWindow_disjoint
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actualRenewalWindow_union
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_window_residual
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_older_window_age
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_late_release_test
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_renewal_window_transition_test
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_steady_coeff_sum_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_steady_window_coeff
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_window_sqrt_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_windowState_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_windowState_disjoint
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_windowState_cover
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_windowTimeCap_integral
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_renewal_earlier_test_zero
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_release_state_support_bind
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_release_occupancy_step
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.steadyOpenInput_support
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.steadyOpenInput_time_cap
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_windowTimeCap_add
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_windowTimeCap_mono
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_steadyReleasePrefix_eq_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_steady_release_prefix_cap
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_steady_release_occupancy_cap
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.finiteHullGap_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.finiteHull_strict_order
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_finiteHull_gap_cover
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_finiteHull_gap_disjoint
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_signed_tv_add_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_finite_measure_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_signed_tv_finset_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_segmented_output_tv

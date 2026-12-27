@@ -1,0 +1,92 @@
+module
+
+public import Caloric.ActualJWNormalizedFinalReceiver
+public import Caloric.ActualJWStoppedGridBudget
+public import Caloric.ActualJWEntropyMassArithmetic
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridUnchart
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_zero
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_coord_zero
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_coord_one
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_continuous
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridUnchart_continuous
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridUnchart_chart
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_unchart
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChartImage_back
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_far
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridChart_pad_inside_anchor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwBoundaryImage
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_chart_subset_closedBall
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_boundary_image_compact
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_boundary_image_separated_inner
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedPhysicalClass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_padded_physical_classes_exist
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_padded_color_budget
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_color_budget_constants
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwMesh_physicalMesh
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPhysicalPoint_complex_formula
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPhysicalPoint_grid_uncenter
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPhysicalSet_grid_uncenter
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPhysicalClosedSquare_ediam
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_content_isometry_image_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_content_isometric_inverse
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_content_diskCoordinate
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_content_translate_complex
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_content_physical_grid_crosswalk
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwShiftCompact_translate
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwInfinityLawAt_translate
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwInfinityLawAt_zero
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridCentered
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridShift
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridComplexHomeomorph_uncenter
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridComplexImage_uncenter
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridCenteredImage_closedBall
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_gridInfinityLaw_centered
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_gridInfinityLaw_centered_apply
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_grid_centered_candidate
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_closedSquare_disjoint_of_extra_annulus
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridBoundary
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridAnchor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridOriginal
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridCells
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridPiece
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridOriginal_union
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridPiece_compact
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridPiece_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridCells_fine
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridCells_closed_annuli
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridOriginal_centered
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridOriginal_inner
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPaddedGridOriginal_has_inner
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stage_exponents
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_fixed_gradient_factor_eventually
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_typeII_log_with_factor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stage_log_gradient_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridClassLocalBudget
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_grid_class_pool_budget
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_actual_dim_one_grid_receiver
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.JWNormalizedInfinityDimension
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_infinity_dim_one_of_normalized
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_connected_bounded_brownian_of_normalized
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.actual_elliptic_gap_corollary_from_normalized
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridShift_norm_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwGridComplex_in_closedSquare
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stopped_side_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stopped_side_le_from_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stopped_obstacle_enclosed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_grid_side_le_one
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_physical_closedSquare_ediam
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_positive_piece_mass_full
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stopped_original_cover
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_content_compact_finite'
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwStoppedTypeI
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwStoppedTypeII
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwStoppedType_union
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jwPhysicalMap_apply
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_stopped_budget_physical
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_entropy_bad_mass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.jw_entropy_bad_mass_eventually

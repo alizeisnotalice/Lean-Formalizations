@@ -1,0 +1,215 @@
+name = "Q22Palomar"
+version = "0.1.0"
+defaultTargets = ["CaloricActualPublicV1Umbrella", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "b388042a3844422c2f0c29bb40a8c3c0595befce"
+
+[[lean_lib]]
+name = "Caloric"
+
+[[lean_lib]]
+name = "CaloricActualPublicV1Umbrella"
+
+[[lean_lib]]
+name = "CaloricAnalyticBoundedAudit"
+
+[[lean_lib]]
+name = "CaloricAnchorDelayIntervalAudit"
+
+[[lean_lib]]
+name = "CaloricAnchorFrameAudit"
+
+[[lean_lib]]
+name = "CaloricBoundedExitAudit"
+
+[[lean_lib]]
+name = "CaloricCantorLabelGeometryAudit"
+
+[[lean_lib]]
+name = "CaloricContactGeometryAudit"
+
+[[lean_lib]]
+name = "CaloricContactLemmaAudit"
+
+[[lean_lib]]
+name = "CaloricEntropyAnalyticAudit"
+
+[[lean_lib]]
+name = "CaloricEntropyAppendixDirectAudit"
+
+[[lean_lib]]
+name = "CaloricEntropyCycleAudit"
+
+[[lean_lib]]
+name = "CaloricEntropyCycleScalarAudit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelChunk04Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelChunk26Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix2Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix3Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix4Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix5Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix6Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix7Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix8Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefix9Audit"
+
+[[lean_lib]]
+name = "CaloricEntropyPanelPrefixAudit"
+
+[[lean_lib]]
+name = "CaloricFoundationAudit"
+
+[[lean_lib]]
+name = "CaloricGeometricTransferDirectAudit"
+
+[[lean_lib]]
+name = "CaloricJitterExpectationAudit"
+
+[[lean_lib]]
+name = "CaloricKernelTVDirectAudit"
+
+[[lean_lib]]
+name = "CaloricL7CoreAudit1"
+
+[[lean_lib]]
+name = "CaloricL7CoreAudit2"
+
+[[lean_lib]]
+name = "CaloricL7CoreAudit3"
+
+[[lean_lib]]
+name = "CaloricL7CoreAudit4"
+
+[[lean_lib]]
+name = "CaloricL7CoreAudit5"
+
+[[lean_lib]]
+name = "CaloricL7RestrictedDirectAudit"
+
+[[lean_lib]]
+name = "CaloricL8B2PropTwoAudit"
+
+[[lean_lib]]
+name = "CaloricL8CoreDirectAudit"
+
+[[lean_lib]]
+name = "CaloricL8ForeignDirectAudit"
+
+[[lean_lib]]
+name = "CaloricL8MatchedFoundationAudit"
+
+[[lean_lib]]
+name = "CaloricL8MatchedSeriesAudit"
+
+[[lean_lib]]
+name = "CaloricL8SharpGeometryAudit"
+
+[[lean_lib]]
+name = "CaloricL8StaticLateAudit"
+
+[[lean_lib]]
+name = "CaloricL8StaticMarkedCORE6Audit"
+
+[[lean_lib]]
+name = "CaloricL8StationaryVisitDirectAudit"
+
+[[lean_lib]]
+name = "CaloricLiteralRateAudit"
+
+[[lean_lib]]
+name = "CaloricLiteralRemarksAudit"
+
+[[lean_lib]]
+name = "CaloricMarkovAudit"
+
+[[lean_lib]]
+name = "CaloricPackingLiteralAudit"
+
+[[lean_lib]]
+name = "CaloricPairAgeBoundsAudit"
+
+[[lean_lib]]
+name = "CaloricPairContactAudit"
+
+[[lean_lib]]
+name = "CaloricPairContractionAudit"
+
+[[lean_lib]]
+name = "CaloricPairCycleErrorAudit"
+
+[[lean_lib]]
+name = "CaloricPairFarAudit"
+
+[[lean_lib]]
+name = "CaloricPairOutputAudit"
+
+[[lean_lib]]
+name = "CaloricPairPhysicalFlowAudit"
+
+[[lean_lib]]
+name = "CaloricPairSteadyAudit"
+
+[[lean_lib]]
+name = "CaloricPairSteadyCovarianceAudit"
+
+[[lean_lib]]
+name = "CaloricPocketAudit"
+
+[[lean_lib]]
+name = "CaloricPotentialAudit"
+
+[[lean_lib]]
+name = "CaloricReleaseAudit"
+
+[[lean_lib]]
+name = "CaloricRenewalSeriesTailAudit"
+
+[[lean_lib]]
+name = "CaloricSelectionFiniteCoreAudit"
+
+[[lean_lib]]
+name = "CaloricSelectionHeadlineAudit"
+
+[[lean_lib]]
+name = "CaloricSmoothedRateAudit"
+
+[[lean_lib]]
+name = "CaloricSteadyJitterAudit"
+
+[[lean_lib]]
+name = "CaloricTwoMixtureErrorAudit"
+
+[[lean_lib]]
+name = "CaloricUpperRayAudit"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "PackingPrefixAudit"
+
+[[lean_lib]]
+name = "Solution"

@@ -1,0 +1,81 @@
+module
+
+public import Caloric.ActualBGStochasticDominance
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgCylinder
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgClosedCylinder
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgParabolicCylinderBoundary
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgClosedCylinder_compact
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgParabolicCylinderBoundary_compact
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgParabolicCylinderBoundary_subset
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgCylinder_subset_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgTimePartial
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgSpatialLine
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgSpaceSecond
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLineDefect
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgC21
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgClassicalTemperature
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgCylinderComparison
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgHypertemperature
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgBoundaryApproach
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronBoundaryLower
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronUpperClass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronLowerClass
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronUpper
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronLower
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgBoundaryApproach_normal
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgBoundaryApproach_semisingular
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronUpperClass_top
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronUpper_le_member
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronLower_ge_member
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgPerronLower_neg_upper
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalRadius
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalRadius_continuous
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalRadius_nonneg
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalRadius_pos
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalClosedBall_inside
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalBall
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalTime
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalPoint
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalTime_finite
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalTime_joint_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalPoint_joint_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalPoint_sphere
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalPoint_inside
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalTime_pos
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainTime
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainPoint
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainTime_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainPoint_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainPoint_succ
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgShift_zero
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainPoint_inside
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainTime_mono
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainTime_strict_before
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainTime_tendsto_exit
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainPoint_tendsto_exit
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalKernel
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalKernel_measure
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalFrame
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalFrame_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalFrame_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainFrame
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainFrame_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainFrame_succ
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainLaw
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainFrame_law
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainLaw_succ
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgLocalSupermean
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChain_expected_le
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgNonnegativeBoundaryCondition
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChainPoint_tendsto_boundaryApproach
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgChain_boundary_liminf
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bg_finite_exit_all_paths
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bg_exit_integral_map
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bg_stochastic_supermean_dominates_exit
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgUpperShift
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bgUpperShift_boundary
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.bg_signed_shift_dominates_exit

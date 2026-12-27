@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: Parabolic Hausdorff dimension of caloric measure
+  description: The actual caloric first-exit upper Hausdorff-dimension supremum in n spatial dimensions
+    lies strictly above n+1+1/4170 and is at most n+4/3. A bounded connected open domain gives every
+    pole and both clocks a lower Hausdorff measure dimension above n+1+1/26000, with analytic
+    essential-boundary regularity outside a small heat-polar exceptional set. A separate domain has
+    upper Hausdorff dimension n while every positive Borel carrier has full packing dimension n+2.
+  authors:
+    - Zhihao Zheng
+  responsible_maintainers:
+    - Zhihao Zheng
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.AP
+    - math.PR
+  msc2020:
+    - 31B15
+    - 35K05
+    - 28A78
+    - 60J65
+sources:
+  - title: Parabolic Hausdorff dimension of caloric measure
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.02317v1
+    type: paper
+    location: https://hexagonmath.org/2612.02317v1
+    relationship: formalizes
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/4956288dcf2aad10f4f96827425388ed4bb95254/Papers/parabolic-hausdorff-dimension-of-caloric-measure
+    relationship: builds-on
+    note: Exact full original independently replayed proof source; 1146 Lean modules, 6894 named
+      direct checks and 10368 certified entropy panels.
+status:
+  scope: Three original theorems, both propositions, eleven numbered lemmas, elliptic/caloric gap
+    corollary, actual introductory half-space law, normalized-contact uniqueness remark and both
+    strict Appendix exponent comparisons. The original proof has actual Jones-Wolff, analytic PWB,
+    stationary renewal and stopped-path transfer, and the entire entropy certificate. This distinct
+    toolchain port passed independent local verification of 1,148 modules, 21 targets, 6,685 named
+    standard-axiom checks, both statement comparers and all four sandboxed Comparator kernels.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted with the independently formulated comparison statements,
+        Lean proof migration, compatibility repairs and automated checks.
+  notes: AI assistance includes mathematical and implementation work. No approximate allocation or
+    cost estimate is asserted.
+fidelity:
+  divergences: The statements specify the genuine continuous-path Wiener probability law, first-exit
+    event at finite stopping time, parabolic metric, actual Hausdorff and packing dimensions,
+    classical C²,¹ comparison and PWB representing measure, actual stationary length-biased renewal
+    clock laws, physical compact Cantor carriers and actual signed-measure total variation. No
+    claimed analytic endpoint is introduced as a premise of the headline results.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The original proof closure has an independent source replay at the pinned prior commit.
+    The current migration independently passed local mechanical proof comparison. No human or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib and credits the original mathematical preprint, its published references and fixed prior formalization.

@@ -1,0 +1,78 @@
+module
+
+public import Caloric.ActualRenewalCorrectionKernel
+
+@[expose] public section
+
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChoosesOlder_before_selected_factor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChain_prefix_factor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChoosesOlder_selected_factor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChoosesExternal_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_actual_experiment_edge_hazard
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChoosesOlder_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalExperimentPrefixWeight_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_experiment_Fubini
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_experiment_delay_fixed_section
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_experiment_delay_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_actual_experiment_next_choice
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_newest_last_Fubini
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalNewestIndependent_insert
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalIncomingPoint_newest_independent
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_fixed_input_weighted_factor
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_experiment_first_hazard_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_experiment_first_newly_open
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_actual_experiment_first_choice
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChoosesOlder_unique
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualStep_decreases
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualStep_unique
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualChain_descending
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualChain_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_descending_chain_unique
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_chain_subset_weight
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalExperimentAllFinite_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalExperimentAllFinite_ae
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalNewestOpenInput_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalNewestOpenInput_adapted
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalNewestOpenInput_zero_if_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalExperimentNewest_zero_if_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalCorrection_prefix_weight_open
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_chain_arrays_iff
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_chain_arrays_last
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_chain_append_iff
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualChainWeight_array
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualChainWeight_finite_ae
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_actual_chain_append_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalChainMass_open_eq
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalListScale_antitone
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalListSqrtRatio_le_one
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_actual_chain_single_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_chain_scalar_telescope
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualChainMass_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_visit_descending
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_visit_enumeration
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalVisits_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalVisit_weight_le_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalVisit_power_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalVisit_PhysicalRatio
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualVisit_L1_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_terminal_chain_exists
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewal_terminal_chain_unique
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualTerminal_iff_closed
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalFinalList_partition
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalFinalList_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalFinalList_subset_visit
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalExperimentRecord_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalFinalList_record_eq
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalFinalListFinite_measurable
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalSubmeasure_le_tail
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalSubmeasure_sum
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalSubmeasure_L1_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalExperimentAssoc_measurePreserving
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalWeightedExperiment_assoc
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalKernel_apply
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalKernel_mass_bound
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalKernel_bind
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalKernel_L1
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalKernel_map_bind
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms Caloric.Actual.renewalActualFinalKernel_map_mass
