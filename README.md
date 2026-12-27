@@ -17,6 +17,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Sharp dimension dependence of the John–Nirenberg inequality on Euclidean balls](https://hexagonmath.org/2612.06035v2) | [Paper directory](sharp-dimension-dependence-of-the-john-nirenberg-inequality-on-euclidean-balls/) · [Comparison targets](sharp-dimension-dependence-of-the-john-nirenberg-inequality-on-euclidean-balls/comparator.json) | Pending |
 
+| [Centered Maximal Averages of a Box](https://hexagonmath.org/2612.07597v1) | [Paper directory](centered-maximal-averages-of-a-box/) · [Comparison targets](centered-maximal-averages-of-a-box/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

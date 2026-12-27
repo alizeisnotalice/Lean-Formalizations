@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Centered Maximal Averages of a Box
+  description: For an axis-parallel box indicator in any positive dimension the centered cube maximal
+    function has target weak (1,1) constant one. The same upper bound concerns each fixed locally
+    absolutely continuous, nondecreasing chain of rectangular half-widths with at least one tending
+    to infinity. Sharpness holds for chains shrinking to a point at the other end. The project also
+    includes the corresponding probability and occupation formulas.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 60E05
+sources:
+  - title: Centered Maximal Averages of a Box
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07597v1
+    type: paper
+    location: https://hexagonmath.org/2612.07597v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: The weak type (1,1) bounds for the maximal function associated to cubes grow to infinity
+      with the dimension
+    authors:
+      - J. M. Aldaz
+    type: paper
+    location: https://annals.math.princeton.edu/2011/173-2/p10
+    relationship: background
+    note: The general weak bound depends on dimension. The present input is restricted to an indicator
+      of one box.
+    id: https://annals.math.princeton.edu/2011/173-2/p10
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/a57c499acc97218086e40aa3071800f4decf76f2/Papers/centered-maximal-averages-of-a-box
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Full numbered Theorem 1.1 (upper and exact shrinking-chain sharpness) and
+    Lemma 3.1 (probability and weighted occupation, equality for shrinking chains)
+    of Hexagon 2612.07597v1, together with the cube specialization and actual
+    fixed-time joint law (2.1) and derivative estimate (4.1). Seven independent
+    comparison targets with all real chain parameters and all nonnegative Borel tests.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: Earlier migration records describe OpenAI Codex-assisted statement preparation and proof
+        porting. The current migration uses OpenAI AI agents for source adaptation, independent
+        statement alignment, proof repair and mechanical verification, without invoking native Codex
+        inference. Exact model names and historical allocations are not independently established.
+      prompting_notes: The mathematical source is the cited public preprint and the exact previously
+        verified proof snapshot. Migration preserves the actual mathematical hypotheses, objects,
+        quantifiers and conclusions, and checks the new toolchain proof.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The correspondence of the migrated proofs to the hypotheses, conclusions and quantifiers
+    of the independent statements remains to be checked.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
+    human verification or successful proof comparison is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

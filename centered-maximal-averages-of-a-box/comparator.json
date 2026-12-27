@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R363.theorem_1_1_upper",
+    "PTZ.R363.theorem_1_1_sharp",
+    "PTZ.R363.cube_case",
+    "PTZ.R363.fixed_time_law",
+    "PTZ.R363.lemma_3_1_probability",
+    "PTZ.R363.lemma_3_1_occupation",
+    "PTZ.R363.loss_derivative"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
