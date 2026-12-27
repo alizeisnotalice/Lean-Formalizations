@@ -1,0 +1,21 @@
+module
+
+public import PlanarFourier.OSTActualFinal
+public import PlanarFourier.VariationFlatReceiver
+
+@[expose] public section
+
+namespace PlanarFourier
+noncomputable section
+
+/-- Original Lemma 2.2, including the initial jump. The exact p=2
+r-variation input is supplied by the actual finite model, Fourier-series
+expansion, all-cutoff approximation and finite dualization. -/
+theorem manuscriptLemma22_actual : ManuscriptLemma22:=
+  manuscript_lemma22_of_OST OST.actualVariationCarleson
+
+end
+end PlanarFourier
+
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms PlanarFourier.OST.actualVariationCarleson
+-- Audited in full-environment final replay (scripts/auxiliary.json): #print axioms PlanarFourier.manuscriptLemma22_actual
