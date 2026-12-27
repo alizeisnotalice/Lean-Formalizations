@@ -1,0 +1,67 @@
+version: v0.4
+project:
+  name: The sign of the fourth variation of Wolff's boundary entropy
+  description: In horizontal dimension m ≥ 2 an odd test function has zero cubic integral and
+    strictly negative quartic coefficient for the linear perturbation. For every nonzero velocity,
+    the feedback functional along rescaled quadratic cutoffs has a strictly positive limit.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 31B05
+    - 28A78
+    - 35J05
+    - 42B10
+    - 68V20
+sources:
+  - title: The sign of the fourth variation of Wolff's boundary entropy
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.02080v1
+    type: paper
+    location: https://hexagonmath.org/2612.02080v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/cea7516b307a08104a229a54c88fef93aa44af43/Papers/the-sign-of-the-fourth-variation-of-wolffs-boundary-entropy
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+  - id: https://github.com/alizeisnotalice/wolff-quartic-lean/tree/e346ce78a2b77bb59dd390ad8b707000771ad8fd
+    relationship: builds-on
+    note: The standalone project is the original source of the Poisson trace and integral proofs.
+status:
+  scope: The comparison covers Theorems 1 and 2 at the level of the Poisson trace and boundary
+    integrals specified on page 4. Deriving the variation identities from the moving boundary
+    problem is outside the scope of the Lean statements. The fixed original formalization independently verified both integral statements. The separate migration passed a distinct clean local proof comparison.
+automation:
+  methods:
+    - method: other
+      tool_setup: The authors credit OpenAI Codex for drafting, symbolic calculations and
+        supplementary Lean proofs. A complete model history for the earlier work is unavailable.
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted with independent Challenge statements, proof migration,
+        adaptation to the target Lean and Mathlib versions, and automated checks. The current migration
+        did not use native Codex inference.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The statement alignment records the manuscript quantifiers and the precise mathematical conventions. The migration retains the fixed original proof source with compatibility repairs; its distinct clean verification is recorded separately.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
+    human verification or registry entry is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

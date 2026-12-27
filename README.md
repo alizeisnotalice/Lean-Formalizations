@@ -23,6 +23,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Sharp Constants in the Carbery–Wright Inequality](https://hexagonmath.org/2612.07286v3) | [Paper directory](sharp-constants-in-the-carbery-wright-inequality/) · [Comparison targets](sharp-constants-in-the-carbery-wright-inequality/comparator.json) | Pending |
 
+| [The sign of the fourth variation of Wolff’s boundary entropy](https://hexagonmath.org/2612.02080v1) | [Paper directory](the-sign-of-the-fourth-variation-of-wolffs-boundary-entropy/) · [Comparison targets](the-sign-of-the-fourth-variation-of-wolffs-boundary-entropy/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
