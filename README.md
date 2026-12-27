@@ -13,6 +13,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [A Square-Root Lower Bound for Centered Cubes from Finite Product Grids](https://hexagonmath.org/2612.03476v1) | [Paper directory](a-square-root-lower-bound-for-centered-cubes-from-finite-product-grids/) · [Comparison targets](a-square-root-lower-bound-for-centered-cubes-from-finite-product-grids/comparator.json) | Pending |
 
+| [Positive spectral divergence of convex Wigner cutoffs in high dimension](https://hexagonmath.org/2612.08059v1) | [Paper directory](positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/) · [Comparison targets](positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

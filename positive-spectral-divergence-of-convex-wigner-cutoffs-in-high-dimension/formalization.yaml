@@ -1,0 +1,87 @@
+version: v0.4
+project:
+  name: Positive spectral divergence of convex Wigner cutoffs in high dimension
+  description: For each d ≥ 4 and all sufficiently large real radii R, the project targets convex
+    subsets of phase space between concentric balls of radii R−10⁻⁴R⁻³ and R. A normalized Schwartz
+    function gives a positive signed Wigner integral at least c_d R^(d−7/2). For real-analytic boundary
+    with strictly positive principal curvatures the inner radius becomes R−2·10⁻⁴R⁻³. These signed
+    quadratic forms witness growth of the positive spectral edge.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+    - math.FA
+  msc2020:
+    - 42B20
+    - 47G30
+    - 52A20
+    - 81S30
+sources:
+  - title: Positive spectral divergence of convex Wigner cutoffs in high dimension
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08059v1
+    type: paper
+    location: https://hexagonmath.org/2612.08059v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: A phase-space approach to weighted Fourier extension inequalities
+    authors:
+      - J. Bennett
+      - S. Gutiérrez
+      - S. Nakamura
+      - I. Oliveira
+    type: paper
+    location: https://doi.org/10.1017/fms.2025.10127
+    relationship: background
+    note: The primary paper cites Question 11.4 for the convex Wigner integral problem.
+    id: https://doi.org/10.1017/fms.2025.10127
+  - title: Uniform bounds for Wigner integrals over planar convex sets
+    authors:
+      - S. I. Trapasso
+    type: paper
+    location: https://arxiv.org/abs/2612.40076v1
+    relationship: background
+    note: Section 5 gives a heuristic for the high-dimensional rate. The formal target concerns actual
+      signed quadratic forms.
+    id: https://arxiv.org/abs/2612.40076v1
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/8ffdec1ae5883e61fe7d375d686cfecc0be67418/Papers/positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Full numbered Theorem 1.1 (both convex and real-analytic positively curved families)
+    and both Section 5 volume conclusions in Hexagon 2612.08059v1 are comparison targets.
+    The low-volume-power obstruction includes every real exponent below the displayed threshold.
+    The exact signed quadratic-form statement is used rather than a separate operator-spectrum construction.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI ChatGPT. The earlier proof development
+        also involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: OpenAI AI agents worked on independent Challenge statements,
+        proof migration, adaptation to the target Lean and Mathlib versions, and automated checks.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: Independent product-coordinate statements use closed Euclidean phase balls and actual Lebesgue volume.
+    The Solution explicitly transports the pinned source from the Euclidean sum chart, preserves the signed Wigner
+    integral and volume, and establishes nonempty interior. No claim beyond the stated paper range.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed human review is claimed; mechanical verification is recorded separately.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
