@@ -19,6 +19,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Centered Maximal Averages of a Box](https://hexagonmath.org/2612.07597v1) | [Paper directory](centered-maximal-averages-of-a-box/) · [Comparison targets](centered-maximal-averages-of-a-box/comparator.json) | Pending |
 
+| [Critical Growth in Orthonormal Strichartz Estimates on the Line](https://hexagonmath.org/2612.07573v1) | [Paper directory](critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) · [Comparison targets](critical-growth-in-orthonormal-strichartz-estimates-on-the-line/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

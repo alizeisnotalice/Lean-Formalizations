@@ -1,0 +1,80 @@
+version: v0.4
+project:
+  name: Critical Growth in Orthonormal Strichartz Estimates on the Line
+  description: For orthonormal systems of length N on the line, the target is the sharp growth of
+    the one-dimensional Schrödinger density constant in L² in time and L∞ in space. For 3/2 ≤ β ≤
+    2 the scale is the smaller of √log(1+N) and (2−β)^(−1/2), with the first expression alone at β
+    = 2. The project also treats singular-value sums and Schatten estimates for the associated compact
+    operators.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+    - math.AP
+    - math.CA
+  msc2020:
+    - 35B45
+    - 35Q41
+    - 47B10
+sources:
+  - title: Critical Growth in Orthonormal Strichartz Estimates on the Line
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07573v1
+    type: paper
+    location: https://hexagonmath.org/2612.07573v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Sharp orthonormal Strichartz estimates for the Schrödinger equation in all remaining cases
+    authors:
+      - Y. Gong
+      - S. Hadama
+      - S. Toyoshima
+    type: paper
+    location: https://arxiv.org/abs/2611.23797
+    relationship: background
+    note: The primary source cites this work for the remaining strong exponent range and studies how
+      the constants grow.
+    id: https://arxiv.org/abs/2611.23797
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/d3fa9770d092b680bc58f13a51e5d8c22c2b952f/Papers/critical-growth-in-orthonormal-strichartz-estimates-on-the-line
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07573v1 include Theorem 1.1, Lemma 2.1, Corollary 2.2.
+    Proof migration and comparison with the independent statements remain unverified. Coverage of
+    every argument in the paper is outside this scope.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: The present migration uses OpenAI AI agents to adapt the earlier pinned mathematical
+        proofs to the target Lean and Mathlib versions, maintain independent Challenge statements,
+        and conduct automated verification. The exact model identity has not been independently
+        established; the present migration is separate from the preprint's Codex disclosure.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. The exact pinned source candidate was subsequently prepared for an additional AI-assisted migration and local build/Comparator. Automated checks do not establish human or peer review.
+fidelity:
+  divergences: The correspondence of the migrated proofs to the hypotheses, conclusions and quantifiers
+    of the independent statements remains to be checked.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
+    human verification or successful proof comparison is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
