@@ -25,6 +25,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [The sign of the fourth variation of Wolff’s boundary entropy](https://hexagonmath.org/2612.02080v1) | [Paper directory](the-sign-of-the-fourth-variation-of-wolffs-boundary-entropy/) · [Comparison targets](the-sign-of-the-fourth-variation-of-wolffs-boundary-entropy/comparator.json) | Pending |
 
+| [Aperture Thresholds for Gaussian Heat Square Functions](https://hexagonmath.org/2612.07293v2) | [Paper directory](aperture-thresholds-for-gaussian-heat-square-functions/) · [Comparison targets](aperture-thresholds-for-gaussian-heat-square-functions/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

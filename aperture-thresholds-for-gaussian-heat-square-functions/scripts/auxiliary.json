@@ -1,0 +1,404 @@
+[
+  {
+    "module": "AxiomAudit",
+    "source": "AxiomAudit.lean",
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "names": [
+      "R245.theorem_2_1_actual",
+      "R245.theorem_2_1_dimension_free_iff",
+      "R245.theorem_2_1_subcritical_actual",
+      "R245.actual_subcritical",
+      "R245.theorem_2_1_pge2_actual",
+      "R245.heatKernel_exp",
+      "R245.heatKernel_mass",
+      "R245.heatP_actual_coord_deriv",
+      "R245.heatComparison_bounded",
+      "R245.heatR_hypercontractive",
+      "R245.heatRootFamily_pde",
+      "R245.nested_heat_dt_nonpos",
+      "R245.heatR_scaled",
+      "R245.heatR_joint_continuousOn",
+      "R245.heatF_subcaloric_identity",
+      "R245.heatF_grad_bound",
+      "R245.heatU_subcaloric",
+      "R245.theorem_eq6_actual",
+      "R245.theorem_eq7_actual",
+      "R245.heatP_gauss",
+      "R245.heatGradSq_gauss",
+      "R245.actualHeatMax_energy",
+      "R245.heatPos_le_actualHeatMax",
+      "R245.actual_critical_lower",
+      "R245.actual_supercritical_lower",
+      "R245.actual_p2_norm",
+      "R245.actual_pgt2",
+      "R245.heatLp_extend_compact",
+      "R245.heatLp_extend"
+    ]
+  },
+  {
+    "module": "R245.ActualCompactExtension",
+    "source": "R245/ActualCompactExtension.lean",
+    "lines": [
+      193,
+      194
+    ],
+    "names": [
+      "R245.heatLp_extend_compact",
+      "R245.actual_subcritical"
+    ]
+  },
+  {
+    "module": "R245.ActualComparison",
+    "source": "R245/ActualComparison.lean",
+    "lines": [
+      68,
+      69
+    ],
+    "names": [
+      "R245.heatComparison_bounded",
+      "R245.heatComparison_compact"
+    ]
+  },
+  {
+    "module": "R245.ActualCore",
+    "source": "R245/ActualCore.lean",
+    "lines": [
+      647,
+      648,
+      649,
+      650,
+      651,
+      652
+    ],
+    "names": [
+      "R245.heatPos_semigroup",
+      "R245.heatPos_reversible",
+      "R245.heatP_actual_coord_deriv",
+      "R245.heatDK_cross_integral",
+      "R245.heatKernel_twotime_deriv",
+      "R245.heatPos_jensen"
+    ]
+  },
+  {
+    "module": "R245.ActualFCore",
+    "source": "R245/ActualFCore.lean",
+    "lines": [
+      474,
+      475,
+      476
+    ],
+    "names": [
+      "R245.heatF_subcaloric_identity",
+      "R245.heatF_grad_bound",
+      "R245.heatQReal_eq_actualQ"
+    ]
+  },
+  {
+    "module": "R245.ActualHeatMaxComplete",
+    "source": "R245/ActualHeatMaxComplete.lean",
+    "lines": [
+      162,
+      163,
+      251,
+      252
+    ],
+    "names": [
+      "R245.actualHeatMax_bounded_energy",
+      "R245.heatPos_le_actualHeatMax_bounded",
+      "R245.actualHeatMax_energy",
+      "R245.heatPos_le_actualHeatMax"
+    ]
+  },
+  {
+    "module": "R245.ActualHeatRootCore",
+    "source": "R245/ActualHeatRootCore.lean",
+    "lines": [
+      151,
+      152,
+      301
+    ],
+    "names": [
+      "R245.HeatSmoothFamily.evolve",
+      "R245.HeatSmoothFamily.square",
+      "R245.heatRootFamily_pde"
+    ]
+  },
+  {
+    "module": "R245.ActualHeatScale",
+    "source": "R245/ActualHeatScale.lean",
+    "lines": [
+      101,
+      102
+    ],
+    "names": [
+      "R245.heatR_scaled",
+      "R245.heatR_joint_continuousOn"
+    ]
+  },
+  {
+    "module": "R245.ActualLowerComplete",
+    "source": "R245/ActualLowerComplete.lean",
+    "lines": [
+      923,
+      924,
+      925,
+      926
+    ],
+    "names": [
+      "R245.actual_critical_lower",
+      "R245.actual_supercritical_lower",
+      "R245.actualQ_gauss_exact",
+      "R245.gaussEnergyMeasure_shell"
+    ]
+  },
+  {
+    "module": "R245.ActualMainComplete",
+    "source": "R245/ActualMainComplete.lean",
+    "lines": [
+      75,
+      76,
+      77,
+      78
+    ],
+    "names": [
+      "R245.theorem_2_1_subcritical_actual",
+      "R245.theorem_2_1_dimension_free_iff",
+      "R245.theorem_2_1_pge2_actual",
+      "R245.theorem_2_1_actual"
+    ]
+  },
+  {
+    "module": "R245.ActualNestedEndpoint",
+    "source": "R245/ActualNestedEndpoint.lean",
+    "lines": [
+      168,
+      169
+    ],
+    "names": [
+      "R245.nested_heat_endpoint",
+      "R245.heatR_hypercontractive"
+    ]
+  },
+  {
+    "module": "R245.ActualNestedSign",
+    "source": "R245/ActualNestedSign.lean",
+    "lines": [
+      155
+    ],
+    "names": [
+      "R245.nested_heat_dt_nonpos"
+    ]
+  },
+  {
+    "module": "R245.ActualP2Complete",
+    "source": "R245/ActualP2Complete.lean",
+    "lines": [
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "names": [
+      "R245.aperture_energy_equal",
+      "R245.heat_energy_interval",
+      "R245.heat_l2_upper_actual",
+      "R245.gauss_l2_exact",
+      "R245.actual_p2_norm"
+    ]
+  },
+  {
+    "module": "R245.ActualPaperAudit",
+    "source": "R245/ActualPaperAudit.lean",
+    "lines": [
+      32,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "names": [
+      "R245.theorem_eq5_identity",
+      "R245.theorem_eq7_actual",
+      "R245.theorem_eq6_actual",
+      "R245.theorem_2_1_actual",
+      "R245.theorem_2_1_subcritical_actual",
+      "R245.heatComparison_bounded",
+      "R245.heatF_subcaloric_identity",
+      "R245.heatF_grad_bound",
+      "R245.heatU_subcaloric",
+      "R245.actualHeatMax_energy",
+      "R245.heatPos_le_actualHeatMax",
+      "R245.actual_critical_lower",
+      "R245.actual_supercritical_lower",
+      "R245.actual_p2_norm",
+      "R245.actual_pgt2"
+    ]
+  },
+  {
+    "module": "R245.ActualPgt2Complete",
+    "source": "R245/ActualPgt2Complete.lean",
+    "lines": [
+      170,
+      315
+    ],
+    "names": [
+      "R245.Sany_dual",
+      "R245.actual_pgt2"
+    ]
+  },
+  {
+    "module": "R245.ActualPositiveCore",
+    "source": "R245/ActualPositiveCore.lean",
+    "lines": [
+      163,
+      325
+    ],
+    "names": [
+      "R245.subcritical_upper_of_comparison",
+      "R245.heatR_continuous_space"
+    ]
+  },
+  {
+    "module": "R245.ActualRotaMomentCore",
+    "source": "R245/ActualRotaMomentCore.lean",
+    "lines": [
+      161,
+      162,
+      305
+    ],
+    "names": [
+      "R245.rotaMoment_dominates",
+      "R245.rotaMoment_mass_bound",
+      "R245.fractional_tail_moment"
+    ]
+  },
+  {
+    "module": "R245.ActualRotaSharp",
+    "source": "R245/ActualRotaSharp.lean",
+    "lines": [
+      203
+    ],
+    "names": [
+      "R245.rotaMoment_sharp"
+    ]
+  },
+  {
+    "module": "R245.ActualRotaTail",
+    "source": "R245/ActualRotaTail.lean",
+    "lines": [
+      179,
+      180
+    ],
+    "names": [
+      "R245.rotaTail_weak",
+      "R245.rotaTail_later_hit"
+    ]
+  },
+  {
+    "module": "R245.ActualSquareDualCore",
+    "source": "R245/ActualSquareDualCore.lean",
+    "lines": [
+      126,
+      239,
+      390
+    ],
+    "names": [
+      "R245.S1_dual_actual",
+      "R245.heatGradSq_semigroup_Jensen",
+      "R245.heatLp_extend"
+    ]
+  },
+  {
+    "module": "R245.ActualSubcaloricComplete",
+    "source": "R245/ActualSubcaloricComplete.lean",
+    "lines": [
+      718,
+      719,
+      720
+    ],
+    "names": [
+      "R245.heatU_subcaloric",
+      "R245.heatU_energy_interval",
+      "R245.integrated_laplacian_zero"
+    ]
+  },
+  {
+    "module": "R245.ActualSubcriticalEnergy",
+    "source": "R245/ActualSubcriticalEnergy.lean",
+    "lines": [
+      159
+    ],
+    "names": [
+      "R245.heatWeightedEn_global_energy"
+    ]
+  },
+  {
+    "module": "R245.ActualVarianceCore",
+    "source": "R245/ActualVarianceCore.lean",
+    "lines": [
+      173,
+      308
+    ],
+    "names": [
+      "R245.varianceCost_bound",
+      "R245.actualDuhamel_interval"
+    ]
+  },
+  {
+    "module": "R245.ActualVariancePositiveCore",
+    "source": "R245/ActualVariancePositiveCore.lean",
+    "lines": [
+      193,
+      194,
+      296,
+      297
+    ],
+    "names": [
+      "R245.actualDuhamel_en",
+      "R245.heatPos_time_compare",
+      "R245.smoothedVariance_outer_lower",
+      "R245.smoothedHeatEnergy_initial_bound"
+    ]
+  }
+]

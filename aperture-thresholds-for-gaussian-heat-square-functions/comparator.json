@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R245.theorem_2_1_threshold",
+    "PTZ.R245.theorem_2_1_explicit",
+    "PTZ.R245.gaussian_test",
+    "PTZ.R245.theorem_2_1_critical",
+    "PTZ.R245.theorem_2_1_supercritical",
+    "PTZ.R245.theorem_2_1_uniform",
+    "PTZ.R245.theorem_2_1_two",
+    "PTZ.R245.gaussian_comparison",
+    "PTZ.R245.energy_identity",
+    "PTZ.R245.regularized_energy",
+    "PTZ.R245.integrated_energy",
+    "PTZ.R245.gaussian_formula"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
