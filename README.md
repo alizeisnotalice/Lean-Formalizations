@@ -29,6 +29,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Divergent logarithmic corrections and two-generator ideals in H∞](https://hexagonmath.org/2612.07746v1) | [Paper directory](divergent-logarithmic-corrections-and-two-generator-ideals-in-h-infinity/) · [Comparison targets](divergent-logarithmic-corrections-and-two-generator-ideals-in-h-infinity/comparator.json) | Pending |
 
+| [The Critical Aperture for Poisson Maximal Functions](https://hexagonmath.org/2612.07291v2) | [Paper directory](the-critical-aperture-for-poisson-maximal-functions/) · [Comparison targets](the-critical-aperture-for-poisson-maximal-functions/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

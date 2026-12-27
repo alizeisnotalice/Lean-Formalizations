@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R263.theorem_1_1_sequence",
+    "PTZ.R263.theorem_1_1_transition",
+    "PTZ.R263.theorem_1_1_supercritical",
+    "PTZ.R263.fixed_aperture",
+    "PTZ.R263.critical_growth",
+    "PTZ.R263.subcritical_upper"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
