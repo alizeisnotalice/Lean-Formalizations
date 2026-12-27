@@ -1,0 +1,360 @@
+{
+  "schema": 1,
+  "source_commit": "95caa42ef0c3cabe10db35c048756fae5d2f006e",
+  "query_occurrences": 44,
+  "unique_queries": 44,
+  "rows": [
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 3,
+      "local_line": 7,
+      "name": "R163.Actual.R163_V10_theorem_1_1_eps",
+      "original": "#print axioms R163.Actual.R163_V10_theorem_1_1_eps",
+      "original_name": "R163.Actual.R163_V10_theorem_1_1_eps"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 5,
+      "local_line": 9,
+      "name": "R163.Actual.R163_V10_theorem_1_1_log",
+      "original": "#print axioms R163.Actual.R163_V10_theorem_1_1_log",
+      "original_name": "R163.Actual.R163_V10_theorem_1_1_log"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 7,
+      "local_line": 11,
+      "name": "R163.Actual.paper_R163_translation_intersection",
+      "original": "#print axioms R163.Actual.paper_R163_translation_intersection",
+      "original_name": "R163.Actual.paper_R163_translation_intersection"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 9,
+      "local_line": 13,
+      "name": "R163.addEnergy_union_rpow_le",
+      "original": "#print axioms R163.addEnergy_union_rpow_le",
+      "original_name": "R163.addEnergy_union_rpow_le"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 11,
+      "local_line": 15,
+      "name": "R163.Actual.paper_R163_crossing_proposition",
+      "original": "#print axioms R163.Actual.paper_R163_crossing_proposition",
+      "original_name": "R163.Actual.paper_R163_crossing_proposition"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 13,
+      "local_line": 17,
+      "name": "R163.Actual.actual_projective_crossing_full",
+      "original": "#print axioms R163.Actual.actual_projective_crossing_full",
+      "original_name": "R163.Actual.actual_projective_crossing_full"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 15,
+      "local_line": 19,
+      "name": "R163.Actual.actual_affine_Bezout_full",
+      "original": "#print axioms R163.Actual.actual_affine_Bezout_full",
+      "original_name": "R163.Actual.actual_affine_Bezout_full"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 17,
+      "local_line": 21,
+      "name": "R163.Actual.actual_projective_partition_wall_degree_full",
+      "original": "#print axioms R163.Actual.actual_projective_partition_wall_degree_full",
+      "original_name": "R163.Actual.actual_projective_partition_wall_degree_full"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 19,
+      "local_line": 23,
+      "name": "R163.Actual.actual_projective_exact_projection",
+      "original": "#print axioms R163.Actual.actual_projective_exact_projection",
+      "original_name": "R163.Actual.actual_projective_exact_projection"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 21,
+      "local_line": 25,
+      "name": "R163.Actual.actual_projected_translation_annihilator",
+      "original": "#print axioms R163.Actual.actual_projected_translation_annihilator",
+      "original_name": "R163.Actual.actual_projected_translation_annihilator"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 23,
+      "local_line": 27,
+      "name": "R163.Actual.actual_projective_lowDegree_equations",
+      "original": "#print axioms R163.Actual.actual_projective_lowDegree_equations",
+      "original_name": "R163.Actual.actual_projective_lowDegree_equations"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 24,
+      "local_line": 28,
+      "name": "R163.Actual.actual_projective_degree_translation",
+      "original": "#print axioms R163.Actual.actual_projective_degree_translation",
+      "original_name": "R163.Actual.actual_projective_degree_translation"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 25,
+      "local_line": 29,
+      "name": "R163.Actual.normalized_projective_exists",
+      "original": "#print axioms R163.Actual.normalized_projective_exists",
+      "original_name": "R163.Actual.normalized_projective_exists"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 26,
+      "local_line": 30,
+      "name": "R163.Actual.normalized_projective_unique",
+      "original": "#print axioms R163.Actual.normalized_projective_unique",
+      "original_name": "R163.Actual.normalized_projective_unique"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 28,
+      "local_line": 32,
+      "name": "R163.Actual.complexUnitSphere_projective_degree_exact_two",
+      "original": "#print axioms R163.Actual.complexUnitSphere_projective_degree_exact_two",
+      "original_name": "R163.Actual.complexUnitSphere_projective_degree_exact_two"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 30,
+      "local_line": 34,
+      "name": "R163.Actual.complexEllipticParaboloid_projective_degree_exact_two",
+      "original": "#print axioms R163.Actual.complexEllipticParaboloid_projective_degree_exact_two",
+      "original_name": "R163.Actual.complexEllipticParaboloid_projective_degree_exact_two"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 31,
+      "local_line": 35,
+      "name": "R163.Actual.complexUnitSphere_projective_budget",
+      "original": "#print axioms R163.Actual.complexUnitSphere_projective_budget",
+      "original_name": "R163.Actual.complexUnitSphere_projective_budget"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 32,
+      "local_line": 36,
+      "name": "R163.Actual.complexEllipticParaboloid_projective_budget",
+      "original": "#print axioms R163.Actual.complexEllipticParaboloid_projective_budget",
+      "original_name": "R163.Actual.complexEllipticParaboloid_projective_budget"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 33,
+      "local_line": 37,
+      "name": "R163.Actual.actual_unitSphere_energy_eps",
+      "original": "#print axioms R163.Actual.actual_unitSphere_energy_eps",
+      "original_name": "R163.Actual.actual_unitSphere_energy_eps"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 34,
+      "local_line": 38,
+      "name": "R163.Actual.actual_ellipticParaboloid_energy_eps",
+      "original": "#print axioms R163.Actual.actual_ellipticParaboloid_energy_eps",
+      "original_name": "R163.Actual.actual_ellipticParaboloid_energy_eps"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 35,
+      "local_line": 39,
+      "name": "R163.Actual.actual_sphere_projective_log",
+      "original": "#print axioms R163.Actual.actual_sphere_projective_log",
+      "original_name": "R163.Actual.actual_sphere_projective_log"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 36,
+      "local_line": 40,
+      "name": "R163.Actual.actual_paraboloid_projective_log",
+      "original": "#print axioms R163.Actual.actual_paraboloid_projective_log",
+      "original_name": "R163.Actual.actual_paraboloid_projective_log"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 37,
+      "local_line": 41,
+      "name": "R163.Actual.actual_normalization_dense",
+      "original": "#print axioms R163.Actual.actual_normalization_dense",
+      "original_name": "R163.Actual.actual_normalization_dense"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 38,
+      "local_line": 42,
+      "name": "R163.Actual.actual_regular_section_calculates_degree_upper",
+      "original": "#print axioms R163.Actual.actual_regular_section_calculates_degree_upper",
+      "original_name": "R163.Actual.actual_regular_section_calculates_degree_upper"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 39,
+      "local_line": 43,
+      "name": "R163.Actual.actual_special_affine_section_le",
+      "original": "#print axioms R163.Actual.actual_special_affine_section_le",
+      "original_name": "R163.Actual.actual_special_affine_section_le"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 40,
+      "local_line": 44,
+      "name": "R163.Actual.actual_product_degree_le",
+      "original": "#print axioms R163.Actual.actual_product_degree_le",
+      "original_name": "R163.Actual.actual_product_degree_le"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 41,
+      "local_line": 45,
+      "name": "R163.Actual.actual_projective_variety_linear_cuts",
+      "original": "#print axioms R163.Actual.actual_projective_variety_linear_cuts",
+      "original_name": "R163.Actual.actual_projective_variety_linear_cuts"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 42,
+      "local_line": 46,
+      "name": "R163.Actual.actual_polynomial_cut_degree_full",
+      "original": "#print axioms R163.Actual.actual_polynomial_cut_degree_full",
+      "original_name": "R163.Actual.actual_polynomial_cut_degree_full"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 43,
+      "local_line": 47,
+      "name": "R163.Actual.actual_prime_hypersurface_projective_budget",
+      "original": "#print axioms R163.Actual.actual_prime_hypersurface_projective_budget",
+      "original_name": "R163.Actual.actual_prime_hypersurface_projective_budget"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 44,
+      "local_line": 48,
+      "name": "R163.Actual.actual_generic_polynomial_fibers",
+      "original": "#print axioms R163.Actual.actual_generic_polynomial_fibers",
+      "original_name": "R163.Actual.actual_generic_polynomial_fibers"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 45,
+      "local_line": 49,
+      "name": "R163.Actual.polynomial_map_relation",
+      "original": "#print axioms R163.Actual.polynomial_map_relation",
+      "original_name": "R163.Actual.polynomial_map_relation"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 46,
+      "local_line": 50,
+      "name": "R163.Actual.actual_projective_variety_poly_cuts",
+      "original": "#print axioms R163.Actual.actual_projective_variety_poly_cuts",
+      "original_name": "R163.Actual.actual_projective_variety_poly_cuts"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 47,
+      "local_line": 51,
+      "name": "R163.Actual.actual_finite_nonzero_gate_degree_le",
+      "original": "#print axioms R163.Actual.actual_finite_nonzero_gate_degree_le",
+      "original_name": "R163.Actual.actual_finite_nonzero_gate_degree_le"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 48,
+      "local_line": 52,
+      "name": "R163.Actual.actual_poly_lagrange",
+      "original": "#print axioms R163.Actual.actual_poly_lagrange",
+      "original_name": "R163.Actual.actual_poly_lagrange"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 49,
+      "local_line": 53,
+      "name": "R163.Actual.component_positive_local_max_on_closed",
+      "original": "#print axioms R163.Actual.component_positive_local_max_on_closed",
+      "original_name": "R163.Actual.component_positive_local_max_on_closed"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 50,
+      "local_line": 54,
+      "name": "R163.Actual.actual_stationary_parameter_gate",
+      "original": "#print axioms R163.Actual.actual_stationary_parameter_gate",
+      "original_name": "R163.Actual.actual_stationary_parameter_gate"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 51,
+      "local_line": 55,
+      "name": "R163.Actual.actual_stationary_count",
+      "original": "#print axioms R163.Actual.actual_stationary_count",
+      "original_name": "R163.Actual.actual_stationary_count"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 52,
+      "local_line": 56,
+      "name": "R163.Actual.actual_coercive_linear_sandwich",
+      "original": "#print axioms R163.Actual.actual_coercive_linear_sandwich",
+      "original_name": "R163.Actual.actual_coercive_linear_sandwich"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 53,
+      "local_line": 57,
+      "name": "R163.Actual.actual_polynomial_level_receiver",
+      "original": "#print axioms R163.Actual.actual_polynomial_level_receiver",
+      "original_name": "R163.Actual.actual_polynomial_level_receiver"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 55,
+      "local_line": 59,
+      "name": "R163.Actual.actual_hypersurface_crossing_mixed",
+      "original": "#print axioms R163.Actual.actual_hypersurface_crossing_mixed",
+      "original_name": "R163.Actual.actual_hypersurface_crossing_mixed"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 56,
+      "local_line": 60,
+      "name": "R163.Actual.actual_all_cross_labels_bound",
+      "original": "#print axioms R163.Actual.actual_all_cross_labels_bound",
+      "original_name": "R163.Actual.actual_all_cross_labels_bound"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 57,
+      "local_line": 61,
+      "name": "R163.Actual.actual_labelled_partition_cross_energy",
+      "original": "#print axioms R163.Actual.actual_labelled_partition_cross_energy",
+      "original_name": "R163.Actual.actual_labelled_partition_cross_energy"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 58,
+      "local_line": 62,
+      "name": "R163.addEnergy_partition_cross_bound",
+      "original": "#print axioms R163.addEnergy_partition_cross_bound",
+      "original_name": "R163.addEnergy_partition_cross_bound"
+    },
+    {
+      "source": "AuditR163V10Full.lean",
+      "original_line": 59,
+      "local_line": 63,
+      "name": "R163.Actual.actual_full_geometric_partition",
+      "original": "#print axioms R163.Actual.actual_full_geometric_partition",
+      "original_name": "R163.Actual.actual_full_geometric_partition"
+    }
+  ]
+}
