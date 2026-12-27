@@ -1,0 +1,61 @@
+version: v0.4
+project:
+  name: A uniform upper bound for acute sets
+  description: For every integer d ≥ 2, every acute subset of Euclidean d-space has cardinality
+    strictly less than (1999/2000) times 2^d. The proof uses geometric estimates and an exact finite
+    calculation.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.MG
+  msc2020:
+    - 52C10
+    - 52C17
+    - 52A40
+sources:
+  - title: A uniform upper bound for acute sets
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.05506v1
+    type: paper
+    location: https://hexagonmath.org/2612.05506v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/230180f9b139ce650644f017cf9104a943d90713/Papers/a-uniform-upper-bound-for-acute-sets
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: The nine targets are Theorem 1.1, Lemmas 2.1, 2.2 and 2.3, Proposition 3.1, Lemmas 4.1 and
+    4.2, and Propositions 5.1 and 6.1. The fixed original formalization has independently replayed all nine literal conclusions and exact rational endgame. The fresh local source build and sandboxed Comparator 0.2.0 accepted all nine independent targets; 59 auxiliary named declarations passed standard-only axiom checks.
+automation:
+  methods:
+    - method: other
+      tool_setup: The authors report OpenAI Codex assistance with parts of the proof, the English
+        draft and the Python program in Appendix A. The earlier Lean development also involved AI
+        assistance. A complete model history for the earlier work is unavailable.
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted with independent Challenge statements, proof migration,
+        adaptation to the target Lean and Mathlib versions, and automated checks. The current migration
+        did not use native Codex inference.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The statement alignment records the manuscript quantifiers and the precise mathematical conventions. The migration retains the fixed original proof source with compatibility repairs; its distinct clean verification is recorded separately.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

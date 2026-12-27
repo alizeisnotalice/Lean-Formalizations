@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarQ20.theorem_1_1",
+    "PalomarQ20.lemma_2_1",
+    "PalomarQ20.lemma_2_2",
+    "PalomarQ20.lemma_2_3",
+    "PalomarQ20.proposition_3_1",
+    "PalomarQ20.lemma_4_1",
+    "PalomarQ20.lemma_4_2",
+    "PalomarQ20.proposition_5_1",
+    "PalomarQ20.proposition_6_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
