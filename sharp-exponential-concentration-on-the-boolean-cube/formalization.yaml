@@ -1,0 +1,76 @@
+version: v0.4
+project:
+  name: Sharp Exponential Concentration on the Boolean Cube
+  description: For complex functions on the uniform Boolean cube of Walsh degree at most d, the target
+    logarithm of the optimal L∞ to L¹ norm ratio is n H(d/(2n)) up to an error of order log(n+2),
+    uniformly for 0 ≤ d ≤ n. Here H is binary entropy in natural units. The project includes the finite
+    binomial bounds, the relative-degree limit and the signed uncertainty estimate.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42C10
+    - 05D40
+    - 94A17
+sources:
+  - title: Sharp Exponential Concentration on the Boolean Cube
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07288v2
+    type: paper
+    location: https://hexagonmath.org/2612.07288v2
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Improved log-Sobolev inequalities, hypercontractivity and uncertainty principle on the
+      hypercube
+    authors:
+      - Y. Polyanskiy
+      - A. Samorodnitsky
+    type: paper
+    location: https://arxiv.org/abs/1606.07491
+    relationship: background
+    note: Section 4.3 after (70) asks for an extension of the nonnegative estimate to signed polynomials.
+    id: https://arxiv.org/abs/1606.07491
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/aef07f95a683b4b74fea1e94421d382445330460/Papers/sharp-exponential-concentration-on-the-boolean-cube
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: Comparison targets in Hexagon 2612.07288v2 include the unnumbered introduction, (PS), (1)–(9),
+    the entropy bounds and the Walsh kernel lower bound. The pinned upstream development was independently
+    replayed; the migrated comparison declarations use the same actual hypotheses and conclusions. The
+    reproduction script checks the migrated proof and all named targets. This scope does not claim a
+    formalization of every informal argument in the paper.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex. The earlier proof development also
+        involved AI assistance. Its full model history and allocation of work are unavailable.
+    - method: agent
+      framework: OpenAI AI agents
+      tool_setup: OpenAI AI agents worked on independent Challenge statements,
+        proof migration, adaptation to the target Lean and Mathlib versions, and automated checks.
+      prompting_notes: The statement task used the cited paper independently of the proof code. The
+        porting task used the earlier formalization identified above.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The statement map records the precise hypotheses, conclusions and quantifiers selected
+    for comparison. No additional mathematical hypotheses are intended; mechanical checking does not
+    constitute human review.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and the earlier proof sources were mapped to comparison targets. The reproduction
+    script supplies mechanical comparison evidence; no completed human review or registry entry is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

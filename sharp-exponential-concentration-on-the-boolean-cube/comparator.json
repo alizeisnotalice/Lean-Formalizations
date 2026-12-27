@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R274.polyanskiy_samorodnitsky",
+    "PTZ.R274.finite_estimate",
+    "PTZ.R274.uniform_entropy",
+    "PTZ.R274.entropy_limit",
+    "PTZ.R274.grid_minimizer",
+    "PTZ.R274.split_product",
+    "PTZ.R274.outside_ratio",
+    "PTZ.R274.weight_comparison",
+    "PTZ.R274.distance_ratio",
+    "PTZ.R274.log_convexity",
+    "PTZ.R274.nearby_transfer",
+    "PTZ.R274.distance_product",
+    "PTZ.R274.terminal_transfer",
+    "PTZ.R274.block_transfer",
+    "PTZ.R274.signed_to_square",
+    "PTZ.R274.kernel_square"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

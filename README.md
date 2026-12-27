@@ -9,6 +9,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 | [A three-level proof of the dimension-free John–Nirenberg inequality for cubes](https://hexagonmath.org/2612.05986v2) | [Paper directory](a-dimension-free-john-nirenberg-inequality-for-cubes/) · [independently replayed source](https://github.com/alizeisnotalice/john-nirenberg-lean/tree/2654e94e5a836340e56eef55e289d69620d6646a) | Pending |
 | [Capacity in Drury-Arveson Space](https://hexagonmath.org/2612.07285v3) | [Paper directory](capacity-in-drury-arveson-space/) | Pending |
 
+| [Sharp Exponential Concentration on the Boolean Cube](https://hexagonmath.org/2612.07288v2) | [Paper directory](sharp-exponential-concentration-on-the-boolean-cube/) · [Comparison targets](sharp-exponential-concentration-on-the-boolean-cube/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
