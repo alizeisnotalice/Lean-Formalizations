@@ -1,0 +1,30 @@
+name: Palomar queued preflight
+run-name: Palomar full preflight ${{ inputs.project_path }} at ${{ inputs.source_commit }}
+on:
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Exact public source commit
+        required: true
+        type: string
+      project_path:
+        description: Repository-relative project directory
+        required: true
+        type: string
+      request_id:
+        description: Unique 12 lowercase alphanumeric ID
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ inputs.source_commit }}
+      pipeline_commit: 'e6254aed82dfc3bace3b4a7109c2c29a1cca56e8'
+      request_id: ${{ inputs.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ format('{{"project_path":"{0}","comparator_config_path":"{0}/comparator.json","formalization_metadata_path":"{0}/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}}', inputs.project_path) }}
