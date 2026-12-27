@@ -21,6 +21,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Critical Growth in Orthonormal Strichartz Estimates on the Line](https://hexagonmath.org/2612.07573v1) | [Paper directory](critical-growth-in-orthonormal-strichartz-estimates-on-the-line/) · [Comparison targets](critical-growth-in-orthonormal-strichartz-estimates-on-the-line/comparator.json) | Pending |
 
+| [Sharp Constants in the Carbery–Wright Inequality](https://hexagonmath.org/2612.07286v3) | [Paper directory](sharp-constants-in-the-carbery-wright-inequality/) · [Comparison targets](sharp-constants-in-the-carbery-wright-inequality/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

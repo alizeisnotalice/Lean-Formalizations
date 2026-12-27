@@ -1,0 +1,82 @@
+version: v0.4
+project:
+  name: Sharp Constants in the Carbery–Wright Inequality
+  description: The project targets optimal polynomial sublevel constants for all moment orders r >
+    0 and degree bounds k ≥ 1. The two settings are finite-dimensional log-concave probabilities and
+    normalized volumes of convex bodies in fixed dimension. The formulas distinguish the affine case
+    and apply both to real scalars and uniformly to Banach targets. Tail comparison and the affine
+    extremal problem are separate targets.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.PR
+    - math.MG
+  msc2020:
+    - 52A40
+    - 60E15
+    - 26D10
+sources:
+  - title: Sharp Constants in the Carbery–Wright Inequality
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07286v3
+    type: paper
+    location: https://hexagonmath.org/2612.07286v3
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Distributional and L^q norm inequalities for polynomials over convex bodies in ℝⁿ
+    authors:
+      - A. Carbery
+      - J. Wright
+    type: paper
+    location: Math. Res. Lett. 8 (2001), 233–248
+    relationship: background
+    note: Source of the polynomial sublevel inequality whose optimal constants are studied.
+  - title: Sharp norm small-ball constants at every moment order
+    authors:
+      - Z. He
+    type: paper
+    location: https://worldresearchstate.com/research/papers/WRS-P010682/v/1/paper.pdf
+    relationship: background
+    note: The primary paper credits He for the affine constant over log-concave probabilities.
+    id: https://worldresearchstate.com/research/papers/WRS-P010682/v/1/paper.pdf
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/e7f5fac882afa8a2f9454fcdb143132be9129b72/Papers/sharp-constants-in-the-carbery-wright-inequality
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: The three independent comparison targets cover Theorem 1.1, Lemma 2.1 and Proposition 4.1 in
+    Hexagon 2612.07286v3. The reproduction script records mechanical build and comparison evidence.
+    No human review or registry admission is claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex and OpenAI ChatGPT. The earlier proof
+        development also involved AI assistance. Its full model history and allocation of work are
+        unavailable.
+    - method: agent
+      tool_setup: OpenAI AI agents prepared the independent comparison statements and adapted
+        the earlier formalization to the pinned Lean and Mathlib toolchain, with automated checking.
+      prompting_notes: The statement task used the cited manuscript; the porting task used the
+        fixed earlier proof source. The original manuscript's tool disclosure is listed separately.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The statement map records the precise hypotheses, conclusions and quantifiers selected
+    for comparison, including the singular log-concave and fixed-dimensional body cases. Mechanical
+    checking does not constitute human review.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The paper and earlier proof sources were mapped to comparison targets. The reproduction
+    script supplies the available mechanical evidence; no completed human review or registry entry is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.
