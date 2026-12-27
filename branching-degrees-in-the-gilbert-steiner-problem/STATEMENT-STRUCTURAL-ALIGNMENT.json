@@ -1,0 +1,21 @@
+{
+  "prior_failed_candidate": "30417055278352adf124d894a0dc4f975667af57",
+  "raw_prior_sandbox_comparator_sha256": "7693bd908083d4263a918551391d079ac4991e453d0f1acd7099748897b60da4",
+  "raw_prior_failure_message": "Const does not match between challenge and target 'PalomarGilbertSteiner.observation'",
+  "diagnostic_development_only": true,
+  "diagnostic_sha256": "cc61a43e649bc750f1830ba09c5130ac772039447009f53dcc99ef928427cec8",
+  "reachable_count": 33791,
+  "differing_count": 0,
+  "actual_compareAt_pass": true,
+  "repair": "Both independently embedded observation definitions use the actual Euclidean coordinate dot product. The solution proves observation_inner by the exact Mathlib real inner product identity. Five other helper definitions use explicit Nat.cast of 2, avoiding module-private generated numeral proofs. Same mathematical definitions and target theorem statements; Challenge imports only Mathlib.",
+  "before_sha256": {
+    "Challenge.lean": "c1d810ea17c67921e4083eecce1d5290a16c455fff60f6bf65ed8df3f633166a",
+    "Solution.lean": "94df2d403b52f046a29fb47c137c12577d1a647422e9ea48729a0ba5a6ea28b3",
+    "Solution/Bounds.lean": "2efba105e7e612cfb1e72568d737d531ee6f3b3633f1458b9b05a1e1ac32dc72"
+  },
+  "after_sha256": {
+    "Challenge.lean": "ae651d725d4b80eddb1cf37f421d6f99c1f4cbed4c26657c6d713b76a363325c",
+    "Solution.lean": "dbf09fac6c40759780ba81ea1e1cc3d16c38cea4cb925b3f46b6a39cbc0bc23d",
+    "Solution/Bounds.lean": "dac1eb2c9b5a6a41be144cc3042c340b6eeabd0cedbf0069d8026189e8c6785b"
+  }
+}

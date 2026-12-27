@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: Universal Projection Directions of Upper Box Dimension Zero
+  description: For 1 ≤ k < d, one nonatomic probability on the Grassmannian has compact support of
+    upper box dimension zero. For each fixed analytic set and each fixed finite nonzero positive
+    Borel measure, almost every projection preserves the respective Hausdorff dimension or lower
+    Hausdorff dimension up to the cap k.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 28A80
+    - 28A78
+sources:
+  - title: Universal Projection Directions of Upper Box Dimension Zero
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.07287v2
+    type: paper
+    location: https://hexagonmath.org/2612.07287v2
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/d6986b2cb4d6111ce5cca11463c2d94fc4b589ff/Papers/universal-projection-directions-of-upper-box-dimension-zero
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: >-
+    Comparison targets in Hexagon 2612.07287v2 include Theorem 1.1 and Lemma 3.1 (the set and measure projection law, and literal endpoint-digit law).
+    Fresh local builds and sandboxed Comparator 0.2.0 accepted all 2 targets; 120 auxiliary named declarations passed standard-only checks. No broader full-text coverage is claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The authors credit OpenAI Codex for mathematical reasoning, proof development,
+        literature searches, drafting, revision and typesetting. The earlier Lean work also used AI
+        assistance. A complete model history for the earlier work is unavailable.
+    - method: agent
+      tool_setup: OpenAI AI agents prepared the independent comparison statements and adapted
+        the earlier formalization to the pinned Lean and Mathlib toolchain, with automated checking.
+      prompting_notes: The statement task used the cited manuscript; the porting task used the
+        fixed earlier proof source. The original manuscript's tool disclosure is listed separately.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The independent comparison statements were matched against the cited source and accepted by the sandboxed Comparator. See STATEMENT-ALIGNMENT.md for exact correspondence and scope.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical verification succeeded. No independent human review or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

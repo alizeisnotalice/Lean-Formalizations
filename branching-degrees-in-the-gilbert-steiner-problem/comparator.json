@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarGilbertSteiner.fixed_exponent",
+    "PalomarGilbertSteiner.joint_limit",
+    "PalomarGilbertSteiner.star_criterion",
+    "PalomarGilbertSteiner.degree_bound",
+    "PalomarGilbertSteiner.axial_gap",
+    "PalomarGilbertSteiner.signed_sum",
+    "PalomarGilbertSteiner.cross_polytope",
+    "PalomarGilbertSteiner.empirical_positive_part"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

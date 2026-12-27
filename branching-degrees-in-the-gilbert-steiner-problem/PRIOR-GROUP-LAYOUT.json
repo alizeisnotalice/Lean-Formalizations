@@ -1,0 +1,1150 @@
+{
+  "id": "Gilbert-Steiner",
+  "baseline": "86e36727602b8bb9a6cd7d281c7132b99bdb55a0",
+  "cap": 2250,
+  "original_modules": 141,
+  "grouped_modules": 29,
+  "fragments": {
+    "Gilbert.Network": {
+      "module": "Gilbert.Network",
+      "start": 5,
+      "end": 97,
+      "body_sha256": "e1e08412a00b9798d69d649c74c78e239ae189bc7b7a7682a298aee910090dfa",
+      "source_sha256": "d21f26a994ddc9229e7c09f7fcdf63cea27532fdbd336f2240f2ccdcdd91e96e"
+    },
+    "Solution.NetworkTransfer": {
+      "module": "Solution.NetworkTransfer",
+      "start": 9,
+      "end": 287,
+      "body_sha256": "4ed1d170abb07f7ceba513af9484cdef21b7ed92d5bc17aea26e50f7d0f747f7",
+      "source_sha256": "353a3bb41ce90449c21c5c50cefa25f4240527d43a532f70b8780d9169553cdc"
+    },
+    "Gilbert.Conservation": {
+      "module": "Gilbert.FlowMin",
+      "start": 7,
+      "end": 115,
+      "body_sha256": "2c33e9a9d463e2a650c647ee713f91a7c8bed067562ed0aa1a76a7abe53e2213",
+      "source_sha256": "a26fbaf295b478f3b31412cdbcb72ec0d7f417f4ad46d53fe8ba63c6ca42ba12"
+    },
+    "Gilbert.TreeCuts": {
+      "module": "Gilbert.FlowMin",
+      "start": 122,
+      "end": 204,
+      "body_sha256": "f17838edaab27dee3b22f0700a1155ff6ce797f163ca5cdb6abb2be1d6513198",
+      "source_sha256": "b5a72dfdf6e892a92d35d90fa36698a66c1e81da1783ba6fdd1c8515fb69f78f"
+    },
+    "Gilbert.TreeRouting": {
+      "module": "Gilbert.FlowMin",
+      "start": 211,
+      "end": 251,
+      "body_sha256": "59946049f0e16cade6c116b97294734abeecd19c3cacd746592dd035aa0e22e9",
+      "source_sha256": "36b1e15d8a1b928ab33ff5b306e1fd9dc64daafe916f7a16f8dd0f6e2440cca8"
+    },
+    "Gilbert.FlowMin": {
+      "module": "Gilbert.FlowMin",
+      "start": 258,
+      "end": 311,
+      "body_sha256": "041b6a9e54ed76c2850d668b0ac1e237c63209ec27f77fabd1a0ad96fa425655",
+      "source_sha256": "7f74ad5c10824a38ea998da17a7062239794b65dc48307c1705520b3ff45ab7c"
+    },
+    "Gilbert.MinSupport": {
+      "module": "Gilbert.MinSupport",
+      "start": 5,
+      "end": 69,
+      "body_sha256": "e498722a13f997f43c6d62917aaf854d67c1efbf0b3a85ac7249a3258d770b16",
+      "source_sha256": "86541d63a56d81bf563e774f6004e9eb9cf723403fd5b43aadc396fa64f4b189"
+    },
+    "Gilbert.Compress": {
+      "module": "Gilbert.Variation",
+      "start": 8,
+      "end": 80,
+      "body_sha256": "b907b535a005cbb9af5676a265024a764e1ad3502661f70b99773d888970e913",
+      "source_sha256": "418de06fe3f05908a31d59c6da37a15622f03e9e1eb40dc5ff813ca008822b17"
+    },
+    "Gilbert.GlobalCalibration": {
+      "module": "Gilbert.Variation",
+      "start": 87,
+      "end": 126,
+      "body_sha256": "49cb275e5913123a99f2bd7e3bde295a5e87a0757cad4105d80ed61551e6edd7",
+      "source_sha256": "7eb8611a38ae582e9bc389ecc38dab0bb2e15d67525d31923b5f7f882d892f4a"
+    },
+    "Gilbert.Variation": {
+      "module": "Gilbert.Variation",
+      "start": 133,
+      "end": 236,
+      "body_sha256": "f52636e1dd567534ed1b5341fbb2419fdc3d3dc0f74cf363f464591253fc29be",
+      "source_sha256": "869b6b4423cef9edd840a8e3b8cf00fa0e43b9372a3b97c885baf31089a45d8e"
+    },
+    "Gilbert.Split": {
+      "module": "Gilbert.Split",
+      "start": 5,
+      "end": 155,
+      "body_sha256": "6b39f8c9b43a0330c473f23592e5d20bd54d2c4448b7cb8865bb846a0e7412f0",
+      "source_sha256": "2f27522d665ddadddf54599542e3334f6600bd85effb3d30be536374676f9232"
+    },
+    "Gilbert.Stars": {
+      "module": "Gilbert.LocalFamily",
+      "start": 8,
+      "end": 113,
+      "body_sha256": "3e860fe3084b2fd1d371dec70d5152d2eff28258ad38871dd2540c58df553061",
+      "source_sha256": "b424d77f0458d0f4fddf3c5e8b1d575d79227923ab67c18921e722b2020be75a"
+    },
+    "Gilbert.SplitTest": {
+      "module": "Gilbert.LocalFamily",
+      "start": 120,
+      "end": 193,
+      "body_sha256": "de7cb0ed9db8b26cad467c580a0ed4e7b8da21162bfc981520495e8d3b1b77c9",
+      "source_sha256": "4be3df584036910eed684dcaee6a4f19dc3a96f0481919bb4a2c56adda730ee9"
+    },
+    "Gilbert.LocalFamily": {
+      "module": "Gilbert.LocalFamily",
+      "start": 200,
+      "end": 262,
+      "body_sha256": "5acfae7de5b22035bdcf71e78d2861c16425c6cf3ba7b2b8dff1cdd63958ed1e",
+      "source_sha256": "03ece404213abc99ec045b0defe5c9b3c1f5b078fd0ee85990f2fd4327fb2688"
+    },
+    "Gilbert.Gram": {
+      "module": "Gilbert.Gram",
+      "start": 5,
+      "end": 82,
+      "body_sha256": "dde5ad44610c256ca19cb55503faaa6d6bc01e4071b67e1ed719ccd0ae17a159",
+      "source_sha256": "495647630c15047e9c103f5c4fb634d4b07d37f14ddd118588081046b9ef7ad7"
+    },
+    "Gilbert.Projection": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 10,
+      "end": 61,
+      "body_sha256": "e721a5c3629750590032cd71891a82d1f8e5522723f7a2247c0ab987ab16bc0e",
+      "source_sha256": "e532ec0a0c0810c62e4e46a0a2dd4c8ccd9c59fa6b7120d0e279c0315f97d965"
+    },
+    "Gilbert.Blocks": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 68,
+      "end": 137,
+      "body_sha256": "7b22ccb963229747c7cd53553e5bc300455307b3c0ca039ef22e31e6d3e1fd67",
+      "source_sha256": "deb01dc90d4ed97cbece594c0fc8b2405cbb3e96ed91e415e63a1029db85333f"
+    },
+    "Gilbert.BlockSum": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 144,
+      "end": 186,
+      "body_sha256": "b937f6a444bda5ecbcfd65f93687c859fd7b14b79596e0e1093feb18872b38a4",
+      "source_sha256": "2103ef9f1301f47738696d6ddeb8f72ea6fc3af47846cbbce40dc685a5e2d60e"
+    },
+    "Gilbert.Class": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 193,
+      "end": 244,
+      "body_sha256": "50257aec8d5d4d86d1f3eef38f685528c1cd8288581a6e6c68d8f31e88261bd9",
+      "source_sha256": "c4d17ea9e34a9ad53d23d8c9dd517ff6a5055731bb0cf9d279084d7ae25de52a"
+    },
+    "Gilbert.PairBound": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 251,
+      "end": 303,
+      "body_sha256": "7f6f67c6d3f6e4f77348db986b0030c6ee0c8d7a739869871b71223c36e1f91a",
+      "source_sha256": "6f7238ede760461d6d8860a86629f11dc59efa15c5c5e8997545e46ead5f2241"
+    },
+    "Gilbert.Counting": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 310,
+      "end": 386,
+      "body_sha256": "99266ea26e355f24aebd58edb12f5e81b0b670672e1993689aed209d0fbc5948",
+      "source_sha256": "58ab5a4de5125c00de5c310e166cfabd018bff51fb91e4957646fbfa95cd373a"
+    },
+    "Gilbert.Dyadic": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 393,
+      "end": 451,
+      "body_sha256": "bec7729081212f34844a78e9bbc4f94fdaa79ec7f250f83cf3327ae7c91ba18c",
+      "source_sha256": "4a36869adc06afa2a592df79fa804727488bb338e670b4bb87f8c90f60c74457"
+    },
+    "Gilbert.Degree": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 458,
+      "end": 538,
+      "body_sha256": "abcd3b69c386287b6e95eda39b0efe049c0172168b8ce28fd40b542e9830c638",
+      "source_sha256": "fa7c261fe0e312e259f3b17a4f3d9c05ec1bdde6fbe655c108b1c53d592412c6"
+    },
+    "Gilbert.Restricted": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 545,
+      "end": 619,
+      "body_sha256": "04312322d64f62e1c05e9b8c74f17834aebc0475289bcacdd24c870707813eb8",
+      "source_sha256": "2c0f041bf6105f808282745319d45eb677e619d0e1deba3b668935dfca2748fe"
+    },
+    "Gilbert.Statements": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 626,
+      "end": 679,
+      "body_sha256": "9b3f5153960b6b50c24c17754f961607397fae21e96e971aae6affcf193e6471",
+      "source_sha256": "ca7cff87d221be7c9051570c551199a3c024666ad4480b0936e5be2936df6d1c"
+    },
+    "Gilbert.UpperConsequences": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 686,
+      "end": 785,
+      "body_sha256": "684aa5a7fb08fd7dbca3fbe5df4e75ded9f4f96a4a978e027bd3391057465a3e",
+      "source_sha256": "30b09148488867bd9befdaf39b2b2e1e6667c6dc6f97854f4d41a66cc52d9ea0"
+    },
+    "Gilbert.SourceBound": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 792,
+      "end": 814,
+      "body_sha256": "926bf4af247b920a76e0068f7cca257fd9b2c039938c47e8e04f881dbd568d21",
+      "source_sha256": "10ca13e0ed0545da5800b48933384965e6e981a1933639a3bcf0d62dcdbe8049"
+    },
+    "Gilbert.EqualReduction": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 821,
+      "end": 886,
+      "body_sha256": "12a1c29925a64d433edf9961e4601b2588ae8827dcf33900a0cc16aa8185bcbc",
+      "source_sha256": "f3a79dc5703e72ae40b312064bbed20fe2118598f4a58a93c600435035ad4882"
+    },
+    "Gilbert.Centered": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 893,
+      "end": 949,
+      "body_sha256": "544aaf67489d5105105dbcca19cecf922d2f6adee2c6606cbb55e084c8f0cfa5",
+      "source_sha256": "68ef2724a120cb2cae6f258c4089c1092ace9c31d3633f9e749679ef2cf76fc0"
+    },
+    "Gilbert.BalancedCut": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 956,
+      "end": 1004,
+      "body_sha256": "71d30e1322f48c34f258b058a3b9fc215fd1b84938001a141eff5642daed045c",
+      "source_sha256": "53166fe324b2a38a84950356abc6f153281c9d999632d09f9b09c19bd2861361"
+    },
+    "Gilbert.SubsetVariance": {
+      "module": "Gilbert.SubsetVariance",
+      "start": 1011,
+      "end": 1078,
+      "body_sha256": "18124774804b5a2af1fd7dc00f1be5c2a5ce2462b67f0b9fd419cd87d5200cdc",
+      "source_sha256": "3e60f8c909d0468116fd1f0f47013b8b7f7e8ad68028524752053640431a022d"
+    },
+    "Gilbert.CoordinateCap": {
+      "module": "Gilbert.CoordinateCap",
+      "start": 5,
+      "end": 52,
+      "body_sha256": "ff434ec76122bcd84f5587dc509eb852c2f2f7888e1f153fcc62bad8252b3e9f",
+      "source_sha256": "36e3d237f01eb2565a5078af3dc2ad9e56357ed44dca60f503cb1e93cacd21db"
+    },
+    "Gilbert.UniformFinite": {
+      "module": "Gilbert.AxialSquared",
+      "start": 8,
+      "end": 91,
+      "body_sha256": "881e92d7adf4ad68d3f1e2a024849ea12f2539d548bc650a06793c8a7327bb59",
+      "source_sha256": "023241ea9b45f9e956ac177f318d5937a119b4323a107c89d1c0601baf94a4e5"
+    },
+    "Gilbert.Attainment": {
+      "module": "Gilbert.AxialSquared",
+      "start": 98,
+      "end": 203,
+      "body_sha256": "cb19787ba506711ec868d98f4b7349a7a4f52236877f043864f01f3e1fbbf9bc",
+      "source_sha256": "408058da1875659df3576ce855f8ebfec6692b6af9b5ea83c2ba6795f975886e"
+    },
+    "Gilbert.UniformUpper": {
+      "module": "Gilbert.AxialSquared",
+      "start": 210,
+      "end": 297,
+      "body_sha256": "abc987e2fc1a329279c28a91ac7fdbdfef934baf2291dfe15fca63b469faa38c",
+      "source_sha256": "ba1ee49b2eb7c5196e5d3864c6f85df0ff3dbae1caaa00eff0ee5560e80e3bd2"
+    },
+    "Gilbert.AxialGap": {
+      "module": "Gilbert.AxialSquared",
+      "start": 304,
+      "end": 395,
+      "body_sha256": "1da8d37350c3a4eebe2b4dda749c9bfcf6b5a248274c9d069b5e11999634391a",
+      "source_sha256": "500c9aa94412399839988865976d3aa447edb344cf88ac7b9a07d910079447c8"
+    },
+    "Gilbert.Levels": {
+      "module": "Gilbert.AxialSquared",
+      "start": 402,
+      "end": 470,
+      "body_sha256": "cbb2c04ff09b35c57c2e7295c0aac2fc47fc8ac74a73f6fac28c0281ef88ffb6",
+      "source_sha256": "3907df694ce9aefcd7f405d581d949d54c2f7e70f60cee191650da21843cea39"
+    },
+    "Gilbert.AxialSquared": {
+      "module": "Gilbert.AxialSquared",
+      "start": 477,
+      "end": 666,
+      "body_sha256": "6e65cd291b77051bb7f8abc402c939a50b05e5ec40e58962a9f4f7c7a99e3159",
+      "source_sha256": "82592602f4a7da92f5bac1d92125c1f4d0dc9e0aca1ed364ae9133f1b1a614ac"
+    },
+    "Gilbert.Equiangular": {
+      "module": "Gilbert.Equiangular",
+      "start": 5,
+      "end": 132,
+      "body_sha256": "25694ae9dfa8aa5a721dff789202ec0297431cffb36782de3ba6442ad7158eb2",
+      "source_sha256": "39e4fa1a28f340842f451285d45abd1e42825caf52a601b49106ed6c0d526aaa"
+    },
+    "Gilbert.TransverseSum": {
+      "module": "Gilbert.EntropyReceiver",
+      "start": 7,
+      "end": 100,
+      "body_sha256": "b42503451aac70d3d82fdc1f435a723956a66483509690a10493271a6b64da5a",
+      "source_sha256": "20d87698422a62f47367062b32be08affe1a46f463e36f7cc74d1f80bdd11746"
+    },
+    "Gilbert.CountingSum": {
+      "module": "Gilbert.EntropyReceiver",
+      "start": 107,
+      "end": 177,
+      "body_sha256": "50e4310b73248b426f85d96f575edc2029b58cda01ab652eb16223f3721cc3e7",
+      "source_sha256": "ac08ae1fd4fb7e8b38847534ffd8291a2d29058ec2463018b3f22e34e4622e62"
+    },
+    "Gilbert.EntropyReceiver": {
+      "module": "Gilbert.EntropyReceiver",
+      "start": 184,
+      "end": 267,
+      "body_sha256": "4d9ef9d209edeb013e900893f9dc5eb019afe4775881127c69bba49e06e537c6",
+      "source_sha256": "1b87da417ac642793acc271df40fa10fad34293cf3806b2b6e4400ff02561efb"
+    },
+    "Gilbert.Signs": {
+      "module": "Gilbert.Signs",
+      "start": 5,
+      "end": 73,
+      "body_sha256": "0a69aa0f11c5b121c714aa4ebfd24f914e60916ad43f072d38c20e5e8348901d",
+      "source_sha256": "df965bc2493a3b637a71abbbcf0eabe921b0ac510de1933930c1feb55a9e8d6a"
+    },
+    "Gilbert.Chi": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 7,
+      "end": 71,
+      "body_sha256": "4662dd053b5b85d0da6a46d6581ef0a3335ae350ad8c6f24174878d8b291c102",
+      "source_sha256": "fa54842b3c098350158b79258922644b30ba97c56ed533c763ffc7578fc26ad6"
+    },
+    "Gilbert.Frame": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 78,
+      "end": 110,
+      "body_sha256": "9fae3706e1f999a8c7a4ea3941be9eb70418f17dcbac0567b4c7341b555fc491",
+      "source_sha256": "528f486bbeb6730f4ec8d4ee6696a690fb328e0990bce1d60cca58ba9016f430"
+    },
+    "Gilbert.FrameColumns": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 117,
+      "end": 176,
+      "body_sha256": "8be6a61b61522e4b81ce983c929f9fb6d75ad5b062295f76c497b7e4bc661006",
+      "source_sha256": "9659799e85ba4ebf03e6b42e0554397015261ee80b084c2fb40724f8aa782ce2"
+    },
+    "Gilbert.SparseFrame": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 183,
+      "end": 236,
+      "body_sha256": "1763d68ca50994f9f04600a964b65e0f8af594d74c8e9291e6325800eb9bd438",
+      "source_sha256": "6cd805a00bcae53908241a3e78048ce853f4cc1ad7771e4d87a1a7f79c770230"
+    },
+    "Gilbert.SparseEntropy": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 243,
+      "end": 296,
+      "body_sha256": "a74c12e2da0047de993f5953f858cd39ce25434105e7c43305df89e51203f251",
+      "source_sha256": "d630ef5d8b12f1ca36bd7418f81012358f32f81534c5f71bc29d0c9fe436d676"
+    },
+    "Gilbert.FrameScopes": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 303,
+      "end": 369,
+      "body_sha256": "bdbc5100a393a404cac8b90a93601656056425ab66a008a1a1cd80d12a9c3e5b",
+      "source_sha256": "3f8823d85ed25daa6bcf0430ba6f5bf96b530d6fd8a619272cbd1633fc53245d"
+    },
+    "Gilbert.Coherence": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 376,
+      "end": 447,
+      "body_sha256": "b14a8eb6d0f9ff8473d36ca37d00d8fcd68994d0b31d0b6108c2242e32442537",
+      "source_sha256": "f177b9802a1274b5ad99aff6dff27189a3d61c3385109f2f91328c990a0768c2"
+    },
+    "Gilbert.SmallParameters": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 454,
+      "end": 513,
+      "body_sha256": "e93f6772a44999664da24602772d46d98eaef57c1f539eafd3e2418953b481fa",
+      "source_sha256": "e73b9ec08fb2df8db5efbea8b00ce4b0e5355097e2adf87a20bcdc9b8ddb75e5"
+    },
+    "Gilbert.SignBounds": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 520,
+      "end": 553,
+      "body_sha256": "ab83e4ce37a185fc249401228daea540db66af8e8a9f72c084dd5877cd352ee7",
+      "source_sha256": "145c4dc9331cf2e6c573fd2bd06ea6f4d22bc09fa1f574ba223cd2ad21a1d043"
+    },
+    "Gilbert.LevelFrames": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 560,
+      "end": 593,
+      "body_sha256": "8e4c44bf8ec2a45947a3f2b8849494633fd817496750ca0e554c766e36ef8b9a",
+      "source_sha256": "fd7f770693212d46fb3fa29b2df58e218f64b6e91796be9e4b9a0367e2b4ad3f"
+    },
+    "Gilbert.OneLevelGap": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 600,
+      "end": 648,
+      "body_sha256": "21548e8def851cd3db690b4e4484efeafdcb607396bbea285bff225cb7798f9e",
+      "source_sha256": "d3a5664debc7a4cf7c27d0b81c15b4133c8933325d867ac5dd4a8c3f46daa036"
+    },
+    "Gilbert.Latitude": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 655,
+      "end": 694,
+      "body_sha256": "0eceb4253a37f4e487f663862d6e79d04b3cb92c29f5e74367d224ae43fb5c15",
+      "source_sha256": "6c8fcfdad7457da9c566e010fc162d6dcc2d17f89b5888e03ee84eac2b0f393a"
+    },
+    "Gilbert.Antipodes": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 701,
+      "end": 763,
+      "body_sha256": "b1b02ca07b28337853d7c745c3d3e4b185d01c763c087623305c6b4bf44b519c",
+      "source_sha256": "b6754fcd3345634ff248ebeb08312435aec52738b30995e1e7f7a49d0a53dab3"
+    },
+    "Gilbert.LatitudeRealization": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 770,
+      "end": 827,
+      "body_sha256": "30d887ee26c2a1d0a156fc12caff1b1d438aeadba4a8dc224cc4eda8609b5cf7",
+      "source_sha256": "3d0e7d36be02a1359f9ee5f202f6a07e17a9e42b98d34163e726c7ece7cb39c2"
+    },
+    "Gilbert.SubsetCosts": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 834,
+      "end": 885,
+      "body_sha256": "efc2f1e8354b13671e94d5134ed019b2deab9ed6efbdfbec37461f9783ef24da",
+      "source_sha256": "fbe5694f6b9d1274bf80c58c2e427362fedd6f0cfb5e3c567db43554ab5e53a0"
+    },
+    "Gilbert.OneLevelReceiver": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 892,
+      "end": 936,
+      "body_sha256": "2cffbe99ae328939a74be66a98aa33831b618b21f31d303b8bdfc45fb6866a72",
+      "source_sha256": "f7e64c513f04c63acb4d7755a9a889f0ebdfec07214132946bf4ec5c62c2260d"
+    },
+    "Gilbert.OneLevelStar": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 943,
+      "end": 1028,
+      "body_sha256": "8b15560f64cbcf56274e9fcc3c739f9a17817606ec5af7bc54f3c5c0eda78c58",
+      "source_sha256": "bbfb330fb6d587cc54e4113315e9b8700e29eb32e2c3ae391a2fcdc0a9dd2ad1"
+    },
+    "Gilbert.PolynomialFrames": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1035,
+      "end": 1072,
+      "body_sha256": "7de090e58a4e6bac7b69b0bd7a0bbaf6ab33bfa18ae982822756e4a59eec44de",
+      "source_sha256": "1ab8c769cd897ce6a9439ea27dbdb980c70eaec6aab6927a4f1c0e941a55241e"
+    },
+    "Gilbert.EqualFixed": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1079,
+      "end": 1142,
+      "body_sha256": "b85b393d65edc45fa4a6cc02d9d6ff1e601ff8c20c8ab611956e9dcfd8df1592",
+      "source_sha256": "b31ab2f4f1cf077fbecc0974b1af127021258c33447208ac3d59a3b9524130b0"
+    },
+    "Gilbert.EqualFixedMatch": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1149,
+      "end": 1184,
+      "body_sha256": "d56395a12d3707ec4c01aed9a48f096386438492a2d9521c94fb0fe0c3eb44f0",
+      "source_sha256": "d6c5e7f1e084070afd025803a779a2b3c89cdb024d5757e243d3031c3cf61077"
+    },
+    "Gilbert.WeightedSubset": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1191,
+      "end": 1260,
+      "body_sha256": "2c3100fc118d5bec66a7fe709ac1dd44ca0884b688c0a6f225615ed05c0a9726",
+      "source_sha256": "4eba50d974a6d29ee7012391b0d58bd7f804fd05450521fb724e12748769f5bf"
+    },
+    "Gilbert.Occupancy": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1267,
+      "end": 1329,
+      "body_sha256": "d90e8c850bacdcbb177e10f0eba96101ab03916576284ea9147b4b72d21f6e1f",
+      "source_sha256": "4b8184f30e598c4815a6507c5cb197effc3a86fbb0a050a83654e28f27f048cb"
+    },
+    "Gilbert.Majority": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1336,
+      "end": 1383,
+      "body_sha256": "d91c75ceaf233a2c24f3fe9dfb3549adf8c9215e6cbf3863d2c64b74929096fc",
+      "source_sha256": "975540af81614006b8cd0d815d0251d11b08ba69795a8560b8ae9f428f284b80"
+    },
+    "Gilbert.MajorityLevels": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1390,
+      "end": 1465,
+      "body_sha256": "be42f115dbc30f43844db87e4eedd11d837c303fe9d607f00bd903123f1e469e",
+      "source_sha256": "316037ee60ab4931114719ae758fcb31ae5cac302b48bff257377f92452a47ca"
+    },
+    "Gilbert.AxialWeights": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1472,
+      "end": 1531,
+      "body_sha256": "c7e39e8aaedcd02e76ac9ed8f6c09795c68dcfebabce1aaca3c7515e14f1d966",
+      "source_sha256": "05ba2295b85ee75f450c5f44051965b665a12f5045f0b5669800171b762f53da"
+    },
+    "Gilbert.LightAssembly": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1538,
+      "end": 1590,
+      "body_sha256": "e6bfcb5675f406db2dd439c41812421d3d1c8daee7728bec6e9d29641a810a5d",
+      "source_sha256": "d9184c344dde236de4c25f0949897ea6d697a8b14745821f4380710e6a540636"
+    },
+    "Gilbert.SourceTransfer": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1597,
+      "end": 1661,
+      "body_sha256": "e37afd94839f18dfc2e04c1750fc37e2811b5e810d3c818347b5ec623b447a7f",
+      "source_sha256": "ffcfe94984f6e314709e23ce1d215558b17e8a69480fd3684d2cb3d0f2885ef6"
+    },
+    "Gilbert.LayerGeometry": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1668,
+      "end": 1749,
+      "body_sha256": "6aa2563197813543a524e55e01c7aac904be475eb424148cb4437c57ac136af7",
+      "source_sha256": "dc7fe6c34fff86d9c72b6c6a64c094892edbf2285f72adea4178adea10ab672e"
+    },
+    "Gilbert.ScaledReceiver": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1756,
+      "end": 1801,
+      "body_sha256": "2a2e67506c7de6bd1323bb3bff3a7fa05b55bcb0efca45dfc15d195d3efb5c56",
+      "source_sha256": "c57ae03d0af88441b20d314dc2ec020a90fea8161aa509985c622bd0aac2f5fa"
+    },
+    "Gilbert.PhysicalMajority": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1808,
+      "end": 1908,
+      "body_sha256": "ec6589cd632084437821ea0451502401d14b40467e58593bb83ebfdb9dfb169f",
+      "source_sha256": "bf7ee1fbeb9e0e2b1a40a588816de599cb7953e47743718657e6c8106477f099"
+    },
+    "Gilbert.PhysicalDominant": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 1915,
+      "end": 1997,
+      "body_sha256": "6cf29dbb7f4f5815a188d30a59e62d74fb64091291b8f1f715a8bb527228a6f1",
+      "source_sha256": "4575cb8e0f443cbfccb647e9149da033e69b4b9e776a4006214068ff75a8e730"
+    },
+    "Gilbert.PhysicalLightParts": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 2004,
+      "end": 2070,
+      "body_sha256": "09efe80366441ce55fc5a120b36820e4f742dc0797db85744e4a9f1da2072834",
+      "source_sha256": "11f6764f8e858fd883babc63161afcbaa87e17ee266993d6181129ac49b2569c"
+    },
+    "Gilbert.CrowdedLevels": {
+      "module": "Gilbert.CrowdedLevels",
+      "start": 2077,
+      "end": 2136,
+      "body_sha256": "97450604eefc732ab7c1b40ab877f3999096f602a0ad3ee568d855261432d659",
+      "source_sha256": "e022c39939ee8a6445bbdc20376263ba075597939a3741bbf13e42a75cb635b4"
+    },
+    "Gilbert.LightNormalize": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 14,
+      "end": 58,
+      "body_sha256": "aac83b0edbd002df2e50f27aa4c7f033c615372cb3aa4e508f53c3d9690dea6b",
+      "source_sha256": "f76bc373dcca5291894bebab77f299ec1419ce3be43035c376391d6dc08c592a"
+    },
+    "Gilbert.PhysicalLight": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 65,
+      "end": 128,
+      "body_sha256": "c7f52ba71de3740fb7a61ead879e07f8a275c5f3283c3e238219602fc1001046",
+      "source_sha256": "089932369719b37dc17d639c203db8ef5a5ed4ea3b030f410319c22cae998adc"
+    },
+    "Gilbert.FullSubset": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 135,
+      "end": 188,
+      "body_sha256": "6c211e9353b4d08ab3eabf2fce94008a9eaa396acdde5516274601e0e29004b5",
+      "source_sha256": "4741a36605fc794dc83901bef6e805e8a36a23e141ac514933807bc0bc2973ce"
+    },
+    "Gilbert.MassStar": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 195,
+      "end": 246,
+      "body_sha256": "f29af6744d5087aec543ce83e212ec151b5d3cff38866b2a5e8482216d4aad58",
+      "source_sha256": "6fe5f29c7f87ed2ddbb236afafdd7d1aa31af3e2fc85a4a6833b58b5afc67f1c"
+    },
+    "Gilbert.LadderStar": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 253,
+      "end": 317,
+      "body_sha256": "8771a98b97297bb1d240cd7000a7a611666a307ed3002603e30a6d000bf22bd8",
+      "source_sha256": "a247b32e601f9bf24f25bbe066b7af1cb695fa909c2b4686db72f6bfaa72acf8"
+    },
+    "Gilbert.FrameLift": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 324,
+      "end": 401,
+      "body_sha256": "f83277416176a5fe866e82e49d93e334035aa6a33756f7dd65e0f8ef24687a5b",
+      "source_sha256": "af11def5488e518707be79143bb92c1fd6470e0aaa4fe31b5e12ab19fcef060d"
+    },
+    "Gilbert.NumberChoice": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 408,
+      "end": 462,
+      "body_sha256": "f17492a9e50d05b3fac1e5069d19572a6b9c445f19a7f28ab4f33a24798395a1",
+      "source_sha256": "fa7021f5f7f1132970d577ea63aa9b49e2443f1e1546d67ec76f2be204ea7379"
+    },
+    "Gilbert.DimensionBudget": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 469,
+      "end": 497,
+      "body_sha256": "bbcf0f65759164a350823c79f4dbff40a75329f69bf72010e28eefdd8e8a3708",
+      "source_sha256": "d34fc27975694ff8b64a09b91901711f93bd976b4c5540989fc6d9cd3e5d25c4"
+    },
+    "Gilbert.ScalarBudgets": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 504,
+      "end": 563,
+      "body_sha256": "9f6949c9aaa3d9576e1a24f402fbe23dcaf0435d02ca86879e3f7e1b07ced3f0",
+      "source_sha256": "5472ab3adc49914bdb30ee51e58bcfd77aba85edac95ed9d3039e3f566a4899c"
+    },
+    "Gilbert.FeasibleLadders": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 570,
+      "end": 626,
+      "body_sha256": "44254eac2282dde4c495766b8a1c93aa98849ef321332ad73f4906907d74dc0b",
+      "source_sha256": "3e237277b5d67926d353b041c664c0f704284da0da24ba0b1d90914cdb86c727"
+    },
+    "Gilbert.LevelChoice": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 633,
+      "end": 700,
+      "body_sha256": "586745c25c2687ffb4924d3b4e4a59604c476b335565fd551c22d1a722520add",
+      "source_sha256": "98e64a63d263eaa0ddcd26bd0bf7def8abab52e54979a186960a5729b6ec7581"
+    },
+    "Gilbert.FixedTheorem": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 707,
+      "end": 793,
+      "body_sha256": "1b452c3e5f86313ceb2c504e5a49ae3020599f9dddd044709bfaad7a6dcf9169",
+      "source_sha256": "95e880ecd1f5f22ee4ca7164b4fced9362282058f8790b41954a0a1ba65d4fd8"
+    },
+    "Gilbert.FixedMaxima": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 800,
+      "end": 835,
+      "body_sha256": "153134fec274c1621d114b98c92d711ed2fcd56085c1819062ca3a9d749825e4",
+      "source_sha256": "d6268ef37958fd8add7e581b63be53240ae3c2553fe6277a6d2ae2d8f22ae886"
+    },
+    "Gilbert.JointUpperGaussian": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 842,
+      "end": 953,
+      "body_sha256": "ed725e50f97d7f30a528e9d981415b649c5e74da5d9927408864399a3f90c5cd",
+      "source_sha256": "d658964da7575a0935a3ae83926f4badd0c41e84570289f90523a29aba4e43fd"
+    },
+    "Gilbert.JointUpperMoments": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 960,
+      "end": 1167,
+      "body_sha256": "7c0cc3b112d66f956c1b1b69ab5249daa574aa96c2739d2b22a0913aa42f1e49",
+      "source_sha256": "58b0ae21793808a1db4041358d4fa55e60b48ccf918e2962014c8071d1cd42f5"
+    },
+    "Gilbert.JointUpperFamily": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1174,
+      "end": 1317,
+      "body_sha256": "b73824439b17eb351c344b54a4330b6c534d60f99c954f22948d4c547f8e1d21",
+      "source_sha256": "a45c57d387244150b7535a9312d168c98e4bf602480abe5c4b8300d03710cf6f"
+    },
+    "Gilbert.JointUpperAverage": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1324,
+      "end": 1481,
+      "body_sha256": "6d0cfc00a9a8be499dad262150b4cb44ba998f1be307af7be260ce34bea2b70a",
+      "source_sha256": "ecfc372c75012f342444bfad8198c0f22c0d5c864e11636900333f65706eb020"
+    },
+    "Gilbert.JointUpperInequality": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1488,
+      "end": 1579,
+      "body_sha256": "f05bbab709490ad23ab9c065cabc6d136522b1d494215e086399c15c14a4514f",
+      "source_sha256": "8674d2e77ec8a37f78726594d405d46bdf6ebd421948148f39b0ed7041d4c98f"
+    },
+    "Gilbert.JointUpperRate": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1586,
+      "end": 1737,
+      "body_sha256": "679c75020c77474c1b4211b0185e6ee0c5aa104085cafad00180a2e5e8472c9b",
+      "source_sha256": "523c2035a0b0c0d5a7181be6c291e26918e0fee5e559fdf10796f7db2f259e53"
+    },
+    "Gilbert.UniformRadius": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1744,
+      "end": 1800,
+      "body_sha256": "57d52cffe747d06c4e1612d83da516292dd8440a12675807bf955db07fae4214",
+      "source_sha256": "d8ad8cc6136afed585014bdbc2e7b179014b144bd466bc501e7b151042af0250"
+    },
+    "Gilbert.NearRadius": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1807,
+      "end": 1855,
+      "body_sha256": "b19a6c1caf128ae2a7216c58c9bb8909088947031248d0e7bf0de276dbae54b6",
+      "source_sha256": "43854c4bdd8f54b8e8e87097bb851dd87dbac0d149fe0b95726e3ddc5aa59c16"
+    },
+    "Gilbert.JointRates": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1862,
+      "end": 1921,
+      "body_sha256": "975360161975058825067e3dd087b324e149eec6418b67c5fb95718d8c8b00f3",
+      "source_sha256": "f383cd5209dd10c40ea25f1d4b7b8761171816d2fb4701f6a343df61cdbb5596"
+    },
+    "Gilbert.JointAssemble": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 1928,
+      "end": 2010,
+      "body_sha256": "0d8e214206c69407b729027e90c42db12d2765229a7e4966ddaea38b80bb9eee",
+      "source_sha256": "3a4252a980c5ada8b0f93ca2cb7cd9bf530cf79d9c92dadd87e1e1b785730983"
+    },
+    "Gilbert.JointLowerReceiver": {
+      "module": "Gilbert.JointLowerReceiver",
+      "start": 2017,
+      "end": 2155,
+      "body_sha256": "df827bf6706c9380503cbce8652c0c66d073a23b9e541b4d68f32bf3b930230d",
+      "source_sha256": "c4616fc272a32da442a248ac3db535dbf49181f66924af7fcaf3a1f356363f8c"
+    },
+    "Gilbert.JointLowerThreshold": {
+      "module": "Gilbert.MainResult",
+      "start": 11,
+      "end": 78,
+      "body_sha256": "bce2673759acffb6759df2dd7a7578744511ca09cbfa26f62fa7784b104326e1",
+      "source_sha256": "c33d446bfd97baa572b0527c2d9db5d845385ad301d4b116279c161f1b3e5d63"
+    },
+    "Gilbert.JointLowerSize": {
+      "module": "Gilbert.MainResult",
+      "start": 85,
+      "end": 200,
+      "body_sha256": "cfdc0706461e7c0c456df3eae9d82ce8e43ad1eb4657ff93b1ddd5d818e1be29",
+      "source_sha256": "6720496d00dc9f66f763b5c81cb59ed7a2ba428e8717976a5ce481b68345f351"
+    },
+    "Gilbert.JointTargetInterface": {
+      "module": "Gilbert.MainResult",
+      "start": 207,
+      "end": 258,
+      "body_sha256": "6ad7eba6cf6113b32515c051a6e246e2d1c63d83b6f35d1222f8c78a236605f9",
+      "source_sha256": "459585a8fab94e87029b08f1cc59d4e393b79f79774f829be9ec0c00d9d4043d"
+    },
+    "Gilbert.JointSequenceScope": {
+      "module": "Gilbert.MainResult",
+      "start": 265,
+      "end": 297,
+      "body_sha256": "182a21c38d75b01a1bd0e728f3283417423bdbcbbd7159826dfcdca6fd35f9fc",
+      "source_sha256": "14d5d2eca266789f2cfdd0ad55cf99dbf651d76a398f26f611fcf0c0e18ff0af"
+    },
+    "Gilbert.BranchConsequence": {
+      "module": "Gilbert.MainResult",
+      "start": 304,
+      "end": 340,
+      "body_sha256": "8c8c4f3f837b5c71332a285a8df2cd9b3b32f33fd69d0044ff128d750f7eb58b",
+      "source_sha256": "009c035921e6ade86e3f7d2e26b172ba408c8e8db35d51a56577a3e5a5421cb9"
+    },
+    "Gilbert.JointLowerFiniteProb": {
+      "module": "Gilbert.MainResult",
+      "start": 347,
+      "end": 437,
+      "body_sha256": "bda9d0b719d696b20a0f88047c12e7ac6dba1bde7e91b4adc0c45c1598109b71",
+      "source_sha256": "6020907ad349c30084716ecd1e0829e7cafbbd4f104c6794ccf65fe5a1082404"
+    },
+    "Gilbert.JointLowerPair": {
+      "module": "Gilbert.MainResult",
+      "start": 444,
+      "end": 555,
+      "body_sha256": "815aa71f7c5c19008af1c02a65e05fe6a1b4278714e5f41477923f0af67e0073",
+      "source_sha256": "ec1f3a8ca1d84a0d2162edf56105f75f2066a8722374f185ec32f20a467d775c"
+    },
+    "Gilbert.JointLowerExpurgation": {
+      "module": "Gilbert.MainResult",
+      "start": 562,
+      "end": 629,
+      "body_sha256": "cbc912f7c2f038d2f9cba5997d5c2894ae2e234f827a67d5d098653d997823c4",
+      "source_sha256": "b2fc5da4d71d545e57690a04642f0dbb7ee5e71799afede2e22e2ae60211c131"
+    },
+    "Gilbert.JointLowerMaskLift": {
+      "module": "Gilbert.MainResult",
+      "start": 636,
+      "end": 697,
+      "body_sha256": "cedf98b6f190103c479bd3b2142e6f96582653268f7d820e54dc08f3f7018020",
+      "source_sha256": "00299675dfdd4632f5f4d37341db796af2e147edf289f5d0e45977d252444b9f"
+    },
+    "Gilbert.JointLowerEmpirical": {
+      "module": "Gilbert.MainResult",
+      "start": 704,
+      "end": 849,
+      "body_sha256": "d0baa312e9a7253299cac29d63a10a5b1d80a7ca5f3ca31d3e3bcf19e347e633",
+      "source_sha256": "ff1d5f3c60cb78c920174d9274fe59eab94b9e21f069825a797bcd60782454d5"
+    },
+    "Gilbert.JointLowerDense": {
+      "module": "Gilbert.MainResult",
+      "start": 856,
+      "end": 1027,
+      "body_sha256": "b64f8df26b680266370dee7f9e42180c9fe16b4c4832eb0cd0a222ced74c5714",
+      "source_sha256": "0e01d5fca66292f8f5bd4a5b674c18c4afaf0e4b4d8b4d22d4d74291e3e7838d"
+    },
+    "Gilbert.JointLowerFiniteConstruction": {
+      "module": "Gilbert.MainResult",
+      "start": 1034,
+      "end": 1198,
+      "body_sha256": "17ad0233c4934b34eaa984c3ba366ea7619941453dbd46cf6c8f3fe332cad019",
+      "source_sha256": "c76adf9d79b997cc45debf51be04912d8d295510e4da19502435002bd7b2a32f"
+    },
+    "Gilbert.JointLowerBudgetSize": {
+      "module": "Gilbert.MainResult",
+      "start": 1205,
+      "end": 1328,
+      "body_sha256": "5f75c8073e91ca40e048e351911a5e1bd7c6e83da532ce00cb9153dbc39b1554",
+      "source_sha256": "8c2a7dd3d0a63af86bd02de88238a7de2714d02ceacad3d6f8f76f1b399cb1b2"
+    },
+    "Gilbert.JointLowerBudgetNet": {
+      "module": "Gilbert.MainResult",
+      "start": 1334,
+      "end": 1488,
+      "body_sha256": "c5977658d664bf044cf3c81a409629a4b6ee36d89496d68a62748947795bc045",
+      "source_sha256": "7866652cf01703b4bda7950a5e0d49eed8200abcae3a6778e5938854d18275ec"
+    },
+    "Gilbert.JointLowerScalarCriteria": {
+      "module": "Gilbert.MainResult",
+      "start": 1494,
+      "end": 1585,
+      "body_sha256": "25e796dcf67053ce77ecc13159e789ef82dcd35d34e0ac967294186c5d86b1d8",
+      "source_sha256": "b593836a563471b4a5950ab87d89908638f952ba0ae8602fae310849c3abbcc3"
+    },
+    "Gilbert.JointLowerSmall": {
+      "module": "Gilbert.MainResult",
+      "start": 1592,
+      "end": 1638,
+      "body_sha256": "1c5b05c4c2b457e0f533b11315cbc788f6c69988da89f934fa41e068599e5e2d",
+      "source_sha256": "fb7258915dd1b5b8f5cd9f348a570992a9c742a524ccc5eed27ac6c5ad58c9c1"
+    },
+    "Gilbert.JointLowerFinalAux": {
+      "module": "Gilbert.MainResult",
+      "start": 1645,
+      "end": 1680,
+      "body_sha256": "f21db55ac535ab097a59313950341001f3e7e77d0b30b3dae93bd4cfa104da2a",
+      "source_sha256": "c4f5346e470cd21537c63803b08efc2b6f238b18b75d7fea408da439bf3c4569"
+    },
+    "Gilbert.JointLowerFinal": {
+      "module": "Gilbert.MainResult",
+      "start": 1687,
+      "end": 1759,
+      "body_sha256": "febd0600cf8862fd6f097fcae4f7372489dba2618aada7ecd8db4704101559f5",
+      "source_sha256": "e085bd0ca7f5989ac55072aa053aa711e2a522899cb3c635764105e0cf219f49"
+    },
+    "Gilbert.JointLowerLargeLambda": {
+      "module": "Gilbert.MainResult",
+      "start": 1766,
+      "end": 1815,
+      "body_sha256": "a135d0c35f5df190d78a4f651c7fe683c0f0b77c3a774386b6ddc507a9ff30ed",
+      "source_sha256": "a09bf9b7f9b8a6d80324bb8f50c9ef1ac5508014d2668cc48e1f98d931987af0"
+    },
+    "Gilbert.JointLowerSparseBudget": {
+      "module": "Gilbert.MainResult",
+      "start": 1822,
+      "end": 2017,
+      "body_sha256": "0e607be721fb703fcd381a35a512c1366295a8db8a79119ca72d10cefb73c369",
+      "source_sha256": "d9f13a7677bc9a4f07d3d194df90922e5d29ace4d906427a77162fc5c3fb00fa"
+    },
+    "Gilbert.JointLowerActual": {
+      "module": "Gilbert.MainResult",
+      "start": 2023,
+      "end": 2045,
+      "body_sha256": "dcfcf06664610ec3f406df3584d4e5cfe8bb1580746f56c23e2e2cb2e2c86f2a",
+      "source_sha256": "43407e6e28ca8638ae4d532f5b58f6b03221951495e63f3e9a69e317aff9d03a"
+    },
+    "Gilbert.MainResult": {
+      "module": "Gilbert.MainResult",
+      "start": 2052,
+      "end": 2068,
+      "body_sha256": "6c8d0f72ee95d0af4b7faf9373d2beac23016329ca7cc7d34dd42042b47e1ded",
+      "source_sha256": "094a17f28f49d53b5a74ca63934aee3b526508bb07bbe586543dab5ba2617f3b"
+    },
+    "Solution.Bounds": {
+      "module": "Solution.Bounds",
+      "start": 8,
+      "end": 239,
+      "body_sha256": "8172a6b7915f888281402768266b0da806c3e4ab33a9d65295b75fb2b2790f60",
+      "source_sha256": "f4b686d56816c6f0036e38a2d9dd4a9987d619078fbac847142a4fb28c38c851"
+    },
+    "Solution.StarTransfer": {
+      "module": "Solution.StarTransfer",
+      "start": 7,
+      "end": 228,
+      "body_sha256": "06dd4c61a3c56ddbc609f228476e1738182d07a20f521837379cc33b641977ea",
+      "source_sha256": "0b562516b13eb334e45bc484a47e47a968e9c972671752797dc58f8ea3cba89a"
+    },
+    "Gilbert.CrossPolytope": {
+      "module": "Gilbert.CrossFinal",
+      "start": 7,
+      "end": 111,
+      "body_sha256": "42e7a90ddf02e8da0f74b8875bcedd17302190e2958aae870eb303f4f058a590",
+      "source_sha256": "61046146d4ca2e92773462018fca2951e4483ea97bd95dd0b37c34388c8bd1f2"
+    },
+    "Gilbert.CrossCanonical": {
+      "module": "Gilbert.CrossFinal",
+      "start": 118,
+      "end": 179,
+      "body_sha256": "79719a17920d33f86e736f593e33606264ddb1a35f92e80ff8f27d437ef6ce65",
+      "source_sha256": "cf8cd27f49174dcdc8fa18d65f9aedd884b6d6e22a32b7ce73878eb6cb6bd558"
+    },
+    "Gilbert.CrossCuts": {
+      "module": "Gilbert.CrossFinal",
+      "start": 186,
+      "end": 235,
+      "body_sha256": "b9564715087179e78afb199596f0766d25ecb0e059f381dd5990cac9d879f55d",
+      "source_sha256": "f744e83f35529c41c6ce2df2b7562c4714b6845c9b35da983d45196fc5cc476e"
+    },
+    "Gilbert.CrossFinal": {
+      "module": "Gilbert.CrossFinal",
+      "start": 242,
+      "end": 438,
+      "body_sha256": "c745afb0c4707f31eb816b19739cfd68cdffba6ee6bb5fc9265c4a36800cbb74",
+      "source_sha256": "508c447142ac428ef3e357c9e43d5552fb965c293156a60151f9a620fef93d47"
+    },
+    "Solution.CrossTransfer": {
+      "module": "Solution.CrossTransfer",
+      "start": 7,
+      "end": 190,
+      "body_sha256": "bdd46e6f01a69db4b12794ec17116a2f9247153ef557e41ba95fe3fcaedc5efb",
+      "source_sha256": "00a5faab1555c660745697d538df63413adda80ac9c7ca8f7c2a10ea1a881fa0"
+    },
+    "Gilbert.SphereUniform": {
+      "module": "Gilbert.SphereEmpiricalLimit",
+      "start": 14,
+      "end": 76,
+      "body_sha256": "33d5fcb8b164ef9b1f212e302e1b1013e90bf048eb7564dd29249367cdfdf0c1",
+      "source_sha256": "3809aa45d1ef409a5a45d4ef39a8c5f52c4d1ec3f260be9059484910f04a7a8e"
+    },
+    "Gilbert.SphereHoeffding": {
+      "module": "Gilbert.SphereEmpiricalLimit",
+      "start": 83,
+      "end": 205,
+      "body_sha256": "30296722dcb0cbc32e59cafd2e48ef5054b7e6ceae5567a1c91b326f1fa4f8e4",
+      "source_sha256": "4f380f367a91b19de14c505dc00b3de055c30fb78d8d581a3405e25892e1fa37"
+    },
+    "Gilbert.SpherePositive": {
+      "module": "Gilbert.SphereEmpiricalLimit",
+      "start": 212,
+      "end": 326,
+      "body_sha256": "4f33e92b85140b429d519bab8ce137242c4927ba2d5c3625e5fc20329d76906a",
+      "source_sha256": "ead9484aceffa8749003be35179a9168b28b41b854b34df612681a7bc46d88a9"
+    },
+    "Gilbert.SphereEmpiricalNet": {
+      "module": "Gilbert.SphereEmpiricalLimit",
+      "start": 333,
+      "end": 471,
+      "body_sha256": "44602cfbdef271c83264ee30f5fd96718bf7dbbb92a912c893cec756ac676ab4",
+      "source_sha256": "2d0a95b40cc4ad5126d0cc94e2b9c54128c2505cfb7b463eabff59ee0841bcc3"
+    },
+    "Gilbert.SphereEmpiricalLimit": {
+      "module": "Gilbert.SphereEmpiricalLimit",
+      "start": 478,
+      "end": 655,
+      "body_sha256": "fb556b682aaae9437472508c1edf596e5a12346b0c5b2db623e9e36bfe3aa70f",
+      "source_sha256": "7f31180b6a9a239d34481e1a2b1856ab814db3b9bb5ec92baab4e204cd8facb5"
+    },
+    "Solution": {
+      "module": "Solution",
+      "start": 13,
+      "end": 291,
+      "body_sha256": "8251d154aea2613df9a3cae9f2ee1ab1f1a4f87b80dfa33f862219b64e822e7d",
+      "source_sha256": "b14b174828bf93d2a2382d1f5a720193974d34ca1b4b3953cc5f8b463deac23b"
+    },
+    "Gilbert": {
+      "module": "Gilbert",
+      "start": 95,
+      "end": 95,
+      "body_sha256": "2f47ad1a5993b49b356ad1f7d1184362eb2792ae2f5d8ccdc8b1b2e6bdfdde4e",
+      "source_sha256": "7385b539148bba1070cbfd6d786aa668e64443d449c88554fdfc33c012ccef6d"
+    },
+    "Audit": {
+      "module": "Audit",
+      "start": 5,
+      "end": 65,
+      "body_sha256": "f319d24e25bed2ce29004f37c0034acdb5a1be51fd1d98717848ff79a88cc90f",
+      "source_sha256": "135cb59f45d46c2ed66d1450e3c66641b9df47adea6b180e16c84df3e2af2437"
+    },
+    "AuditCross": {
+      "module": "AuditCross",
+      "start": 5,
+      "end": 9,
+      "body_sha256": "9e7cb0f0cfaae491476a182a86fe1865ea6ea6a8db8a6691830350c4cd5f8528",
+      "source_sha256": "7443561eb2ca0388ca6c95e6401dd3f8ca1cf81f29740e9192f6e2ab8d35ec50"
+    },
+    "Challenge": {
+      "module": "Challenge",
+      "start": 8,
+      "end": 269,
+      "body_sha256": "452925d3ff35c7b17f90902209b89eaae3ee7d989ea5c81df8c78ef5accce46c",
+      "source_sha256": "c1d810ea17c67921e4083eecce1d5290a16c455fff60f6bf65ed8df3f633166a"
+    },
+    "ScopeAuditStandalone": {
+      "module": "ScopeAuditStandalone",
+      "start": 9,
+      "end": 121,
+      "body_sha256": "f227043101d5a59129aa1df660311038f9b8767f0cd8c826fe606615e38a2d33",
+      "source_sha256": "b98516955519b0010dc162f29369599d26e44abfee88e120ecb9c13362e267a1"
+    },
+    "SphereAudit": {
+      "module": "SphereAudit",
+      "start": 5,
+      "end": 43,
+      "body_sha256": "f7bfdc04500da37a6936ded7f5d14265081932865f3ea69e3175a85fa385e8ee",
+      "source_sha256": "aa0b1271226bd54b018e02088c552c1253614cf5eef649e419f63dfe9f2a567d"
+    }
+  },
+  "old_manifest_hash": "727200edef6b31698c7e1256026add5c974ed7ce1e3c78f43649980b20d510b0",
+  "named_queries": [
+    "GS.Network.split_test",
+    "GS.Network.balance_directional",
+    "GS.Routing.calibration",
+    "GS.gram_rank_bound",
+    "GS.gram_polynomial_lower",
+    "GS.projection_block_gram_bound",
+    "GS.Network.degree_upper",
+    "GS.Network.outgoing_count_limits",
+    "GS.unrestricted_fixed_upper",
+    "GS.restricted_star_count_upper",
+    "GS.Network.no_positive_circulation",
+    "GS.Network.source_no_incoming",
+    "GS.restricted_source_upper",
+    "GS.equal_mass_reduction",
+    "GS.centered_geometry",
+    "GS.equal_mass_log_bound",
+    "GS.equal_mass_counts_uniformly_bounded",
+    "GS.Network.exists_independent_network",
+    "GS.Network.routing_of_injective",
+    "GS.global_calibration",
+    "GS.sourceStar_optimal",
+    "GS.centralStar_optimal",
+    "GS.equal_mass_of_vectors",
+    "GS.pair_realized",
+    "GS.attained_maxima",
+    "GS.uniform_restricted_upper",
+    "GS.axial_step",
+    "GS.Levels.dyadic_first_gap",
+    "GS.Levels.second_gap",
+    "GS.Levels.transverse_receiver",
+    "GS.dimension_many_equal_sinks",
+    "GS.Signs.sign_matrix_chi",
+    "GS.Signs.level_frames",
+    "GS.Levels.uniform_transverse",
+    "GS.EqualLadder.one_level_star",
+    "GS.EqualLadder.fixed_equal_lower",
+    "GS.EqualLadder.equal_fixed_order",
+    "GS.star_to_source",
+    "GS.Multiscale.all_subsets",
+    "GS.Multiscale.ladder_network",
+    "GS.JointUpper.actual_joint_upper",
+    "GS.Multiscale.scale_frames",
+    "GS.Multiscale.core_parameters",
+    "GS.Multiscale.feasible_ladders",
+    "GS.Multiscale.choose_levels",
+    "GS.actual_fixed_exponent",
+    "GS.theorem_1_1",
+    "GS.JointLower.finite_joint_lower",
+    "GS.JointRate.uniform_log_upper",
+    "GS.JointRate.log_corollary",
+    "GS.JointLower.size_criteria",
+    "GS.JointRate.of_target_realized",
+    "GS.JointLower.sparse_budget_eventually",
+    "GS.JointLower.actual_target_realized",
+    "GS.joint_realizations",
+    "GS.theorem_1_2_admissible",
+    "GS.theorem_1_2",
+    "GS.unrestricted_branch_exponential_lower",
+    "GS.JointLower.crossNetwork_optimal_iff",
+    "GS.JointLower.crossNetwork_is_star",
+    "GS.JointLower.crossNetwork_degree",
+    "GS.JointLower.crossNetwork_optimal_iff",
+    "GS.JointLower.crossNetwork_degree",
+    "GS.JointLower.crossNetwork_is_star",
+    "GS.JointLower.actual_target_realized",
+    "GS.JointUpper.actual_joint_upper",
+    "GS.SphericalEmpirical.empirical_antipodal_sphere_limit",
+    "GS.restricted_source_upper",
+    "GS.unrestricted_fixed_upper",
+    "GS.restricted_star_count_upper",
+    "GS.equal_mass_counts_uniformly_bounded",
+    "GS.global_calibration",
+    "GS.attained_maxima",
+    "GS.uniform_restricted_upper",
+    "GS.Audit.linearConstruction",
+    "GS.Signs.sign_matrix_chi",
+    "GS.EqualLadder.equal_fixed_order",
+    "GS.JointUpper.actual_joint_upper",
+    "GS.star_to_source",
+    "GS.theorem_1_1",
+    "GS.theorem_1_2",
+    "GS.SphericalEmpirical.sample_superpoly",
+    "GS.SphericalEmpirical.sphereBudget_decay",
+    "GS.SphericalEmpirical.sphY_actual",
+    "GS.SphericalEmpirical.antipodal_sum_eq",
+    "GS.SphericalEmpirical.empiricalGood_eq_antipodal",
+    "GS.SphericalEmpirical.empirical_antipodal_sphere_limit",
+    "GS.SphericalEmpirical.scalarGrid_bound",
+    "GS.SphericalEmpirical.scalarGrid_exists",
+    "GS.SphericalEmpirical.sphereGridM_pos",
+    "GS.SphericalEmpirical.sphereGrid_error",
+    "GS.SphericalEmpirical.empiricalGood_closed",
+    "GS.SphericalEmpirical.gridBad_measure",
+    "GS.SphericalEmpirical.outside_grid_good",
+    "GS.SphericalEmpirical.empirical_failure_bound",
+    "GS.SphericalEmpirical.bounded_integrable",
+    "GS.SphericalEmpirical.boundedExp_integrable",
+    "GS.SphericalEmpirical.bounded_mgf_measure",
+    "GS.SphericalEmpirical.iid_average_tail",
+    "GS.SphericalEmpirical.sphere_coord_bound",
+    "GS.SphericalEmpirical.sphY_cont",
+    "GS.SphericalEmpirical.sphPositive_cont",
+    "GS.SphericalEmpirical.sphPair_cont",
+    "GS.SphericalEmpirical.sqrt_nat_upper",
+    "GS.SphericalEmpirical.sphY_bound",
+    "GS.SphericalEmpirical.sphPositive_bound",
+    "GS.SphericalEmpirical.sphPair_bound",
+    "GS.SphericalEmpirical.sphere_mean_pair",
+    "GS.SphericalEmpirical.sphY_diff",
+    "GS.SphericalEmpirical.sphPair_diff",
+    "GS.SphericalEmpirical.sphere_norm",
+    "GS.SphericalEmpirical.surface_pos",
+    "GS.SphericalEmpirical.surface_ne_top",
+    "GS.SphericalEmpirical.uniform_probability",
+    "GS.SphericalEmpirical.sphereNeg_val",
+    "GS.SphericalEmpirical.sphereNeg_invol",
+    "GS.SphericalEmpirical.sphereNeg_cont",
+    "GS.SphericalEmpirical.sphereNeg_cone",
+    "GS.SphericalEmpirical.uniform_neg_map"
+  ],
+  "output_hashes": {
+    "Gilbert/Network.lean": "d21f26a994ddc9229e7c09f7fcdf63cea27532fdbd336f2240f2ccdcdd91e96e",
+    "Solution/NetworkTransfer.lean": "353a3bb41ce90449c21c5c50cefa25f4240527d43a532f70b8780d9169553cdc",
+    "Gilbert/FlowMin.lean": "594ff266cfa4c385a7a8fae21b4c946cab4e8e342f026828d1d9fcc0c4e4c10c",
+    "Gilbert/MinSupport.lean": "86541d63a56d81bf563e774f6004e9eb9cf723403fd5b43aadc396fa64f4b189",
+    "Gilbert/Variation.lean": "dc2f1eeb77ef8aab88d97576cb406f8a079d9b56587740e857c63fa2cf6e0226",
+    "Gilbert/Split.lean": "2f27522d665ddadddf54599542e3334f6600bd85effb3d30be536374676f9232",
+    "Gilbert/LocalFamily.lean": "a9436d700506ff6b233a13072dfe564573b6caefd8a82153ec44b742e3888971",
+    "Gilbert/Gram.lean": "495647630c15047e9c103f5c4fb634d4b07d37f14ddd118588081046b9ef7ad7",
+    "Gilbert/SubsetVariance.lean": "9dc8e499d42e48d06ae44082f437d7f2fb838c5b030be61f63500215d8f96788",
+    "Gilbert/CoordinateCap.lean": "36e3d237f01eb2565a5078af3dc2ad9e56357ed44dca60f503cb1e93cacd21db",
+    "Gilbert/AxialSquared.lean": "66e5c8bf6769c74ee7778f6b102add4656e977a94ac2ce8eb3120cb661722d21",
+    "Gilbert/Equiangular.lean": "39e4fa1a28f340842f451285d45abd1e42825caf52a601b49106ed6c0d526aaa",
+    "Gilbert/EntropyReceiver.lean": "fd0df8b596933ec925f2543256d66ec74c7968b546b701af576a9d4b95f2be51",
+    "Gilbert/Signs.lean": "df965bc2493a3b637a71abbbcf0eabe921b0ac510de1933930c1feb55a9e8d6a",
+    "Gilbert/CrowdedLevels.lean": "5f7628a92a7013f93bacd4688cda1908051b4070a4e92c31225c6decd7ec2659",
+    "Gilbert/JointLowerReceiver.lean": "a04233bbbd1d037b6495b8051a168bcd0b4155d5593ed69400a51b48b6216e04",
+    "Gilbert/MainResult.lean": "5c71d3e962642ee5fec5a7d0ce9608cdb2d8a75e6a74da3e0992998c0a67ed32",
+    "Solution/Bounds.lean": "2efba105e7e612cfb1e72568d737d531ee6f3b3633f1458b9b05a1e1ac32dc72",
+    "Solution/StarTransfer.lean": "6842aa847ff26b0af6725be2d71091348c9ff528bd08429f279ff4dc7e2d5b10",
+    "Gilbert/CrossFinal.lean": "748a5e53479c8261d039ddad428a40932485cc09e39d302a627eded34962d3eb",
+    "Solution/CrossTransfer.lean": "79fd9fc902d48db62358c2ebd1bf813df3968dd5bb29eac447c21839ccf85292",
+    "Gilbert/SphereEmpiricalLimit.lean": "b24312feb012a31941ab56475f0e2af74fc39590b32ef42babc6a5abd72c96fd",
+    "Solution.lean": "4b8a3c6fa11f770659d592c42458f85b4342ac3c4e5f034f9caef445679c2ef6",
+    "Gilbert.lean": "a531aee19825c94063d8da7599c9ced57fe61e3ac64644834dabd52f67360404",
+    "Audit.lean": "135cb59f45d46c2ed66d1450e3c66641b9df47adea6b180e16c84df3e2af2437",
+    "AuditCross.lean": "7443561eb2ca0388ca6c95e6401dd3f8ca1cf81f29740e9192f6e2ab8d35ec50",
+    "Challenge.lean": "c1d810ea17c67921e4083eecce1d5290a16c455fff60f6bf65ed8df3f633166a",
+    "ScopeAuditStandalone.lean": "dd41c1b82d83a3a21b2a234da55045e86f91750737406298b3c8afabfa63a2af",
+    "SphereAudit.lean": "aa0b1271226bd54b018e02088c552c1253614cf5eef649e419f63dfe9f2a567d"
+  },
+  "new_manifest_hash": "79e5816dedbdece86a326ba3f37ad95f3608bb9a2b759abdbf79bf53b6a73354"
+}

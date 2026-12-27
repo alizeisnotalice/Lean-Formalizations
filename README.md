@@ -45,6 +45,10 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [A Uniform Upper Bound for Acute Sets](https://hexagonmath.org/2612.05506v1) | [Paper directory](a-uniform-upper-bound-for-acute-sets/) · [Comparison targets](a-uniform-upper-bound-for-acute-sets/comparator.json) | Pending |
 
+| [Branching degrees in the Gilbert–Steiner problem](https://hexagonmath.org/2612.08064v1) | [Paper directory](branching-degrees-in-the-gilbert-steiner-problem/) · [Comparison targets](branching-degrees-in-the-gilbert-steiner-problem/comparator.json) | Pending |
+
+| [Universal Projection Directions of Upper Box Dimension Zero](https://hexagonmath.org/2612.07287v2) | [Paper directory](universal-projection-directions-of-upper-box-dimension-zero/) · [Comparison targets](universal-projection-directions-of-upper-box-dimension-zero/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

@@ -1,0 +1,87 @@
+version: v0.4
+project:
+  name: Branching degrees in the Gilbert–Steiner problem
+  description: For transport cost m^p with fixed 1/2 < p < 1, the target maximum branching degree
+    in dimension d grows like d^(1/(2(1−p))) log d, including single-source stars. Other targets treat
+    restrictions on the edge masses, optimality criteria for stars, and the simultaneous limit as
+    d grows and p tends to one for stars with equal sink masses.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.OC
+    - math.MG
+  msc2020:
+    - 49Q20
+    - 52C17
+    - 05C05
+    - 90B10
+sources:
+  - title: Branching degrees in the Gilbert–Steiner problem
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08064v1
+    type: paper
+    location: https://hexagonmath.org/2612.08064v1
+    relationship: formalizes
+    note: The mathematical statements are drawn from this version of the preprint. The project makes
+      no separate priority claim.
+  - title: Open problems from the Length Optimization event at MDS 2026
+    authors:
+      - Y. Teplitskaya
+    type: paper
+    location: https://arxiv.org/abs/2611.03403
+    relationship: background
+    note: Question 1.2 records the problem posed by D. Cherkashin.
+    id: https://arxiv.org/abs/2611.03403
+    contributors:
+      - name: D. Cherkashin
+        role: problem-proposer
+  - title: On branching points in the Gilbert–Steiner problem
+    authors:
+      - D. Cherkashin
+    type: paper
+    location: https://arxiv.org/abs/2507.13532
+    relationship: background
+    note: The primary paper cites earlier examples of degree d+1 above the trivalence threshold.
+    id: https://arxiv.org/abs/2507.13532
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/PTZ-Lean/tree/8ffdec1ae5883e61fe7d375d686cfecc0be67418/Papers/branching-degrees-in-the-gilbert-steiner-problem
+    relationship: builds-on
+    note: The pinned PTZ-Lean development supplies the earlier Lean proofs. This project ports the
+      proof code and prepares independent comparison statements from the cited manuscript.
+status:
+  scope: >-
+    Comparison targets in Hexagon 2612.08064v1 include Theorem 1.1, Theorem 1.2, Lemma 2.1, Proposition 2.2, Lemma 3.1, Lemma 3.2, Corollary 4.1, Lemma 4.2.
+    Fresh local builds and sandboxed Comparator 0.2.0 accepted all 8 targets; 101 auxiliary named declarations passed standard-only checks. No broader full-text coverage is claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The preprint discloses the use of OpenAI Codex and OpenAI ChatGPT. The earlier proof
+        development also involved AI assistance. Its full model history and allocation of work are
+        unavailable.
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: Earlier migration records describe OpenAI Codex-assisted statement preparation and proof
+        porting. The current migration uses OpenAI AI agents for source adaptation, independent
+        statement alignment, proof repair and mechanical verification, without invoking native Codex
+        inference. Exact model names and historical allocations are not independently established.
+      prompting_notes: The mathematical source is the cited public preprint and the exact previously
+        verified proof snapshot. Migration preserves the actual mathematical hypotheses, objects,
+        quantifiers and conclusions, and checks the new toolchain proof.
+  notes: AI assistance included mathematical and implementation work. No percentage allocation or
+    cost estimate is available. Automated checks do not establish independent review.
+fidelity:
+  divergences: The independent comparison statements were matched against the cited source and accepted by the sandboxed Comparator. See STATEMENT-ALIGNMENT.md for exact correspondence and scope.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local mechanical verification succeeded. No independent human review or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

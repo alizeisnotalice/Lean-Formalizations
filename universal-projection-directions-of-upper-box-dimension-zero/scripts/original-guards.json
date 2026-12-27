@@ -1,0 +1,968 @@
+{
+  "schema": 1,
+  "source_commit": "d6986b2cb4d6111ce5cca11463c2d94fc4b589ff",
+  "query_occurrences": 120,
+  "unique_queries": 120,
+  "rows": [
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 3,
+      "local_line": 7,
+      "name": "R339.CSWZ.pair_fiber_partition",
+      "original": "#print axioms R339.CSWZ.pair_fiber_partition",
+      "original_name": "R339.CSWZ.pair_fiber_partition"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 4,
+      "local_line": 8,
+      "name": "R339.CSWZ.actual_pair_fiber_comparable",
+      "original": "#print axioms R339.CSWZ.actual_pair_fiber_comparable",
+      "original_name": "R339.CSWZ.actual_pair_fiber_comparable"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 5,
+      "local_line": 9,
+      "name": "R339.CSWZ.actual_joint_pair_regularize",
+      "original": "#print axioms R339.CSWZ.actual_joint_pair_regularize",
+      "original_name": "R339.CSWZ.actual_joint_pair_regularize"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 6,
+      "local_line": 10,
+      "name": "R339.CSWZ.slabletPointLabel_same",
+      "original": "#print axioms R339.CSWZ.slabletPointLabel_same",
+      "original_name": "R339.CSWZ.slabletPointLabel_same"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 7,
+      "local_line": 11,
+      "name": "R339.CSWZ.actual_slablet_incidence_union",
+      "original": "#print axioms R339.CSWZ.actual_slablet_incidence_union",
+      "original_name": "R339.CSWZ.actual_slablet_incidence_union"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 8,
+      "local_line": 12,
+      "name": "R339.CSWZ.actual_slablet_direction_weight",
+      "original": "#print axioms R339.CSWZ.actual_slablet_direction_weight",
+      "original_name": "R339.CSWZ.actual_slablet_direction_weight"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 9,
+      "local_line": 13,
+      "name": "R339.CSWZ.actual_protected_slablet_union",
+      "original": "#print axioms R339.CSWZ.actual_protected_slablet_union",
+      "original_name": "R339.CSWZ.actual_protected_slablet_union"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 10,
+      "local_line": 14,
+      "name": "R339.CSWZ.dyScale_neg_depth_mono",
+      "original": "#print axioms R339.CSWZ.dyScale_neg_depth_mono",
+      "original_name": "R339.CSWZ.dyScale_neg_depth_mono"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 11,
+      "local_line": 15,
+      "name": "R339.CSWZ.dyScale_neg_pow_nat",
+      "original": "#print axioms R339.CSWZ.dyScale_neg_pow_nat",
+      "original_name": "R339.CSWZ.dyScale_neg_pow_nat"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 12,
+      "local_line": 16,
+      "name": "R339.CSWZ.actual_finite_positive_budget",
+      "original": "#print axioms R339.CSWZ.actual_finite_positive_budget",
+      "original_name": "R339.CSWZ.actual_finite_positive_budget"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 13,
+      "local_line": 17,
+      "name": "R339.CSWZ.actual_depth_threshold",
+      "original": "#print axioms R339.CSWZ.actual_depth_threshold",
+      "original_name": "R339.CSWZ.actual_depth_threshold"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 14,
+      "local_line": 18,
+      "name": "R339.CSWZ.actual_nonsticky_loss_powers",
+      "original": "#print axioms R339.CSWZ.actual_nonsticky_loss_powers",
+      "original_name": "R339.CSWZ.actual_nonsticky_loss_powers"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 15,
+      "local_line": 19,
+      "name": "R339.CSWZ.actualIncidence_point_sum",
+      "original": "#print axioms R339.CSWZ.actualIncidence_point_sum",
+      "original_name": "R339.CSWZ.actualIncidence_point_sum"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 16,
+      "local_line": 20,
+      "name": "R339.CSWZ.PreparedNonsticky",
+      "original": "#print axioms R339.CSWZ.PreparedNonsticky",
+      "original_name": "R339.CSWZ.PreparedNonsticky"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 17,
+      "local_line": 21,
+      "name": "R339.CSWZ.actual_nonsticky_prepare",
+      "original": "#print axioms R339.CSWZ.actual_nonsticky_prepare",
+      "original_name": "R339.CSWZ.actual_nonsticky_prepare"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 18,
+      "local_line": 22,
+      "name": "R339.CSWZ.fineAffineOnPair_subset",
+      "original": "#print axioms R339.CSWZ.fineAffineOnPair_subset",
+      "original_name": "R339.CSWZ.fineAffineOnPair_subset"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 19,
+      "local_line": 23,
+      "name": "R339.CSWZ.actual_nonsticky_small_assembly",
+      "original": "#print axioms R339.CSWZ.actual_nonsticky_small_assembly",
+      "original_name": "R339.CSWZ.actual_nonsticky_small_assembly"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 20,
+      "local_line": 24,
+      "name": "R339.CSWZ.largeObservationNatType",
+      "original": "#print axioms R339.CSWZ.largeObservationNatType",
+      "original_name": "R339.CSWZ.largeObservationNatType"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 21,
+      "local_line": 25,
+      "name": "R339.CSWZ.largeObservationNat",
+      "original": "#print axioms R339.CSWZ.largeObservationNat",
+      "original_name": "R339.CSWZ.largeObservationNat"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 22,
+      "local_line": 26,
+      "name": "R339.CSWZ.largeObservationType",
+      "original": "#print axioms R339.CSWZ.largeObservationType",
+      "original_name": "R339.CSWZ.largeObservationType"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 23,
+      "local_line": 27,
+      "name": "R339.CSWZ.largeObservation",
+      "original": "#print axioms R339.CSWZ.largeObservation",
+      "original_name": "R339.CSWZ.largeObservation"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 24,
+      "local_line": 28,
+      "name": "R339.CSWZ.actualFiberImage_compare_of_instances",
+      "original": "#print axioms R339.CSWZ.actualFiberImage_compare_of_instances",
+      "original_name": "R339.CSWZ.actualFiberImage_compare_of_instances"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 25,
+      "local_line": 29,
+      "name": "R339.CSWZ.LargeRefined",
+      "original": "#print axioms R339.CSWZ.LargeRefined",
+      "original_name": "R339.CSWZ.LargeRefined"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 26,
+      "local_line": 30,
+      "name": "R339.CSWZ.actual_point_count_upper",
+      "original": "#print axioms R339.CSWZ.actual_point_count_upper",
+      "original_name": "R339.CSWZ.actual_point_count_upper"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 27,
+      "local_line": 31,
+      "name": "R339.CSWZ.actual_mid_slablet_fiber_card",
+      "original": "#print axioms R339.CSWZ.actual_mid_slablet_fiber_card",
+      "original_name": "R339.CSWZ.actual_mid_slablet_fiber_card"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 28,
+      "local_line": 32,
+      "name": "R339.CSWZ.actual_large_refinement",
+      "original": "#print axioms R339.CSWZ.actual_large_refinement",
+      "original_name": "R339.CSWZ.actual_large_refinement"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 29,
+      "local_line": 33,
+      "name": "R339.CSWZ.actual_point_coarse_image",
+      "original": "#print axioms R339.CSWZ.actual_point_coarse_image",
+      "original_name": "R339.CSWZ.actual_point_coarse_image"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 30,
+      "local_line": 34,
+      "name": "R339.CSWZ.actual_point_coarse_child_count",
+      "original": "#print axioms R339.CSWZ.actual_point_coarse_child_count",
+      "original_name": "R339.CSWZ.actual_point_coarse_child_count"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 31,
+      "local_line": 35,
+      "name": "R339.CSWZ.actual_nonsticky_large_assembly",
+      "original": "#print axioms R339.CSWZ.actual_nonsticky_large_assembly",
+      "original_name": "R339.CSWZ.actual_nonsticky_large_assembly"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 32,
+      "local_line": 36,
+      "name": "R339.CSWZ.actual_uniform_nonsticky_gain",
+      "original": "#print axioms R339.CSWZ.actual_uniform_nonsticky_gain",
+      "original_name": "R339.CSWZ.actual_uniform_nonsticky_gain"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 33,
+      "local_line": 37,
+      "name": "R339.CSWZ.actual_uniform_critical_gain_allB",
+      "original": "#print axioms R339.CSWZ.actual_uniform_critical_gain_allB",
+      "original_name": "R339.CSWZ.actual_uniform_critical_gain_allB"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 34,
+      "local_line": 38,
+      "name": "R339.CSWZ.StrictCriticalFurst",
+      "original": "#print axioms R339.CSWZ.StrictCriticalFurst",
+      "original_name": "R339.CSWZ.StrictCriticalFurst"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 35,
+      "local_line": 39,
+      "name": "R339.CSWZ.critical_to_strict",
+      "original": "#print axioms R339.CSWZ.critical_to_strict",
+      "original_name": "R339.CSWZ.critical_to_strict"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 36,
+      "local_line": 40,
+      "name": "R339.CSWZ.actual_strict_cube_frostman",
+      "original": "#print axioms R339.CSWZ.actual_strict_cube_frostman",
+      "original_name": "R339.CSWZ.actual_strict_cube_frostman"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 37,
+      "local_line": 41,
+      "name": "R339.CSWZ.strict_to_critical",
+      "original": "#print axioms R339.CSWZ.strict_to_critical",
+      "original_name": "R339.CSWZ.strict_to_critical"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 38,
+      "local_line": 42,
+      "name": "R339.CSWZ.intDirection_literalSpread",
+      "original": "#print axioms R339.CSWZ.intDirection_literalSpread",
+      "original_name": "R339.CSWZ.intDirection_literalSpread"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 39,
+      "local_line": 43,
+      "name": "R339.CSWZ.coordinateProjection_halfReflect",
+      "original": "#print axioms R339.CSWZ.coordinateProjection_halfReflect",
+      "original_name": "R339.CSWZ.coordinateProjection_halfReflect"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 40,
+      "local_line": 44,
+      "name": "R339.CSWZ.reflected_positive_affine_count",
+      "original": "#print axioms R339.CSWZ.reflected_positive_affine_count",
+      "original_name": "R339.CSWZ.reflected_positive_affine_count"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 41,
+      "local_line": 45,
+      "name": "R339.CSWZ.PositiveCriticalFurst_strict",
+      "original": "#print axioms R339.CSWZ.PositiveCriticalFurst_strict",
+      "original_name": "R339.CSWZ.PositiveCriticalFurst_strict"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 42,
+      "local_line": 46,
+      "name": "R339.CSWZ.PositiveCriticalFurst_to_actual",
+      "original": "#print axioms R339.CSWZ.PositiveCriticalFurst_to_actual",
+      "original_name": "R339.CSWZ.PositiveCriticalFurst_to_actual"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 43,
+      "local_line": 47,
+      "name": "R339.CSWZ.baseScale_one_mul",
+      "original": "#print axioms R339.CSWZ.baseScale_one_mul",
+      "original_name": "R339.CSWZ.baseScale_one_mul"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 44,
+      "local_line": 48,
+      "name": "R339.CSWZ.baseCell_reblock",
+      "original": "#print axioms R339.CSWZ.baseCell_reblock",
+      "original_name": "R339.CSWZ.baseCell_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 45,
+      "local_line": 49,
+      "name": "R339.CSWZ.cellUnion_reblock",
+      "original": "#print axioms R339.CSWZ.cellUnion_reblock",
+      "original_name": "R339.CSWZ.cellUnion_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 46,
+      "local_line": 50,
+      "name": "R339.CSWZ.literalSpread_reblock",
+      "original": "#print axioms R339.CSWZ.literalSpread_reblock",
+      "original_name": "R339.CSWZ.literalSpread_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 47,
+      "local_line": 51,
+      "name": "R339.CSWZ.affineCellCount_reblock",
+      "original": "#print axioms R339.CSWZ.affineCellCount_reblock",
+      "original_name": "R339.CSWZ.affineCellCount_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 48,
+      "local_line": 52,
+      "name": "R339.CSWZ.actual_critical_reblock",
+      "original": "#print axioms R339.CSWZ.actual_critical_reblock",
+      "original_name": "R339.CSWZ.actual_critical_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 49,
+      "local_line": 53,
+      "name": "R339.CSWZ.PositiveKTFurst_reblock",
+      "original": "#print axioms R339.CSWZ.PositiveKTFurst_reblock",
+      "original_name": "R339.CSWZ.PositiveKTFurst_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 50,
+      "local_line": 54,
+      "name": "R339.CSWZ.PositiveCriticalFurst_reblock",
+      "original": "#print axioms R339.CSWZ.PositiveCriticalFurst_reblock",
+      "original_name": "R339.CSWZ.PositiveCriticalFurst_reblock"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 51,
+      "local_line": 55,
+      "name": "R339.CSWZ.actual_positive_critical_improvement",
+      "original": "#print axioms R339.CSWZ.actual_positive_critical_improvement",
+      "original_name": "R339.CSWZ.actual_positive_critical_improvement"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 52,
+      "local_line": 56,
+      "name": "R339.CSWZ.actual_critical_selfImprovement",
+      "original": "#print axioms R339.CSWZ.actual_critical_selfImprovement",
+      "original_name": "R339.CSWZ.actual_critical_selfImprovement"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 53,
+      "local_line": 57,
+      "name": "R339.CSWZ.actual_critical_zero",
+      "original": "#print axioms R339.CSWZ.actual_critical_zero",
+      "original_name": "R339.CSWZ.actual_critical_zero"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 54,
+      "local_line": 58,
+      "name": "R339.CSWZ.actual_affine_furstenberg",
+      "original": "#print axioms R339.CSWZ.actual_affine_furstenberg",
+      "original_name": "R339.CSWZ.actual_affine_furstenberg"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 55,
+      "local_line": 59,
+      "name": "R339.CSWZ.actual_grassmann_full_law",
+      "original": "#print axioms R339.CSWZ.actual_grassmann_full_law",
+      "original_name": "R339.CSWZ.actual_grassmann_full_law"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 56,
+      "local_line": 60,
+      "name": "R339.Actual.GrassmannLawSupport",
+      "original": "#print axioms R339.Actual.GrassmannLawSupport",
+      "original_name": "R339.Actual.GrassmannLawSupport"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 57,
+      "local_line": 61,
+      "name": "R339.Actual.UniversalMeasureProperty",
+      "original": "#print axioms R339.Actual.UniversalMeasureProperty",
+      "original_name": "R339.Actual.UniversalMeasureProperty"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 58,
+      "local_line": 62,
+      "name": "R339.Actual.UniversalAnalyticSetProperty",
+      "original": "#print axioms R339.Actual.UniversalAnalyticSetProperty",
+      "original_name": "R339.Actual.UniversalAnalyticSetProperty"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 59,
+      "local_line": 63,
+      "name": "R339.Actual.actual_analytic_frostman",
+      "original": "#print axioms R339.Actual.actual_analytic_frostman",
+      "original_name": "R339.Actual.actual_analytic_frostman"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 60,
+      "local_line": 64,
+      "name": "R339.Actual.actual_grassmann_full_law_of_CSWZ",
+      "original": "#print axioms R339.Actual.actual_grassmann_full_law_of_CSWZ",
+      "original_name": "R339.Actual.actual_grassmann_full_law_of_CSWZ"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 61,
+      "local_line": 65,
+      "name": "R339.Actual.actual_grassmann_full_law_of_CSWZ_Frostman",
+      "original": "#print axioms R339.Actual.actual_grassmann_full_law_of_CSWZ_Frostman",
+      "original_name": "R339.Actual.actual_grassmann_full_law_of_CSWZ_Frostman"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 62,
+      "local_line": 66,
+      "name": "R339.CSWZ.actual_grassmann_law_of_affine_furstenberg",
+      "original": "#print axioms R339.CSWZ.actual_grassmann_law_of_affine_furstenberg",
+      "original_name": "R339.CSWZ.actual_grassmann_law_of_affine_furstenberg"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 63,
+      "local_line": 67,
+      "name": "R339.CSWZ.literalAffine_of_critical_zero",
+      "original": "#print axioms R339.CSWZ.literalAffine_of_critical_zero",
+      "original_name": "R339.CSWZ.literalAffine_of_critical_zero"
+    },
+    {
+      "source": "AuditFinal.lean",
+      "original_line": 64,
+      "local_line": 68,
+      "name": "R339.CSWZ.criticalFurst_zero_of_selfImprovement",
+      "original": "#print axioms R339.CSWZ.criticalFurst_zero_of_selfImprovement",
+      "original_name": "R339.CSWZ.criticalFurst_zero_of_selfImprovement"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 2,
+      "local_line": 6,
+      "name": "R339.Actual.endpointDigitNat",
+      "original": "#print axioms R339.Actual.endpointDigitNat",
+      "original_name": "R339.Actual.endpointDigitNat"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 3,
+      "local_line": 7,
+      "name": "R339.Actual.endpointTerm",
+      "original": "#print axioms R339.Actual.endpointTerm",
+      "original_name": "R339.Actual.endpointTerm"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 4,
+      "local_line": 8,
+      "name": "R339.Actual.endpointPoint",
+      "original": "#print axioms R339.Actual.endpointPoint",
+      "original_name": "R339.Actual.endpointPoint"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 5,
+      "local_line": 9,
+      "name": "R339.Actual.endpointDigit_cast_le",
+      "original": "#print axioms R339.Actual.endpointDigit_cast_le",
+      "original_name": "R339.Actual.endpointDigit_cast_le"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 6,
+      "local_line": 10,
+      "name": "R339.Actual.endpointTerm_nonneg",
+      "original": "#print axioms R339.Actual.endpointTerm_nonneg",
+      "original_name": "R339.Actual.endpointTerm_nonneg"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 7,
+      "local_line": 11,
+      "name": "R339.Actual.endpointTerm_summable",
+      "original": "#print axioms R339.Actual.endpointTerm_summable",
+      "original_name": "R339.Actual.endpointTerm_summable"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 8,
+      "local_line": 12,
+      "name": "R339.Actual.endpointTerm_continuous",
+      "original": "#print axioms R339.Actual.endpointTerm_continuous",
+      "original_name": "R339.Actual.endpointTerm_continuous"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 9,
+      "local_line": 13,
+      "name": "R339.Actual.endpointPoint_continuous",
+      "original": "#print axioms R339.Actual.endpointPoint_continuous",
+      "original_name": "R339.Actual.endpointPoint_continuous"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 10,
+      "local_line": 14,
+      "name": "R339.Actual.endpointLaw",
+      "original": "#print axioms R339.Actual.endpointLaw",
+      "original_name": "R339.Actual.endpointLaw"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 11,
+      "local_line": 15,
+      "name": "R339.Actual.endpointSupport",
+      "original": "#print axioms R339.Actual.endpointSupport",
+      "original_name": "R339.Actual.endpointSupport"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 12,
+      "local_line": 16,
+      "name": "R339.Actual.endpointLaw_probability",
+      "original": "#print axioms R339.Actual.endpointLaw_probability",
+      "original_name": "R339.Actual.endpointLaw_probability"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 13,
+      "local_line": 17,
+      "name": "R339.Actual.endpointSupport_compact",
+      "original": "#print axioms R339.Actual.endpointSupport_compact",
+      "original_name": "R339.Actual.endpointSupport_compact"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 14,
+      "local_line": 18,
+      "name": "R339.Actual.endpointTail",
+      "original": "#print axioms R339.Actual.endpointTail",
+      "original_name": "R339.Actual.endpointTail"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 15,
+      "local_line": 19,
+      "name": "R339.Actual.endpointPrefix",
+      "original": "#print axioms R339.Actual.endpointPrefix",
+      "original_name": "R339.Actual.endpointPrefix"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 16,
+      "local_line": 20,
+      "name": "R339.Actual.endpointPoint_split",
+      "original": "#print axioms R339.Actual.endpointPoint_split",
+      "original_name": "R339.Actual.endpointPoint_split"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 17,
+      "local_line": 21,
+      "name": "R339.Actual.endpointTail_nonneg",
+      "original": "#print axioms R339.Actual.endpointTail_nonneg",
+      "original_name": "R339.Actual.endpointTail_nonneg"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 18,
+      "local_line": 22,
+      "name": "R339.Actual.endpointTail_upper",
+      "original": "#print axioms R339.Actual.endpointTail_upper",
+      "original_name": "R339.Actual.endpointTail_upper"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 19,
+      "local_line": 23,
+      "name": "R339.Actual.endpointTail_le_depth",
+      "original": "#print axioms R339.Actual.endpointTail_le_depth",
+      "original_name": "R339.Actual.endpointTail_le_depth"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 20,
+      "local_line": 24,
+      "name": "R339.Actual.endpointPrefix_eq_of_prefix",
+      "original": "#print axioms R339.Actual.endpointPrefix_eq_of_prefix",
+      "original_name": "R339.Actual.endpointPrefix_eq_of_prefix"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 21,
+      "local_line": 25,
+      "name": "R339.Actual.endpoint_coord_diff_le",
+      "original": "#print axioms R339.Actual.endpoint_coord_diff_le",
+      "original_name": "R339.Actual.endpoint_coord_diff_le"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 22,
+      "local_line": 26,
+      "name": "R339.Actual.endpointSingular",
+      "original": "#print axioms R339.Actual.endpointSingular",
+      "original_name": "R339.Actual.endpointSingular"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 23,
+      "local_line": 27,
+      "name": "R339.Actual.endpointSingularScales",
+      "original": "#print axioms R339.Actual.endpointSingularScales",
+      "original_name": "R339.Actual.endpointSingularScales"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 24,
+      "local_line": 28,
+      "name": "R339.Actual.endpointL1Norm",
+      "original": "#print axioms R339.Actual.endpointL1Norm",
+      "original_name": "R339.Actual.endpointL1Norm"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 25,
+      "local_line": 29,
+      "name": "R339.Actual.endpointL1_nonneg",
+      "original": "#print axioms R339.Actual.endpointL1_nonneg",
+      "original_name": "R339.Actual.endpointL1_nonneg"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 26,
+      "local_line": 30,
+      "name": "R339.Actual.endpoint_unitL2_L1_ge_one",
+      "original": "#print axioms R339.Actual.endpoint_unitL2_L1_ge_one",
+      "original_name": "R339.Actual.endpoint_unitL2_L1_ge_one"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 27,
+      "local_line": 31,
+      "name": "R339.Actual.endpoint_euclidean_bound",
+      "original": "#print axioms R339.Actual.endpoint_euclidean_bound",
+      "original_name": "R339.Actual.endpoint_euclidean_bound"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 28,
+      "local_line": 32,
+      "name": "R339.Actual.endpoint_dot_error_le",
+      "original": "#print axioms R339.Actual.endpoint_dot_error_le",
+      "original_name": "R339.Actual.endpoint_dot_error_le"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 29,
+      "local_line": 33,
+      "name": "R339.Actual.endpointChildBase",
+      "original": "#print axioms R339.Actual.endpointChildBase",
+      "original_name": "R339.Actual.endpointChildBase"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 30,
+      "local_line": 34,
+      "name": "R339.Actual.endpointPrefix_succ",
+      "original": "#print axioms R339.Actual.endpointPrefix_succ",
+      "original_name": "R339.Actual.endpointPrefix_succ"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 31,
+      "local_line": 35,
+      "name": "R339.Actual.endpoint_child_error",
+      "original": "#print axioms R339.Actual.endpoint_child_error",
+      "original_name": "R339.Actual.endpoint_child_error"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 32,
+      "local_line": 36,
+      "name": "R339.Actual.endpoint_corner_gap",
+      "original": "#print axioms R339.Actual.endpoint_corner_gap",
+      "original_name": "R339.Actual.endpoint_corner_gap"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 33,
+      "local_line": 37,
+      "name": "R339.Actual.endpoint_missing_child",
+      "original": "#print axioms R339.Actual.endpoint_missing_child",
+      "original_name": "R339.Actual.endpoint_missing_child"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 34,
+      "local_line": 38,
+      "name": "R339.Actual.endpointOffset",
+      "original": "#print axioms R339.Actual.endpointOffset",
+      "original_name": "R339.Actual.endpointOffset"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 35,
+      "local_line": 39,
+      "name": "R339.Actual.endpointDepth",
+      "original": "#print axioms R339.Actual.endpointDepth",
+      "original_name": "R339.Actual.endpointDepth"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 36,
+      "local_line": 40,
+      "name": "R339.Actual.endpointK",
+      "original": "#print axioms R339.Actual.endpointK",
+      "original_name": "R339.Actual.endpointK"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 37,
+      "local_line": 41,
+      "name": "R339.Actual.endpointH",
+      "original": "#print axioms R339.Actual.endpointH",
+      "original_name": "R339.Actual.endpointH"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 38,
+      "local_line": 42,
+      "name": "R339.Actual.endpointC",
+      "original": "#print axioms R339.Actual.endpointC",
+      "original_name": "R339.Actual.endpointC"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 39,
+      "local_line": 43,
+      "name": "R339.Actual.endpointGeomBeta",
+      "original": "#print axioms R339.Actual.endpointGeomBeta",
+      "original_name": "R339.Actual.endpointGeomBeta"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 40,
+      "local_line": 44,
+      "name": "R339.Actual.endpointBeta",
+      "original": "#print axioms R339.Actual.endpointBeta",
+      "original_name": "R339.Actual.endpointBeta"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 41,
+      "local_line": 45,
+      "name": "R339.Actual.endpointConst",
+      "original": "#print axioms R339.Actual.endpointConst",
+      "original_name": "R339.Actual.endpointConst"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 42,
+      "local_line": 46,
+      "name": "R339.Actual.endpoint_offset_bounds",
+      "original": "#print axioms R339.Actual.endpoint_offset_bounds",
+      "original_name": "R339.Actual.endpoint_offset_bounds"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 43,
+      "local_line": 47,
+      "name": "R339.Actual.endpoint_offset_inside",
+      "original": "#print axioms R339.Actual.endpoint_offset_inside",
+      "original_name": "R339.Actual.endpoint_offset_inside"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 44,
+      "local_line": 48,
+      "name": "R339.Actual.endpoint_beta_pos",
+      "original": "#print axioms R339.Actual.endpoint_beta_pos",
+      "original_name": "R339.Actual.endpoint_beta_pos"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 45,
+      "local_line": 49,
+      "name": "R339.Actual.endpoint_beta_child",
+      "original": "#print axioms R339.Actual.endpoint_beta_child",
+      "original_name": "R339.Actual.endpoint_beta_child"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 46,
+      "local_line": 50,
+      "name": "R339.Actual.endpoint_depth_fiber_count",
+      "original": "#print axioms R339.Actual.endpoint_depth_fiber_count",
+      "original_name": "R339.Actual.endpoint_depth_fiber_count"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 47,
+      "local_line": 51,
+      "name": "R339.Actual.endpoint_depth_late_count",
+      "original": "#print axioms R339.Actual.endpoint_depth_late_count",
+      "original_name": "R339.Actual.endpoint_depth_late_count"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 48,
+      "local_line": 52,
+      "name": "R339.Actual.endpoint_nextActive_le",
+      "original": "#print axioms R339.Actual.endpoint_nextActive_le",
+      "original_name": "R339.Actual.endpoint_nextActive_le"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 49,
+      "local_line": 53,
+      "name": "R339.Actual.endpointRetained",
+      "original": "#print axioms R339.Actual.endpointRetained",
+      "original_name": "R339.Actual.endpointRetained"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 50,
+      "local_line": 54,
+      "name": "R339.Actual.endpointRetained_mem",
+      "original": "#print axioms R339.Actual.endpointRetained_mem",
+      "original_name": "R339.Actual.endpointRetained_mem"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 51,
+      "local_line": 55,
+      "name": "R339.Actual.endpointRetained_mark",
+      "original": "#print axioms R339.Actual.endpointRetained_mark",
+      "original_name": "R339.Actual.endpointRetained_mark"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 52,
+      "local_line": 56,
+      "name": "R339.Actual.endpointRetained_measure_le",
+      "original": "#print axioms R339.Actual.endpointRetained_measure_le",
+      "original_name": "R339.Actual.endpointRetained_measure_le"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 53,
+      "local_line": 57,
+      "name": "R339.Actual.endpoint_scale_marks",
+      "original": "#print axioms R339.Actual.endpoint_scale_marks",
+      "original_name": "R339.Actual.endpoint_scale_marks"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 54,
+      "local_line": 58,
+      "name": "R339.Actual.endpoint_mass_rate",
+      "original": "#print axioms R339.Actual.endpoint_mass_rate",
+      "original_name": "R339.Actual.endpoint_mass_rate"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 55,
+      "local_line": 59,
+      "name": "R339.Actual.literal_finite_branching",
+      "original": "#print axioms R339.Actual.literal_finite_branching",
+      "original_name": "R339.Actual.literal_finite_branching"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 56,
+      "local_line": 60,
+      "name": "R339.Actual.endpointSupport_full",
+      "original": "#print axioms R339.Actual.endpointSupport_full",
+      "original_name": "R339.Actual.endpointSupport_full"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 57,
+      "local_line": 61,
+      "name": "R339.Actual.endpointPoint_dist_prefix",
+      "original": "#print axioms R339.Actual.endpointPoint_dist_prefix",
+      "original_name": "R339.Actual.endpointPoint_dist_prefix"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 58,
+      "local_line": 62,
+      "name": "R339.Actual.endpoint_lawSupport_eq",
+      "original": "#print axioms R339.Actual.endpoint_lawSupport_eq",
+      "original_name": "R339.Actual.endpoint_lawSupport_eq"
+    },
+    {
+      "source": "AuditLemma31.lean",
+      "original_line": 59,
+      "local_line": 63,
+      "name": "R339.Actual.manuscript_lemma_3_1",
+      "original": "#print axioms R339.Actual.manuscript_lemma_3_1",
+      "original_name": "R339.Actual.manuscript_lemma_3_1"
+    }
+  ]
+}
