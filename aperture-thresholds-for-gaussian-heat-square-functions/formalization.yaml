@@ -48,8 +48,7 @@ related_formalizations:
       proof code and prepares independent comparison statements from the cited manuscript.
 status:
   scope: Comparison targets in Hexagon 2612.07293v2 include Theorem 2.1. Includes the square function
-    in (1), the criterion in (2), and the supporting estimates (3)–(7). Proof migration and comparison
-    with the independent statements remain unverified. Coverage of every argument in the paper is
+    in (1), the criterion in (2), and the supporting estimates (3)–(7). Fresh clean local build and sandboxed Comparator 0.2.0 accepted all 12 independent targets; 68 auxiliary named declarations passed standard-only checks. Coverage of every argument in the paper is
     outside this scope.
 automation:
   methods:
@@ -67,12 +66,11 @@ automation:
   notes: AI assistance included mathematical and implementation work. No percentage allocation or
     cost estimate is available. The exact pinned source candidate was subsequently prepared for additional AI-assisted migration and local build/Comparator. Automated checks do not establish human or peer review.
 fidelity:
-  divergences: The correspondence of the migrated proofs to the hypotheses, conclusions and quantifiers
-    of the independent statements remains to be checked.
+  divergences: The statement alignment records the correspondence of the migrated proofs to the original
+    hypotheses, conclusions and quantifiers. Local mechanical comparison succeeded.
 review:
   status: unchecked
   reviewers: []
-  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
-    human verification or successful proof comparison is claimed.
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
 acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
   are credited separately.

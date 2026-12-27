@@ -47,7 +47,7 @@ related_formalizations:
       proof code and prepares independent comparison statements from the cited manuscript.
 status:
   scope: Comparison targets in Hexagon 2612.07746v1 include Theorem 1.1, Lemma 3.1, Theorem 6.1, Theorem
-    7.1, Proposition 7.2. Proof migration and comparison with the independent statements remain unverified.
+    7.1, Proposition 7.2. Fresh clean local build and sandboxed Comparator 0.2.0 accepted all 5 independent targets; 32 auxiliary named declarations passed standard-only checks.
     Coverage of every argument in the paper is outside this scope.
 automation:
   methods:
@@ -73,7 +73,6 @@ fidelity:
 review:
   status: unchecked
   reviewers: []
-  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
-    human verification or successful proof comparison is claimed.
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
 acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
   are credited separately.

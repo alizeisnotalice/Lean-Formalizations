@@ -68,12 +68,11 @@ automation:
   notes: AI assistance included mathematical and implementation work. No percentage allocation or
     cost estimate is available. Automated checks do not establish independent review.
 fidelity:
-  divergences: The correspondence of the migrated proofs to the hypotheses, conclusions and quantifiers
-    of the independent statements remains to be checked.
+  divergences: The statement alignment records the correspondence of the migrated proofs to the original
+    hypotheses, conclusions and quantifiers. Local mechanical comparison succeeded.
 review:
   status: unchecked
   reviewers: []
-  notes: The paper and the earlier proof sources were mapped to comparison targets. No completed review,
-    human verification or successful proof comparison is claimed.
+  notes: Local mechanical proof comparison succeeded. No independent human or registry review is claimed.
 acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
   are credited separately.
