@@ -1,0 +1,97 @@
+version: v0.4
+project:
+  name: Sharp dimension dependence of the John–Nirenberg inequality on Euclidean balls
+  description: For normalized Lᵖ mean oscillation at most one, 1 ≤ p ≤ 2, the target is the optimal
+    dimension dependence of the strict tail bound 2 exp(−t/D) on Euclidean balls. Testing only subballs
+    of the given ball gives a least denominator of order √d. Testing every ball in ℝᵈ gives order
+    log d / log log d. Both comparisons are uniform in p for sufficiently large d. The project also
+    treats interior Gaussian estimates, examples for both lower bounds and the cost of allowing the
+    prefactor to vary.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+    - math.PR
+  msc2020:
+    - 42B35
+    - 60G42
+    - 60J65
+sources:
+  - title: Sharp dimension dependence of the John–Nirenberg inequality on Euclidean balls
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.06035v2
+    location: https://hexagonmath.org/2612.06035v2
+    type: paper
+    relationship: formalizes
+    note: The comparison targets use the numbered statements in this version of the preprint. No separate
+      priority claim is made.
+  - title: On functions of bounded mean oscillation
+    authors:
+      - F. John
+      - L. Nirenberg
+    type: paper
+    location: Comm. Pure Appl. Math. 14 (1961), no. 3, 415–426
+    relationship: background
+    note: The original exponential tail estimate for bounded mean oscillation on cubes.
+  - title: Dimension-free estimates for semigroup BMO and Ap
+    authors:
+      - L. Slavin
+      - P. Zatitskii
+    type: paper
+    id: https://arxiv.org/abs/1908.02602v2
+    location: Indiana Univ. Math. J. 70 (2021), no. 6, 2677–2692
+    relationship: background
+    note: The preprint compares its fixed prefactor with the rate for a dimension-dependent prefactor
+      studied by Slavin and Zatitskii.
+  - title: A dimension-free John–Nirenberg inequality for cubes
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    type: paper
+    id: https://hexagonmath.org/2612.05986v1
+    location: https://hexagonmath.org/2612.05986v1
+    relationship: background
+    note: Reference [4] in the ball paper cites this earlier version of the cube result for comparison.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/euclidean-ball-john-nirenberg-lean/tree/bd123a09309b0b9b573f79727d1d5b08e81676cf
+    relationship: builds-on
+    note: The project builds on the numbered results in the dedicated Lean repository at this revision.
+status:
+  scope: Comparison targets in Hexagon 2612.06035v2 include Theorem 1.1, Proposition 2.1, Lemma 2.2,
+    Lemma 3.1, Lemma 3.2, Proposition 4.1, Proposition 5.1, Remark 5.2. The local hypothesis includes
+    the parent ball and requires no extension outside it. The global hypothesis tests all balls. The
+    theorem concerns orders of growth with fixed prefactor two. Exact optimal numerical constants are outside its scope. The all-positive-dimension
+    upper bound in Remark 5.2 is proved in Solution by extending the heat iteration to d ≥ 1;
+    the converse retains the original eventual dimension range.
+automation:
+  methods:
+    - method: other
+      tool_setup: The paper credits OpenAI Codex with help on mathematical arguments, drafting and
+        typesetting. AI also assisted the earlier proof development.
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents support the migration workflow for independent
+        Challenge statements, proof migration, version adaptation and automated checks.
+      prompting_notes: The statement task uses the versioned manuscript independently of the proof
+        code. The porting task uses the earlier Lean development.
+  notes: The available records do not establish a complete model history, cost or percentage allocation.
+    Automated checks do not establish human review.
+fidelity:
+  divergences: The comparison preserves the distinction between local and whole-space oscillation,
+    the full p interval and the common dimension threshold. The variable-prefactor statement in Remark
+    5.2 is separate from the fixed-prefactor estimate.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The earlier Lean project has a recorded independent source replay covering 51 modules and
+    14 direct checks of axiom dependencies. This record concerns the pinned earlier source. No completed human or registry review is claimed.
+acknowledgements: This development uses Lean and Mathlib. The source authors and the earlier formalization
+  are credited separately.

@@ -1,0 +1,293 @@
+[
+  {
+    "module": "Checks.Axioms",
+    "source": "Checks/Axioms.lean",
+    "lines": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "names": [
+      "EuclideanBallJN.local_one",
+      "EuclideanBallJN.local_two",
+      "EuclideanBallJN.global_one",
+      "EuclideanBallJN.global_two",
+      "EuclideanBallJN.euclidean_ball_orders",
+      "EuclideanBallJN.sharp_dimension_dependence"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "Checks.Complete",
+    "source": "Checks/Complete.lean",
+    "lines": [
+      20,
+      24,
+      28,
+      32,
+      36,
+      40
+    ],
+    "names": [
+      "EuclideanBallJN.local_one",
+      "EuclideanBallJN.local_two",
+      "EuclideanBallJN.global_one",
+      "EuclideanBallJN.global_two",
+      "EuclideanBallJN.euclidean_ball_orders",
+      "EuclideanBallJN.sharp_dimension_dependence"
+    ],
+    "expected_axioms": [
+      {
+        "name": "EuclideanBallJN.local_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.local_two",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.global_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.global_two",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.euclidean_ball_orders",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.sharp_dimension_dependence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "PaperV2",
+    "source": "PaperV2.lean",
+    "lines": [
+      22,
+      27,
+      32,
+      37,
+      42,
+      47,
+      52,
+      57
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.interior_conditional",
+      "EuclideanBallJN.PaperV2.full_gaussian_oscillation",
+      "EuclideanBallJN.PaperV2.path_conditional_means",
+      "EuclideanBallJN.PaperV2.prefactor_general",
+      "EuclideanBallJN.PaperV2.plateau_local",
+      "EuclideanBallJN.PaperV2.plateau_global",
+      "EuclideanBallJN.PaperV2.rate_upper",
+      "EuclideanBallJN.PaperV2.rate_lower"
+    ],
+    "expected_axioms": [
+      {
+        "name": "EuclideanBallJN.PaperV2.interior_conditional",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.full_gaussian_oscillation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.path_conditional_means",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.prefactor_general",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.plateau_local",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.plateau_global",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.rate_upper",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "EuclideanBallJN.PaperV2.rate_lower",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "PaperV2.Conditioned",
+    "source": "PaperV2/Conditioned.lean",
+    "lines": [
+      150
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.interior_conditional"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.FullGaussian",
+    "source": "PaperV2/FullGaussian.lean",
+    "lines": [
+      228
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.full_gaussian_oscillation"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.GaussianEnvelope",
+    "source": "PaperV2/GaussianEnvelope.lean",
+    "lines": [
+      102
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.outside_cost"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.GlobalPlateau",
+    "source": "PaperV2/GlobalPlateau.lean",
+    "lines": [
+      89
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.plateau_global"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.LocalPlateau",
+    "source": "PaperV2/LocalPlateau.lean",
+    "lines": [
+      106
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.plateau_local"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.Path",
+    "source": "PaperV2/Path.lean",
+    "lines": [
+      162
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.path_conditional_means"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.Prefactor",
+    "source": "PaperV2/Prefactor.lean",
+    "lines": [
+      126
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.prefactor_general"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.VariableLower",
+    "source": "PaperV2/VariableLower.lean",
+    "lines": [
+      61
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.rate_lower"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.VariableRate",
+    "source": "PaperV2/VariableRate.lean",
+    "lines": [
+      80
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.rate_upper"
+    ],
+    "expected_axioms": []
+  },
+  {
+    "module": "PaperV2.WideCore",
+    "source": "PaperV2/WideCore.lean",
+    "lines": [
+      232
+    ],
+    "names": [
+      "EuclideanBallJN.PaperV2.core_tail_wide"
+    ],
+    "expected_axioms": []
+  }
+]

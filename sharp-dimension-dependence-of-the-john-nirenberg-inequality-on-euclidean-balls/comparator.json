@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q18.sharp_dimension_dependence",
+    "Q18.interior_exponential_estimate",
+    "Q18.full_gaussian_oscillation",
+    "Q18.compare_interior_means",
+    "Q18.restore_prefactor",
+    "Q18.local_level_set",
+    "Q18.global_level_set",
+    "Q18.variable_prefactor"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

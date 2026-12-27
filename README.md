@@ -15,6 +15,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Positive spectral divergence of convex Wigner cutoffs in high dimension](https://hexagonmath.org/2612.08059v1) | [Paper directory](positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/) · [Comparison targets](positive-spectral-divergence-of-convex-wigner-cutoffs-in-high-dimension/comparator.json) | Pending |
 
+| [Sharp dimension dependence of the John–Nirenberg inequality on Euclidean balls](https://hexagonmath.org/2612.06035v2) | [Paper directory](sharp-dimension-dependence-of-the-john-nirenberg-inequality-on-euclidean-balls/) · [Comparison targets](sharp-dimension-dependence-of-the-john-nirenberg-inequality-on-euclidean-balls/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
