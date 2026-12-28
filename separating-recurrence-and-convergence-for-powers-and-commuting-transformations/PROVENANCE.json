@@ -1,0 +1,30 @@
+{
+  "round": "R564+R566",
+  "hexagon": "2612.08580v1",
+  "paper": "https://hexagonmath.org/2612.08580v1",
+  "paper_tex_sha256": "8110f79e85d2dd2a6c8111131dad4f17624c3efb401a9209928d0fb05dcd014b",
+  "paper_pdf_sha256": "b03d5236640a0806d089cf5d0efa858197deceb7c93ed7d27df792470d222d7e",
+  "source_kind": "new exact-v1 formalization; no earlier public verified PTZ-Lean commit claimed",
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlib": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+  "external_pins": {
+    "density_hales_jewett": "a7d4063edf08a38c14c5c45460ce25e446874b4b",
+    "cslib_frontier": "bdf043a145ea030aae3e4a2908dd2466e9087d64",
+    "cslib": "b4c4db6e49352b4aafc625fd2a1e793002aca4dd"
+  },
+  "independent_source_freezes": {
+    "Theorem10.1": "734a96e2cf5674ec8d5e28a0bfc59a65152322206c268037842458044a6fc700",
+    "ergodic_residue_reduction": "99a04c71f8ca0c67eb249ba6e82f25f400bdefab08f8693def178d6550503244"
+  },
+  "source_map_sha256": "98d379a321c464725f9ca3223795a829d2e81ae910a382d7839d0c52d180b912",
+  "statement_alignment_repair": {
+    "prior_candidate": "29054a52e672115e8dd47689b23d9c831327e39a",
+    "prior_raw_comparator_failure_sha256": "fe4d2d4f6c683547a751a257ac573fa22959f796f06e9d11c0dbe9ef016503ef",
+    "actual_development_structural_diagnostic_sha256": "604904bdc5b4e6a991b7e0fc34b963dda9e107935e59c98b25ca3f975a4b6af7",
+    "mathematical_identity_declarations": [
+      "PTZ.R564R566.phaseOrigin\u2080_literal",
+      "PTZ.R564R566.blockCircuit_literal",
+      "PTZ.R564R566.extractionExponent_literal"
+    ]
+  }
+}

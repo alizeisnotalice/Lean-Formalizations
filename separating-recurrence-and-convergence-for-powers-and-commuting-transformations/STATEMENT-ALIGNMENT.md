@@ -1,0 +1,37 @@
+# Exact v1 source alignment
+
+Public source: https://hexagonmath.org/2612.08580v1. Locked original main.tex SHA-256 `8110f79e85d2dd2a6c8111131dad4f17624c3efb401a9209928d0fb05dcd014b`, original PDF SHA-256 `b03d5236640a0806d089cf5d0efa858197deceb7c93ed7d27df792470d222d7e`. Original positive-indexed sequences are represented by a zero-indexed function; first term is r 0, and the j+1-to-j+2 gap is compared with F(j+1). No manuscript changes.
+
+All endpoint names below have prefix `PTZ.R564R566.`.
+
+| Exact numbered statement | Source label / line | Independent comparison endpoints | Actual implementation |
+|---|---|---|---|
+| Theorem 2.1 | th:rec / 86 | manuscript_recurrence_separation | RecurrenceSeparation |
+| Theorem 2.2 | th:convsep / 102 | manuscript_convergence_separation | ConvergenceSeparation |
+| Lemma 3.1 | direction / 128 | lemma_direction | PolynomialLabel, Solution |
+| Lemma 5.1 | finite / 217 | lemma_finite_recurrence | FiniteRecGeneral |
+| Lemma 5.2 | condition / 260 | lemma_uniform_conditioning | UniformConditioning, ConditionLp |
+| Lemma 6.1 | embed / 282 | lemma_mixed_radix_embedding | MixedRadixLiteral |
+| Proposition 8.1 | area / 358 | proposition_area | CircleHexagon, Solution |
+| Theorem 10.1 | conv / 428 | theorem10_1_bounded_actual; theorem10_1_pointwise_limit; theorem10_1_parameter_limit; theorem10_1_mixture_limit | ParameterTheorem10 |
+| Corollary 10.2 | boxes / 484 | corollary_boxes | BoxCorollary, Solution |
+| Lemma 11.1 | extract / 499 | lemma_equal_weight_extraction | ExtractionLemma |
+
+## Scope details
+
+* Theorem 2.1: every 0<β<1/12 and every gap function F. The sequence and successive finite nonempty blocks are chosen once. For every k≥1, δ∈(0,1], some c(k,δ)>0 and uniform first block independent of any probability space, action or event provide actual recurrence. One jointly ergodic probability-preserving Z² shift has a single event of mass ≥β vanishing at **both signs** of all selected times.
+* Theorem 2.2: every gap function, one strictly increasing positive sequence all ≡1 mod 3. All finite integer coefficient lists (including negative and zero powers), arbitrary probability spaces, all probability-preserving invertible T via the associated Z-action, all measurable bounded complex inputs with arbitrary common positive bound. The conclusion is convergence for **every** prefix to an actual Lp ℂ 2 μ limit; square root of the integral squared error is the L² norm. The same sequence has a jointly ergodic Z² probability shift and a positive-measure event with nonconvergent genuine corner Cesàro probabilities. Actual selected samples are distinct and unweighted, with sorted full-prefix concatenation. A residual affine-index change is proved via the action law and normalizing inputs, not assumed. The joint ergodic decomposition uses actual empirical rectangle laws, their barycenter identities and vanishing variance/invariant component restrictions, and preserves divergence. Three complex functions are replaced by true events, the nine phase components are carried by actual quotient/remainder arithmetic, and actual binary orbit coding produces the single event.
+* Lemma 3.1: exact order-p elementary symmetric polynomial on Fin(2p−2) integer coordinates, every integer multiplier and base point, both coordinate and diagonal zeros/gradient formula, circle-valued label coboundary. The actual polynomial evaluation of the derivative is proved.
+* Lemma 5.1: actual finite direction table and ordered tensor bound, each sufficiently large tensor length, every label, arbitrary probability actions and event probabilities. The uniform positive lower recurrence bound depends only on finite order and event density. Density Hales–Jewett and the cited ordered tensor decay are actual Lean proof dependencies (THIRD-PARTY-NOTICES), not target-equivalent premises.
+* Lemma 5.2: positive uniform multiplier interval widths arbitrary, exact tensor labels and conditional probability error, exact quantitative L² bound, every integer linear map and offset, all bounded complex inputs and eligible integer direction lists. Nonconsecutive positions of span≤k after including zero are included.
+* Lemma 6.1: actual arbitrary allowed finite integer vector families including zero, countable mixed-radix encoding with literal injectivity and arbitrary location gaps. True invariant compact symbolic probability laws for both avoidance (event mass and zero corner) and phase (three unit-modulus functions, quantitative error) across every allowed finite prefix.
+* Prop. 8.1: actual circle Haar probability, arbitrary measurable U,V,W with a missing point in U+V−W, actual double integral ≤1/12. Equality achieved by the centered arcs; the Pollard finite estimate is genuinely transferred to continuous integral, not substituted for it.
+* Thm. 10.1: arbitrary actual positive finite convolution laws, all tail absorption quantifiers, a.e. simultaneous all starting orders, uniform terminal choices, arbitrary measurable probability spaces with genuine commuting actions and bounded complex inputs. Exact positive convolution averages and actual L² limit, plus integrated parameter Bochner limit and mixture of auxiliary paths with joint coefficient measurability. The induction is proved using a single fixed limiting system and actual compact orbit probability construction, not an assumed lower-order convergence theorem.
+* Cor. 10.2: actual uniform integer boxes and coefficients with original pairwise parameter summable budget; full absorption, not merely one terminal or one parameter.
+* Lemma 11.1: k≥2 (literal original threshold), e=2^{-k-5}, finite Y and second coordinate Fin K representing 1..K, prescribed marginal and cardinality constraints; finite B in positive support with at most one point per second coordinate, true cardinality approximation, uniform scalar O_k(M^{-e}) and L² O_k(M^{-e/2}) for all systems, integer offsets and multipliers. Finite Y may be typed with arbitrary integer value map, a harmless strengthening over an integer subset.
+
+All local math proof code is independent of Challenge. Every compared theorem is kernel checked in development; separate clean-source replay and official Comparator verification must succeed before local final acceptance.
+
+## Exact structural comparison alignment
+
+The independently authored Challenge is Mathlib-only. The original proof statements and its copied definitions needed matching universe parameter names and explicit section-variable ordering; these are elaboration details, not additional hypotheses. Reusing a shared proof cache within one challenge file also assigned a different generated auxiliary name to the same proposition. We made the mathematical constructions transparent and stable through three exact identity declarations: `phaseOrigin₀_literal`, `blockCircuit_literal` and `extractionExponent_literal`. The former two use the genuine normality of the integer subgroup of the additive circle for explicit operations, and the latter uses the natural cast of the actual real numeral 2, giving exactly 2^{-k-5}. The identities are `rfl` / `Iff.rfl` and hold on all original inputs; no statement changed. Three source modules and all their actual downstream imports were rechecked. The official structural comparison algorithm gives each of the thirteen endpoint types and its complete relevant dependency closure identical. Independent cold and actual official sandbox revalidation remain separate.

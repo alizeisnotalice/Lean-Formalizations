@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PTZ.R564R566.lemma_direction",
+    "PTZ.R564R566.proposition_area",
+    "PTZ.R564R566.corollary_boxes",
+    "PTZ.R564R566.lemma_finite_recurrence",
+    "PTZ.R564R566.lemma_uniform_conditioning",
+    "PTZ.R564R566.lemma_mixed_radix_embedding",
+    "PTZ.R564R566.manuscript_recurrence_separation",
+    "PTZ.R564R566.lemma_equal_weight_extraction",
+    "PTZ.R564R566.theorem10_1_bounded_actual",
+    "PTZ.R564R566.theorem10_1_pointwise_limit",
+    "PTZ.R564R566.theorem10_1_parameter_limit",
+    "PTZ.R564R566.theorem10_1_mixture_limit",
+    "PTZ.R564R566.manuscript_convergence_separation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

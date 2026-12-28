@@ -1,0 +1,74 @@
+version: v0.4
+project:
+  name: Separating recurrence and convergence for powers and commuting transformations
+  description: Quantitative multiple recurrence separation and universal all-prefix L2 norm convergence separation for powers versus commuting transformations, with sparse sequences and jointly ergodic corner witnesses.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.DS
+  msc2020:
+    - 37A30
+    - 37A05
+    - 43A46
+    - 05D10
+sources:
+  - title: Separating recurrence and convergence for powers and commuting transformations
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08580v1
+    type: paper
+    location: https://hexagonmath.org/2612.08580v1
+    relationship: formalizes
+    note: All ten numbered theorem, lemma, proposition and corollary environments in the exact v1 paper, with four comparison endpoints for Theorem 10.1.
+  - title: A proof of the density Hales–Jewett theorem
+    authors:
+      - Jan Hubička
+      - Matěj Konečný
+      - Stevo Todorčević
+    id: https://arxiv.org/abs/2612.40705
+    type: paper
+    location: https://arxiv.org/abs/2612.40705
+    relationship: references
+    note: Actual cited density Hales–Jewett Lean proof is ported from the authors' Apache-2.0 source at its fixed commit (see THIRD-PARTY-NOTICES.md).
+  - title: Parallel Repetition for k-Player XOR Games
+    authors:
+      - Mark Braverman
+      - Dor Minzer
+    id: https://arxiv.org/abs/2610.30455
+    type: paper
+    location: https://arxiv.org/abs/2610.30455
+    relationship: references
+    note: Actual ordered-contradiction tensor-decay proof is ported from CslibFrontier and Cslib at fixed commits; see THIRD-PARTY-NOTICES.md.
+related_formalizations:
+  - id: https://github.com/janhubicka/lean-density-hales-jewett/tree/a7d4063edf08a38c14c5c45460ce25e446874b4b
+    relationship: builds-on
+    note: Actual density theorem implementation.
+  - id: https://github.com/cslib-community/cslib-frontier/tree/bdf043a145ea030aae3e4a2908dd2466e9087d64
+    relationship: builds-on
+    note: Actual generalized XOR-game tensor estimate.
+  - id: https://github.com/leanprover/cslib/tree/b4c4db6e49352b4aafc625fd2a1e793002aca4dd
+    relationship: builds-on
+    note: Finite distribution and algebraic prerequisites.
+status:
+  scope: All ten original numbered environments are represented by thirteen independent comparison targets. Two independent local clean-source replays and sandboxed Comparator 0.2.0 passed all thirteen targets and 1,541 unique standard-axiom guards. Both statement comparers and all four kernels succeeded; no external registry acceptance is claimed.
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: OpenAI AI agents produced and adapted the actual Lean proofs, independently authored challenge statements, and performed source and kernel checks. No native Codex inference was invoked for this formalization.
+      prompting_notes: Preserve the exact public v1 quantifiers, actual infinite probability systems, ordered cancellation, all-prefix convergence and jointly ergodic single-event divergence, and directly check all dependencies.
+  notes: AI assistance included mathematical reasoning, proof implementation and auditing. No model-name or cost allocation is claimed.
+fidelity:
+  divergences: Sequence indexing in Lean starts at zero, so a_j is r (j-1). Bounded complex inputs are quantified with an arbitrary common positive bound. Probability-preserving invertible systems are represented by their genuine integer actions. Scalar convergence is the exact L2 norm error against an actual Lp limit. The event witnesses are genuine probability-preserving symbolic shift actions, not finite models. See STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The successful independent local comparator and kernel checks are not external or human review.
+acknowledgements: Actual credited Apache-2.0 density Hales–Jewett and generalized XOR-game Lean proofs are reused. See the separate notices and licenses. No separate priority claim is made.

@@ -71,6 +71,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [A single window for STFT phase retrieval on every affine lattice](https://hexagonmath.org/2612.08525v1) | [Paper directory](a-single-window-for-stft-phase-retrieval-on-every-affine-lattice/) · [Comparison targets](a-single-window-for-stft-phase-retrieval-on-every-affine-lattice/comparator.json) | Pending |
 
+| [Separating recurrence and convergence for powers and commuting transformations](https://hexagonmath.org/2612.08580v1) | [Paper directory](separating-recurrence-and-convergence-for-powers-and-commuting-transformations/) · [Comparison targets](separating-recurrence-and-convergence-for-powers-and-commuting-transformations/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
