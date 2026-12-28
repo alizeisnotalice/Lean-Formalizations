@@ -1,0 +1,45 @@
+{
+  "status": "accepted",
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlib": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+  "source_module_count": 217,
+  "comparison_targets": [
+    "PalomarR545.theorem_1_1_anc",
+    "PalomarR545.theorem_1_1_decay_counterexample",
+    "PalomarR545.theorem_1_1_projection_Lp_counterexample",
+    "PalomarR545.theorem_1_1_critical_endpoint",
+    "PalomarR545.theorem_1_1_critical_sharpness",
+    "PalomarR545.lemma_2_1_local_perturbation",
+    "PalomarR545.lemma_2_1_local_extension",
+    "PalomarR545.proposition_3_1_grouped",
+    "PalomarR545.theorem_4_1_compact_finite_map",
+    "PalomarR545.theorem_5_1_global_graph",
+    "PalomarR545.proposition_3_1_grouped_countable"
+  ],
+  "unique_axiom_guards": 1093,
+  "guard_occurrences": 1094,
+  "commands_exit_zero": 56,
+  "comparator_version": "0.2.0",
+  "sandboxed": true,
+  "stages": {
+    "resolve_dependencies": "success",
+    "build_challenge": "success",
+    "export_challenge": "success",
+    "build_solution": "success",
+    "export_solution": "success",
+    "check_axioms": "success"
+  },
+  "statement_comparers": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "kernels": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "local_verification_finished_utc": "2026-12-28T12:16:18.062772+00:00",
+  "raw_comparator_sha256": "7eed58c9f966f0d0eeddfeade3b6b64913b1e5f207c5f10baccbe7ec33fa2d89",
+  "raw_axiom_ledger_sha256": "6c881ade59b2cc646d4cb47f12d13852273d8846cfda5f971ff4029a461e6742"
+}

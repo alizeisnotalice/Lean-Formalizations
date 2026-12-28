@@ -1,0 +1,5466 @@
+{
+  "PalomarR545.lemma_2_1_local_extension": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.lemma_2_1_local_perturbation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.proposition_3_1_grouped": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.proposition_3_1_grouped_countable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_1_1_anc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_1_1_critical_endpoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_1_1_critical_sharpness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_1_1_decay_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_1_1_projection_Lp_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_4_1_compact_finite_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR545.theorem_5_1_global_graph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ActualGroupAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.CVec": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.CurveGroupModel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.CurveHalfPiece": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.EVec": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.Gaussian_rounding_point_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.HalfMotionData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.PhysicalNormalizedBox": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actualAhlforsOne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actualFourierFlattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actualUniversalImageFlattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_ANC_commonSpread": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_ANC_commonSpread_uniform_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_ANC_grid_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_ANC_grid_power_uniform_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_all_dyadic_common_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_analytic_curve_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_analytic_finite_type": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_central_common_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_common_chain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_common_power_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_common_power_uniform_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_common_step": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_curve_model_uniform_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_derivative_sublevel_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_dyadic_radius_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_euclidean_ANC_bounded_diameter_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_euclidean_ANC_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_finite_type_image_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_finite_type_parameter_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_flat_graph_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_flat_normal_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_group_affine_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_group_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_grouped_convolution_at_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_grouped_convolution_principle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_grouped_one_scale": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_grouped_sum_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_nonflattening_smooth_arc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_normal_sublevel_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_normal_tangent_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_oneDim_UP_ANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_oneDim_UP_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_perturbed_product_ANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_slab_transformed_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_smooth_curve_common_order_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_smooth_curve_flattening_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_smooth_curve_flattening_iff_all_dims": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_thin_slab_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_transverse_determinant_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.actual_wideANC_ambient_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.adjoint_ball_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.adjoint_determinant_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.adjoint_restricted_volume_map_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affineLine_segment_preimage": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affineLine_volume_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affineMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affineMeasure_ball_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affineMeasure_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affineMeasure_fourier_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.affine_commonSpread": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.allNormals_span": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.analytic_flat_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.analytic_project_jet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ancModulus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ancModulus_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_ae_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_dominates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_line_decay": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_map_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_near_large": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.arcExtension_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.atomLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.atomLaw_conv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.atomLaw_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.atomLaw_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.atomLaw_lintegral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.atomLaw_pair_kernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.badCurveMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.badCurveMeasure_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.badCurveMeasure_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ballFourierMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ballFourierMoment_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ballVolumeConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ballVolumeConstant_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ballVolume_real_scale": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.basisDet_Hadamard": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.cellClamp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.cellClamp_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.cellClamp_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.cellClamp_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.chordControl": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.chordControl_of_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clampReal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clampReal_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clampReal_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clampReal_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clampReal_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clampReal_ordered_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clippedCurveJet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.clippedCurveJet_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coarseChild_fiber_maps": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coarseMass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coarseMass_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coarseSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnEquiv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnEquiv_coe": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnEquiv_cramer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnEquiv_inverse_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnEquiv_inverse_coordinate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnMap_apply_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnMap_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnMap_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnMap_det_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.columnMap_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.commonLineConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.commonLineConstant_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.commonLineExponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.commonLineExponent_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.commonSpread": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.commonSpread_mono_constant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.common_card_exponential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.common_flattening_mass_compression": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.common_good_card": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.common_residue_chain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_big": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_far_ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_miss": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_section_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.conditionalUniform_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.continuousOn_of_real_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.contributingNear": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.contributingNear_diameter": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.contributingNear_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordDot_eq_inner": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordGaussianPDF": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordGaussianPDF_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordGaussianPDF_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordGaussianPDF_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordGaussian_density": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordGaussian_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordLiftAdd": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordLiftAdd_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordLift_norm_ge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordLift_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordProject": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordProject_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.coordProject_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveBox": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveBox_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveBox_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveCell": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveCellCount": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveCellCount_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveCell_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveCell_diameter": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveCell_subset": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveDet_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveGroup_domination": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveGroup_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet_hasDerivWithinAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet_uniform_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveJet_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModelCoeffC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModelGroupC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModelQ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModelQ_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModel_badMass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModel_groups": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveModel_rpow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveSum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveSum_cons": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveSum_map_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curveSum_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.curve_segment_FTC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.dyScale_add'": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.dyScale_inverse_ge_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.dyScale_inverse_succ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.euclideanSlab": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.euclideanSlab_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.exists_dyScale_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.exists_full_grid_carrier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteConv_scale_first": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteConv_threshold_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteMeasurePower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finitePositiveCover_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteTypeCurve": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteType_allJets": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteType_first_motion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finiteType_stationary_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finite_half_curve_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.finite_measure_mass_real_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.firstCoordAdd": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_add": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_finitePower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_groupedSum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_groupedSum_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_smul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMeasure_translation_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMoment_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierMoment_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierPhase_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.fourierSq_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.freqBall": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.freqBall_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.freqMass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.freqMass_ne_top": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.freqMass_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.frequencyGaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.frequencyGaussian_char": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.frequencyGaussian_inverseKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.frequencyGaussian_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.frequencyGaussian_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gaussianFloor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gaussianFloor_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.goodCurveMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.goodCurveMeasure_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.goodCurveSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.goodCurveSet_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gramSchmidt_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gram_residual_inner": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gram_residual_normal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridBall_measure_overlap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridBall_point_overlap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCarrier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCarrier_eq_preimage_snap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCarrier_le_coarseMass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCarrier_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCarrier_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_fst": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_map_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_power_atomic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_power_err": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_power_physical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridCoupling_snd": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridExpKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridExpKernel_quadratic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridExpKernel_row": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridExpKernel_symmetric": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridRowConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridRowConstant_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridRowSeries": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridRowSeries_summable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridSlab": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridSlab_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.gridWeight_sum_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.groupCount": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.groupCount_ge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.groupKappa": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.groupKappa_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.group_bad_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.group_error_exponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.group_good_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.group_loss_exponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.group_scale_rpow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.groupedPositiveSum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.groupedPositiveSum_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcInput": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcInput_ae": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcInput_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcInput_prob": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_UP": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_ahlfors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_ball_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_ball_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_diam_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_diam_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_prob": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_support_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLaw_support_subset": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLength": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArcLength_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArc_flat_slab_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfArc_inverseLip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfChordConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfData_from_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraphTangent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraphTangent_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraph_chordControl": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraph_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraph_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraph_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfGraph_proj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInterval_nontrivial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverseConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverseConstant_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse_holder": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfInverse_proj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfLeft": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPieceArc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPieceArc_compact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPieceArc_inverseLip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPieceArc_nonempty": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPieceProjected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiecePullback": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_normal_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_projected_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_projected_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_projected_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_pullback_ball": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_pullback_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_pullback_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_tangent_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPiece_weight_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfPower_integral_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_FTC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_abs_inverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_hasDeriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfProjection_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfRight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfTangent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfTangent_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfTangent_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfTangent_holder_on_radius": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfTangent_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfWeight_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfWeight_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.halfWeight_tangent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.imageArc_model": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.incompatible_small_powers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.interval_FTC_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.lineWideDecay": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.lineWideDecay_weaken": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.line_intersection_volume_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.line_perturbation_slice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.localFourierMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.localFourierMoment_le_gaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.localFourierMoment_monotone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.localFourierMoment_translation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.localFourierMoment_trivial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.local_half_motion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.low_blocks_common_singular": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.map_snap_atomLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measureConv_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_atomLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_ball_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_map_addHom": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.measurePower_univ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.norm_fourierMeasure_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalJet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalJetSum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalJetSum_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalJetSum_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalJet_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalJet_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normal_orthonormal_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalizedBoxLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.normalizedBoxLaw_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.oneDim_slab_ball": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.oneDim_span": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.ordered_chain_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.parameterCurve_model": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.parameterCutoff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbationSize": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbationSize_le_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbationSize_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedProduct": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedProduct_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedProduct_slice_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedProduct_uniform_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedRow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedRow_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedRow_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedRow_normal_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedRow_sub": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedRow_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedSlice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.perturbedSlice_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.physicalGridLift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.physicalGridLift_coordProject": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.physicalGridLift_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.physical_grid_dyadic_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.physical_normalized_box": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.physical_power_weighted_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFourierMoment_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_inverseKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_kernel_near": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_kernel_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_mass_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_moment_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_moment_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.positiveFrequency_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerCarrier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerCarrier_box": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerCarrier_grid": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerCarrier_nonempty": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerWeight_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.powerWeight_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.probability_finiteL2_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.productANCModulus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.productANCModulus_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.productMeasure_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.rawDifference": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.rawDifference_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.rawDifference_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.rawDifference_inverseKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.rawDifference_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.rawDifference_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.realBallFourierMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.realMoment_to_even": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.repeatedPi_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.repeatedPi_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.reverseExponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.reverseExponent_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.reverseScale_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.scalarProjection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.scalarProjection_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.scalarProjection_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.secondCoordAdd": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.segmentPoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.segmentPoint_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.segmentPoint_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.separatedRealSamples": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.separated_derivative_iterate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.separated_derivative_step": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.separated_of_support_diam": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.separated_sample_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.slabDilation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.slabDilation_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.slabDilation_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.slabDilation_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.slabDilation_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.slabDilation_symmetry": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.smooth_allJets_finiteType": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.smooth_first_motion_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.smooth_halfData_from_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.smooth_stationary_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.snap_fiber_gridCell": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.snap_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.span_allNormals": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.stationary_factor_iterate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.stdGaussian_local_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.sublevel_uniform_radius_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.supportSeparated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.support_not_subset_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.supportedEuclideanANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.supportedGridANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.tangentResidualSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.tangentResidualSet_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.tangentResidual_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.tangentResidual_slice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.translate_ball_preimage": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.translate_slab_preimage": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.translatedMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.translatedMeasure_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformSegmentInput": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformSegmentInput_ae": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformSegmentInput_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniform_jet_modulus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniform_normal_jet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformlyPerfect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformlyPerfect_ball_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformlyPerfect_ball_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformlyPerfect_iterate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformlyPerfect_line_decay": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.uniformlyPerfect_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.unitL1_norm_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.unit_euclidean_large_coord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.unit_factor_projection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.unit_normal_nonzero_jet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.unit_normal_to_other": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.volume_sub_left_preimage": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.weightedFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.weightedFactor_center": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.weightedFactor_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.wideANC_grid_of_euclidean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.wideEuclideanANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.wideEuclideanANC_of_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.wideEuclideanANC_translation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.wideGridANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.Actual.wideGridANC_of_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.SlabContact.mass_sq_le_weighted_fourier_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R543.SlabContact.thin_slab_bound_of_kernel_and_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ActualCountableGroupAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ActualCriticalDensityBound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ActualDerivativeChain.tail": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.absoluteSlab": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.absoluteSlab_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeBand": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeBand_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeBand_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeBand_outside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeBand_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeBand_value": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeLow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeLow_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeLow_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeLow_outside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualAmplitudeLow_telescoping": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBandCount": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBandCount_tail": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBandCut": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBandCut_next": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBandCut_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBlock_gram_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBoxEnergy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBoxVolume": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBoxVolume_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualBoxVolume_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualChirpFourier_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualChirpFourier_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualChirpFourier_vertical_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualChirpFourier_weighted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualChirpFourier_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude_outside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualDualAmplitude_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualEvenFlattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualExtensionTest": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualExtensionTestRow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_all_p_limsup": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_fourier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_lift_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_lift_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_real_peak": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualFejerMixture_weighted_decay": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualGaussianPairConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualGaussianPairConstant_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualGaussianPairK": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualGaussianPairK_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualGaussianPairK_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualGaussianPairK_lintegral_translate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualMatrixCLM_col": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualMatrixCLM_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualMatrixCLM_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualMatrixCLM_transpose": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualOpenRealMoment_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualPositiveDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualPositiveDensity_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualPositiveDensity_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualSpatialPairBilinear": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualSpatialPairConst": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualSpatialPairKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualTestBandRow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualTestBandRow_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualUniformBall": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualUniformBall_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualUniformBall_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actualUnitBallVolume_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_Schrodinger_spatial_kernel_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_absoluteSlab_volume": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_absoluteSlab_volume_succ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_badSampleGroup_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ballSmoothRealDensity_memLp2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_L2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_L2_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_density_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_density_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_real_L2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_real_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_real_measure_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_restrict_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_ball_smoothing_translation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_band_count_log_budget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_block_slice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_bounded_row_power_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_bounded_row_power_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_boxEnergy_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_box_block_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_box_law_properties": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_box_sum_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_box_sum_dist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_box_test_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_box_test_row_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_chirpGaussian_fourier_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_chirp_product_fourier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_chirp_rows_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_clm_iteratedFDeriv_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_closedBall_volume_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_compact_finite_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_compact_group_at": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_compact_jet_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_compact_map_model_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_compact_net_count": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_complex_fourier_globalL2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_complex_fourier_localL2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_countable_grouped_convolution_at_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_countable_grouped_convolution_principle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_countable_grouped_one_scale": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_countable_grouped_sum_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_amplitude_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_band_dual": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_band_row_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_compensated_square": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_density_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_dual_cauchy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_energy_scalar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_time_Young": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_critical_time_kernel_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_cutoff_chirp_weighted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_cutoff_chirp_weighted_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_damped_chirp_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_dyadic_band_bilinear_scalar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_evec_coordinate_le_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_even_flattening_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_exponential_ANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_band_row_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_band_weighted_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_row_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_row_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_row_time_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_test_TTstar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_test_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_test_uniform_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_extension_test_weighted_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_base_transform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_diagonal_card_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_good_blocks": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_integrand_expand": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_lift_transform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_offdiag_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_row_power_budget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_scale_choice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_sequence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fejer_zero_diagonal_card": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_finite_band_norm_control": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_finite_map_directional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_finite_map_directional_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_finite_net": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_finite_order_tube": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_finite_order_tube_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_foldNormalized_ANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_foldWeightedMass_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fold_ANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fourierMeasure_compact_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fourier_decay_memLp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fourier_of_positive_density": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_fourier_real_average": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_frequencyGaussian_lintegral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_full_projection_gaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_full_second_moment_endpoint_of_critical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_gaussian_polynomial_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_gaussian_weight_dyadic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_global_absolute_slab": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_global_finite_type_graph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_global_finite_type_graph_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_global_gradient_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_global_gradient_taylor_unit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_goodSampleGroup_bad": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_goodSampleGroup_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_good_block_extensions": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_good_product_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_gradient_tube": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_gram_prefix": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_graphAppend_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_graph_test_power_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_grouped_convolution_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_holder_three_weights": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_inner_derivative_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_integer_power_summable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_inv_max_interval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_inv_max_symmetric": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_inverseKernel_adjoint_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_jet_normal_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_large_gradient_gaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_large_gradient_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_local_block_taylor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_local_normal_tangent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_local_perturbation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_local_perturbation_on": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_log_power_budget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_map_group_receiver": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_map_group_receiver_with_law": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_min_power_interpolation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_nearGradient_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_net_measure_overlap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_net_overlap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalFejerLaw_good": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalFejer_vertical_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalizedGraph_fderiv_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalizedGraph_fderiv_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalizedGraph_jet_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalizedGraph_uniform_continuity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalized_block_ANC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_normalized_matrix_blocks": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_orthonormal_expansion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_packet_affine_domination": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_packet_local_dominates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_pair_near_gaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_ANC_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_ANC_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_critical_endpoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_critical_sharpness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_decay_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_far_gaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_far_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_near_pair_slab": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_phase_shift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_smoothed_fourier_approx": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_paraboloid_uniform_shift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_physical_map_box": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_positive_density_localL2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_positive_density_pair_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_positive_log_growth_not_flattening": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_projection_Lp_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_realMoment_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_rectangular_bad_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_rowFactor_det_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_row_factor_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_row_minor_det_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_row_normalization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_row_normalized_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_rows_independent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_scalar_clm_iteratedFDeriv_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_schwartz_weighted_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_separated_vertical_peak_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_sequence_from_finite_history": [
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_sharp_compact_base": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_sharp_compact_no_smaller": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_sharp_compact_no_subcritical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_sharp_law_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_sharp_supergeometric": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_slab_ball_neighborhood": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_slab_enlarged_smoothing_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_smoothed_set_mass_L2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_spatialPair_L1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_spatialPair_L2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_spatialPair_fourier_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_stdGaussian_lintegral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_subprob_real_moment_gaussian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_subprob_real_moment_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_tangent_ball_estimate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_tube_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_uniform_compact_map_model_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_uniform_normalizedGraph_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_unit_chirp_norm_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_unit_chirp_weighted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_unit_chirp_weighted_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_unit_evec_large_coord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_vector_jet_data": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_vector_jet_explicit_tube": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_vector_jet_uniform_tube": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.actual_vertical_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.affinePerturbed_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.affinePerturbed_diff_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothDensity_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothDensity_sq_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothIndicator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothIndicator_lintegral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothIndicator_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothIndicator_row_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothIndicator_symm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothPairKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothPairKernel_double_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothPairKernel_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothPairKernel_row": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothRealDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothRealDensity_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothRealDensity_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothRealDensity_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothVolume": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothVolume_center": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothVolume_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothVolume_lt_top": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothVolume_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballSmoothedMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballVolumeFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ballVolumeFactor_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.blockANCModulus_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.blockFailure_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.blockFailure_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.blockFailure_slice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.blockSlice_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.block_no_failure_choose": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpDamp_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpDamp_norm_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpDamp_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpDifference_injective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpDifference_natAbs_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpDifference_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpGaussian_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpGaussian_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpGaussian_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpGaussian_zero_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpPhase_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpPhase_neg_swap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpPhase_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.chirpPhase_sub": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPartSign": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPartSign_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPart_expand": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPart_le_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPart_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPart_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexFourierPart_squares": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complexSchwartzCutoff_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.complex_unit_exp_difference": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.coordJet_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.coordJet_first": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.coordinate_stdGaussian_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.countablePositiveSum_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.countablePositiveSum_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalDualConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalDualConstant_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalGaussianWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalGaussianWeight_half_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalGaussianWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalTimeKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalTimeKernel_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalTimeLog": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.criticalTimeLog_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphBallMoment_le_box": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphFourier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphFourier_dual_pairing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphFourier_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphFourier_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphFourier_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphPhase": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphPhase_extension": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphPhase_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphPhase_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphPhase_row_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.densityGraphPhase_test_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.derivative_selected_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ennreal_int_geom_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.ennreal_pi_independent_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.exponentialLocal_ball_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.exponentialLocal_ball_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.exponentialLocal_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.exponentialWeight_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.exponentialWeight_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.exponentialWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerDensity_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerDensity_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerDensity_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerDiagonalCount_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerMeasure_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerMeasure_mass_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerMeasure_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerQuadratic_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerQuadratic_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerQuadratic_expand": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerQuadratic_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceExcess_dominates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceExponent_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceWeight_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceWeight_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceWeight_summable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejerSequenceWeight_tail": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fejer_lift_transform_error_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.finiteOrderExponent_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fixedFejerCutoff_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fixedFejerCutoff_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fixedFejerCutoff_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fixedFejerCutoff_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fixedFejerMass_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldAffine_dist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldAffine_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldAffine_inner": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldAffine_inverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldBranch_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldCell_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldCell_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldHalfCell_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldHalfCell_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldInverse_affine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldInverse_separated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldLine_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldLine_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldLine_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldLine_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldLine_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldNormalizedLaw_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldNormalizedLaw_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldReflect_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldSign_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldVector_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldVector_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldVector_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldWeightedLaw_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldWeightedLaw_scaled": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldWeightedMass_fin": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldWeightedMass_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.foldedLocalModulus_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.fullProjectionSecondMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.gaussianRealCutoff_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_add": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_base_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_castSucc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_decomp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_height_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_inner": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_inner_both": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_last": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_norm_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_smul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_sub": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphAppend_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphBaseCLM_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphBaseCLM_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphBase_basis_inner": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphFrequencyBox": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphFrequencyBox_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphFrequencyBox_measure_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphMap_contDiff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphMap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphMap_difference": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphMap_linear_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphMap_normalized_affine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProductMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProductMap_preserving": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProduct_ball_moment_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProduct_ball_preimage_subset": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProjectCLM": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProjectCLM_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphProjectCLM_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphShear": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphShear_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphShear_basis_unchanged": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphShear_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphShear_last_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphShear_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphVerticalCLM_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.graphVerticalCLM_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.jetNormalSum_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.latticeCube_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.latticeCube_disjoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.latticeCube_dist_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.latticeCube_fold_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.latticeCube_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.mapProduct_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.mapSmallExponent_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.mapSmallExponent_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.mapSum_cons": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.mapSum_map_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.mapSum_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalFejerLaw_probability_of_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalFejerLaw_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedBlocks_normal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedBlocks_opNorm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedBlocks_sum_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraphHeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraphHeight_contDiff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraphHeight_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraphHeight_high_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_contDiff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_coordJet_high": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_derivative_uniform_Lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_derivative_zero_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_height_derivative_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_high_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_high_deriv_difference": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.normalizedGraph_high_deriv_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetNormalized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetNormalized_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetNormalized_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetPhysical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetPhysical_decomposition": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetPhysical_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetWeight_fin": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.packetWeight_sum_fin": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidCriticalExponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_contDiff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_fderiv_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_gradient": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_gradient_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_hessian_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_hessian_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_hessian_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidHeight_uniform_graph_jet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidLargePower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.paraboloidMap_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.perturbTube_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.perturbTube_one_step": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.perturb_power_receiver": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.quadraticChirp_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.quadraticChirp_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.quadraticChirp_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.reverseJetArgs_succ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.rowFactor_column_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.row_normalized_orthonormal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sampleDerivativeMatrix_block": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sampleDerivativeMatrix_row_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.scalarCoordJet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.scaledGaussianDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.scaledGaussianDensity_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpBallWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpBallWeight_summable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpCompactLaw_ball_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpCompactLaw_densityENN": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpCompactLaw_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpCompactLaw_realDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpCompactLaw_supported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpDensityAtom_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpDensityAtom_square": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpDensityENN_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpDensityENN_square_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqBase_dominated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqBase_kernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqBase_kernel_near": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqBase_kernel_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqBase_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqDilation_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqDilation_det_ne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqDilation_graph_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqDilation_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqNorm_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqNorm_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqTestConst_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqTest_dominated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqTest_kernel_graph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqTest_kernel_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpFreqTest_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormal_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormalizedDensityENN_ae_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormalizedDensityENN_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormalizedDensityENN_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormalizedDensity_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormalizedDensity_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpNormalizedDensity_square_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpRadius_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpRadius_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpTotalWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpUnnormalizedLaw_density": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.sharpUnnormalizedLaw_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.standardGaussianConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.standardGaussianConstant_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.standardGaussianDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.standardGaussianDensity_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.uniformGraphJet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.unitCube_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.unitCube_compact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.unitCube_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.vectorJetDerivative_apply_iterated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.vectorJetDerivative_difference_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.vectorJetDerivative_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.vectorJet_contDiffOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.vectorJet_iteratedFDeriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.vectorJet_tail": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.wideANC_smul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R545.Actual.wordDirections_unit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

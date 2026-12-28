@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR545.theorem_1_1_anc",
+    "PalomarR545.theorem_1_1_decay_counterexample",
+    "PalomarR545.theorem_1_1_projection_Lp_counterexample",
+    "PalomarR545.theorem_1_1_critical_endpoint",
+    "PalomarR545.theorem_1_1_critical_sharpness",
+    "PalomarR545.lemma_2_1_local_perturbation",
+    "PalomarR545.lemma_2_1_local_extension",
+    "PalomarR545.proposition_3_1_grouped",
+    "PalomarR545.theorem_4_1_compact_finite_map",
+    "PalomarR545.theorem_5_1_global_graph",
+    "PalomarR545.proposition_3_1_grouped_countable"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

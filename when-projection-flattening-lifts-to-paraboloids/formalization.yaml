@@ -1,0 +1,37 @@
+version: v0.4
+project:
+  name: When projection flattening lifts to paraboloids
+  description: Actual Fourier flattening for affine-non-concentrated measures under paraboloid lift, finite-type maps and uniform finite-type graphs, with sharp projection-moment endpoint and failure of decay-only hypotheses.
+  authors:
+    - Zhihao Zheng
+  responsible_maintainers:
+    - Zhihao Zheng
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42A38
+    - 28A80
+    - 42B10
+    - 42B37
+sources:
+  - title: When projection flattening lifts to paraboloids
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08518v1
+    type: paper
+    location: https://hexagonmath.org/2612.08518v1
+    relationship: formalizes
+status:
+  scope: Eleven independently stated comparison targets cover all five numbered theorem, lemma and proposition environments of the v1 source, including each Main Theorem subclaim and the countably summable grouped-convolution principle. Two independent local clean source replays succeeded on the pinned toolchain. The first built all 217 Lean modules and audited 1,093 unique declarations (11 comparison targets and 1,082 auxiliary guards) using only standard axioms. Official sandboxed Comparator 0.2.0 accepted all six stages, both statement comparers and all four kernels. No remote registry entry or human peer review is claimed.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted mathematical formalization, independent statements and verification.
+review:
+  status: not-reviewed
+  notes: No external human or registry review is claimed.

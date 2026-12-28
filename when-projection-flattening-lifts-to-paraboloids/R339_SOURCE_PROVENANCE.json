@@ -1,0 +1,72 @@
+[
+  {
+    "path": "R339/ActualRetained.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "435434677c51210a9e7e42e831fe00d88ed35bd3c6296f7cb3022b5959fa8d06",
+    "lines": 2111,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZLiteralProjection.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "b996f9b83303557c2f1fe28b940ecb547e6b027c80411779050d371af78dd460",
+    "lines": 2068,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZCubeHierarchy.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "55b3e6a19b34d9308c5e952ade81022d3ed739cedc2d8d456cca961456d62752",
+    "lines": 2131,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZGaussianQuadratic.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "77df9c777f2a5d183cd24c01289998ce47e2dd87c1a6c061c17a38bde59dac03",
+    "lines": 2090,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZFiniteLawConvolution.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "d82a094880c944164fdc22632fda073e1891245b10021761b891b8aa66f08112",
+    "lines": 2124,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZBSGChainReceiver.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "31e99af8d5d3564ed31a69a740dc2876535ac4864fbdfe0c2da2bcaffdabc321",
+    "lines": 2002,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZRankTreeEntropyInput.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "0fbf3e406c33c3d7d8c61e783f0df02532cab07ba0f135d9b6c5c132ac75c579",
+    "lines": 2141,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZPackPlanePrune.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "65b0c3eb68013366537eacbda25cd7baa7f36dd2f22200922feaf7a5140b8449",
+    "lines": 2074,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZAffineSpread.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "d8a911119f3a3c65da59f11be8a213335cd378f7007bbb3951ba69bfaaa4da67",
+    "lines": 2095,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  },
+  {
+    "path": "R339/CSWZABCCollision.lean",
+    "source_commit": "5b28f5aeaecb067bb9d8274eab75ec46d84f496a",
+    "sha256": "7796c337dc017469066a6af286c428d42a073592de972ba4b2b52748e8372e8f",
+    "lines": 2158,
+    "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/5b28f5aeaecb067bb9d8274eab75ec46d84f496a/universal-projection-directions-of-upper-box-dimension-zero"
+  }
+]

@@ -1,0 +1,323 @@
+{
+  "source_url": "https://github.com/alizeisnotalice/Lean-Formalizations/tree/183616e3b3e99b2a387857e062a60685afd4c9b9/fourier-flattening-of-uniformly-perfect-measures-on-finite-type-curves",
+  "manuscript": "https://hexagonmath.org/2612.08512v1",
+  "source_commit": "183616e3b3e99b2a387857e062a60685afd4c9b9",
+  "source_modules": [
+    {
+      "path": "R543/ActualANCAmbientMoment.lean",
+      "sha256": "a6957a53e5df86c2af7d24a5d0ec04540b1d192f71675cc22a60bb45bc242685"
+    },
+    {
+      "path": "R543/ActualANCCommonSpread.lean",
+      "sha256": "225fcc4a620cd5c3bedaa91e88256e7f7b523871f62e48de96241be8e9faeab3"
+    },
+    {
+      "path": "R543/ActualANCCompressionPower.lean",
+      "sha256": "35ef0fe9b3930c40fad1ddbb249b96617b8fa5a8f5be75f2114f69620a2f1366"
+    },
+    {
+      "path": "R543/ActualANCDyadicFourier.lean",
+      "sha256": "1df82c1383c37ae6d2ccb275d8d4937dd3fa005f255df68dd56f1d4256417df4"
+    },
+    {
+      "path": "R543/ActualANCGrid.lean",
+      "sha256": "d122c2fd412e0835c2852e929df112c0e0daa74575e4af7c4f3cd858a16302a3"
+    },
+    {
+      "path": "R543/ActualANCTranslation.lean",
+      "sha256": "9bf092a8685bf223a0769b2cb7fdb74cb1a8c1dbc2192ef7ae8a98a32d40e541"
+    },
+    {
+      "path": "R543/ActualANCUniformOrder.lean",
+      "sha256": "ca343447c5f64a7d21b3a40a33ee43c63ee1336365fed169b95fcec54f3a957a"
+    },
+    {
+      "path": "R543/ActualAllJetCompact.lean",
+      "sha256": "52d7ca7d3e99669787d8dcc3183df4222842618e3af368b7d74d674b41d556b3"
+    },
+    {
+      "path": "R543/ActualAmbientAudit.lean",
+      "sha256": "36ff7bd6bcf839dbd7e915ff5aa0ccc4c0626c117635209f3e9e5d4ce7946764"
+    },
+    {
+      "path": "R543/ActualAnalyticCorollary.lean",
+      "sha256": "676526d604bdac9ec2c4f672b86ab9c2a968e6c2cd3bca25df8de0cd8f27c75b"
+    },
+    {
+      "path": "R543/ActualAnalyticCurve.lean",
+      "sha256": "04cc3847ae438eee13230ae928bdef1a51c7df21adb798c58f8a00d31e2f54d7"
+    },
+    {
+      "path": "R543/ActualArcAudit.lean",
+      "sha256": "deba6ebf3f802f0f6e53358a7e951bb0d0608abd602a66c659f896a9ce02c731"
+    },
+    {
+      "path": "R543/ActualArcExtension.lean",
+      "sha256": "e5d86b62f982195867dc466834bb8af8c32b61a9f2b21a3f4ba74a5ca2974b93"
+    },
+    {
+      "path": "R543/ActualAtomicConv.lean",
+      "sha256": "242d669f433fe05f604edc4b4731550aad0c635c09202d36ad44dfa05270d832"
+    },
+    {
+      "path": "R543/ActualColumnBounds.lean",
+      "sha256": "3be1426e5017830c643422dc5fe8ddd7de5ebd18b2934fdac173e8a6ab36afc4"
+    },
+    {
+      "path": "R543/ActualCommonAllDyadic.lean",
+      "sha256": "3a00f668215c95e8d9a124c7cab59ea2a9224bf157fe4cd0eaa65a3009f62e2f"
+    },
+    {
+      "path": "R543/ActualCommonAudit.lean",
+      "sha256": "1b913cf4d431cbfb06f2d6ff3e058cfc6846898c16cc75f71cf1ff7a37772d70"
+    },
+    {
+      "path": "R543/ActualCommonCentralFlattening.lean",
+      "sha256": "5dc5ee86461970ceed2fd9d3ec8f7d852bb9b6dd18b72bc0047f37b2255b578c"
+    },
+    {
+      "path": "R543/ActualCommonChain.lean",
+      "sha256": "f23dd616748b224c1c1bb779d15dbf762c73f1a32c0a61c9b3e6d575f4b8d394"
+    },
+    {
+      "path": "R543/ActualCommonStep.lean",
+      "sha256": "c7c19b7fbfc89e533ba1efd274ba24cabf0d9d8a455f07c538a60cb799af589e"
+    },
+    {
+      "path": "R543/ActualConverseAllDims.lean",
+      "sha256": "cea031084d329a6e58afd43695526da31bac65523408d88a140c23f3f9b53ccf"
+    },
+    {
+      "path": "R543/ActualConverseAudit.lean",
+      "sha256": "33c69a7cce2e0fff6d2b53ead6611e4b0bbc781ff105429957aa63497e458da9"
+    },
+    {
+      "path": "R543/ActualCurveBoxes.lean",
+      "sha256": "4fdba02d07bc053c3931d9a5aeb02fbeb92a8399375b28b54c6772014560c0fa"
+    },
+    {
+      "path": "R543/ActualCurveConverse.lean",
+      "sha256": "9bac606743c676cd28b8d71f9fcf98b4a0cefea43b5880423242b7c55283594f"
+    },
+    {
+      "path": "R543/ActualCurveGroupMeasures.lean",
+      "sha256": "577018f30592aea3463fe1488210978fba251c58f10170048eb17b782523d69c"
+    },
+    {
+      "path": "R543/ActualCurveInputMass.lean",
+      "sha256": "f0af2c868c8e81d58f77f6bb8cc40f254e792f47baeecf72a6025b3db1e58e7d"
+    },
+    {
+      "path": "R543/ActualCurveModel.lean",
+      "sha256": "78dda9aef6b38a6975528058235539790a315cb18d03f75b8d8e27f7f5470f0f"
+    },
+    {
+      "path": "R543/ActualCurveProduct.lean",
+      "sha256": "adf08333b6bb52cf2a7e8984941b54cadc0cece21a524d5dacc04918473f48a8"
+    },
+    {
+      "path": "R543/ActualCurveTangentMass.lean",
+      "sha256": "0f7ac1bc22909652ed4c0cbe45e45605c7c90de193c9b2ff96c5e9327f563f26"
+    },
+    {
+      "path": "R543/ActualCurveUniformMoment.lean",
+      "sha256": "4ec26775d42b202e0f3d2f09aee9536920ae057314ae274c83593698598de698"
+    },
+    {
+      "path": "R543/ActualEuclideanANC.lean",
+      "sha256": "65a22d5148d7d67eedd480f69ed4b4e60fcc38601662711b8bab0c651496432d"
+    },
+    {
+      "path": "R543/ActualFiniteHalfCover.lean",
+      "sha256": "00df703e5e0ccd4983a40f792a68dc4c3ede9446e9526396fa6ce311c68bdf8d"
+    },
+    {
+      "path": "R543/ActualFiniteType.lean",
+      "sha256": "8787b091ef96f5fea802148067f477a727d3a18c643842a9c9366e245d7174b8"
+    },
+    {
+      "path": "R543/ActualFiniteTypeAudit.lean",
+      "sha256": "fb28f70aaeecfc0f417ac808b8e789c73651170bcc80822f8071b4a7e287bcab"
+    },
+    {
+      "path": "R543/ActualFlatArcSlab.lean",
+      "sha256": "eb7239a6a424325ab04f97a61fc9096e3c0396fc113b9538ac2aad19583fa060"
+    },
+    {
+      "path": "R543/ActualFlatNormal.lean",
+      "sha256": "f17c2e41f0fd7536f32650443b1b3129634c1f67103b3ca6d60ac1150ca9163e"
+    },
+    {
+      "path": "R543/ActualFourierCoupledEnergy.lean",
+      "sha256": "191dd689f9eb1f60c464d22e739a4b58be4f050f427702e3dd199192b44674e5"
+    },
+    {
+      "path": "R543/ActualGaussianFrequency.lean",
+      "sha256": "871c4c83de0a6dbc65e4b5dc7d56fde866e3aa6bd74b7ab2403edc1b8f99d843"
+    },
+    {
+      "path": "R543/ActualGaussianGridRow.lean",
+      "sha256": "a8497046e0f4354a1723aadcfb8e8629300cb448d8d8f9affaf64a2c99fd0a02"
+    },
+    {
+      "path": "R543/ActualGramDet.lean",
+      "sha256": "d69769e84a5e967048916aedbabd6b4bd9fc73fea4341178ffe8eceaa7b4f57f"
+    },
+    {
+      "path": "R543/ActualGridCoupling.lean",
+      "sha256": "6d8bc25f7194ba4e33a395954d98dc5a27a91686a8ebc4d6e024b75d7dafc1ac"
+    },
+    {
+      "path": "R543/ActualGroupedAffine.lean",
+      "sha256": "16753bc59fc27410d149ea77ffc6c538ffead86d2d59ce911a07c206db757e63"
+    },
+    {
+      "path": "R543/ActualGroupedJensen.lean",
+      "sha256": "4d2515129b6ea36f4c4ca71fb2d86b572e7d1ffd9c2f06a6e5cf8a5c9886c01c"
+    },
+    {
+      "path": "R543/ActualGroupedLocal.lean",
+      "sha256": "ca3850c3210c4f18e95b553c65c3427e423694fb97a2c78069aaee42678a8ad9"
+    },
+    {
+      "path": "R543/ActualGroupedMeasure.lean",
+      "sha256": "136638c59407a9462f80e80887e5d10c8299056f46c8ffcf42139d0e789e8b6c"
+    },
+    {
+      "path": "R543/ActualGroupedPrinciple.lean",
+      "sha256": "eeb42272760422e39083f246397f1530122e336da42f0ea5bc481f2c66c834e7"
+    },
+    {
+      "path": "R543/ActualGroupedScales.lean",
+      "sha256": "ade329bc2d1e3020f2353d80098bcbcbb98773a50defabb708552ecf50a314fc"
+    },
+    {
+      "path": "R543/ActualGroupingAudit.lean",
+      "sha256": "384b7e33e01b2b49259e8ba3162847905f15b48919209245793b2755ab9bb71d"
+    },
+    {
+      "path": "R543/ActualHalfArcLaw.lean",
+      "sha256": "ca97b2be4ab228188c56b98212d3f47bc9c95a963d5266e24aec0b8a5c929d3d"
+    },
+    {
+      "path": "R543/ActualHalfArcRegular.lean",
+      "sha256": "be20baac86ad65687947048a549963ced9a05974405678eb96d0b87d867e879b"
+    },
+    {
+      "path": "R543/ActualHalfChartGeometry.lean",
+      "sha256": "0a0a641c0ff8e4e380bc8286ffbca794927e1a7b66b03ba6b52744ffaf79bead"
+    },
+    {
+      "path": "R543/ActualHalfChartMeasure.lean",
+      "sha256": "ce59fd85742d379d8e1c78b80dfb7fd131308393647ae884d732e5ef8500b660"
+    },
+    {
+      "path": "R543/ActualHalfChord.lean",
+      "sha256": "f34d088568e7f1da0f69836d9c30720318fee722d57051ab8b2e62d62c12c8fe"
+    },
+    {
+      "path": "R543/ActualHalfInverse.lean",
+      "sha256": "49d513a42aaf8cb132100c7e1e2e058630922098a13ec5625a12576cf0e16448"
+    },
+    {
+      "path": "R543/ActualImageArcModel.lean",
+      "sha256": "e5e80801bd136a50aadd69b05ea3d445fb361cd7190e997d132d1ac2b3bd5e52"
+    },
+    {
+      "path": "R543/ActualImageAudit.lean",
+      "sha256": "a47cf4042cf05b3fe520e93f92617c1ffbe5daf89263ad6bfe5ba355dc4238bd"
+    },
+    {
+      "path": "R543/ActualImageCurve.lean",
+      "sha256": "7c35e9c965beefc2d43a8bc3838669954329a707eba0b9838bbc2924d58806f1"
+    },
+    {
+      "path": "R543/ActualLocalHalfConstruction.lean",
+      "sha256": "9a1ac13d9177ef8e69b5b0aeb033a8ed02eb20cfc8549bf837758b89ba7d54ec"
+    },
+    {
+      "path": "R543/ActualMassCompression.lean",
+      "sha256": "4bfa482f49e19f90dfdec8fb74cbb04a4054c0f8dde4ee57542392f3bbdea1b2"
+    },
+    {
+      "path": "R543/ActualMotionOrder.lean",
+      "sha256": "08201a7f08acb1752a70df2f9c320e98793b6c6c7e43b0dd1db6a79b5fa86de8"
+    },
+    {
+      "path": "R543/ActualNormalCover.lean",
+      "sha256": "b8642c8af8a860c82cc162af5e8f1aae26be1e4c600b8bbf6b5c660236a4a5ad"
+    },
+    {
+      "path": "R543/ActualNormalizedBox.lean",
+      "sha256": "f898e11fd58a63dc968240f5c7e2e2dec5226eab4f0307eeb505eed1a4d0c528"
+    },
+    {
+      "path": "R543/ActualOneDimensional.lean",
+      "sha256": "77ce1fdc0c840bdf13806e9f8f0e8f04b68acede9b5b35a90ec8656e3f7ef029"
+    },
+    {
+      "path": "R543/ActualParameterAudit.lean",
+      "sha256": "976aa4c8243243d6d2bd259228ab51a78ff9c15c05f755abf30779b831e7dba3"
+    },
+    {
+      "path": "R543/ActualParameterCurve.lean",
+      "sha256": "a400ddc7b482d75bf5bf488e5b898996a9c91fdca83d5e6cfc60bc37a120baad"
+    },
+    {
+      "path": "R543/ActualPerturbedProduct.lean",
+      "sha256": "0a6c7909f58fe1a59b41433db1e501cc0a2447d0218920a9d7c533933a5c4d33"
+    },
+    {
+      "path": "R543/ActualPerturbedSlice.lean",
+      "sha256": "fb51c5ccd607802f40ca19529d8121025c7484e861558dfaae30f6cedb4fef75"
+    },
+    {
+      "path": "R543/ActualPositiveFrequency.lean",
+      "sha256": "ccf341ca920c6f805c90eaa66460842e533863f907df143cf491f7b9e6b18ed6"
+    },
+    {
+      "path": "R543/ActualSeparatedSublevel.lean",
+      "sha256": "acc6d6c3a37415baefd0fb081e5044bdd9f0d95a0af3c35edf92361e15a7338e"
+    },
+    {
+      "path": "R543/ActualSlabDilation.lean",
+      "sha256": "6ba404213b144fd1246501b35e3865af47175370ca0d76092b901fcae7fdb2fb"
+    },
+    {
+      "path": "R543/ActualSlabPowerSupport.lean",
+      "sha256": "aacd2a6bbe349b4bace7d2799e8f7d1d70fb8fd077b0d04d1c79f0d1cada7c3b"
+    },
+    {
+      "path": "R543/ActualSmoothHalfMotion.lean",
+      "sha256": "d0b172a1d3d14d114488c840804af7fe19a46a00c2d25565e744f798e23b7cee"
+    },
+    {
+      "path": "R543/ActualStationaryFactor.lean",
+      "sha256": "23fdde0aa469333b68fe219a1babc5e71cb81f0d2ad89249a02900137b6bfc8f"
+    },
+    {
+      "path": "R543/ActualThinSlabBound.lean",
+      "sha256": "4165eae67e9197e278f8b1d1c8e06f4f6fdf24ce8fb6a9ee600e78d06a7ddbe4"
+    },
+    {
+      "path": "R543/ActualTransverseMeasure.lean",
+      "sha256": "da1ed4f51da97b405c95b51b595b083e4c13f69ffbb300095cf74971b8b8bc9a"
+    },
+    {
+      "path": "R543/ActualUniformPerfect.lean",
+      "sha256": "741a2282cd16488d58282d7c05aa41e3fee52b43fd32a70f5ecca7eb3944e648"
+    },
+    {
+      "path": "R543/ActualUniformSegment.lean",
+      "sha256": "5935c07edb1f87a15351030332a12f97bb01bee4b77431e73486e6f597b6a5bc"
+    },
+    {
+      "path": "R543/FourierEnergy.lean",
+      "sha256": "1f2ea4a18fe64627ab3707f8d9e6ce4a26eee7f349cc679a7fd256e608907a12"
+    },
+    {
+      "path": "R543/SlabEnergy.lean",
+      "sha256": "b15f5b1fc68a2ee012f07085b850edf49a8bfec04ef50b3aae63ae93786121f5"
+    }
+  ]
+}

@@ -75,6 +75,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Explicit factors for multilinear Kakeya with a first-power determinant weight](https://hexagonmath.org/2612.08465v1) | [Paper directory](explicit-factors-for-multilinear-kakeya-with-a-first-power-determinant-weight/) · [Comparison targets](explicit-factors-for-multilinear-kakeya-with-a-first-power-determinant-weight/comparator.json) | Pending |
 
+| [When projection flattening lifts to paraboloids](https://hexagonmath.org/2612.08518v1) | [Paper directory](when-projection-flattening-lifts-to-paraboloids/) · [Comparison targets](when-projection-flattening-lifts-to-paraboloids/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
