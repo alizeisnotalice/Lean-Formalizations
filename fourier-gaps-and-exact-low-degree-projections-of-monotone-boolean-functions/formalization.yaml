@@ -1,0 +1,37 @@
+version: v0.4
+project:
+  name: Fourier gaps and exact low-degree projections of monotone Boolean functions
+  description: Sharp cubic-root Fourier gap scale and limsup bound, arbitrary nonsymmetric exact low-degree moment realization and its exponential count, the matching influence-count range, and uniform deterministic integer reserve correction.
+  authors:
+    - Zhihao Zheng
+  responsible_maintainers:
+    - Zhihao Zheng
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.CO
+    - math.CA
+  msc2020:
+    - 06E30
+    - 68Q87
+    - 60C05
+sources:
+  - title: Fourier gaps and exact low-degree projections of monotone Boolean functions
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08577v1
+    type: paper
+    location: https://hexagonmath.org/2612.08577v1
+    relationship: formalizes
+status:
+  scope: All five numbered theorem and lemma environments of the original v1 manuscript are comparison targets. The integer-switch lemma is proved for arbitrary admissible degree, not by finite testing. The accompanying exact finite checks for degrees zero through five are preserved separately. Two independent local clean source replays succeeded on the pinned toolchain. The first built all 100 Lean modules and audited 923 unique declarations (5 comparison targets and 918 auxiliary guards) using only standard axioms. The original supplementary finite certificates were replayed twice. Official sandboxed Comparator 0.2.0 accepted all six stages, both statement comparers and all four kernels. No remote registry entry or human peer review is claimed.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted mathematical formalization, independent statements and verification.
+review:
+  status: not-reviewed
+  notes: No external human or registry review is claimed.

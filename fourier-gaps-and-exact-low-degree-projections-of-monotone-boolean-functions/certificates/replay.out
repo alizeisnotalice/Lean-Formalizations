@@ -1,0 +1,6 @@
+k=0  points=1  monomials=1  unique unit change OK
+k=1  points=4  monomials=6  unique unit change OK
+k=2  points=16  monomials=56  unique unit change OK
+k=3  points=64  monomials=576  unique unit change OK
+k=4  points=256  monomials=6196  unique unit change OK
+k=5  points=1024  monomials=68406  unique unit change OK

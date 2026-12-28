@@ -1,0 +1,45 @@
+{
+  "status": "accepted",
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlib": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+  "source_module_count": 100,
+  "comparison_targets": [
+    "PalomarR572.theorem_gap",
+    "PalomarR572.theorem_realize",
+    "PalomarR572.theorem_counts",
+    "PalomarR572.lemma_squares",
+    "PalomarR572.lemma_integer"
+  ],
+  "unique_axiom_checks": 923,
+  "auxiliary_checked": 918,
+  "guard_occurrences": 1522,
+  "commands_passed": 58,
+  "certificate_replays": 2,
+  "comparator_version": "0.2.0",
+  "sandboxed": true,
+  "comparator_steps": {
+    "resolve_dependencies": "success",
+    "build_challenge": "success",
+    "export_challenge": "success",
+    "build_solution": "success",
+    "export_solution": "success",
+    "check_axioms": "success"
+  },
+  "statement_comparers": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "independent_kernels": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "completed_utc": "2026-12-28T17:57:05.899041+00:00",
+  "source_commit_before_documentation_update": "ea18b374cf74c8fab84753cd123865e942b22b79",
+  "raw_comparator_sha256": "360a8bac9f01603e8fc32f0f22f0064455d8b1c8312f8f94f6617fae398b5552",
+  "raw_summary_sha256": "a557ff72bad755e42c99ea97c350d00f6053c2c700cbbf89bc895d7c78af19e6",
+  "raw_axioms_sha256": "5f05c793ff7990ed637ce851b4d3bc9a1a38b6ed5aa8b536b793eb32b9ef1c9b",
+  "registry_status": "not submitted or registered by this verification",
+  "scope_note": "All five numbered theorem and lemma environments in the original v1 manuscript."
+}

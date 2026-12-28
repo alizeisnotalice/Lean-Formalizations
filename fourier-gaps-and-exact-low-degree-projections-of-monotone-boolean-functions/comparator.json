@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR572.theorem_gap",
+    "PalomarR572.theorem_realize",
+    "PalomarR572.theorem_counts",
+    "PalomarR572.lemma_squares",
+    "PalomarR572.lemma_integer"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

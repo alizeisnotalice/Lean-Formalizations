@@ -1,0 +1,7619 @@
+{
+  "schema": 1,
+  "source_id": "https://hexagonmath.org/2612.08577v1",
+  "source_tex_sha256": "e8c92016ba337b4064fc2c721760cea15d9880a0c750fac15586bda0cd3388e6",
+  "query_occurrences": 1522,
+  "unique_queries": 923,
+  "rows": [
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 7,
+      "name": "R572.mask_compl_split"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 8,
+      "name": "R572.mask_mean_mul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 9,
+      "name": "R572.bandProbability_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 10,
+      "name": "R572.mask_square_le"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 11,
+      "name": "R572.band_square_lower"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 12,
+      "name": "R572.project_add"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 13,
+      "name": "R572.project_smul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 14,
+      "name": "R572.gram_pairing"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 15,
+      "name": "R572.bandGram_injective"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 16,
+      "name": "R572.bandGram_solve"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 17,
+      "name": "R572.bandGram_norm"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 18,
+      "name": "R572.exists_perm_map_finset"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 19,
+      "name": "R572.weight_relabel"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 20,
+      "name": "R572.weight_orbit"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 21,
+      "name": "R572.invariantPerm_weight"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 22,
+      "name": "R572.invariant_coeff_same_card"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 23,
+      "name": "R572.project_relabel"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 24,
+      "name": "R572.degree_relabel"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 25,
+      "name": "R572.gram_solution_invariant"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 26,
+      "name": "R572.coeffMajorant_one"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 27,
+      "name": "R572.coeffMajorant_self"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 28,
+      "name": "R572.coeffMajorant_mul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 29,
+      "name": "R572.coeffMajorant_pow"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 30,
+      "name": "R572.coeffMajorant_one_sub_Xpow"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 31,
+      "name": "R572.coeffMajorant_one_add_Xpow"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 32,
+      "name": "R572.coeffMajorant_eval"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 33,
+      "name": "R572.rawLayerPolynomial_majorant"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 34,
+      "name": "R572.polynomial_majorant_exp"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 35,
+      "name": "R572.rawLayerPolynomial_eval_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 36,
+      "name": "R572.rawLayerPolynomial_product"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 37,
+      "name": "R572.rawLayerPolynomial_expansion"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 38,
+      "name": "R572.rawLayerPolynomial_coeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 39,
+      "name": "R572.symLevel_rawCoeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 40,
+      "name": "R572.rawLayerPolynomial_step"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 41,
+      "name": "R572.rawLayerPolynomial_step_coeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 42,
+      "name": "R572.choose_ge_power_half"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 43,
+      "name": "R572.normalizer_times_radius_ge_one"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 44,
+      "name": "R572.symmetricCoeff_extract"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 45,
+      "name": "R572.symmetricCoeff_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 46,
+      "name": "R572.symmetric_expansion"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 47,
+      "name": "R572.symLevel_zero"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 48,
+      "name": "R572.symLevel_pointwise"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 49,
+      "name": "R572.symLevel_step_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 50,
+      "name": "R572.symmetric_pointwise_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 51,
+      "name": "R572.symmetric_step_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 52,
+      "name": "R572.centralWidth_pos"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 53,
+      "name": "R572.centralT_pos"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 54,
+      "name": "R572.affine_eq_centered"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 55,
+      "name": "R572.affine_degree"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 56,
+      "name": "R572.clipped_eq_affine"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 57,
+      "name": "R572.centralBand_tail"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 58,
+      "name": "R572.centralBand_sqrt_tail"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 59,
+      "name": "R572.centralBand_small"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 60,
+      "name": "R572.centralAffine_range"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 61,
+      "name": "R572.clipped_range"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 62,
+      "name": "R572.fourth_add_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 63,
+      "name": "R572.clippedError_fourth_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 64,
+      "name": "R572.clippedError_norm"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 65,
+      "name": "R572.centralT_scale"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 66,
+      "name": "R572.centralBand_exp_bound"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 67,
+      "name": "R572.centralBand_radius_scale"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 68,
+      "name": "R572.central_exponential_threshold"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 69,
+      "name": "R572.centralBand_correction_bounds"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 70,
+      "name": "R572.actual_legal_central_band"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 71,
+      "name": "R572.sigma_sq"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 72,
+      "name": "R572.sigma_abs"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 73,
+      "name": "R572.walsh_eq_R274"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 74,
+      "name": "R572.walsh_abs"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 75,
+      "name": "R572.walsh_sq"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 76,
+      "name": "R572.walsh_empty"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 77,
+      "name": "R572.walsh_singleton"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 78,
+      "name": "R572.walsh_mul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 79,
+      "name": "R572.mean_const"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 80,
+      "name": "R572.mean_zero"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 81,
+      "name": "R572.mean_add"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 82,
+      "name": "R572.mean_sub"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 83,
+      "name": "R572.mean_smul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 84,
+      "name": "R572.mean_sum"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 85,
+      "name": "R572.mean_mono"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 86,
+      "name": "R572.mean_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 87,
+      "name": "R572.mean_sq_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 88,
+      "name": "R572.mean_sq_eq_zero"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 89,
+      "name": "R572.walsh_ortho"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 90,
+      "name": "R572.walsh_mean"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 91,
+      "name": "R572.coeff_linearity_add"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 92,
+      "name": "R572.coeff_linearity_smul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 93,
+      "name": "R572.coeff_linearity_sum"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 94,
+      "name": "R572.coeff_walsh"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 95,
+      "name": "R572.coeff_synthesis"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 96,
+      "name": "R572.walsh_dual_ortho"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 97,
+      "name": "R572.fourier_inversion"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 98,
+      "name": "R572.mean_mul_parseval"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 99,
+      "name": "R572.parseval"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 100,
+      "name": "R572.coeff_project"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 101,
+      "name": "R572.project_idem"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 102,
+      "name": "R572.degreeLE_iff_coeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 103,
+      "name": "R572.degreeLE_synthesis"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 104,
+      "name": "R572.project_pairing"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 105,
+      "name": "R572.project_contraction_sq"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 106,
+      "name": "R572.complementCube_involution"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 107,
+      "name": "R572.degreeLE_iff_R274"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 108,
+      "name": "R572.degree_const"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 109,
+      "name": "R572.degree_add"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 110,
+      "name": "R572.degree_smul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 111,
+      "name": "R572.degree_mono"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 112,
+      "name": "R572.degree_mul"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 113,
+      "name": "R572.degree_sum"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 114,
+      "name": "R572.degree_walsh"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 115,
+      "name": "R572.degree_sigma"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 116,
+      "name": "R572.degree_bit"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 117,
+      "name": "R572.degree_monomial"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 118,
+      "name": "R572.degree_project"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 119,
+      "name": "R572.degree_square"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 120,
+      "name": "R572.monomial_bool"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 121,
+      "name": "R572.project_moment"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 122,
+      "name": "R572.boolean_integer_moments"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 123,
+      "name": "R572.boolean_project_integer_moments"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 124,
+      "name": "R572.mem_liftSet_succ"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 125,
+      "name": "R572.zero_not_mem_liftSet"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 126,
+      "name": "R572.mem_addHead_succ"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 127,
+      "name": "R572.zero_mem_addHead"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 128,
+      "name": "R572.addHead_card"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 129,
+      "name": "R572.cubeMean_cons"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 130,
+      "name": "R572.walsh_lift_cons"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 131,
+      "name": "R572.walsh_addHead_true"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 132,
+      "name": "R572.headEven_coeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 133,
+      "name": "R572.headOdd_coeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 134,
+      "name": "R572.headEvenOdd_reconstruct"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 135,
+      "name": "R572.sum_setSplit"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 136,
+      "name": "R572.cube_mean_cauchy_schwarz"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 137,
+      "name": "R572.cubeL4Square_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 138,
+      "name": "R572.cubeL4Square_sq"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 139,
+      "name": "R572.hypercontractive_head"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 140,
+      "name": "R572.weightedFourierEnergy_split"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 141,
+      "name": "R572.hypercontractive_weighted"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 142,
+      "name": "R572.actual_bonami_beckner_fourth"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 143,
+      "name": "R572.sigma_complement"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 144,
+      "name": "R572.linearWalsh_complement"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 145,
+      "name": "R572.mean_complement"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 146,
+      "name": "R572.degree_complement"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 147,
+      "name": "R572.squareTest_oneSided"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 148,
+      "name": "R572.squareTest_abs"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 149,
+      "name": "R572.layer_mem"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 150,
+      "name": "R572.layer_eq_powersetCard"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 151,
+      "name": "R572.layer_card"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 152,
+      "name": "R572.layer_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 153,
+      "name": "R572.layerEnergy_pos"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 154,
+      "name": "R572.aProd_pos"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 155,
+      "name": "R572.layerSynthesis_coeff"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 156,
+      "name": "R572.layerSynthesis_degree"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 157,
+      "name": "R572.layerSynthesis_inner"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 158,
+      "name": "R572.layerSynthesis_sq"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 159,
+      "name": "R572.coeff_mul_sigma"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 160,
+      "name": "R572.symmDiff_singleton_eq"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 161,
+      "name": "R572.symmDiff_singleton_card"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 162,
+      "name": "R572.layer_shift_inner"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 163,
+      "name": "R572.layer_shift_same_zero"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 164,
+      "name": "R572.layer_shift_adjacent"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 165,
+      "name": "R572.aProd_erase"
+    },
+    {
+      "source": "R572/AuditRelease01.lean",
+      "line": 166,
+      "name": "R572.weighted_adjacent_inner"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 7,
+      "name": "R572.layerEnergy_recursion"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 8,
+      "name": "R572.layer_weighted_test"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 9,
+      "name": "R572.tail_deleting"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 10,
+      "name": "R572.squareTail"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 11,
+      "name": "R572.layer_containing_card"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 12,
+      "name": "R572.symLevel_coeff"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 13,
+      "name": "R572.symLevel_degree"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 14,
+      "name": "R572.symLevel_inner"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 15,
+      "name": "R572.symLevel_shift_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 16,
+      "name": "R572.symLevel_raw_adjacent"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 17,
+      "name": "R572.choose_adjacent_sqrt"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 18,
+      "name": "R572.symLevel_adjacent"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 19,
+      "name": "R572.symBand_degree"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 20,
+      "name": "R572.symBand_sq"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 21,
+      "name": "R572.symBand_succ"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 22,
+      "name": "R572.symBand_shift_lower"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 23,
+      "name": "R572.squareTotal"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 24,
+      "name": "R572.actual_lemma_squares"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 25,
+      "name": "R572.mem_comparableRegion"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 26,
+      "name": "R572.reserveOverwrite_outside"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 27,
+      "name": "R572.reserveOverwrite_range"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 28,
+      "name": "R572.reserveOverwrite_preset"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 29,
+      "name": "R572.reserveOverwrite_lower"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 30,
+      "name": "R572.reserveOverwrite_upper"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 31,
+      "name": "R572.reserveOverwrite_monotone"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 32,
+      "name": "R572.reserveFree_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 33,
+      "name": "R572.reserveOverwrite_fillable"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 34,
+      "name": "R572.reserveOverwrite_boolean_outside"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 35,
+      "name": "R572.regionFraction_eq_probability"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 36,
+      "name": "R572.reserveOverwrite_L2"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 37,
+      "name": "R572.product_single_expectation"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 38,
+      "name": "R572.product_pair_expectation"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 39,
+      "name": "R572.centered_coin_mean"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 40,
+      "name": "R572.centered_coin_sq"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 41,
+      "name": "R572.coinProbability_range"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 42,
+      "name": "R572.coinWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 43,
+      "name": "R572.coinIncrement_pair"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 44,
+      "name": "R572.coinIncrement_sq"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 45,
+      "name": "R572.independent_coin_coeff_variance"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 46,
+      "name": "R572.independent_coin_projection_variance"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 47,
+      "name": "R572.choose_coin_small_projection"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 48,
+      "name": "R572.lowIndex_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 49,
+      "name": "R572.uniform_degree_log_sublinear"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 50,
+      "name": "R572.uniform_lowIndex_exp"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 51,
+      "name": "R572.uniform_exponential_radius"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 52,
+      "name": "R572.cubeL2_triangle"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 53,
+      "name": "R572.cubeL2_neg"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 54,
+      "name": "R572.projection_L2_contraction"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 55,
+      "name": "R572.square_pair_error"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 56,
+      "name": "R572.freeEnergy_eq"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 57,
+      "name": "R572.freeEnergy_const"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 58,
+      "name": "R572.freeEnergy_remove"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 59,
+      "name": "R572.split_indicator_increment"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 60,
+      "name": "R572.split_complement_increment"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 61,
+      "name": "R572.project_neg"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 62,
+      "name": "R572.split_free_energy"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 63,
+      "name": "R572.coinWeight_outside_false"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 64,
+      "name": "R572.coinWeight_max_atom"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 65,
+      "name": "R572.coinGood_mass"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 66,
+      "name": "R572.coinGood_card"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 67,
+      "name": "R572.coinGood_exponential_card"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 68,
+      "name": "R572.freeL1_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 69,
+      "name": "R572.freeEnergy_interpolation"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 70,
+      "name": "R572.freeL1_quantitative"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 71,
+      "name": "R572.freeBox_mem"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 72,
+      "name": "R572.freeBox_compact"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 73,
+      "name": "R572.freeBox_convex"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 74,
+      "name": "R572.projectMap_continuous"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 75,
+      "name": "R572.project_low_sum"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 76,
+      "name": "R572.functionalPolynomial_degree"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 77,
+      "name": "R572.functionalPolynomial_pair"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 78,
+      "name": "R572.supportVector_mem"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 79,
+      "name": "R572.supportVector_pair"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 80,
+      "name": "R572.convex_projection_ball"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 81,
+      "name": "R572.fractionalBall_pos"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 82,
+      "name": "R572.fractionalError_pos"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 83,
+      "name": "R572.fractionalError_small"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 84,
+      "name": "R572.fractionalError_ball"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 85,
+      "name": "R572.fractionalCountConstant_pos"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 86,
+      "name": "R572.fractionalBall_identity"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 87,
+      "name": "R572.lowIndex_mono"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 88,
+      "name": "R572.uniform_fractional_parameters"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 89,
+      "name": "R572.cubeL2_sub_comm"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 90,
+      "name": "R572.degree_sub"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 91,
+      "name": "R572.freeEnergy_card_lower"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 92,
+      "name": "R572.fractional_completion_one"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 93,
+      "name": "R572.fractional_radius_small"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 94,
+      "name": "R572.actual_fractional_many"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 95,
+      "name": "R572.monomial_walsh_expansion"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 96,
+      "name": "R572.affine_moment_exact"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 97,
+      "name": "R572.affine_grid_integer"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 98,
+      "name": "R572.coeff_const"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 99,
+      "name": "R572.coeff_linearWalsh"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 100,
+      "name": "R572.coeff_affineWalsh"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 101,
+      "name": "R572.coeff_affineWalsh_empty"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 102,
+      "name": "R572.coeff_affineWalsh_singleton"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 103,
+      "name": "R572.coeff_affineWalsh_high"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 104,
+      "name": "R572.degree_affineWalsh"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 105,
+      "name": "R572.coeff_unique"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 106,
+      "name": "R572.projection_affine_of_coeffs"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 107,
+      "name": "R572.gap_projection"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 108,
+      "name": "R572.coeff_headPositive"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 109,
+      "name": "R572.liftSet_empty"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 110,
+      "name": "R572.liftSet_singleton"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 111,
+      "name": "R572.addHead_empty"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 112,
+      "name": "R572.liftSet_card"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 113,
+      "name": "R572.affine_headPositive"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 114,
+      "name": "R572.mean_headPositive"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 115,
+      "name": "R572.prod_one_add_sigma"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 116,
+      "name": "R572.bounded_conditional_sum"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 117,
+      "name": "R572.two_pow_ge_four_mul"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 118,
+      "name": "R572.grid_parameters_for_gap"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 119,
+      "name": "R572.actual_balanced_gap_lower"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 120,
+      "name": "R572.walsh_complement"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 121,
+      "name": "R572.coeff_complement"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 122,
+      "name": "R572.dualBool"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 123,
+      "name": "R572.signReal_dual"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 124,
+      "name": "R572.dualBool_monotone"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 125,
+      "name": "R572.coeff_dual"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 126,
+      "name": "R572.influence_dual"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 127,
+      "name": "R572.gap_dual"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 128,
+      "name": "R572.dependsAll_dual"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 129,
+      "name": "R572.mean_dual"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 130,
+      "name": "R572.exists_sorted_nonnegative_bias"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 131,
+      "name": "R572.centralT_scale"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 132,
+      "name": "R572.centralBand_exp_bound"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 133,
+      "name": "R572.centralBand_radius_scale"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 134,
+      "name": "R572.central_exponential_threshold"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 135,
+      "name": "R572.centralBand_correction_bounds"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 136,
+      "name": "R572.LegalBand"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 137,
+      "name": "R572.actual_legal_central_band"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 138,
+      "name": "R572.centralWidth"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 139,
+      "name": "R572.centralBand"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 140,
+      "name": "R572.centralT"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 141,
+      "name": "R572.clippedAffine"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 142,
+      "name": "R572.clippedError"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 143,
+      "name": "R572.centralWidth_pos"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 144,
+      "name": "R572.centralT_pos"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 145,
+      "name": "R572.affine_eq_centered"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 146,
+      "name": "R572.affine_degree"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 147,
+      "name": "R572.clipped_eq_affine"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 148,
+      "name": "R572.centralBand_tail"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 149,
+      "name": "R572.centralBand_sqrt_tail"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 150,
+      "name": "R572.centralBand_small"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 151,
+      "name": "R572.centralAffine_range"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 152,
+      "name": "R572.clipped_range"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 153,
+      "name": "R572.fourth_add_bound"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 154,
+      "name": "R572.clippedError_fourth_bound"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 155,
+      "name": "R572.clippedError_norm"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 156,
+      "name": "R572.coinWeight_outside_false"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 157,
+      "name": "R572.coinWeight_max_atom"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 158,
+      "name": "R572.coinGood"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 159,
+      "name": "R572.coinGood_mass"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 160,
+      "name": "R572.coinGood_card"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 161,
+      "name": "R572.coinGood_exponential_card"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 162,
+      "name": "R572.cubeBelow"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 163,
+      "name": "R572.cubeAbove"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 164,
+      "name": "R572.cubeComparable"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 165,
+      "name": "R572.cubeFromFinset"
+    },
+    {
+      "source": "R572/AuditRelease02.lean",
+      "line": 166,
+      "name": "R572.positiveSet_cubeFromFinset"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 7,
+      "name": "R572.positiveSet_subset_iff"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 8,
+      "name": "R572.cubeBelow_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 9,
+      "name": "R572.complementCube_order"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 10,
+      "name": "R572.complementCube_weight"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 11,
+      "name": "R572.cubeAbove_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 12,
+      "name": "R572.comparableRegion_biUnion"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 13,
+      "name": "R572.comparableRegion_lower"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 14,
+      "name": "R572.reserve_comparable_upper"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 15,
+      "name": "R572.freeBox"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 16,
+      "name": "R572.freeBox_mem"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 17,
+      "name": "R572.freeBox_compact"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 18,
+      "name": "R572.freeBox_convex"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 19,
+      "name": "R572.projectMap"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 20,
+      "name": "R572.projectMap_continuous"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 21,
+      "name": "R572.project_low_sum"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 22,
+      "name": "R572.functionalPolynomial"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 23,
+      "name": "R572.functionalPolynomial_degree"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 24,
+      "name": "R572.functionalPolynomial_pair"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 25,
+      "name": "R572.supportVector"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 26,
+      "name": "R572.supportVector_mem"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 27,
+      "name": "R572.supportVector_pair"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 28,
+      "name": "R572.convex_projection_ball"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 29,
+      "name": "R572.mean_signReal_balanced"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 30,
+      "name": "R572.totalInfluence_equal"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 31,
+      "name": "R572.balanced_equal_first_mass"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 32,
+      "name": "R572.balanced_equal_influence_sq"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 33,
+      "name": "R572.balanced_equal_influence_upper"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 34,
+      "name": "R572.balanced_equal_influence_degree_lower"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 35,
+      "name": "R572.balanced_low_high"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 36,
+      "name": "R572.influence_low_mass_equal"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 37,
+      "name": "R572.eventually_log_rpow_eighth"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 38,
+      "name": "R572.three_power_log_floor"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 39,
+      "name": "R572.low_mass_eventual_small"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 40,
+      "name": "R572.balanced_equal_influence_log_lower"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 41,
+      "name": "R572.actual_counts_necessary"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 42,
+      "name": "R572.covariance_swap"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 43,
+      "name": "R572.covariance_add_left"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 44,
+      "name": "R572.covariance_sub_left"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 45,
+      "name": "R572.covariance_smul_left"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 46,
+      "name": "R572.covariance_const_left"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 47,
+      "name": "R572.covariance_add_right"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 48,
+      "name": "R572.covariance_sub_right"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 49,
+      "name": "R572.covariance_smul_right"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 50,
+      "name": "R572.covariance_const_right"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 51,
+      "name": "R572.covariance_bounded"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 52,
+      "name": "R572.liftSet"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 53,
+      "name": "R572.addHead"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 54,
+      "name": "R572.dropHead"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 55,
+      "name": "R572.mem_liftSet_succ"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 56,
+      "name": "R572.zero_not_mem_liftSet"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 57,
+      "name": "R572.mem_addHead_succ"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 58,
+      "name": "R572.zero_mem_addHead"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 59,
+      "name": "R572.addHead_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 60,
+      "name": "R572.setSplitEquiv"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 61,
+      "name": "R572.cubeMean_cons"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 62,
+      "name": "R572.walsh_lift_cons"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 63,
+      "name": "R572.walsh_addHead_true"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 64,
+      "name": "R572.headEven"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 65,
+      "name": "R572.headOdd"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 66,
+      "name": "R572.headEven_coeff"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 67,
+      "name": "R572.headOdd_coeff"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 68,
+      "name": "R572.headEvenOdd_reconstruct"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 69,
+      "name": "R572.sum_setSplit"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 70,
+      "name": "R572.complementCube_involution"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 71,
+      "name": "R572.degreeLE_iff_R274"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 72,
+      "name": "R572.degree_const"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 73,
+      "name": "R572.degree_add"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 74,
+      "name": "R572.degree_smul"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 75,
+      "name": "R572.degree_mono"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 76,
+      "name": "R572.degree_mul"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 77,
+      "name": "R572.degree_sum"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 78,
+      "name": "R572.degree_walsh"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 79,
+      "name": "R572.degree_sigma"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 80,
+      "name": "R572.degree_bit"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 81,
+      "name": "R572.degree_monomial"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 82,
+      "name": "R572.degree_project"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 83,
+      "name": "R572.degree_square"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 84,
+      "name": "R572.monomial_bool"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 85,
+      "name": "R572.project_moment"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 86,
+      "name": "R572.boolean_integer_moments"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 87,
+      "name": "R572.boolean_project_integer_moments"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 88,
+      "name": "R572.sampleCost"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 89,
+      "name": "R572.shortCodeFunctions"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 90,
+      "name": "R572.recordFiber"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 91,
+      "name": "R572.recordFiber_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 92,
+      "name": "R572.shortCodeFunctions_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 93,
+      "name": "R572.two_pow_ge_nat"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 94,
+      "name": "R572.actual_entropy_upper"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 95,
+      "name": "R572.equalGapFunctions"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 96,
+      "name": "R572.equalGapFunctions_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 97,
+      "name": "R572.actual_equalGap_entropy_upper"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 98,
+      "name": "R572.actual_theorem_counts"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 99,
+      "name": "R572.disagreementCoords"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 100,
+      "name": "R572.inferenceDirection"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 101,
+      "name": "R572.inferenceNeighbors"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 102,
+      "name": "R572.certifies"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 103,
+      "name": "R572.undecided"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 104,
+      "name": "R572.flipCoord_coord"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 105,
+      "name": "R572.flipCoord_other"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 106,
+      "name": "R572.flipCoord_index_inj"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 107,
+      "name": "R572.flipCoord_lowers"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 108,
+      "name": "R572.flipCoord_raises"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 109,
+      "name": "R572.inferenceNeighbors_certify"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 110,
+      "name": "R572.inferenceNeighbors_count"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 111,
+      "name": "R572.disagreement_mean"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 112,
+      "name": "R572.undecided_no_inference"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 113,
+      "name": "R572.certificate_same_value"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 114,
+      "name": "R572.undecided_record_eq"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 115,
+      "name": "R572.sampleVertices"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 116,
+      "name": "R572.sampleLaw"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 117,
+      "name": "R572.sampleLaw_probability"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 118,
+      "name": "R572.sample_card_sum"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 119,
+      "name": "R572.sampleVertices_expected_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 120,
+      "name": "R572.undecided_probability_le_one"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 121,
+      "name": "R572.undecided_probability_avoidance"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 122,
+      "name": "R572.undecided_probability_bound"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 123,
+      "name": "R572.undecided_expected_card"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 124,
+      "name": "R572.shortCode_good_probability"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 125,
+      "name": "R572.exists_shortCode_many"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 126,
+      "name": "R572.sampleCost_expected"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 127,
+      "name": "R572.entropy_by_expected_cost"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 128,
+      "name": "R572.affine_walsh"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 129,
+      "name": "R572.signReal_coeff"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 130,
+      "name": "R572.equal_affine_projection_iff"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 131,
+      "name": "R572.equalGapCount_eq_realization"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 132,
+      "name": "R572.actual_realization_affine_card_lower"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 133,
+      "name": "R572.finiteExpectation"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 134,
+      "name": "R572.probabilityWeight"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 135,
+      "name": "R572.finiteExpectation_add"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 136,
+      "name": "R572.finiteExpectation_sub"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 137,
+      "name": "R572.finiteExpectation_smul"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 138,
+      "name": "R572.finiteExpectation_finset_sum"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 139,
+      "name": "R572.finiteExpectation_const"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 140,
+      "name": "R572.finiteExpectation_mono"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 141,
+      "name": "R572.finiteExpectation_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 142,
+      "name": "R572.finiteExpectation_exists_le"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 143,
+      "name": "R572.productWeight"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 144,
+      "name": "R572.productWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 145,
+      "name": "R572.productExpectation_factor"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 146,
+      "name": "R572.bitWeight"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 147,
+      "name": "R572.bitWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 148,
+      "name": "R572.avoidance"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 149,
+      "name": "R572.avoidance_product"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 150,
+      "name": "R572.avoidance_expectation"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 151,
+      "name": "R572.avoidance_union"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 152,
+      "name": "R572.exp_avoidance"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 153,
+      "name": "R572.covariance"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 154,
+      "name": "R572.exp_avoidance_cov_bound"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 155,
+      "name": "R572.walsh_dual_ortho"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 156,
+      "name": "R572.fourier_inversion"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 157,
+      "name": "R572.mean_mul_parseval"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 158,
+      "name": "R572.parseval"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 159,
+      "name": "R572.coeff_project"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 160,
+      "name": "R572.project_idem"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 161,
+      "name": "R572.degreeLE_iff_coeff"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 162,
+      "name": "R572.degreeLE_synthesis"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 163,
+      "name": "R572.project_pairing"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 164,
+      "name": "R572.project_contraction_sq"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 165,
+      "name": "R572.cubeL2_sub_comm"
+    },
+    {
+      "source": "R572/AuditRelease03.lean",
+      "line": 166,
+      "name": "R572.degree_sub"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 7,
+      "name": "R572.freeEnergy_card_lower"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 8,
+      "name": "R572.FractionalCompletion"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 9,
+      "name": "R572.fractional_completion_one"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 10,
+      "name": "R572.fractionalSet"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 11,
+      "name": "R572.fractionalMomentMap"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 12,
+      "name": "R572.fractionalMomentMap_not_injective"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 13,
+      "name": "R572.extendFractional"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 14,
+      "name": "R572.extendFractional_in"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 15,
+      "name": "R572.extendFractional_out"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 16,
+      "name": "R572.extendFractional_moment"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 17,
+      "name": "R572.fractional_null_vector"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 18,
+      "name": "R572.moment_add_smul"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 19,
+      "name": "R572.fractional_radius_small"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 20,
+      "name": "R572.actual_fractional_many"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 21,
+      "name": "R572.fractionalBall"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 22,
+      "name": "R572.fractionalError"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 23,
+      "name": "R572.fractionalCountConstant"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 24,
+      "name": "R572.fractionalBall_pos"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 25,
+      "name": "R572.fractionalError_pos"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 26,
+      "name": "R572.fractionalError_small"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 27,
+      "name": "R572.fractionalError_ball"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 28,
+      "name": "R572.fractionalCountConstant_pos"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 29,
+      "name": "R572.fractionalBall_identity"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 30,
+      "name": "R572.lowIndex_mono"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 31,
+      "name": "R572.uniform_fractional_parameters"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 32,
+      "name": "R572.perturbLimit"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 33,
+      "name": "R572.perturbLimit_pos"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 34,
+      "name": "R572.perturbLimit_interval"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 35,
+      "name": "R572.perturbLimit_end"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 36,
+      "name": "R572.fractional_perturbation"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 37,
+      "name": "R572.fractional_reduce"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 38,
+      "name": "R572.thresholdRound"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 39,
+      "name": "R572.thresholdRound_exact"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 40,
+      "name": "R572.fractional_outside_boolean"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 41,
+      "name": "R572.monomial_range"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 42,
+      "name": "R572.fractional_round_moment_error"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 43,
+      "name": "R572.fractional_round_small_error"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 44,
+      "name": "R572.fractional_round_reserve_error"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 45,
+      "name": "R572.freeL1"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 46,
+      "name": "R572.freeL1_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 47,
+      "name": "R572.freeEnergy_interpolation"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 48,
+      "name": "R572.freeL1_quantitative"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 49,
+      "name": "R572.actual_theorem_gap"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 50,
+      "name": "R572.dependsAll_iff_pos"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 51,
+      "name": "R572.project_full"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 52,
+      "name": "R572.no_affine_allrelevant"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 53,
+      "name": "R572.gap_lt_dim"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 54,
+      "name": "R572.allBool"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 55,
+      "name": "R572.allBool_monotone"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 56,
+      "name": "R572.allBool_dependsAll"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 57,
+      "name": "R572.gapWitness_one"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 58,
+      "name": "R572.gapWitness_bounded"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 59,
+      "name": "R572.actual_gapLength_greatest"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 60,
+      "name": "R572.highMass"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 61,
+      "name": "R572.sum_singleton_layer"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 62,
+      "name": "R572.highMass_eq"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 63,
+      "name": "R572.highMass_influence_omit"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 64,
+      "name": "R572.highMass_influence"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 65,
+      "name": "R572.totalInfluence_ge_one"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 66,
+      "name": "R572.mask"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 67,
+      "name": "R572.bandProbability"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 68,
+      "name": "R572.mask_compl_split"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 69,
+      "name": "R572.mask_mean_mul"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 70,
+      "name": "R572.bandProbability_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 71,
+      "name": "R572.mask_square_le"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 72,
+      "name": "R572.band_square_lower"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 73,
+      "name": "R572.lowSpace"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 74,
+      "name": "R572.project_add"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 75,
+      "name": "R572.project_smul"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 76,
+      "name": "R572.bandGram"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 77,
+      "name": "R572.gram_pairing"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 78,
+      "name": "R572.bandGram_injective"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 79,
+      "name": "R572.bandGram_solve"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 80,
+      "name": "R572.bandGram_norm"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 81,
+      "name": "R572.centeredWeight"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 82,
+      "name": "R572.weight_eq_sum_bits"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 83,
+      "name": "R572.centeredWeight_eq_sum"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 84,
+      "name": "R572.centeredWeight_cons"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 85,
+      "name": "R572.cubeMean_exp_centered"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 86,
+      "name": "R572.cubeMean_exp_centered_le"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 87,
+      "name": "R572.centeredWeight_pos_tail"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 88,
+      "name": "R572.centeredWeight_neg_tail"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 89,
+      "name": "R572.actual_Hoeffding"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 90,
+      "name": "R572.centeredWeight_degree"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 91,
+      "name": "R572.centeredWeight_variance"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 92,
+      "name": "R572.centeredWeight_fourth_le"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 93,
+      "name": "R572.cubeL4Square"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 94,
+      "name": "R572.weightedFourierEnergy"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 95,
+      "name": "R572.cube_mean_cauchy_schwarz"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 96,
+      "name": "R572.cubeL4Square_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 97,
+      "name": "R572.cubeL4Square_sq"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 98,
+      "name": "R572.hypercontractive_head"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 99,
+      "name": "R572.weightedFourierEnergy_split"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 100,
+      "name": "R572.hypercontractive_weighted"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 101,
+      "name": "R572.actual_bonami_beckner_fourth"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 102,
+      "name": "R572.product_single_expectation"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 103,
+      "name": "R572.product_pair_expectation"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 104,
+      "name": "R572.centered_coin_mean"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 105,
+      "name": "R572.centered_coin_sq"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 106,
+      "name": "R572.coinProbability"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 107,
+      "name": "R572.coinWeight"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 108,
+      "name": "R572.coinIncrement"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 109,
+      "name": "R572.coinProbability_range"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 110,
+      "name": "R572.coinWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 111,
+      "name": "R572.coinIncrement_pair"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 112,
+      "name": "R572.coinIncrement_sq"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 113,
+      "name": "R572.lowIndex"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 114,
+      "name": "R572.independent_coin_coeff_variance"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 115,
+      "name": "R572.independent_coin_projection_variance"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 116,
+      "name": "R572.choose_coin_small_projection"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 117,
+      "name": "R572.indicator_projection_bound"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 118,
+      "name": "R572.derivativeIndicator"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 119,
+      "name": "R572.derivativeIndicator_coeff_of_mem"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 120,
+      "name": "R572.derivative_low_mass_le"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 121,
+      "name": "R572.low_mass_le_derivative"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 122,
+      "name": "R572.actual_low_mass_bound"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 123,
+      "name": "R572.flipCoord_involution"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 124,
+      "name": "R572.flipEquiv"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 125,
+      "name": "R572.walsh_flip"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 126,
+      "name": "R572.coeff_flip"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 127,
+      "name": "R572.oddAlong"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 128,
+      "name": "R572.oddAlong_coeff"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 129,
+      "name": "R572.influence_spectral"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 130,
+      "name": "R572.pointwise_influence_sign"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 131,
+      "name": "R572.influence_coeff"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 132,
+      "name": "R572.influence_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 133,
+      "name": "R572.influence_le_one"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 134,
+      "name": "R572.influence_pos_iff"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 135,
+      "name": "R572.totalInfluence_spectral"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 136,
+      "name": "R572.signReal_sq"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 137,
+      "name": "R572.signReal_abs"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 138,
+      "name": "R572.signReal_energy"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 139,
+      "name": "R572.integerBatchRow"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 140,
+      "name": "R572.integerBatch"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 141,
+      "name": "R572.integerBatchRow_mem"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 142,
+      "name": "R572.integerBatch_degree"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 143,
+      "name": "R572.integerBatchRow_disjoint"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 144,
+      "name": "R572.integerBatch_card"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 145,
+      "name": "R572.integerBatch_sum_low"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 146,
+      "name": "R572.integerBatch_sum_bound"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 147,
+      "name": "R572.integerResidual"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 148,
+      "name": "R572.integerResidual_union"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 149,
+      "name": "R572.integerCorrection_stage"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 150,
+      "name": "R572.integerCorrection_exact"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 151,
+      "name": "R572.ReserveSystem.reserveProperty_actual"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 152,
+      "name": "R572.actual_lemma_integer"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 153,
+      "name": "R572.ReserveSystem.operationMoment_isInt"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 154,
+      "name": "R572.ReserveSystem.operationInt"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 155,
+      "name": "R572.ReserveSystem.operationInt_cast"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 156,
+      "name": "R572.intSign"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 157,
+      "name": "R572.intSign_cast"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 158,
+      "name": "R572.ReserveSystem.operationInt_low"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 159,
+      "name": "R572.ReserveSystem.operationInt_bound"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 160,
+      "name": "R572.intSign_natAbs"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 161,
+      "name": "R572.operationCopies"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 162,
+      "name": "R572.operationCopies_mem"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 163,
+      "name": "R572.operationCopies_card"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 164,
+      "name": "R572.operationCopies_sum_low"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 165,
+      "name": "R572.switchPrimary"
+    },
+    {
+      "source": "R572/AuditRelease04.lean",
+      "line": 166,
+      "name": "R572.switchMomentSum"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 7,
+      "name": "R572.switch_sign_neg"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 8,
+      "name": "R572.switchWeight_flip"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 9,
+      "name": "R572.switch_missed_triple_monomial"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 10,
+      "name": "R572.switch_missed_triple_sum"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 11,
+      "name": "R572.switch_all_hit_select"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 12,
+      "name": "R572.switch_image_monomial"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 13,
+      "name": "R572.switch_image_eq_primary"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 14,
+      "name": "R572.switchMomentSum_image"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 15,
+      "name": "R572.actual_switch_moment"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 16,
+      "name": "R572.actual_switch_moment_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 17,
+      "name": "R572.exists_switch_embedding"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 18,
+      "name": "R572.switchSign"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 19,
+      "name": "R572.switchPattern"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 20,
+      "name": "R572.switchWeight"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 21,
+      "name": "R572.switchVertex"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 22,
+      "name": "R572.switchVertex_triple"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 23,
+      "name": "R572.switchVertex_outside"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 24,
+      "name": "R572.switchPattern_one"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 25,
+      "name": "R572.switchPattern_two"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 26,
+      "name": "R572.switch_same_direction_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 27,
+      "name": "R572.switchWeight_abs"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 28,
+      "name": "R572.switchWeight_values"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 29,
+      "name": "R572.localPatternMoment"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 30,
+      "name": "R572.localPatternMoment_empty"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 31,
+      "name": "R572.localPatternMoment_single"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 32,
+      "name": "R572.localSwitch_empty"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 33,
+      "name": "R572.localSwitch_single"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 34,
+      "name": "R572.positiveSet"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 35,
+      "name": "R572.positiveSet_card"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 36,
+      "name": "R572.positiveSet_subset"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 37,
+      "name": "R572.positiveSet_injective"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 38,
+      "name": "R572.weight_strictMono"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 39,
+      "name": "R572.LabelBit"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 40,
+      "name": "R572.LabelSample"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 41,
+      "name": "R572.clockPrefix"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 42,
+      "name": "R572.hazard"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 43,
+      "name": "R572.clockHazard"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 44,
+      "name": "R572.labelWeight"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 45,
+      "name": "R572.eligibleLabels"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 46,
+      "name": "R572.avoidanceSet"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 47,
+      "name": "R572.hazard_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 48,
+      "name": "R572.sum_hazard_range"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 49,
+      "name": "R572.sum_clockPrefix_hazard"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 50,
+      "name": "R572.labelWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 51,
+      "name": "R572.avoidanceSet_mass"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 52,
+      "name": "R572.label_avoidance_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 53,
+      "name": "R572.avoidanceSet_mono"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 54,
+      "name": "R572.avoidance_mono_reverse"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 55,
+      "name": "R572.avoidance_values"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 56,
+      "name": "R572.label_common_mass"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 57,
+      "name": "R572.label_avoidance_cov"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 58,
+      "name": "R572.aProd_erase"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 59,
+      "name": "R572.weighted_adjacent_inner"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 60,
+      "name": "R572.layerEnergy_recursion"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 61,
+      "name": "R572.layer_weighted_test"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 62,
+      "name": "R572.rawLayerPolynomial_product"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 63,
+      "name": "R572.rawLayerPolynomial_expansion"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 64,
+      "name": "R572.rawLayerPolynomial_coeff"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 65,
+      "name": "R572.symLevel_rawCoeff"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 66,
+      "name": "R572.rawLayerPolynomial_step"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 67,
+      "name": "R572.rawLayerPolynomial_step_coeff"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 68,
+      "name": "R572.choose_ge_power_half"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 69,
+      "name": "R572.normalizer_times_radius_ge_one"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 70,
+      "name": "R572.lowIndex_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 71,
+      "name": "R572.uniform_degree_log_sublinear"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 72,
+      "name": "R572.uniform_lowIndex_exp"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 73,
+      "name": "R572.uniform_exponential_radius"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 74,
+      "name": "R572.walsh_monomial_expansion"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 75,
+      "name": "R572.coeff_from_moments"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 76,
+      "name": "R572.project_eq_of_moments"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 77,
+      "name": "R572.integerMoments_of_projection"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 78,
+      "name": "R572.fractional_many_integer_realization"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 79,
+      "name": "R572.NoiseInput"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 80,
+      "name": "R572.noiseLeft"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 81,
+      "name": "R572.noiseRight"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 82,
+      "name": "R572.noiseBitWeight"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 83,
+      "name": "R572.noiseWeight"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 84,
+      "name": "R572.noiseBitWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 85,
+      "name": "R572.noiseWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 86,
+      "name": "R572.noiseCharacterFactor"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 87,
+      "name": "R572.noiseCharacterFactor_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 88,
+      "name": "R572.noiseWalsh_factor"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 89,
+      "name": "R572.noiseWalsh_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 90,
+      "name": "R572.noise_fourier_pairing"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 91,
+      "name": "R572.meanTable"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 92,
+      "name": "R572.centerTable"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 93,
+      "name": "R572.covariance_centered"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 94,
+      "name": "R572.finiteExpectation_swap"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 95,
+      "name": "R572.noise_covariance_identity"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 96,
+      "name": "R572.noise_covariance_projection_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 97,
+      "name": "R572.walsh_monomial_pair"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 98,
+      "name": "R572.nonsymmetric_integer_target"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 99,
+      "name": "R572.nonsymmetric_target_error"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 100,
+      "name": "R572.actual_nonsymmetric_realization"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 101,
+      "name": "R572.choose_ratio_power"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 102,
+      "name": "R572.overlapCount"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 103,
+      "name": "R572.overlapCount_sum"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 104,
+      "name": "R572.overlap_mgf"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 105,
+      "name": "R572.overlap_rare"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 106,
+      "name": "R572.random_cov_noise_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 107,
+      "name": "R572.coeffMajorant"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 108,
+      "name": "R572.coeffMajorant_one"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 109,
+      "name": "R572.coeffMajorant_self"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 110,
+      "name": "R572.coeffMajorant_mul"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 111,
+      "name": "R572.coeffMajorant_pow"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 112,
+      "name": "R572.coeffMajorant_one_sub_Xpow"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 113,
+      "name": "R572.coeffMajorant_one_add_Xpow"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 114,
+      "name": "R572.coeffMajorant_eval"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 115,
+      "name": "R572.rawLayerPolynomial"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 116,
+      "name": "R572.rawLayerPolynomial_majorant"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 117,
+      "name": "R572.polynomial_majorant_exp"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 118,
+      "name": "R572.rawLayerPolynomial_eval_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 119,
+      "name": "R572.cube_bound_linear_small"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 120,
+      "name": "R572.exp_inverse_fourth"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 121,
+      "name": "R572.actual_random_numeric_budget"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 122,
+      "name": "R572.avoidLo_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 123,
+      "name": "R572.avoidHi_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 124,
+      "name": "R572.randomTable_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 125,
+      "name": "R572.randomFree_mean"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 126,
+      "name": "R572.covariance_affine2"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 127,
+      "name": "R572.covariance_affine2_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 128,
+      "name": "R572.randomOutput"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 129,
+      "name": "R572.randomOutput_affine2"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 130,
+      "name": "R572.randomOutput_outside_constant"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 131,
+      "name": "R572.randomOutput_range"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 132,
+      "name": "R572.randomOutput_covariance"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 133,
+      "name": "R572.cubeL2_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 134,
+      "name": "R572.cubeL2_sq"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 135,
+      "name": "R572.project_nested"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 136,
+      "name": "R572.project_sub"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 137,
+      "name": "R572.project_L2_mono"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 138,
+      "name": "R572.select_two_random_projection"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 139,
+      "name": "R572.selected_free_energy"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 140,
+      "name": "R572.PartialRealizationData"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 141,
+      "name": "R572.actual_partial_realization"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 142,
+      "name": "R572.avoidLo"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 143,
+      "name": "R572.avoidHi"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 144,
+      "name": "R572.randomFreeSet"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 145,
+      "name": "R572.freeIndicator"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 146,
+      "name": "R572.randomTable"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 147,
+      "name": "R572.weight_in_thresholdBand"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 148,
+      "name": "R572.avoidHi_le_avoidLo"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 149,
+      "name": "R572.freeIndicator_random_eq"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 150,
+      "name": "R572.randomTable_inside"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 151,
+      "name": "R572.randomTable_free_value"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 152,
+      "name": "R572.randomTable_range_free"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 153,
+      "name": "R572.randomTable_positive_forces_ones"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 154,
+      "name": "R572.randomFree_antichain"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 155,
+      "name": "R572.randomTable_freelyFillable"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 156,
+      "name": "R572.randomTable_monotone"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 157,
+      "name": "R572.realizeRadius_rpow"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 158,
+      "name": "R572.actual_theorem_realize"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 159,
+      "name": "R572.realizeScale"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 160,
+      "name": "R572.realizeOrder"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 161,
+      "name": "R572.realizeRadius"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 162,
+      "name": "R572.realizeRadius_pos"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 163,
+      "name": "R572.feasible_cube_bound"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 164,
+      "name": "R572.feasible_scale_bounds"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 165,
+      "name": "R572.realizeRadius_sq"
+    },
+    {
+      "source": "R572/AuditRelease05.lean",
+      "line": 166,
+      "name": "R572.exponential_ratio_parameter"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 7,
+      "name": "R572.feasible_mono"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 8,
+      "name": "R572.coeff_empty"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 9,
+      "name": "R572.relabelCube"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 10,
+      "name": "R572.relabel_monotone"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 11,
+      "name": "R572.walsh_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 12,
+      "name": "R572.coeff_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 13,
+      "name": "R572.gap_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 14,
+      "name": "R572.influence_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 15,
+      "name": "R572.dependsAll_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 16,
+      "name": "R572.mean_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 17,
+      "name": "R572.exists_antitone_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 18,
+      "name": "R572.reserveStepFactor"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 19,
+      "name": "R572.reserveBudget"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 20,
+      "name": "R572.reserveCopies"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 21,
+      "name": "R572.ReserveOperation"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 22,
+      "name": "R572.reserveMonomial"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 23,
+      "name": "R572.reservePolarity"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 24,
+      "name": "R572.reserveDegree"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 25,
+      "name": "R572.ReserveDirection"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 26,
+      "name": "R572.ReservePoint"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 27,
+      "name": "R572.reserveDegree_le"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 28,
+      "name": "R572.lowIndex_card_pos"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 29,
+      "name": "R572.reserveBudget_pos"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 30,
+      "name": "R572.reserveBudget_mono"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 31,
+      "name": "R572.reserveBudget_succ"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 32,
+      "name": "R572.reserveDegree_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 33,
+      "name": "R572.reservePoint_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 34,
+      "name": "R572.reserve_lowIndex_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 35,
+      "name": "R572.reserveCopy_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 36,
+      "name": "R572.reserveDirection_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 37,
+      "name": "R572.reservePoint_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 38,
+      "name": "R572.reserve_hamming_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 39,
+      "name": "R572.differingCoords"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 40,
+      "name": "R572.hammingBall"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 41,
+      "name": "R572.differingCoords_symm"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 42,
+      "name": "R572.differingCoords_self"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 43,
+      "name": "R572.differingCoords_injective"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 44,
+      "name": "R572.hammingBall_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 45,
+      "name": "R572.exists_separated_code"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 46,
+      "name": "R572.exists_separated_labels"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 47,
+      "name": "R572.selectedReservePoints"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 48,
+      "name": "R572.selectedReservePoints_mem"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 49,
+      "name": "R572.ReserveSystem.selectedVertices"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 50,
+      "name": "R572.ReserveSystem.selectedVertices_subset"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 51,
+      "name": "R572.ReserveSystem.flipSelected"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 52,
+      "name": "R572.ReserveSystem.flipSelected_outside"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 53,
+      "name": "R572.boolVal_injective"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 54,
+      "name": "R572.ReserveSystem.flipSelected_at"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 55,
+      "name": "R572.ReserveSystem.operationMoment"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 56,
+      "name": "R572.ReserveSystem.operationMoment_low"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 57,
+      "name": "R572.ReserveSystem.operationMoment_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 58,
+      "name": "R572.ReserveSystem.flipSelected_moment"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 59,
+      "name": "R572.reserve_bool_monotone_replace"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 60,
+      "name": "R572.reserveOverwrite"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 61,
+      "name": "R572.mem_comparableRegion"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 62,
+      "name": "R572.reserveOverwrite_outside"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 63,
+      "name": "R572.reserveOverwrite_range"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 64,
+      "name": "R572.reserveOverwrite_preset"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 65,
+      "name": "R572.reserveOverwrite_lower"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 66,
+      "name": "R572.reserveOverwrite_upper"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 67,
+      "name": "R572.reserveOverwrite_monotone"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 68,
+      "name": "R572.reserveFree_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 69,
+      "name": "R572.reserveOverwrite_fillable"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 70,
+      "name": "R572.reserveOverwrite_boolean_outside"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 71,
+      "name": "R572.regionFraction_eq_probability"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 72,
+      "name": "R572.reserveOverwrite_L2"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 73,
+      "name": "R572.pairCoord"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 74,
+      "name": "R572.pairCoord_inj"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 75,
+      "name": "R572.pairCoord_div"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 76,
+      "name": "R572.pairCode"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 77,
+      "name": "R572.pairCode_at"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 78,
+      "name": "R572.pairCode_weight"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 79,
+      "name": "R572.switchCoordinates"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 80,
+      "name": "R572.switchCoordinates_card"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 81,
+      "name": "R572.switchCoordinates_mem"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 82,
+      "name": "R572.affectedPairNums"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 83,
+      "name": "R572.affectedPairNums_card"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 84,
+      "name": "R572.affectedPair_outside"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 85,
+      "name": "R572.switched_codes_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 86,
+      "name": "R572.switch_vertex_weight_interval"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 87,
+      "name": "R572.real_nat_pow_exp"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 88,
+      "name": "R572.actual_reserve_geometry"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 89,
+      "name": "R572.ReserveSystem"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 90,
+      "name": "R572.exists_reserveSystem"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 91,
+      "name": "R572.ReserveSystem.base"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 92,
+      "name": "R572.ReserveSystem.vertex"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 93,
+      "name": "R572.ReserveSystem.pointWeight"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 94,
+      "name": "R572.ReserveSystem.pointWeight_abs"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 95,
+      "name": "R572.ReserveSystem.pointWeight_values"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 96,
+      "name": "R572.ReserveSystem.vertex_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 97,
+      "name": "R572.ReserveSystem.vertex_injective"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 98,
+      "name": "R572.ReserveSystem.points"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 99,
+      "name": "R572.ReserveSystem.points_antichain"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 100,
+      "name": "R572.ReserveSystem.points_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 101,
+      "name": "R572.ReserveSystem.points_card"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 102,
+      "name": "R572.ReserveSystem.point_weight_interval"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 103,
+      "name": "R572.ReserveSystem.preset"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 104,
+      "name": "R572.ReserveSystem.preset_vertex"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 105,
+      "name": "R572.ReserveSystem.preset_flip_change"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 106,
+      "name": "R572.cubeL2_triangle"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 107,
+      "name": "R572.cubeL2_neg"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 108,
+      "name": "R572.projection_L2_contraction"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 109,
+      "name": "R572.square_pair_error"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 110,
+      "name": "R572.freeEnergy"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 111,
+      "name": "R572.freeEnergy_eq"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 112,
+      "name": "R572.freeEnergy_const"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 113,
+      "name": "R572.freeEnergy_remove"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 114,
+      "name": "R572.splitFree"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 115,
+      "name": "R572.split_indicator_increment"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 116,
+      "name": "R572.split_complement_increment"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 117,
+      "name": "R572.project_neg"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 118,
+      "name": "R572.split_free_energy"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 119,
+      "name": "R572.tail_deleting"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 120,
+      "name": "R572.squareTail"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 121,
+      "name": "R572.linearWalsh"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 122,
+      "name": "R572.sigma_complement"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 123,
+      "name": "R572.linearWalsh_complement"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 124,
+      "name": "R572.mean_complement"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 125,
+      "name": "R572.degree_complement"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 126,
+      "name": "R572.squareTest_oneSided"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 127,
+      "name": "R572.squareTest_abs"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 128,
+      "name": "R572.symBand"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 129,
+      "name": "R572.symBand_degree"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 130,
+      "name": "R572.symBand_sq"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 131,
+      "name": "R572.symBand_succ"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 132,
+      "name": "R572.symBand_shift_lower"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 133,
+      "name": "R572.squareTotal"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 134,
+      "name": "R572.actual_lemma_squares"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 135,
+      "name": "R572.symmetricCoeff"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 136,
+      "name": "R572.symmetricCoeff_extract"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 137,
+      "name": "R572.symmetricCoeff_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 138,
+      "name": "R572.symmetric_expansion"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 139,
+      "name": "R572.symLevel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 140,
+      "name": "R572.layer_containing_card"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 141,
+      "name": "R572.symLevel_coeff"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 142,
+      "name": "R572.symLevel_degree"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 143,
+      "name": "R572.symLevel_inner"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 144,
+      "name": "R572.symLevel_shift_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 145,
+      "name": "R572.symLevel_raw_adjacent"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 146,
+      "name": "R572.choose_adjacent_sqrt"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 147,
+      "name": "R572.symLevel_adjacent"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 148,
+      "name": "R572.layerBoundExponent"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 149,
+      "name": "R572.symLevel_zero"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 150,
+      "name": "R572.symLevel_pointwise"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 151,
+      "name": "R572.symLevel_step_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 152,
+      "name": "R572.symmetric_pointwise_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 153,
+      "name": "R572.symmetric_step_bound"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 154,
+      "name": "R572.exists_perm_map_finset"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 155,
+      "name": "R572.weight_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 156,
+      "name": "R572.weight_orbit"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 157,
+      "name": "R572.invariantPerm"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 158,
+      "name": "R572.invariantPerm_weight"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 159,
+      "name": "R572.invariant_coeff_same_card"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 160,
+      "name": "R572.project_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 161,
+      "name": "R572.degree_relabel"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 162,
+      "name": "R572.gram_solution_invariant"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 163,
+      "name": "R572.labelCenter_mul"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 164,
+      "name": "R572.exists_thresholdData"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 165,
+      "name": "R572.lowerAvoidExponent"
+    },
+    {
+      "source": "R572/AuditRelease06.lean",
+      "line": 166,
+      "name": "R572.upperAvoidExponent"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 7,
+      "name": "R572.freeProbability"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 8,
+      "name": "R572.fillingValue"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 9,
+      "name": "R572.fillingMargin"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 10,
+      "name": "R572.fillingMargin_pos"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 11,
+      "name": "R572.fillingMargin_half"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 12,
+      "name": "R572.actual_filling_probability"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 13,
+      "name": "R572.fillingValue_mean"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 14,
+      "name": "R572.layerVertex"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 15,
+      "name": "R572.layerInBand"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 16,
+      "name": "R572.weight_layerVertex"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 17,
+      "name": "R572.layerVertex_memBand"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 18,
+      "name": "R572.layerInBand_interval"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 19,
+      "name": "R572.exists_band_endpoints"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 20,
+      "name": "R572.layerProfile"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 21,
+      "name": "R572.layerProfile_eq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 22,
+      "name": "R572.layerProfile_range"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 23,
+      "name": "R572.layerProfile_slope"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 24,
+      "name": "R572.hazardHeight"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 25,
+      "name": "R572.hazardHeight_bounds"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 26,
+      "name": "R572.hazardHeight_difference"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 27,
+      "name": "R572.hazardHeight_exp"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 28,
+      "name": "R572.labelMass"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 29,
+      "name": "R572.labelHeight"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 30,
+      "name": "R572.labelCenter"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 31,
+      "name": "R572.labelMass_pos"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 32,
+      "name": "R572.labelMass_ratio"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 33,
+      "name": "R572.band_labelMass_bounds"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 34,
+      "name": "R572.labelCenter_spacing"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 35,
+      "name": "R572.layerThreshold"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 36,
+      "name": "R572.layerThreshold_left"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 37,
+      "name": "R572.layerThreshold_mid"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 38,
+      "name": "R572.layerThreshold_right"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 39,
+      "name": "R572.ThresholdData"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 40,
+      "name": "R572.gapWitness_cube_bound"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 41,
+      "name": "R572.actual_gapLength_cube_bound"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 42,
+      "name": "R572.actual_gapLength_coarse"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 43,
+      "name": "R572.project_lower_of_eq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 44,
+      "name": "R572.prefix_fin_card"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 45,
+      "name": "R572.prefix_tail_sums"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 46,
+      "name": "R572.head_energy_split"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 47,
+      "name": "R572.omit_zero_sum"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 48,
+      "name": "R572.actual_upper_sorted"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 49,
+      "name": "R572.actual_gap_finite_upper"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 50,
+      "name": "R572.gapWitness_eventual_linear_small"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 51,
+      "name": "R572.sharp_parameter"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 52,
+      "name": "R572.finite_sharp_cube"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 53,
+      "name": "R572.actual_gap_cube_sharp"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 54,
+      "name": "R572.actual_gapLength_sharp"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 55,
+      "name": "R572.complementCube"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 56,
+      "name": "R572.sigma_sq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 57,
+      "name": "R572.sigma_abs"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 58,
+      "name": "R572.walsh_eq_R274"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 59,
+      "name": "R572.walsh_abs"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 60,
+      "name": "R572.walsh_sq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 61,
+      "name": "R572.walsh_empty"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 62,
+      "name": "R572.walsh_singleton"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 63,
+      "name": "R572.walsh_mul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 64,
+      "name": "R572.mean_const"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 65,
+      "name": "R572.mean_zero"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 66,
+      "name": "R572.mean_add"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 67,
+      "name": "R572.mean_sub"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 68,
+      "name": "R572.mean_smul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 69,
+      "name": "R572.mean_sum"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 70,
+      "name": "R572.mean_mono"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 71,
+      "name": "R572.mean_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 72,
+      "name": "R572.mean_sq_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 73,
+      "name": "R572.mean_sq_eq_zero"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 74,
+      "name": "R572.walsh_ortho"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 75,
+      "name": "R572.walsh_mean"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 76,
+      "name": "R572.coeff_linearity_add"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 77,
+      "name": "R572.coeff_linearity_smul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 78,
+      "name": "R572.coeff_linearity_sum"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 79,
+      "name": "R572.coeff_walsh"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 80,
+      "name": "R572.coeff_synthesis"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 81,
+      "name": "R572.layer"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 82,
+      "name": "R572.layerSynthesis"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 83,
+      "name": "R572.layerEnergy"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 84,
+      "name": "R572.aProd"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 85,
+      "name": "R572.layer_mem"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 86,
+      "name": "R572.layer_eq_powersetCard"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 87,
+      "name": "R572.layer_card"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 88,
+      "name": "R572.layer_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 89,
+      "name": "R572.layerEnergy_pos"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 90,
+      "name": "R572.aProd_pos"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 91,
+      "name": "R572.layerSynthesis_coeff"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 92,
+      "name": "R572.layerSynthesis_degree"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 93,
+      "name": "R572.layerSynthesis_inner"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 94,
+      "name": "R572.layerSynthesis_sq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 95,
+      "name": "R572.coeff_mul_sigma"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 96,
+      "name": "R572.symmDiff_singleton_eq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 97,
+      "name": "R572.symmDiff_singleton_card"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 98,
+      "name": "R572.layer_shift_inner"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 99,
+      "name": "R572.layer_shift_same_zero"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 100,
+      "name": "R572.layer_shift_adjacent"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 101,
+      "name": "R572.Cube"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 102,
+      "name": "R572.BoolFunction"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 103,
+      "name": "R572.boolVal"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 104,
+      "name": "R572.sigma"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 105,
+      "name": "R572.walsh"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 106,
+      "name": "R572.weight"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 107,
+      "name": "R572.cubeMean"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 108,
+      "name": "R572.coeff"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 109,
+      "name": "R572.project"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 110,
+      "name": "R572.degreeLE"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 111,
+      "name": "R572.cubeL2"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 112,
+      "name": "R572.affine"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 113,
+      "name": "R572.monomial"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 114,
+      "name": "R572.moment"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 115,
+      "name": "R572.integerMoments"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 116,
+      "name": "R572.boolReal"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 117,
+      "name": "R572.signReal"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 118,
+      "name": "R572.flipCoord"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 119,
+      "name": "R572.influence"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 120,
+      "name": "R572.totalInfluence"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 121,
+      "name": "R572.dependsAll"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 122,
+      "name": "R572.gap"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 123,
+      "name": "R572.gapWitness"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 124,
+      "name": "R572.gapLength"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 125,
+      "name": "R572.balanced"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 126,
+      "name": "R572.equalInfluence"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 127,
+      "name": "R572.feasible"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 128,
+      "name": "R572.realizationCount"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 129,
+      "name": "R572.equalGapCount"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 130,
+      "name": "R572.isAntichain"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 131,
+      "name": "R572.incomparableFamilies"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 132,
+      "name": "R572.comparableRegion"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 133,
+      "name": "R572.regionFraction"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 134,
+      "name": "R572.freelyFillable"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 135,
+      "name": "R572.reserveProperty"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 136,
+      "name": "R274.hammingWeight"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 137,
+      "name": "R274.hammingWeight_le"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 138,
+      "name": "R274.zeroVec"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 139,
+      "name": "R274.hammingWeight_zeroVec"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 140,
+      "name": "R274.walshChar"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 141,
+      "name": "R274.walshCharC"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 142,
+      "name": "R274.walshChar_zeroVec"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 143,
+      "name": "R274.walshCharC_zeroVec"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 144,
+      "name": "R274.walshChar_abs"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 145,
+      "name": "R274.walshChar_sq"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 146,
+      "name": "R274.walshCharC_norm"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 147,
+      "name": "R274.walshChar_empty"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 148,
+      "name": "R274.walshCharC_empty"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 149,
+      "name": "R274.symmDiff_eq_union_sdiff"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 150,
+      "name": "R274.walshChar_mul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 151,
+      "name": "R274.walshCharC_mul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 152,
+      "name": "R274.card_symmDiff_le"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 153,
+      "name": "R274.xorVec"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 154,
+      "name": "R274.walshChar_xor"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 155,
+      "name": "R274.walshCharC_xor"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 156,
+      "name": "R274.sum_walshChar_eq_zero"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 157,
+      "name": "R274.sum_walshChar_mul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 158,
+      "name": "R274.sum_walshCharC_mul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 159,
+      "name": "R274.parseval_real"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 160,
+      "name": "R274.HasDegreeLe"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 161,
+      "name": "R274.HasRealDegreeLe"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 162,
+      "name": "R274.hasDegreeLe_const"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 163,
+      "name": "R274.hasRealDegreeLe_const"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 164,
+      "name": "R274.hasRealDegreeLe_add"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 165,
+      "name": "R274.hasRealDegreeLe_smul"
+    },
+    {
+      "source": "R572/AuditRelease07.lean",
+      "line": 166,
+      "name": "R274.hasRealDegreeLe_mono"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 7,
+      "name": "R274.hasRealDegreeLe_mul"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 8,
+      "name": "R274.hasDegreeLe_mul"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 9,
+      "name": "R274.hasRealDegreeLe_hammingWeight"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 10,
+      "name": "R274.D"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 11,
+      "name": "R274.D_pos"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 12,
+      "name": "R274.card_powerset_le"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 13,
+      "name": "R274.w"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 14,
+      "name": "R274.W"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 15,
+      "name": "R274.card_hammingWeight_eq"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 16,
+      "name": "R274.sum_cube_of_hammingWeight"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 17,
+      "name": "R274.binEntropy"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 18,
+      "name": "PalomarR572.Cube"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 19,
+      "name": "PalomarR572.BoolFunction"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 20,
+      "name": "PalomarR572.boolVal"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 21,
+      "name": "PalomarR572.sigma"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 22,
+      "name": "PalomarR572.walsh"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 23,
+      "name": "PalomarR572.weight"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 24,
+      "name": "PalomarR572.cubeMean"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 25,
+      "name": "PalomarR572.coeff"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 26,
+      "name": "PalomarR572.project"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 27,
+      "name": "PalomarR572.degreeLE"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 28,
+      "name": "PalomarR572.cubeL2"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 29,
+      "name": "PalomarR572.affine"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 30,
+      "name": "PalomarR572.monomial"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 31,
+      "name": "PalomarR572.moment"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 32,
+      "name": "PalomarR572.integerMoments"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 33,
+      "name": "PalomarR572.boolReal"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 34,
+      "name": "PalomarR572.signReal"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 35,
+      "name": "PalomarR572.flipCoord"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 36,
+      "name": "PalomarR572.influence"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 37,
+      "name": "PalomarR572.totalInfluence"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 38,
+      "name": "PalomarR572.dependsAll"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 39,
+      "name": "PalomarR572.gap"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 40,
+      "name": "PalomarR572.gapWitness"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 41,
+      "name": "PalomarR572.gapLength"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 42,
+      "name": "PalomarR572.balanced"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 43,
+      "name": "PalomarR572.equalInfluence"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 44,
+      "name": "PalomarR572.feasible"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 45,
+      "name": "PalomarR572.realizationCount"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 46,
+      "name": "PalomarR572.equalGapCount"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 47,
+      "name": "PalomarR572.isAntichain"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 48,
+      "name": "PalomarR572.incomparableFamilies"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 49,
+      "name": "PalomarR572.comparableRegion"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 50,
+      "name": "PalomarR572.regionFraction"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 51,
+      "name": "PalomarR572.freelyFillable"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 52,
+      "name": "PalomarR572.reserveProperty"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 53,
+      "name": "PalomarR572.theorem_gap"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 54,
+      "name": "PalomarR572.theorem_realize"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 55,
+      "name": "PalomarR572.theorem_counts"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 56,
+      "name": "PalomarR572.lemma_squares"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 57,
+      "name": "PalomarR572.lemma_integer"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 58,
+      "name": "R572.walsh_monomial_expansion"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 59,
+      "name": "R572.coeff_from_moments"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 60,
+      "name": "R572.project_eq_of_moments"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 61,
+      "name": "R572.integerMoments_of_projection"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 62,
+      "name": "R572.fractional_many_integer_realization"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 63,
+      "name": "R572.fractionalMomentMap_not_injective"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 64,
+      "name": "R572.extendFractional_in"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 65,
+      "name": "R572.extendFractional_out"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 66,
+      "name": "R572.extendFractional_moment"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 67,
+      "name": "R572.fractional_null_vector"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 68,
+      "name": "R572.moment_add_smul"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 69,
+      "name": "R572.perturbLimit_pos"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 70,
+      "name": "R572.perturbLimit_interval"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 71,
+      "name": "R572.perturbLimit_end"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 72,
+      "name": "R572.fractional_perturbation"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 73,
+      "name": "R572.fractional_reduce"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 74,
+      "name": "R572.thresholdRound_exact"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 75,
+      "name": "R572.fractional_outside_boolean"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 76,
+      "name": "R572.monomial_range"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 77,
+      "name": "R572.fractional_round_moment_error"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 78,
+      "name": "R572.fractional_round_small_error"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 79,
+      "name": "R572.fractional_round_reserve_error"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 80,
+      "name": "R572.switchVertex_triple"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 81,
+      "name": "R572.switchVertex_outside"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 82,
+      "name": "R572.switchPattern_one"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 83,
+      "name": "R572.switchPattern_two"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 84,
+      "name": "R572.switch_same_direction_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 85,
+      "name": "R572.switchWeight_abs"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 86,
+      "name": "R572.switchWeight_values"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 87,
+      "name": "R572.localPatternMoment_empty"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 88,
+      "name": "R572.localPatternMoment_single"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 89,
+      "name": "R572.localSwitch_empty"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 90,
+      "name": "R572.localSwitch_single"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 91,
+      "name": "R572.switch_sign_neg"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 92,
+      "name": "R572.switchWeight_flip"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 93,
+      "name": "R572.switch_missed_triple_monomial"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 94,
+      "name": "R572.switch_missed_triple_sum"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 95,
+      "name": "R572.switch_all_hit_select"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 96,
+      "name": "R572.switch_image_monomial"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 97,
+      "name": "R572.switch_image_eq_primary"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 98,
+      "name": "R572.switchMomentSum_image"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 99,
+      "name": "R572.actual_switch_moment"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 100,
+      "name": "R572.actual_switch_moment_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 101,
+      "name": "R572.exists_switch_embedding"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 102,
+      "name": "R572.differingCoords_symm"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 103,
+      "name": "R572.differingCoords_self"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 104,
+      "name": "R572.differingCoords_injective"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 105,
+      "name": "R572.hammingBall_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 106,
+      "name": "R572.exists_separated_code"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 107,
+      "name": "R572.exists_separated_labels"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 108,
+      "name": "R572.pairCoord_inj"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 109,
+      "name": "R572.pairCoord_div"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 110,
+      "name": "R572.pairCode_at"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 111,
+      "name": "R572.pairCode_weight"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 112,
+      "name": "R572.switchCoordinates_card"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 113,
+      "name": "R572.switchCoordinates_mem"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 114,
+      "name": "R572.affectedPairNums_card"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 115,
+      "name": "R572.affectedPair_outside"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 116,
+      "name": "R572.switched_codes_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 117,
+      "name": "R572.switch_vertex_weight_interval"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 118,
+      "name": "R572.reserveDegree_le"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 119,
+      "name": "R572.lowIndex_card_pos"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 120,
+      "name": "R572.reserveBudget_pos"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 121,
+      "name": "R572.reserveBudget_mono"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 122,
+      "name": "R572.reserveBudget_succ"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 123,
+      "name": "R572.reserveDegree_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 124,
+      "name": "R572.reservePoint_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 125,
+      "name": "R572.reserve_lowIndex_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 126,
+      "name": "R572.reserveCopy_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 127,
+      "name": "R572.reserveDirection_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 128,
+      "name": "R572.reservePoint_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 129,
+      "name": "R572.reserve_hamming_card_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 130,
+      "name": "R572.exists_reserveSystem"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 131,
+      "name": "R572.ReserveSystem.pointWeight_abs"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 132,
+      "name": "R572.ReserveSystem.pointWeight_values"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 133,
+      "name": "R572.ReserveSystem.vertex_incomparable"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 134,
+      "name": "R572.ReserveSystem.vertex_injective"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 135,
+      "name": "R572.ReserveSystem.points_antichain"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 136,
+      "name": "R572.ReserveSystem.points_nonempty"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 137,
+      "name": "R572.ReserveSystem.points_card"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 138,
+      "name": "R572.ReserveSystem.point_weight_interval"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 139,
+      "name": "R572.ReserveSystem.preset_vertex"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 140,
+      "name": "R572.ReserveSystem.preset_flip_change"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 141,
+      "name": "R572.positiveSet_cubeFromFinset"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 142,
+      "name": "R572.positiveSet_subset_iff"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 143,
+      "name": "R572.cubeBelow_card"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 144,
+      "name": "R572.complementCube_order"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 145,
+      "name": "R572.complementCube_weight"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 146,
+      "name": "R572.cubeAbove_card"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 147,
+      "name": "R572.comparableRegion_biUnion"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 148,
+      "name": "R572.comparableRegion_lower"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 149,
+      "name": "R572.reserve_comparable_upper"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 150,
+      "name": "R572.real_nat_pow_exp"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 151,
+      "name": "R572.actual_reserve_geometry"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 152,
+      "name": "R572.selectedReservePoints_mem"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 153,
+      "name": "R572.ReserveSystem.selectedVertices_subset"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 154,
+      "name": "R572.ReserveSystem.flipSelected_outside"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 155,
+      "name": "R572.boolVal_injective"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 156,
+      "name": "R572.ReserveSystem.flipSelected_at"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 157,
+      "name": "R572.ReserveSystem.operationMoment_low"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 158,
+      "name": "R572.ReserveSystem.operationMoment_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 159,
+      "name": "R572.ReserveSystem.flipSelected_moment"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 160,
+      "name": "R572.reserve_bool_monotone_replace"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 161,
+      "name": "R572.ReserveSystem.operationMoment_isInt"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 162,
+      "name": "R572.ReserveSystem.operationInt_cast"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 163,
+      "name": "R572.intSign_cast"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 164,
+      "name": "R572.ReserveSystem.operationInt_low"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 165,
+      "name": "R572.ReserveSystem.operationInt_bound"
+    },
+    {
+      "source": "R572/AuditRelease08.lean",
+      "line": 166,
+      "name": "R572.intSign_natAbs"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 7,
+      "name": "R572.operationCopies_mem"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 8,
+      "name": "R572.operationCopies_card"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 9,
+      "name": "R572.operationCopies_sum_low"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 10,
+      "name": "R572.integerBatchRow_mem"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 11,
+      "name": "R572.integerBatch_degree"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 12,
+      "name": "R572.integerBatchRow_disjoint"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 13,
+      "name": "R572.integerBatch_card"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 14,
+      "name": "R572.integerBatch_sum_low"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 15,
+      "name": "R572.integerBatch_sum_bound"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 16,
+      "name": "R572.integerResidual_union"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 17,
+      "name": "R572.integerCorrection_stage"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 18,
+      "name": "R572.integerCorrection_exact"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 19,
+      "name": "R572.ReserveSystem.reserveProperty_actual"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 20,
+      "name": "R572.actual_lemma_integer"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 21,
+      "name": "R572.realizeRadius_rpow"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 22,
+      "name": "R572.actual_theorem_realize"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 23,
+      "name": "R572.finiteExpectation_add"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 24,
+      "name": "R572.finiteExpectation_sub"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 25,
+      "name": "R572.finiteExpectation_smul"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 26,
+      "name": "R572.finiteExpectation_finset_sum"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 27,
+      "name": "R572.finiteExpectation_const"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 28,
+      "name": "R572.finiteExpectation_mono"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 29,
+      "name": "R572.finiteExpectation_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 30,
+      "name": "R572.finiteExpectation_exists_le"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 31,
+      "name": "R572.productWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 32,
+      "name": "R572.productExpectation_factor"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 33,
+      "name": "R572.bitWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 34,
+      "name": "R572.avoidance_product"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 35,
+      "name": "R572.avoidance_expectation"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 36,
+      "name": "R572.avoidance_union"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 37,
+      "name": "R572.exp_avoidance"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 38,
+      "name": "R572.exp_avoidance_cov_bound"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 39,
+      "name": "R572.noiseBitWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 40,
+      "name": "R572.noiseWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 41,
+      "name": "R572.noiseCharacterFactor_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 42,
+      "name": "R572.noiseWalsh_factor"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 43,
+      "name": "R572.noiseWalsh_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 44,
+      "name": "R572.noise_fourier_pairing"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 45,
+      "name": "R572.covariance_centered"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 46,
+      "name": "R572.finiteExpectation_swap"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 47,
+      "name": "R572.noise_covariance_identity"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 48,
+      "name": "R572.noise_covariance_projection_bound"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 49,
+      "name": "R572.weight_layerVertex"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 50,
+      "name": "R572.layerVertex_memBand"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 51,
+      "name": "R572.layerInBand_interval"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 52,
+      "name": "R572.exists_band_endpoints"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 53,
+      "name": "R572.layerProfile_eq"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 54,
+      "name": "R572.layerProfile_range"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 55,
+      "name": "R572.layerProfile_slope"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 56,
+      "name": "R572.hazardHeight_bounds"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 57,
+      "name": "R572.hazardHeight_difference"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 58,
+      "name": "R572.hazardHeight_exp"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 59,
+      "name": "R572.labelMass_pos"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 60,
+      "name": "R572.labelMass_ratio"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 61,
+      "name": "R572.band_labelMass_bounds"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 62,
+      "name": "R572.labelCenter_spacing"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 63,
+      "name": "R572.layerThreshold_left"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 64,
+      "name": "R572.layerThreshold_mid"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 65,
+      "name": "R572.layerThreshold_right"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 66,
+      "name": "R572.labelCenter_mul"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 67,
+      "name": "R572.exists_thresholdData"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 68,
+      "name": "R572.positiveSet_card"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 69,
+      "name": "R572.positiveSet_subset"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 70,
+      "name": "R572.positiveSet_injective"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 71,
+      "name": "R572.weight_strictMono"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 72,
+      "name": "R572.hazard_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 73,
+      "name": "R572.sum_hazard_range"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 74,
+      "name": "R572.sum_clockPrefix_hazard"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 75,
+      "name": "R572.labelWeight_probability"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 76,
+      "name": "R572.avoidanceSet_mass"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 77,
+      "name": "R572.label_avoidance_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 78,
+      "name": "R572.avoidanceSet_mono"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 79,
+      "name": "R572.avoidance_mono_reverse"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 80,
+      "name": "R572.avoidance_values"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 81,
+      "name": "R572.label_common_mass"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 82,
+      "name": "R572.label_avoidance_cov"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 83,
+      "name": "R572.fillingMargin_pos"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 84,
+      "name": "R572.fillingMargin_half"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 85,
+      "name": "R572.actual_filling_probability"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 86,
+      "name": "R572.fillingValue_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 87,
+      "name": "R572.weight_in_thresholdBand"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 88,
+      "name": "R572.avoidHi_le_avoidLo"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 89,
+      "name": "R572.freeIndicator_random_eq"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 90,
+      "name": "R572.randomTable_inside"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 91,
+      "name": "R572.randomTable_free_value"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 92,
+      "name": "R572.randomTable_range_free"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 93,
+      "name": "R572.randomTable_positive_forces_ones"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 94,
+      "name": "R572.randomFree_antichain"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 95,
+      "name": "R572.randomTable_freelyFillable"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 96,
+      "name": "R572.randomTable_monotone"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 97,
+      "name": "R572.covariance_swap"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 98,
+      "name": "R572.covariance_add_left"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 99,
+      "name": "R572.covariance_sub_left"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 100,
+      "name": "R572.covariance_smul_left"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 101,
+      "name": "R572.covariance_const_left"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 102,
+      "name": "R572.covariance_add_right"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 103,
+      "name": "R572.covariance_sub_right"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 104,
+      "name": "R572.covariance_smul_right"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 105,
+      "name": "R572.covariance_const_right"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 106,
+      "name": "R572.covariance_bounded"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 107,
+      "name": "R572.avoidLo_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 108,
+      "name": "R572.avoidHi_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 109,
+      "name": "R572.randomTable_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 110,
+      "name": "R572.randomFree_mean"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 111,
+      "name": "R572.covariance_affine2"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 112,
+      "name": "R572.covariance_affine2_bound"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 113,
+      "name": "R572.randomOutput_affine2"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 114,
+      "name": "R572.randomOutput_outside_constant"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 115,
+      "name": "R572.randomOutput_range"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 116,
+      "name": "R572.randomOutput_covariance"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 117,
+      "name": "R572.choose_ratio_power"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 118,
+      "name": "R572.overlapCount_sum"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 119,
+      "name": "R572.overlap_mgf"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 120,
+      "name": "R572.overlap_rare"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 121,
+      "name": "R572.random_cov_noise_bound"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 122,
+      "name": "R572.realizeRadius_pos"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 123,
+      "name": "R572.feasible_cube_bound"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 124,
+      "name": "R572.feasible_scale_bounds"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 125,
+      "name": "R572.realizeRadius_sq"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 126,
+      "name": "R572.exponential_ratio_parameter"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 127,
+      "name": "R572.feasible_mono"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 128,
+      "name": "R572.cube_bound_linear_small"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 129,
+      "name": "R572.exp_inverse_fourth"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 130,
+      "name": "R572.actual_random_numeric_budget"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 131,
+      "name": "R572.cubeL2_nonneg"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 132,
+      "name": "R572.cubeL2_sq"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 133,
+      "name": "R572.project_nested"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 134,
+      "name": "R572.project_sub"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 135,
+      "name": "R572.project_L2_mono"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 136,
+      "name": "R572.select_two_random_projection"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 137,
+      "name": "R572.selected_free_energy"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 138,
+      "name": "R572.actual_partial_realization"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 139,
+      "name": "R572.flipCoord_involution"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 140,
+      "name": "R572.walsh_flip"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 141,
+      "name": "R572.coeff_flip"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 142,
+      "name": "R572.oddAlong_coeff"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 143,
+      "name": "R572.influence_spectral"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 144,
+      "name": "R572.pointwise_influence_sign"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 145,
+      "name": "R572.influence_coeff"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 146,
+      "name": "R572.influence_nonnegative"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 147,
+      "name": "R572.influence_le_one"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 148,
+      "name": "R572.influence_pos_iff"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 149,
+      "name": "R572.totalInfluence_spectral"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 150,
+      "name": "R572.signReal_sq"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 151,
+      "name": "R572.signReal_abs"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 152,
+      "name": "R572.signReal_energy"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 153,
+      "name": "R572.coeff_empty"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 154,
+      "name": "R572.relabel_monotone"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 155,
+      "name": "R572.walsh_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 156,
+      "name": "R572.coeff_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 157,
+      "name": "R572.gap_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 158,
+      "name": "R572.influence_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 159,
+      "name": "R572.dependsAll_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 160,
+      "name": "R572.mean_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 161,
+      "name": "R572.exists_antitone_relabel"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 162,
+      "name": "R572.coeff_const"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 163,
+      "name": "R572.coeff_linearWalsh"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 164,
+      "name": "R572.coeff_affineWalsh"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 165,
+      "name": "R572.coeff_affineWalsh_empty"
+    },
+    {
+      "source": "R572/AuditRelease09.lean",
+      "line": 166,
+      "name": "R572.coeff_affineWalsh_singleton"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 7,
+      "name": "R572.coeff_affineWalsh_high"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 8,
+      "name": "R572.degree_affineWalsh"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 9,
+      "name": "R572.coeff_unique"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 10,
+      "name": "R572.projection_affine_of_coeffs"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 11,
+      "name": "R572.gap_projection"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 12,
+      "name": "R572.coeff_headPositive"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 13,
+      "name": "R572.liftSet_empty"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 14,
+      "name": "R572.liftSet_singleton"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 15,
+      "name": "R572.addHead_empty"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 16,
+      "name": "R572.liftSet_card"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 17,
+      "name": "R572.affine_headPositive"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 18,
+      "name": "R572.mean_headPositive"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 19,
+      "name": "R572.prod_one_add_sigma"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 20,
+      "name": "R572.bounded_conditional_sum"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 21,
+      "name": "R572.sum_singleton_layer"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 22,
+      "name": "R572.highMass_eq"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 23,
+      "name": "R572.highMass_influence_omit"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 24,
+      "name": "R572.highMass_influence"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 25,
+      "name": "R572.totalInfluence_ge_one"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 26,
+      "name": "R572.dependsAll_iff_pos"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 27,
+      "name": "R572.project_full"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 28,
+      "name": "R572.no_affine_allrelevant"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 29,
+      "name": "R572.gap_lt_dim"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 30,
+      "name": "R572.allBool_monotone"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 31,
+      "name": "R572.allBool_dependsAll"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 32,
+      "name": "R572.gapWitness_one"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 33,
+      "name": "R572.gapWitness_bounded"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 34,
+      "name": "R572.actual_gapLength_greatest"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 35,
+      "name": "R572.walsh_complement"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 36,
+      "name": "R572.coeff_complement"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 37,
+      "name": "R572.signReal_dual"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 38,
+      "name": "R572.dualBool_monotone"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 39,
+      "name": "R572.coeff_dual"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 40,
+      "name": "R572.influence_dual"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 41,
+      "name": "R572.gap_dual"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 42,
+      "name": "R572.dependsAll_dual"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 43,
+      "name": "R572.mean_dual"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 44,
+      "name": "R572.exists_sorted_nonnegative_bias"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 45,
+      "name": "R572.project_lower_of_eq"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 46,
+      "name": "R572.prefix_fin_card"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 47,
+      "name": "R572.prefix_tail_sums"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 48,
+      "name": "R572.head_energy_split"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 49,
+      "name": "R572.omit_zero_sum"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 50,
+      "name": "R572.actual_upper_sorted"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 51,
+      "name": "R572.actual_gap_finite_upper"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 52,
+      "name": "R572.gapWitness_cube_bound"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 53,
+      "name": "R572.actual_gapLength_cube_bound"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 54,
+      "name": "R572.actual_gapLength_coarse"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 55,
+      "name": "R572.gapWitness_eventual_linear_small"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 56,
+      "name": "R572.sharp_parameter"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 57,
+      "name": "R572.finite_sharp_cube"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 58,
+      "name": "R572.actual_gap_cube_sharp"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 59,
+      "name": "R572.actual_gapLength_sharp"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 60,
+      "name": "R572.mean_signReal_balanced"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 61,
+      "name": "R572.totalInfluence_equal"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 62,
+      "name": "R572.balanced_equal_first_mass"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 63,
+      "name": "R572.balanced_equal_influence_sq"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 64,
+      "name": "R572.balanced_equal_influence_upper"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 65,
+      "name": "R572.balanced_equal_influence_degree_lower"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 66,
+      "name": "R572.indicator_projection_bound"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 67,
+      "name": "R572.derivativeIndicator_coeff_of_mem"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 68,
+      "name": "R572.derivative_low_mass_le"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 69,
+      "name": "R572.low_mass_le_derivative"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 70,
+      "name": "R572.actual_low_mass_bound"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 71,
+      "name": "R572.balanced_low_high"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 72,
+      "name": "R572.influence_low_mass_equal"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 73,
+      "name": "R572.eventually_log_rpow_eighth"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 74,
+      "name": "R572.three_power_log_floor"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 75,
+      "name": "R572.low_mass_eventual_small"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 76,
+      "name": "R572.balanced_equal_influence_log_lower"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 77,
+      "name": "R572.actual_counts_necessary"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 78,
+      "name": "R572.weight_eq_sum_bits"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 79,
+      "name": "R572.centeredWeight_eq_sum"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 80,
+      "name": "R572.centeredWeight_cons"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 81,
+      "name": "R572.cubeMean_exp_centered"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 82,
+      "name": "R572.cubeMean_exp_centered_le"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 83,
+      "name": "R572.centeredWeight_pos_tail"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 84,
+      "name": "R572.centeredWeight_neg_tail"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 85,
+      "name": "R572.actual_Hoeffding"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 86,
+      "name": "R572.centeredWeight_degree"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 87,
+      "name": "R572.centeredWeight_variance"
+    },
+    {
+      "source": "R572/AuditRelease10.lean",
+      "line": 88,
+      "name": "R572.centeredWeight_fourth_le"
+    }
+  ]
+}
