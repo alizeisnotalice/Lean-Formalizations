@@ -1,0 +1,47 @@
+version: v0.4
+project:
+  name: Explicit factors for multilinear Kakeya with a first-power determinant weight
+  description: Explicit jointly measurable line factors, the first-power weighted multilinear Kakeya endpoint, radial matrix iteration, directional variation and tensor entropy, higher-dimensional affine and regular algebraic factors with the actual inverse Brascamp–Lieb constant.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 52A40
+sources:
+  - title: Explicit factors for multilinear Kakeya with a first-power determinant weight
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08465v1
+    type: paper
+    location: https://hexagonmath.org/2612.08465v1
+    relationship: formalizes
+    note: All seven numbered results in the fixed public version, with earlier integrated endpoint results credited as in the source.
+related_formalizations:
+  - id: https://github.com/alizeisnotalice/Lean-Formalizations/tree/main/real-phase-map-constants-and-countable-atomic-matrix-balancing
+    relationship: builds-on
+    note: The exact locally included Euclidean matrix operator and positive square-root foundation is reused.
+status:
+  scope: All seven numbered results. Two independent local clean-source replays passed all seven comparison targets and 745 unique standard-axiom guards. Sandboxed Comparator 0.2.0 passed all six stages, both statement comparers and all four kernels; no remote registration is claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The original preprint discloses AI assistance.
+    - method: agent
+      tool_setup: OpenAI AI agents assisted with independent comparison statements and Lean proof development.
+      prompting_notes: The exact public version and original hypotheses and conclusions govern the scope.
+  notes: No allocation percentage or cost estimate is available.
+fidelity:
+  divergences: Nonnegative Lebesgue and normalized Euclidean Hausdorff integrals in the higher-dimensional theorem are represented in ENNReal with everywhere finite factors. The regular algebraic portion has an actual derivative kernel plane; the displayed algebraic constant can be taken to be one after normalization. Cube boundaries use half-open versions, which agree Lebesgue-almost everywhere with the displayed closed cubes. See STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: The successful independent local comparator and kernel checks are not external or human review.
+acknowledgements: Lean, Mathlib, authors of the cited sources and prior formalization contributors.

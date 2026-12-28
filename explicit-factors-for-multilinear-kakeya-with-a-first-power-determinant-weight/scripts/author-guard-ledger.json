@@ -1,0 +1,2888 @@
+[
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 2,
+    "name": "R529.orthogonalChart_axis",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 3,
+    "name": "R529.orthogonalChart_formula",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 4,
+    "name": "R529.orthogonalChart_joint_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 5,
+    "name": "R529.perpendicularProjection_orthogonal",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 6,
+    "name": "R529.perpendicularProjection_joint_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 7,
+    "name": "R529.bundleProjection_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 8,
+    "name": "R529.physicalLineChart_measurePreserving",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 9,
+    "name": "R529.fiberPoint_orthogonal",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 10,
+    "name": "R529.fiberPoint_joint_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 11,
+    "name": "R529.fiberBundlePoint_joint_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 12,
+    "name": "R529.physicalLineChart_apply",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 13,
+    "name": "R529.perpendicularProjection_physicalLineChart",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 14,
+    "name": "R529.bundleProjection_physicalLineChart",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 15,
+    "name": "R529.fiberPoint_add",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 16,
+    "name": "R529.fiberPoint_smul",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 17,
+    "name": "R529.fiberPoint_norm",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 18,
+    "name": "R529.fiberIsoLinear_apply",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 19,
+    "name": "R529.fiberIsoEmbedding_apply",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 20,
+    "name": "R529.fiberIsoEmbedding_surj",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 21,
+    "name": "R529.fiberLIntegral_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 22,
+    "name": "R529.fiberLIntegral_intrinsic",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 23,
+    "name": "R529.lintegral_fin_prod_separate",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 24,
+    "name": "R529.directionPullback_joint_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 25,
+    "name": "R529.integratedFactor_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 26,
+    "name": "R529.direction_fiber_line_integral",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 27,
+    "name": "R529.integratedFactor_mass",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 28,
+    "name": "R529.lintegral_le_prod_lintegral_rpow",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 29,
+    "name": "R529.truncated_endpoint",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 30,
+    "name": "R529.endpoint_of_monotone_truncations",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 31,
+    "name": "R529.endpoint_from_normalized_truncations",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 32,
+    "name": "R529.determinantDirection_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 33,
+    "name": "R529.kakeyaIntegrand_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 34,
+    "name": "R529.kakeyaA_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 35,
+    "name": "R529.kakeya_factor_point",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 36,
+    "name": "R529.densityTruncation_measurable",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 37,
+    "name": "R529.densityTruncation_le",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 38,
+    "name": "R529.densityTruncation_mono",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 39,
+    "name": "R529.densityTruncation_iSup",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 40,
+    "name": "R529.densityTruncation_lt_top",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 41,
+    "name": "R529.densityTruncation_mass_finite",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 42,
+    "name": "R529.fullFactorConstant_ge_one",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 43,
+    "name": "R529.normalized_truncated_factor",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 44,
+    "name": "R529.trunc_power_le_mul",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 45,
+    "name": "R529.kakeya_truncated_witness",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 46,
+    "name": "R529.actual_weighted_endpoint_intermediate",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 47,
+    "name": "R529.nat_le_two_pow_pred",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 48,
+    "name": "R529.linear_dimension_bound",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditCorollary.lean",
+    "line": 49,
+    "name": "R529.actual_weighted_kakeya",
+    "source_sha256": "f6ef4cfbc76fc1852ec20b3c9cd2dcce397c754ce343bdfc0d41984a072595c5"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 2,
+    "name": "R529.boxMean_mass",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 3,
+    "name": "R529.boxMean_norm",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 4,
+    "name": "R529.boxMean_mass_large",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 5,
+    "name": "R529.tensorCoeff_integral_formula",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 6,
+    "name": "R529.tensorCoeff_inner_bound",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 7,
+    "name": "R529.cube_abs_mean_square",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 8,
+    "name": "R529.tensorCoeff_covariance",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 9,
+    "name": "R529.rectangle_coordinate_chart",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 10,
+    "name": "R529.rectangle_coordinate_integral",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 11,
+    "name": "R529.rectangle_coordinate_independent",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 12,
+    "name": "R529.axisApprox_eq_local",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 13,
+    "name": "R529.axisApprox_mean_flip",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 14,
+    "name": "R529.axisApprox_error_sq_integrable",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 15,
+    "name": "R529.coordFunction_derivative",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 16,
+    "name": "R529.axisLocal_point_error",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 17,
+    "name": "R529.axisApprox_slice_error",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 18,
+    "name": "R529.axisApprox_global_error",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 19,
+    "name": "R529.grid_mean_error",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 20,
+    "name": "R529.actual_tensor_marginal_tail",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 21,
+    "name": "R529.exists_dyadic_resolution",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyActual.lean",
+    "line": 22,
+    "name": "R529.actual_tensor_entropy",
+    "source_sha256": "120603eef792f413b39580e7e47d9b1eb40224b4003326f99ac05520d7f5a0c3"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 2,
+    "name": "R529.weighted_log_ratio_bound",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 3,
+    "name": "R529.finite_entropy_prior",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 4,
+    "name": "R529.finite_product_prior",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 5,
+    "name": "R529.finite_tensor_entropy",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 6,
+    "name": "R529.walsh_orthogonal",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 7,
+    "name": "R529.walsh_reconstruct",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 8,
+    "name": "R529.walsh_parseval",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 9,
+    "name": "R529.lowBits_card_le",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 10,
+    "name": "R529.axisPrior_total",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 11,
+    "name": "R529.axisPrior_log",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 12,
+    "name": "R529.level_excess_mean",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 13,
+    "name": "R529.tensor_entropy_rank",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 14,
+    "name": "R529.walshCoeff_flip_zero",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 15,
+    "name": "R529.walsh_tail_bound",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 16,
+    "name": "R529.dyadicCells_disjoint",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 17,
+    "name": "R529.dyadicCells_cover",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 18,
+    "name": "R529.dyadicCell_nested",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 19,
+    "name": "R529.takeBits_flip",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 20,
+    "name": "R529.bitBox_cover",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 21,
+    "name": "R529.bitBox_disjoint",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 22,
+    "name": "R529.bitBox_volume",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 23,
+    "name": "R529.tensor_card_measure",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 24,
+    "name": "R529.tensor_parseval",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 25,
+    "name": "R529.tensor_tail",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 26,
+    "name": "R529.normalizedMean_norm_le",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditEntropyPrefix.lean",
+    "line": 27,
+    "name": "R529.normalizedMean_sq_le",
+    "source_sha256": "75ed8903e51d0f4d2a1f95890b2ea5343043362e4a47978a16af0685770b8994"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 2,
+    "name": "R529.gridCell_rescale",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 3,
+    "name": "R529.cubeRect_rescale",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 4,
+    "name": "R529.gridCell_subset",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 5,
+    "name": "R529.gridCell_pairwise",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 6,
+    "name": "R529.gridCell_cover",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 7,
+    "name": "R529.gridCell_corner_mem",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 8,
+    "name": "R529.gridCell_dist_corner",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 9,
+    "name": "R529.gridCell_measure",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 10,
+    "name": "R529.gridCell_integral_sum",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 11,
+    "name": "R529.gridStep_measurable",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 12,
+    "name": "R529.gridStep_nonneg",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 13,
+    "name": "R529.gridStep_integrable",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 14,
+    "name": "R529.gridStep_eq_gridMean",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 15,
+    "name": "R529.gridStep_zero_off",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 16,
+    "name": "R529.gridMean_mass",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 17,
+    "name": "R529.gridStep_integral",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 18,
+    "name": "R529.gridMean_difference",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 19,
+    "name": "R529.gridStep_L1_contract",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 20,
+    "name": "R529.gridMean_continuous_error",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 21,
+    "name": "R529.expandingCube_mem",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 22,
+    "name": "R529.expandingCube_mono",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 23,
+    "name": "R529.expandingCube_cover",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 24,
+    "name": "R529.expandingCube_tail",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 25,
+    "name": "R529.gridStep_continuous_integral_error",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 26,
+    "name": "R529.actual_grid_L1_approximation",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 27,
+    "name": "R529.expandingCube_norm",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 28,
+    "name": "R529.actualNormalizedGrid_value",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 29,
+    "name": "R529.actual_residual_step",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 30,
+    "name": "R529.residualStep_spec",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 31,
+    "name": "R529.residualSequence_succ",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 32,
+    "name": "R529.densityWeights_nonneg",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 33,
+    "name": "R529.residualSequence_mass",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 34,
+    "name": "R529.densityWeights_geometric",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 35,
+    "name": "R529.residualSequence_cover",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 36,
+    "name": "R529.residualSequence_inf_zero",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 37,
+    "name": "R529.actual_density_cover",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 38,
+    "name": "R529.coordInsert_line",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 39,
+    "name": "R529.rectangle_coordinate_lintegral",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 40,
+    "name": "R529.coordinate_local_integral",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 41,
+    "name": "R529.geometricWeight_eq",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 42,
+    "name": "R529.geometricWeight_sum",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 43,
+    "name": "R529.diagonal_product_tsum",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 44,
+    "name": "R529.factorSum_measurable",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 45,
+    "name": "R529.factorSum_line",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 46,
+    "name": "R529.coordinateTotal_measurable",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 47,
+    "name": "R529.coordinateTotal_ae_finite",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 48,
+    "name": "R529.factorSum_coordinate_dom",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 49,
+    "name": "R529.gluedFactor_measurable",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 50,
+    "name": "R529.gluedFactor_finite",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 51,
+    "name": "R529.gluedFactor_line",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 52,
+    "name": "R529.actual_factorization_nonneg",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditFactorization.lean",
+    "line": 53,
+    "name": "R529.actual_manuscript_factor",
+    "source_sha256": "63f6f628c69477b16cf0932bed5bd8cd08b1f7415b2ececc35262421fe3617fd"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 4,
+    "name": "R529.tsum_rpow_le_tsum_rpow",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 5,
+    "name": "R529.higher_weighted_Holder",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 6,
+    "name": "R529.geometricWeight_le_one",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 7,
+    "name": "R529.geometricWeight_power_sum",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 8,
+    "name": "R529.higher_countable_numeric",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 9,
+    "name": "R529.actual_fixed_scaled_sample_area",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 10,
+    "name": "R529.sampleGate_joint",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 11,
+    "name": "R529.rawFiberConstant_finite",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 12,
+    "name": "R529.rawFiberConstant_pos",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 13,
+    "name": "R529.actual_step_algebraic_area",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 14,
+    "name": "R529.affinePolynomial_degree",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 15,
+    "name": "R529.affinePolynomial_eval",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 16,
+    "name": "R529.affinePolynomial_map",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 17,
+    "name": "R529.affinePolynomial_fderiv",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 18,
+    "name": "R529.affineCoordinate_surj",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 19,
+    "name": "R529.affineCoordinate_ker",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 20,
+    "name": "R529.affinePolynomial_regular",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 21,
+    "name": "R529.affinePolynomial_tangent",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 22,
+    "name": "R529.actual_step_affine_area",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 23,
+    "name": "R529.affinePlaneParam_isometry",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 24,
+    "name": "R529.affinePlaneParam_range",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 25,
+    "name": "R529.affinePlaneParam_measure",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 26,
+    "name": "R529.affinePlane_lintegral",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 27,
+    "name": "R529.finite_ae_from_affine_integrals",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 28,
+    "name": "R529.higherSum_measurable",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 29,
+    "name": "R529.higherSum_integral",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 30,
+    "name": "R529.higherCoordTotal_measurable",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 31,
+    "name": "R529.higherCoordTotal_dom",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 32,
+    "name": "R529.higherGoodSet_measurable",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 33,
+    "name": "R529.higherGoodSet_full",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 34,
+    "name": "R529.higherUniformBound_finite",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 35,
+    "name": "R529.higherUniformBound_pos",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 36,
+    "name": "R529.higherUniformBound_dominates",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 37,
+    "name": "R529.higherUniformBound_raw",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 38,
+    "name": "R529.higherNormalization_pos",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 39,
+    "name": "R529.higherNormalization_finite",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 40,
+    "name": "R529.higherGlued_measurable",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 41,
+    "name": "R529.higherGlued_le",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 42,
+    "name": "R529.higherGlued_eq",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 43,
+    "name": "R529.higherGlued_finite",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 44,
+    "name": "R529.higherGlued_integral",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 45,
+    "name": "R529.higherFinalConstant_finite",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 46,
+    "name": "R529.actual_higher_factorization_nonneg",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 47,
+    "name": "R529.actual_manuscript_higher",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 48,
+    "name": "PalomarR529.theorem_1_1",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 49,
+    "name": "PalomarR529.corollary_1_2",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 50,
+    "name": "PalomarR529.lemma_2_1",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 51,
+    "name": "PalomarR529.lemma_3_1",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 52,
+    "name": "PalomarR529.lemma_4_1",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 53,
+    "name": "PalomarR529.lemma_5_1",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditHigherFinal.lean",
+    "line": 54,
+    "name": "PalomarR529.theorem_8_higher",
+    "source_sha256": "f4bc5ffe6372a1b7e2e6c25a76e26b60ee16ac68c4396bda3d0c46e4d5ef6038"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 3,
+    "name": "R529.monomial_count",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 4,
+    "name": "R529.monoCount_degree_lower",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 5,
+    "name": "R529.coefficientPolynomial_coeff",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 6,
+    "name": "R529.coefficientPolynomial_eval",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 7,
+    "name": "R529.coefficientPolynomial_degree",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 8,
+    "name": "R529.evalVector_nonzero",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 9,
+    "name": "R529.evalVector_contDiff",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 10,
+    "name": "R529.evalVector_norm_bound",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 11,
+    "name": "R529.complex_root_log_coeff",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 12,
+    "name": "R529.complex_polynomial_log_bound",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 13,
+    "name": "R529.cubeProb_succ_preserving",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 14,
+    "name": "R529.specializeHead_degree",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 15,
+    "name": "R529.cube_polynomial_log_bound",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 16,
+    "name": "R529.cube_unit_coeff_log",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 17,
+    "name": "R529.cubeMixture_unit_coeff_log",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 18,
+    "name": "R529.radialEval_norm",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 19,
+    "name": "R529.radialEval_contDiff",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 20,
+    "name": "R529.momentMatrix_trace",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 21,
+    "name": "R529.momentMatrix_quadratic",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 22,
+    "name": "R529.momentMatrix_psd",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 23,
+    "name": "R529.stepCov_spectral",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 24,
+    "name": "R529.stepInverseRoot_eq",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 25,
+    "name": "R529.stepInverseRoot_posDef",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 26,
+    "name": "R529.stepInverseRoot_logdet",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 27,
+    "name": "R529.gram_max_eigenvector",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 28,
+    "name": "R529.stepRatio_integral",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 29,
+    "name": "R529.stepRatio_average_le_one",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 30,
+    "name": "R529.radialPotential_lower",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 31,
+    "name": "R529.radialPotential_upper",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 32,
+    "name": "R529.radialStep_eq",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 33,
+    "name": "R529.radialPotential_step_identity",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 34,
+    "name": "R529.radialPotential_failed_step",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 35,
+    "name": "R529.radial_iteration_actual",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 36,
+    "name": "R529.iterationBudget_bound",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 37,
+    "name": "R529.actual_radial_isotropy_stops",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditIso.lean",
+    "line": 38,
+    "name": "R529.actual_radial_isotropy_matrix",
+    "source_sha256": "0fdb3be2b68decc87d965b05b5e653c1fe66539ea6f49800a7f1ece78837b8d8"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 13,
+    "name": "R529.shiftedMono_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 14,
+    "name": "R529.shiftedMono_eval",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 15,
+    "name": "R529.shiftedTransform_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 16,
+    "name": "R529.shiftedTransform_eval",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 17,
+    "name": "R529.scalarNumerator_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 18,
+    "name": "R529.scalarNumerator_eval",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 19,
+    "name": "R529.scalarDenominator_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 20,
+    "name": "R529.scalarDenominator_eval",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 21,
+    "name": "R529.gaussianComponent_contDiff",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 22,
+    "name": "R529.gaussianComponent_hasFDerivAt",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 23,
+    "name": "R529.gaussianEquation_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 24,
+    "name": "R529.gaussianEquation_eval",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 25,
+    "name": "R529.gaussianEquation_hasFDerivAt",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 26,
+    "name": "R529.gram_invertible",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 27,
+    "name": "R529.gram_invertible_iff",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 28,
+    "name": "R529.regularKer_dim",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 29,
+    "name": "R529.kernelProjection_eq",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 30,
+    "name": "R529.kernelProjection_continuousAt",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 31,
+    "name": "R529.regularDomain_open",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 32,
+    "name": "R529.tangentPlane_eq",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 33,
+    "name": "R529.tangentPlane_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 34,
+    "name": "R529.euclideanHausdorff_lipschitz_image",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 35,
+    "name": "R529.strictChart_volume_bound",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 36,
+    "name": "R529.jacRows_continuous",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 37,
+    "name": "R529.jacRows_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 38,
+    "name": "R529.tangentJacobian_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 39,
+    "name": "R529.tangentJacobian_continuousOn",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 40,
+    "name": "R529.restrictedDerivative_normDet",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 41,
+    "name": "R529.tangentJacobian_positive_iff",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 42,
+    "name": "R529.inverseFiber_normDet",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 43,
+    "name": "R529.regularFiber_local_area",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 44,
+    "name": "R529.image_multiplicity_sum",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 45,
+    "name": "R529.actual_regular_fiber_area",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 46,
+    "name": "R529.polynomialFiberMap_smooth",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 47,
+    "name": "R529.rowComponent_smooth",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 48,
+    "name": "R529.rowComponentMap_smooth",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 49,
+    "name": "R529.rowComponent_hasFDerivAt",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 50,
+    "name": "R529.jacRows_component",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 51,
+    "name": "R529.rowMultiplier_ne",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 52,
+    "name": "R529.rowEquation_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 53,
+    "name": "R529.rowEquation_zero",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 54,
+    "name": "R529.rowEquation_derivative",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 55,
+    "name": "R529.combinedPolys_degree",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 56,
+    "name": "R529.combinedDegrees_product",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 57,
+    "name": "R529.combinedPolys_regular_zero",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 58,
+    "name": "R529.actual_row_preimage_count",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 59,
+    "name": "R529.targetBox_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 60,
+    "name": "R529.targetBox_volume",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 61,
+    "name": "R529.ae_nonzero_coordinates",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 62,
+    "name": "R529.polynomialRegular_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 63,
+    "name": "R529.rowGate_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 64,
+    "name": "R529.projectedDet_row_smul",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 65,
+    "name": "R529.sampleRow_scale",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 66,
+    "name": "R529.actual_fixed_sample_area",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 67,
+    "name": "R529.row_factor_numeric",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 68,
+    "name": "R529.lintegral_pi_cons",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 69,
+    "name": "R529.lintegral_pi_dom",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 70,
+    "name": "R529.singleGate_measurable",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 71,
+    "name": "R529.rowGate_iff_single",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 72,
+    "name": "R529.singleGate_dom",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 73,
+    "name": "R529.rowLaw_dom",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 74,
+    "name": "R529.product_map_dom_integral",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 75,
+    "name": "R529.actual_product_gate",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 76,
+    "name": "R529.planeCoordinate_restrict_normDet",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 77,
+    "name": "R529.regularFiber_local_finite",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRegularArea.lean",
+    "line": 78,
+    "name": "R529.regularFiber_sigmaFinite",
+    "source_sha256": "4b9ef303aceb6074524f0e004a51f8a6e7bea5ad711f83ffdefebe256cda8ea7"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 2,
+    "name": "R529.support_degree_sum",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 3,
+    "name": "R529.monomial_update_sum",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 4,
+    "name": "R529.monomial_update_split",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 5,
+    "name": "R529.monomial_values_add",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 6,
+    "name": "R529.perturbation_monomial_span",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 7,
+    "name": "R529.polynomial_values_in_span",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 8,
+    "name": "R529.exists_separationIndex",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 9,
+    "name": "R529.separationIndex_ne",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 10,
+    "name": "R529.separationPoly_delta",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 11,
+    "name": "R529.actual_perturbed_root_count",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 12,
+    "name": "R529.polynomial_eval_smooth",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 13,
+    "name": "R529.polynomialSystem_smooth",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 14,
+    "name": "R529.perturbedSystem_smooth",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 15,
+    "name": "R529.perturbedSystem_partial",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 16,
+    "name": "R529.perturbed_root_near",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 17,
+    "name": "R529.actual_nondegenerate_root_count",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 18,
+    "name": "R529.actual_regularPolynomialZeros_encard",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditRootCount.lean",
+    "line": 19,
+    "name": "R529.actual_regularPolynomialZeros_finite",
+    "source_sha256": "fc233c5d8e52cf04f377d6ae565082623e5cbf54a0f91153c219629d8e99f110"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 2,
+    "name": "R529.planeProjection_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 3,
+    "name": "R529.planeFrame_orthonormal",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 4,
+    "name": "R529.projectedDet_nonneg",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 5,
+    "name": "R529.projectedGram_frame",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 6,
+    "name": "R529.projectedDet_frame",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 7,
+    "name": "R529.projectedDet_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 8,
+    "name": "R529.gaussianAbsMass_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 9,
+    "name": "R529.gaussianAbsMass_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 10,
+    "name": "R529.gaussianAbsConstant_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 11,
+    "name": "R529.gaussian_abs_inner_lintegral",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 12,
+    "name": "R529.gaussian_abs_inner_integral",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 13,
+    "name": "R529.radial_derivative_orthogonal",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 14,
+    "name": "R529.gaussian_value_gradient_independent",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 15,
+    "name": "R529.gaussianGateMass_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 16,
+    "name": "R529.gaussianGateMass_le_one",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 17,
+    "name": "R529.gaussian_gradient_gate",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 18,
+    "name": "R529.gradientRow_continuous",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 19,
+    "name": "R529.sampleRow_zero",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 20,
+    "name": "R529.sampleRow_succ",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 21,
+    "name": "R529.sampleRow_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 22,
+    "name": "R529.gradientRow_abs_inner",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 23,
+    "name": "R529.gradientRow_scalar_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 24,
+    "name": "R529.gradientRow_gaussian_inner",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 25,
+    "name": "R529.shiftAverage_lintegral",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 26,
+    "name": "R529.shiftGaussian_scalar_moment",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 27,
+    "name": "R529.rowNorm_nonneg",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 28,
+    "name": "R529.sampleRow_moment",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 29,
+    "name": "R529.shiftAverage_smul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 30,
+    "name": "R529.shiftAverage_add_le",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 31,
+    "name": "R529.shiftAverage_norm_bound",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 32,
+    "name": "R529.norm_le_coordinate_sum",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 33,
+    "name": "R529.rowNorm_coercive",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 34,
+    "name": "R529.rowNorm_smul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 35,
+    "name": "R529.rowNorm_triangle",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 36,
+    "name": "R529.rowNormBound_nonneg",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 37,
+    "name": "R529.rowNorm_le_bound",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 38,
+    "name": "R529.rowNorm_continuous",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 39,
+    "name": "R529.rowNorm_unitBall_compact",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 40,
+    "name": "R529.determinant_first_row",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 41,
+    "name": "R529.cofactorVector_norm_lower",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 42,
+    "name": "R529.determinant_rows_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 43,
+    "name": "R529.actual_determinant_moment_lower",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 44,
+    "name": "R529.columnMatrix_apply",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 45,
+    "name": "R529.columnMatrix_continuous",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 46,
+    "name": "R529.coordinateColumn_identity",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 47,
+    "name": "R529.columnMatrix_smul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 48,
+    "name": "R529.columnMatrix_apply_vec",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 49,
+    "name": "R529.columnMatrix_update",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 50,
+    "name": "R529.columnMatrix_det_update_linear",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 51,
+    "name": "R529.columnMatrix_det_update_smul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 52,
+    "name": "R529.actual_maxdet_gauge",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 53,
+    "name": "R529.projectedRow_integrand_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 54,
+    "name": "R529.projectedRowIntegral_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 55,
+    "name": "R529.StepDensity.higherRawFactor_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 56,
+    "name": "R529.abs_det_le_permutation_sum",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 57,
+    "name": "R529.projectedRowIntegral_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 58,
+    "name": "R529.StepDensity.higherRawFactor_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 59,
+    "name": "R529.projectedGram_basis",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 60,
+    "name": "R529.projectedDet_basis",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 61,
+    "name": "R529.actualFrameBasis_val",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 62,
+    "name": "R529.projectedDet_for_orthonormal_frame",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 63,
+    "name": "R529.coordinateUnits_orthonormal",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 64,
+    "name": "R529.coordinatePlane_det",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 65,
+    "name": "R529.frameEntries_det_column_expansion",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 66,
+    "name": "R529.frame_minor_zero_of_not_injective",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 67,
+    "name": "R529.projectedDet_coordinate_dom",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 68,
+    "name": "R529.projectedRow_integrand_fixed_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 69,
+    "name": "R529.projectedRowIntegral_coordinate_dom",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 70,
+    "name": "R529.StepDensity.higherRawFactor_coordinate_dom",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 71,
+    "name": "R529.columnMatrix_det_column_smul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 72,
+    "name": "R529.StepDensity.rawFactor_smul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 73,
+    "name": "R529.StepDensity.rawFactor_homogeneous_point",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 74,
+    "name": "R529.rowComparisonConstant_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 75,
+    "name": "R529.rowNorm_ge_directional",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 76,
+    "name": "R529.column_ne_of_isUnit",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 77,
+    "name": "R529.StepDensity.actual_maxdet",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 78,
+    "name": "R529.matrixSpaceEquiv_apply",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 79,
+    "name": "R529.inverseStretch_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 80,
+    "name": "R529.inverseCoordinates_det",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 81,
+    "name": "R529.inverseCoordinates_expansion",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 82,
+    "name": "R529.frameEntries_transformed",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 83,
+    "name": "R529.projectedDet_stretch",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 84,
+    "name": "R529.projectedRow_stretch_lower",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 85,
+    "name": "R529.StepDensity.higherRawFactor_stretch_lower",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 86,
+    "name": "R529.plane_dim_le",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 87,
+    "name": "R529.pairedBasis_inl",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 88,
+    "name": "R529.pairedBasis_inr",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 89,
+    "name": "R529.projectedComplementMap_apply",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 90,
+    "name": "R529.T_inverseRestricted_symm_apply",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 91,
+    "name": "R529.normDet_paired_block",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 92,
+    "name": "R529.normDet_inverseRestricted_mul",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 93,
+    "name": "R529.projectedComplementMap_normDet",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 94,
+    "name": "R529.unitBallVolume_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 95,
+    "name": "R529.unitBallVolume_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 96,
+    "name": "R529.subspace_unitBallVolume",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 97,
+    "name": "R529.ellipsoid_compact",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 98,
+    "name": "R529.ellipsoid_volume",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 99,
+    "name": "R529.projectComplement_ellipsoid_image",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 100,
+    "name": "R529.projectComplement_ellipsoid_volume",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 101,
+    "name": "R529.matrixSpaceEquiv_normDet",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 102,
+    "name": "R529.ellipsoidProjectionTest_measurable",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 103,
+    "name": "R529.ellipsoidProjectionTest_mass",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 104,
+    "name": "R529.matrixEquiv_normDet_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 105,
+    "name": "R529.ellipsoidProjectionTest_mass_pos",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 106,
+    "name": "R529.ellipsoidProjectionTest_mass_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 107,
+    "name": "R529.ellipsoidProjectionTest_product_bound",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 108,
+    "name": "R529.bl_inverse_ellipsoid",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 109,
+    "name": "R529.ennreal_prod_rpow_sum",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 110,
+    "name": "R529.ennreal_product_power_bound",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 111,
+    "name": "R529.ennreal_weighted_J_bound",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 112,
+    "name": "R529.remove_det_from_ratio",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 113,
+    "name": "R529.sum_dimension_balance",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 114,
+    "name": "R529.actual_bl_pointwise_numerical",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 115,
+    "name": "R529.unitVolumeBound_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 116,
+    "name": "R529.unitVolumeBound_le",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 117,
+    "name": "R529.higherStepConstant_finite",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepBL.lean",
+    "line": 118,
+    "name": "R529.actual_step_BL_pointwise",
+    "source_sha256": "3422f981ed5cc8f4bdec087dfc4e96686bb51e81a7a03cfc21e9eea0778286b6"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 2,
+    "name": "R529.tileDerivative_det",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 3,
+    "name": "R529.tileMap_jacobian",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 4,
+    "name": "R529.tileMap_inside",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 5,
+    "name": "R529.tileAverage_integral_bound",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 6,
+    "name": "R529.innerCube_volume_lower",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 7,
+    "name": "R529.product_average_bound",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 8,
+    "name": "R529.tile_entropy_bound",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 9,
+    "name": "R529.actual_local_determinant_of_covariance",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 10,
+    "name": "R529.radialCoords_speed",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 11,
+    "name": "R529.radialMoment_unit",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 12,
+    "name": "R529.radial_local_covariance",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 13,
+    "name": "R529.actual_local_determinant",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 14,
+    "name": "R529.cubeProb_eq_normalizedCube",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 15,
+    "name": "R529.StepDensity.value_integral",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 16,
+    "name": "R529.StepDensity.triple_density",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 17,
+    "name": "R529.shiftAverage_measurable",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 18,
+    "name": "R529.shiftAverage_eq_cube",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 19,
+    "name": "R529.shiftAverage_line",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 20,
+    "name": "R529.support_line_mass",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 21,
+    "name": "R529.directionalSpeed_coord_dom",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 22,
+    "name": "R529.StepDensity.factor_measurable",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 23,
+    "name": "R529.StepDensity.factor_coord_dom",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 24,
+    "name": "R529.StepDensity.rawFactor_line",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 25,
+    "name": "R529.StepDensity.rawFactor_point",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 26,
+    "name": "R529.StepDensity.actual_step_matrix",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditStepFactor.lean",
+    "line": 27,
+    "name": "R529.StepDensity.actual_step_directional_factor",
+    "source_sha256": "485a6bc1f2a88e29169d552d4e2464c1a6f104f6d11392919cc23fbb1083386c"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 2,
+    "name": "R529.lineCoeffPoly_degree",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 3,
+    "name": "R529.lineCoeffPoly_eval",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 4,
+    "name": "R529.signedLinePoly_sign",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 5,
+    "name": "R529.signChanges_card_le_degree",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 6,
+    "name": "R529.standard_gaussian_coisometry",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 7,
+    "name": "R529.gaussian_orthonormal_coordinates",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 8,
+    "name": "R529.gaussian_unit_scalar_law",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 9,
+    "name": "R529.gaussian_unit_pair_law",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 10,
+    "name": "R529.gaussianPair_density",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 11,
+    "name": "R529.radialPDF_normalized",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 12,
+    "name": "R529.gaussian_signCone_lower",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 13,
+    "name": "R529.antipodal_event_mass",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 14,
+    "name": "R529.gaussian_chord_le",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 15,
+    "name": "R529.sample_gaussian_sum",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 16,
+    "name": "R529.radialEval_partition_chords",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 17,
+    "name": "R529.partition_average_bound",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 18,
+    "name": "R529.compact_speed_bound",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 19,
+    "name": "R529.global_speed_bound",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 20,
+    "name": "R529.directionalSpeed_continuous",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  },
+  {
+    "source": "R529/AuditVariation.lean",
+    "line": 21,
+    "name": "R529.actual_line_variation",
+    "source_sha256": "f3c3f703f2e0c222792ba195217d7aaf1b02376416079742ecbd776dfa29c3de"
+  }
+]

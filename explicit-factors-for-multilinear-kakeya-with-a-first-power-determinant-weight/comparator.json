@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR529.theorem_1_1",
+    "PalomarR529.corollary_1_2",
+    "PalomarR529.lemma_2_1",
+    "PalomarR529.lemma_3_1",
+    "PalomarR529.lemma_4_1",
+    "PalomarR529.lemma_5_1",
+    "PalomarR529.theorem_8_higher"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

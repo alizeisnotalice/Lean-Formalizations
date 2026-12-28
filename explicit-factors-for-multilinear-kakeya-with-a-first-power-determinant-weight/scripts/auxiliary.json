@@ -1,0 +1,2398 @@
+[
+  {
+    "module": "R529.ActualBLTest",
+    "source": "R529/ActualBLTest.lean",
+    "lines": [
+      21,
+      25,
+      30,
+      36,
+      42,
+      47,
+      62
+    ],
+    "names": [
+      "R529.ellipsoidProjectionTest_measurable",
+      "R529.ellipsoidProjectionTest_mass",
+      "R529.matrixEquiv_normDet_pos",
+      "R529.ellipsoidProjectionTest_mass_pos",
+      "R529.ellipsoidProjectionTest_mass_finite",
+      "R529.ellipsoidProjectionTest_product_bound",
+      "R529.bl_inverse_ellipsoid"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualCorollary",
+    "source": "R529/ActualCorollary.lean",
+    "lines": [
+      11,
+      16,
+      52
+    ],
+    "names": [
+      "R529.nat_le_two_pow_pred",
+      "R529.linear_dimension_bound",
+      "R529.actual_weighted_kakeya"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualDensityCover",
+    "source": "R529/ActualDensityCover.lean",
+    "lines": [
+      23,
+      45,
+      54,
+      57,
+      69,
+      77,
+      90,
+      113
+    ],
+    "names": [
+      "R529.residualStep_spec",
+      "R529.residualSequence_succ",
+      "R529.densityWeights_nonneg",
+      "R529.residualSequence_mass",
+      "R529.densityWeights_geometric",
+      "R529.residualSequence_cover",
+      "R529.residualSequence_inf_zero",
+      "R529.actual_density_cover"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualEntropy",
+    "source": "R529/ActualEntropy.lean",
+    "lines": [
+      11,
+      28
+    ],
+    "names": [
+      "R529.exists_dyadic_resolution",
+      "R529.actual_tensor_entropy"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualFactorization",
+    "source": "R529/ActualFactorization.lean",
+    "lines": [
+      13,
+      18,
+      20,
+      38,
+      41,
+      60,
+      64,
+      82,
+      98,
+      104,
+      114,
+      131
+    ],
+    "names": [
+      "R529.geometricWeight_eq",
+      "R529.geometricWeight_sum",
+      "R529.diagonal_product_tsum",
+      "R529.factorSum_measurable",
+      "R529.factorSum_line",
+      "R529.coordinateTotal_measurable",
+      "R529.coordinateTotal_ae_finite",
+      "R529.factorSum_coordinate_dom",
+      "R529.gluedFactor_measurable",
+      "R529.gluedFactor_finite",
+      "R529.gluedFactor_line",
+      "R529.actual_factorization_nonneg"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualKakeya",
+    "source": "R529/ActualKakeya.lean",
+    "lines": [
+      13,
+      17,
+      43,
+      56,
+      99
+    ],
+    "names": [
+      "R529.fullFactorConstant_ge_one",
+      "R529.normalized_truncated_factor",
+      "R529.trunc_power_le_mul",
+      "R529.kakeya_truncated_witness",
+      "R529.actual_weighted_endpoint_intermediate"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualLineVariation",
+    "source": "R529/ActualLineVariation.lean",
+    "lines": [
+      14,
+      20,
+      29
+    ],
+    "names": [
+      "R529.directionalSpeed_continuous",
+      "R529.radial_line_derivative",
+      "R529.actual_line_variation"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualManuscriptFactor",
+    "source": "R529/ActualManuscriptFactor.lean",
+    "lines": [
+      14
+    ],
+    "names": [
+      "R529.actual_manuscript_factor"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualStepBL",
+    "source": "R529/ActualStepBL.lean",
+    "lines": [
+      14,
+      17,
+      27,
+      37
+    ],
+    "names": [
+      "R529.unitVolumeBound_finite",
+      "R529.unitVolumeBound_le",
+      "R529.higherStepConstant_finite",
+      "R529.actual_step_BL_pointwise"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ActualStepFactor",
+    "source": "R529/ActualStepFactor.lean",
+    "lines": [
+      16,
+      17,
+      22,
+      33
+    ],
+    "names": [
+      "R529.StepDensity.degree_pos",
+      "R529.StepDensity.degree_size",
+      "R529.StepDensity.actual_step_matrix",
+      "R529.StepDensity.actual_step_directional_factor"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.AffinePlaneArea",
+    "source": "R529/AffinePlaneArea.lean",
+    "lines": [
+      20,
+      27,
+      38,
+      48,
+      54,
+      63,
+      71,
+      84,
+      92,
+      109,
+      114,
+      125,
+      141
+    ],
+    "names": [
+      "R529.affinePolynomial_degree",
+      "R529.affinePolynomial_eval",
+      "R529.affinePolynomial_map",
+      "R529.affinePolynomial_fderiv",
+      "R529.affineCoordinate_surj",
+      "R529.affineCoordinate_ker",
+      "R529.affinePolynomial_regular",
+      "R529.affinePolynomial_tangent",
+      "R529.actual_step_affine_area",
+      "R529.affinePlaneParam_isometry",
+      "R529.affinePlaneParam_range",
+      "R529.affinePlaneParam_measure",
+      "R529.affinePlane_lintegral"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.AffineTile",
+    "source": "R529/AffineTile.lean",
+    "lines": [
+      22,
+      25,
+      29,
+      34,
+      38,
+      50,
+      60,
+      64,
+      70,
+      74,
+      77,
+      82,
+      89,
+      98
+    ],
+    "names": [
+      "R529.cubeRect_measurable",
+      "R529.cubeRect_subset_closed",
+      "R529.cubeRect_volume",
+      "R529.cubeRect_finite",
+      "R529.cubeRect_integrable",
+      "R529.tileDerivative_apply",
+      "R529.tileMap_coordinate",
+      "R529.tileDerivative_single",
+      "R529.tileMap_hasFDerivAt",
+      "R529.tileMap_contDiff",
+      "R529.tileDerivative_det",
+      "R529.tileMap_injective",
+      "R529.tileMap_jacobian",
+      "R529.tileMap_inside"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.AreaMultiplicity",
+    "source": "R529/AreaMultiplicity.lean",
+    "lines": [
+      15,
+      65
+    ],
+    "names": [
+      "R529.image_multiplicity_sum",
+      "R529.actual_regular_fiber_area"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.AxisApprox",
+    "source": "R529/AxisApprox.lean",
+    "lines": [
+      16,
+      27,
+      33,
+      41,
+      49,
+      58,
+      64,
+      67,
+      75,
+      89,
+      93,
+      102,
+      108
+    ],
+    "names": [
+      "R529.axisLocal_continuous",
+      "R529.axisSlab_measurable",
+      "R529.axisApprox_eq_local",
+      "R529.axisApprox_stronglyMeasurable",
+      "R529.axisLocal_unit",
+      "R529.axisApprox_unit",
+      "R529.unitCube_finite",
+      "R529.axisApprox_integrable",
+      "R529.axisApprox_error_sq_integrable",
+      "R529.axisLocal_on_fine",
+      "R529.axisLocal_coordInsert",
+      "R529.axisApprox_mean_local",
+      "R529.axisApprox_mean_flip"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.AxisTailActual",
+    "source": "R529/AxisTailActual.lean",
+    "lines": [
+      13,
+      21,
+      40,
+      58
+    ],
+    "names": [
+      "R529.unitCube_coord_integrable",
+      "R529.axisApprox_global_error",
+      "R529.grid_mean_error",
+      "R529.actual_tensor_marginal_tail"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.AxisVariation",
+    "source": "R529/AxisVariation.lean",
+    "lines": [
+      18,
+      22,
+      30,
+      35,
+      43,
+      73
+    ],
+    "names": [
+      "R529.axisSpeed_continuous",
+      "R529.coordInsert_derivative",
+      "R529.coordFunction_derivative",
+      "R529.coordInsert_unit",
+      "R529.axisLocal_point_error",
+      "R529.axisApprox_slice_error"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.BLNumerics",
+    "source": "R529/BLNumerics.lean",
+    "lines": [
+      11,
+      21,
+      28,
+      39,
+      50,
+      60
+    ],
+    "names": [
+      "R529.ennreal_prod_rpow_sum",
+      "R529.ennreal_product_power_bound",
+      "R529.ennreal_weighted_J_bound",
+      "R529.remove_det_from_ratio",
+      "R529.sum_dimension_balance",
+      "R529.actual_bl_pointwise_numerical"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.BigDyadicGrid",
+    "source": "R529/BigDyadicGrid.lean",
+    "lines": [
+      21,
+      33,
+      45,
+      48,
+      55,
+      68,
+      76,
+      85,
+      89
+    ],
+    "names": [
+      "R529.gridCell_rescale",
+      "R529.cubeRect_rescale",
+      "R529.gridCell_subset",
+      "R529.gridCell_pairwise",
+      "R529.gridCell_cover",
+      "R529.gridCell_corner_mem",
+      "R529.gridCell_dist_corner",
+      "R529.gridCell_measure",
+      "R529.gridCell_integral_sum"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ComponentPolynomials",
+    "source": "R529/ComponentPolynomials.lean",
+    "lines": [
+      18,
+      26,
+      34,
+      40,
+      49,
+      55,
+      67,
+      73,
+      83,
+      88,
+      114,
+      122,
+      138
+    ],
+    "names": [
+      "R529.shiftedMono_degree",
+      "R529.shiftedMono_eval",
+      "R529.shiftedTransform_degree",
+      "R529.shiftedTransform_eval",
+      "R529.scalarNumerator_degree",
+      "R529.scalarNumerator_eval",
+      "R529.scalarDenominator_degree",
+      "R529.scalarDenominator_eval",
+      "R529.gaussianComponent_contDiff",
+      "R529.gaussianComponent_hasFDerivAt",
+      "R529.gaussianEquation_degree",
+      "R529.gaussianEquation_eval",
+      "R529.gaussianEquation_hasFDerivAt"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.CoordinateFubini",
+    "source": "R529/CoordinateFubini.lean",
+    "lines": [
+      17,
+      20,
+      28,
+      29,
+      32,
+      40,
+      47,
+      59
+    ],
+    "names": [
+      "R529.rect_measurable",
+      "R529.rect_restrict_pi",
+      "R529.coordInsert_same",
+      "R529.coordInsert_other",
+      "R529.coordInsert_continuous",
+      "R529.rectangle_coordinate_chart",
+      "R529.rectangle_coordinate_integral",
+      "R529.rectangle_coordinate_independent"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.CubeCoeffLog",
+    "source": "R529/CubeCoeffLog.lean",
+    "lines": [
+      16,
+      22,
+      31,
+      45,
+      61,
+      86,
+      93,
+      100,
+      110
+    ],
+    "names": [
+      "R529.complexCoeffPoly_coeff",
+      "R529.complexCoeffPoly_degree",
+      "R529.complexCoeffPoly_eval",
+      "R529.unit_coeff_large",
+      "R529.cube_unit_coeff_log",
+      "R529.cubeMixture_probability",
+      "R529.cubeMixture_integrable",
+      "R529.cubeMixture_integral",
+      "R529.cubeMixture_unit_coeff_log"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.CubeLog",
+    "source": "R529/CubeLog.lean",
+    "lines": [
+      16,
+      22,
+      34,
+      41
+    ],
+    "names": [
+      "R529.logScale_nonneg",
+      "R529.lineMeasure_polynomial_log_bound",
+      "R529.cubeSplit_apply",
+      "R529.cube_polynomial_log_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.CubeMeasure",
+    "source": "R529/CubeMeasure.lean",
+    "lines": [
+      21,
+      26,
+      30,
+      35,
+      40,
+      53,
+      59,
+      65,
+      74,
+      87,
+      94,
+      103,
+      107,
+      111,
+      116,
+      120
+    ],
+    "names": [
+      "R529.lineMeasure_probability",
+      "R529.lineMeasure_ae_volume",
+      "R529.lineMeasure_ae_interval",
+      "R529.cubeProb_probability",
+      "R529.cubeProb_ae_box",
+      "R529.cubeProb_succ_preserving",
+      "R529.lineMeasure_integrable",
+      "R529.lineMeasure_integral",
+      "R529.polyEvalReal_continuous",
+      "R529.polyEvalReal_log_measurable",
+      "R529.specializeHead_eval",
+      "R529.specializeHead_coeff",
+      "R529.specializeHead_degree",
+      "R529.complex_poly_eval_ae_nonzero",
+      "R529.lineMeasure_polynomial_nonzero",
+      "R529.box_polynomial_log_upper"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.DeterminantMomentLower",
+    "source": "R529/DeterminantMomentLower.lean",
+    "lines": [
+      19,
+      31,
+      43,
+      55
+    ],
+    "names": [
+      "R529.determinant_first_row",
+      "R529.cofactorVector_norm_lower",
+      "R529.determinant_rows_measurable",
+      "R529.actual_determinant_moment_lower"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.DirectionCharts",
+    "source": "R529/DirectionCharts.lean",
+    "lines": [
+      21,
+      25,
+      32,
+      41,
+      46,
+      58,
+      65,
+      77,
+      88,
+      105,
+      109,
+      115,
+      122
+    ],
+    "names": [
+      "R529.orthogonalChart_axis",
+      "R529.orthogonalChart_formula",
+      "R529.orthogonalChart_joint_measurable",
+      "R529.perpendicularProjection_orthogonal",
+      "R529.perpendicularProjection_joint_measurable",
+      "R529.bundleProjection_measurable",
+      "R529.physicalLineChart_measurePreserving",
+      "R529.fiberPoint_orthogonal",
+      "R529.fiberPoint_joint_measurable",
+      "R529.fiberBundlePoint_joint_measurable",
+      "R529.physicalLineChart_apply",
+      "R529.perpendicularProjection_physicalLineChart",
+      "R529.bundleProjection_physicalLineChart"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.DirectionTonelli",
+    "source": "R529/DirectionTonelli.lean",
+    "lines": [
+      11,
+      34,
+      47,
+      54,
+      76
+    ],
+    "names": [
+      "R529.lintegral_fin_prod_separate",
+      "R529.directionPullback_joint_measurable",
+      "R529.integratedFactor_measurable",
+      "R529.direction_fiber_line_integral",
+      "R529.integratedFactor_mass"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.DyadicBits",
+    "source": "R529/DyadicBits.lean",
+    "lines": [
+      21,
+      22,
+      24,
+      34,
+      43,
+      46,
+      50,
+      76
+    ],
+    "names": [
+      "R529.dyadicLength_pos",
+      "R529.dyadicLength_succ",
+      "R529.dyadicLeft_succ",
+      "R529.dyadicLeft_bounds",
+      "R529.dyadicCell_subset",
+      "R529.dyadicCell_measure",
+      "R529.dyadicCells_disjoint",
+      "R529.dyadicCells_cover"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.DyadicGrid",
+    "source": "R529/DyadicGrid.lean",
+    "lines": [
+      13,
+      33,
+      49,
+      52,
+      55,
+      58,
+      67,
+      75,
+      81,
+      86
+    ],
+    "names": [
+      "R529.dyadicCell_nested",
+      "R529.takeBits_flip",
+      "R529.bitBox_measurable",
+      "R529.unitCube_measurable",
+      "R529.bitBox_subset",
+      "R529.bitBox_disjoint",
+      "R529.bitBox_cover",
+      "R529.bitBox_volume",
+      "R529.unitCube_volume",
+      "R529.tensor_card_measure"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.EllipsoidVolume",
+    "source": "R529/EllipsoidVolume.lean",
+    "lines": [
+      13,
+      14,
+      16,
+      28,
+      31,
+      39,
+      64,
+      76
+    ],
+    "names": [
+      "R529.unitBallVolume_pos",
+      "R529.unitBallVolume_finite",
+      "R529.subspace_unitBallVolume",
+      "R529.ellipsoid_compact",
+      "R529.ellipsoid_volume",
+      "R529.projectComplement_ellipsoid_image",
+      "R529.projectComplement_ellipsoid_volume",
+      "R529.matrixSpaceEquiv_normDet"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.Endpoint",
+    "source": "R529/Endpoint.lean",
+    "lines": [
+      25,
+      42,
+      62,
+      90
+    ],
+    "names": [
+      "R529.lintegral_le_prod_lintegral_rpow",
+      "R529.truncated_endpoint",
+      "R529.endpoint_of_monotone_truncations",
+      "R529.endpoint_from_normalized_truncations"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.FiberPolynomialCount",
+    "source": "R529/FiberPolynomialCount.lean",
+    "lines": [
+      17,
+      28,
+      35,
+      41,
+      54,
+      80,
+      92,
+      99,
+      114,
+      137,
+      145,
+      152,
+      217
+    ],
+    "names": [
+      "R529.polynomialFiberMap_smooth",
+      "R529.rowComponent_smooth",
+      "R529.rowComponentMap_smooth",
+      "R529.rowComponent_hasFDerivAt",
+      "R529.jacRows_component",
+      "R529.rowMultiplier_ne",
+      "R529.rowEquation_degree",
+      "R529.rowEquation_zero",
+      "R529.rowEquation_derivative",
+      "R529.combinedPolys_degree",
+      "R529.combinedDegrees_product",
+      "R529.combinedPolys_regular_zero",
+      "R529.actual_row_preimage_count"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.FiberVolume",
+    "source": "R529/FiberVolume.lean",
+    "lines": [
+      13,
+      23,
+      33,
+      50,
+      57,
+      60,
+      89,
+      93
+    ],
+    "names": [
+      "R529.fiberPoint_add",
+      "R529.fiberPoint_smul",
+      "R529.fiberPoint_norm",
+      "R529.fiberIsoLinear_apply",
+      "R529.fiberIsoEmbedding_apply",
+      "R529.fiberIsoEmbedding_surj",
+      "R529.fiberLIntegral_measurable",
+      "R529.fiberLIntegral_intrinsic"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.FiniteEntropy",
+    "source": "R529/FiniteEntropy.lean",
+    "lines": [
+      13,
+      33,
+      54,
+      61
+    ],
+    "names": [
+      "R529.weighted_log_ratio_bound",
+      "R529.finite_entropy_prior",
+      "R529.finite_product_prior",
+      "R529.finite_tensor_entropy"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.FiniteWalsh",
+    "source": "R529/FiniteWalsh.lean",
+    "lines": [
+      20,
+      21,
+      24,
+      30,
+      34,
+      52,
+      75,
+      94
+    ],
+    "names": [
+      "R529.bitSign_sq",
+      "R529.walsh_sq",
+      "R529.walsh_comm",
+      "R529.bitSign_orthogonal",
+      "R529.walsh_orthogonal",
+      "R529.walsh_reconstruct",
+      "R529.walsh_parseval",
+      "R529.walshCoeff_sub"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GaussianAngular",
+    "source": "R529/GaussianAngular.lean",
+    "lines": [
+      20,
+      40,
+      48,
+      52,
+      61,
+      77,
+      80,
+      86,
+      97,
+      110,
+      127,
+      132
+    ],
+    "names": [
+      "R529.gaussianPDF_polar",
+      "R529.gaussianPair_density",
+      "R529.radialPDF_measurable",
+      "R529.radialPDF_rectangle",
+      "R529.radialPDF_normalized",
+      "R529.angleWindows_measurable",
+      "R529.angleWindows_subset",
+      "R529.angleWindows_volume",
+      "R529.angleWindows_cos",
+      "R529.angleWindows_signCone",
+      "R529.signCone_measurable",
+      "R529.gaussian_signCone_lower"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GaussianChord",
+    "source": "R529/GaussianChord.lean",
+    "lines": [
+      17,
+      20,
+      37,
+      85,
+      118
+    ],
+    "names": [
+      "R529.signEvent_measurable",
+      "R529.antipodal_event_mass",
+      "R529.gaussian_chord_le",
+      "R529.sample_gaussian_sum",
+      "R529.radialEval_partition_chords"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GaussianGate",
+    "source": "R529/GaussianGate.lean",
+    "lines": [
+      13,
+      20,
+      22
+    ],
+    "names": [
+      "R529.gaussianGateMass_pos",
+      "R529.gaussianGateMass_le_one",
+      "R529.gaussian_gradient_gate"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GaussianProjection",
+    "source": "R529/GaussianProjection.lean",
+    "lines": [
+      16,
+      26,
+      41,
+      52,
+      61,
+      76,
+      90
+    ],
+    "names": [
+      "R529.standard_coisometry_adjoint_norm",
+      "R529.standard_gaussian_coisometry",
+      "R529.orthogonalRows_coisometry",
+      "R529.orthogonalRows_apply",
+      "R529.gaussian_orthonormal_coordinates",
+      "R529.gaussian_unit_scalar_law",
+      "R529.gaussian_unit_pair_law"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GaussianRowMoments",
+    "source": "R529/GaussianRowMoments.lean",
+    "lines": [
+      17,
+      23,
+      41,
+      43,
+      60,
+      77,
+      94
+    ],
+    "names": [
+      "R529.gaussianAbsMass_finite",
+      "R529.gaussianAbsMass_pos",
+      "R529.gaussianAbsConstant_pos",
+      "R529.gaussian_abs_inner_lintegral",
+      "R529.gaussian_abs_inner_integral",
+      "R529.radial_derivative_orthogonal",
+      "R529.gaussian_value_gradient_independent"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GridApproximation",
+    "source": "R529/GridApproximation.lean",
+    "lines": [
+      17,
+      29,
+      36,
+      47,
+      59,
+      74
+    ],
+    "names": [
+      "R529.expandingCube_mem",
+      "R529.expandingCube_mono",
+      "R529.expandingCube_cover",
+      "R529.expandingCube_tail",
+      "R529.gridStep_continuous_integral_error",
+      "R529.actual_grid_L1_approximation"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GridCovariance",
+    "source": "R529/GridCovariance.lean",
+    "lines": [
+      13,
+      17,
+      26,
+      45,
+      59
+    ],
+    "names": [
+      "R529.walsh_abs",
+      "R529.tensorCoeff_integral_formula",
+      "R529.tensorCoeff_inner_bound",
+      "R529.cube_abs_mean_square",
+      "R529.tensorCoeff_covariance"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GridMeans",
+    "source": "R529/GridMeans.lean",
+    "lines": [
+      15,
+      16,
+      20,
+      24,
+      28,
+      36,
+      40,
+      45,
+      56,
+      63,
+      74
+    ],
+    "names": [
+      "R529.closedUnitCube_compact",
+      "R529.unitCube_subset_closed",
+      "R529.continuous_unitCube_integrable",
+      "R529.continuous_bitBox_integrable",
+      "R529.integral_bitBoxes",
+      "R529.cellMass",
+      "R529.boxMean_mass",
+      "R529.boxMean_norm",
+      "R529.boxCorner_mem",
+      "R529.box_dist_corner",
+      "R529.boxMean_mass_large"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GridNormalize",
+    "source": "R529/GridNormalize.lean",
+    "lines": [
+      42,
+      105,
+      128
+    ],
+    "names": [
+      "R529.expandingCube_norm",
+      "R529.actualNormalizedGrid_value",
+      "R529.actual_residual_step"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.GridStep",
+    "source": "R529/GridStep.lean",
+    "lines": [
+      18,
+      21,
+      30,
+      37,
+      44,
+      50,
+      55,
+      65,
+      73,
+      94
+    ],
+    "names": [
+      "R529.gridStep_measurable",
+      "R529.gridStep_nonneg",
+      "R529.gridStep_integrable",
+      "R529.gridStep_eq_gridMean",
+      "R529.gridStep_zero_off",
+      "R529.gridMean_mass",
+      "R529.gridStep_integral",
+      "R529.gridMean_difference",
+      "R529.gridStep_L1_contract",
+      "R529.gridMean_continuous_error"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.HigherAssembly",
+    "source": "R529/HigherAssembly.lean",
+    "lines": [
+      17,
+      23,
+      25,
+      34,
+      41,
+      42,
+      48,
+      56,
+      63,
+      70,
+      83,
+      102,
+      108
+    ],
+    "names": [
+      "R529.higherUniformBound_finite",
+      "R529.higherUniformBound_pos",
+      "R529.higherUniformBound_dominates",
+      "R529.higherUniformBound_raw",
+      "R529.higherNormalization_pos",
+      "R529.higherNormalization_finite",
+      "R529.higherGlued_measurable",
+      "R529.higherGlued_le",
+      "R529.higherGlued_eq",
+      "R529.higherGlued_finite",
+      "R529.higherGlued_integral",
+      "R529.higherFinalConstant_finite",
+      "R529.actual_higher_factorization_nonneg"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.HigherHolder",
+    "source": "R529/HigherHolder.lean",
+    "lines": [
+      14,
+      22,
+      53,
+      58,
+      69
+    ],
+    "names": [
+      "R529.tsum_rpow_le_tsum_rpow",
+      "R529.higher_weighted_Holder",
+      "R529.geometricWeight_le_one",
+      "R529.geometricWeight_power_sum",
+      "R529.higher_countable_numeric"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.HigherManuscript",
+    "source": "R529/HigherManuscript.lean",
+    "lines": [
+      17
+    ],
+    "names": [
+      "R529.actual_manuscript_higher"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.HigherPlaneFubini",
+    "source": "R529/HigherPlaneFubini.lean",
+    "lines": [
+      15,
+      52,
+      55,
+      75,
+      79,
+      92,
+      105
+    ],
+    "names": [
+      "R529.finite_ae_from_affine_integrals",
+      "R529.higherSum_measurable",
+      "R529.higherSum_integral",
+      "R529.higherCoordTotal_measurable",
+      "R529.higherCoordTotal_dom",
+      "R529.higherGoodSet_measurable",
+      "R529.higherGoodSet_full"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.IntegralMean",
+    "source": "R529/IntegralMean.lean",
+    "lines": [
+      18,
+      22,
+      33,
+      39,
+      48
+    ],
+    "names": [
+      "R529.normalizedMean_integral",
+      "R529.normalizedMean_norm_le",
+      "R529.normalizedMean_sub_const",
+      "R529.normalizedMean_inner",
+      "R529.normalizedMean_sq_le"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.Isotropy",
+    "source": "R529/Isotropy.lean",
+    "lines": [
+      29,
+      33,
+      46,
+      53,
+      63,
+      67,
+      71,
+      87,
+      115,
+      120,
+      132,
+      141,
+      158
+    ],
+    "names": [
+      "R529.defect_nonneg",
+      "R529.log_increment_le",
+      "R529.defect_large",
+      "R529.update_mean_one",
+      "R529.update_positive",
+      "R529.defect_sum_nonneg",
+      "R529.defect_sum_large",
+      "R529.radial_iteration_stops",
+      "R529.radial_gap_pos",
+      "R529.update_trace_le_one",
+      "R529.log_update_product",
+      "R529.integral_log_le_zero",
+      "R529.spectral_radial_iteration_stops"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.KakeyaDensity",
+    "source": "R529/KakeyaDensity.lean",
+    "lines": [
+      16,
+      30,
+      41,
+      45,
+      77,
+      81,
+      86,
+      96,
+      113,
+      118
+    ],
+    "names": [
+      "R529.determinantDirection_measurable",
+      "R529.kakeyaIntegrand_measurable",
+      "R529.kakeyaA_measurable",
+      "R529.kakeya_factor_point",
+      "R529.densityTruncation_measurable",
+      "R529.densityTruncation_le",
+      "R529.densityTruncation_mono",
+      "R529.densityTruncation_iSup",
+      "R529.densityTruncation_lt_top",
+      "R529.densityTruncation_mass_finite"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.LinePolynomial",
+    "source": "R529/LinePolynomial.lean",
+    "lines": [
+      19,
+      25,
+      33,
+      42,
+      55,
+      58,
+      63,
+      82,
+      100
+    ],
+    "names": [
+      "R529.lineCoordinatePoly_degree",
+      "R529.lineCoordinatePoly_eval",
+      "R529.lineCoeffPoly_degree",
+      "R529.lineCoeffPoly_eval",
+      "R529.signedLinePoly_degree",
+      "R529.signedLinePoly_eval",
+      "R529.signedLinePoly_sign",
+      "R529.signChange_has_root",
+      "R529.signChanges_card_le_degree"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.LocalArea",
+    "source": "R529/LocalArea.lean",
+    "lines": [
+      15,
+      50
+    ],
+    "names": [
+      "R529.inverseFiber_normDet",
+      "R529.regularFiber_local_area"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.LocalDeterminant",
+    "source": "R529/LocalDeterminant.lean",
+    "lines": [
+      15,
+      19,
+      26,
+      60,
+      66,
+      73
+    ],
+    "names": [
+      "R529.coordSpeed_continuous",
+      "R529.tile_axisSpeed",
+      "R529.tile_entropy_bound",
+      "R529.normalizedCube_probability",
+      "R529.normalizedCube_integral",
+      "R529.actual_local_determinant_of_covariance"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.LocalLineFubini",
+    "source": "R529/LocalLineFubini.lean",
+    "lines": [
+      16,
+      23,
+      35
+    ],
+    "names": [
+      "R529.coordInsert_line",
+      "R529.rectangle_coordinate_lintegral",
+      "R529.coordinate_local_integral"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.LogInterval",
+    "source": "R529/LogInterval.lean",
+    "lines": [
+      17,
+      22,
+      27,
+      42,
+      71,
+      91,
+      97,
+      105
+    ],
+    "names": [
+      "R529.shift_log_integrable",
+      "R529.shift_log_integral",
+      "R529.scaled_xlogx",
+      "R529.real_root_log_lower",
+      "R529.complex_root_log_integrable",
+      "R529.root_log_re_le",
+      "R529.complex_root_log_lower",
+      "R529.complex_root_log_coeff"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.MaxdetNorm",
+    "source": "R529/MaxdetNorm.lean",
+    "lines": [
+      15,
+      17,
+      22,
+      27,
+      31,
+      38,
+      45,
+      54,
+      61
+    ],
+    "names": [
+      "R529.columnMatrix_apply",
+      "R529.columnMatrix_continuous",
+      "R529.coordinateColumn_identity",
+      "R529.columnMatrix_smul",
+      "R529.columnMatrix_apply_vec",
+      "R529.columnMatrix_update",
+      "R529.columnMatrix_det_update_linear",
+      "R529.columnMatrix_det_update_smul",
+      "R529.actual_maxdet_gauge"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.Monomial",
+    "source": "R529/Monomial.lean",
+    "lines": [
+      25,
+      31,
+      35,
+      41,
+      47,
+      51,
+      65,
+      67,
+      74,
+      82,
+      84,
+      87,
+      91,
+      97,
+      104,
+      113,
+      119,
+      127,
+      137,
+      146
+    ],
+    "names": [
+      "R529.monomial_count",
+      "R529.monoCount_pos",
+      "R529.monoCount_degree_lower",
+      "R529.count_mono_sum",
+      "R529.monoExponent_sum_le",
+      "R529.monoExponent_injective",
+      "R529.exponents_apply",
+      "R529.exponents_injective",
+      "R529.constantMono_exponent",
+      "R529.evalVector_apply",
+      "R529.evalVector_constant",
+      "R529.evalVector_norm_ge_one",
+      "R529.evalVector_nonzero",
+      "R529.monomialValue_contDiff",
+      "R529.evalVector_contDiff",
+      "R529.coefficientPolynomial_coeff",
+      "R529.coefficientPolynomial_nonzero",
+      "R529.coefficientPolynomial_eval",
+      "R529.coefficientPolynomial_degree",
+      "R529.evalVector_norm_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.OrthogonalBlockGeometry",
+    "source": "R529/OrthogonalBlockGeometry.lean",
+    "lines": [
+      14,
+      26,
+      33,
+      44,
+      47,
+      51,
+      95,
+      103
+    ],
+    "names": [
+      "R529.plane_dim_le",
+      "R529.pairedBasis_inl",
+      "R529.pairedBasis_inr",
+      "R529.projectedComplementMap_apply",
+      "R529.T_inverseRestricted_symm_apply",
+      "R529.normDet_paired_block",
+      "R529.normDet_inverseRestricted_mul",
+      "R529.projectedComplementMap_normDet"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.PlaneStretch",
+    "source": "R529/PlaneStretch.lean",
+    "lines": [
+      21,
+      32,
+      42,
+      46,
+      60,
+      74
+    ],
+    "names": [
+      "R529.matrixSpaceEquiv_apply",
+      "R529.inverseStretch_pos",
+      "R529.inverseCoordinates_det",
+      "R529.inverseCoordinates_expansion",
+      "R529.frameEntries_transformed",
+      "R529.projectedDet_stretch"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.PolynomialLog",
+    "source": "R529/PolynomialLog.lean",
+    "lines": [
+      20,
+      22,
+      28,
+      57,
+      70,
+      79,
+      87,
+      99,
+      118
+    ],
+    "names": [
+      "R529.rootPoly_zero",
+      "R529.rootPoly_cons",
+      "R529.rootPoly_coeff_bound",
+      "R529.rootPoly_eval_ae_nonzero",
+      "R529.rootPoly_log_mul_ae",
+      "R529.rootPoly_log_integrable",
+      "R529.rootPoly_log_integral",
+      "R529.rootPoly_log_product_bound",
+      "R529.complex_polynomial_log_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ProductAverage",
+    "source": "R529/ProductAverage.lean",
+    "lines": [
+      14,
+      15,
+      18,
+      39
+    ],
+    "names": [
+      "R529.log_one_add_nonneg",
+      "R529.log_one_add_le",
+      "R529.integral_log_one_add_le",
+      "R529.product_average_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ProductGate",
+    "source": "R529/ProductGate.lean",
+    "lines": [
+      17,
+      32,
+      40,
+      79,
+      100,
+      117
+    ],
+    "names": [
+      "R529.singleGate_measurable",
+      "R529.rowGate_iff_single",
+      "R529.singleGate_dom",
+      "R529.rowLaw_dom",
+      "R529.product_map_dom_integral",
+      "R529.actual_product_gate"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ProductMeasureDom",
+    "source": "R529/ProductMeasureDom.lean",
+    "lines": [
+      15,
+      30
+    ],
+    "names": [
+      "R529.lintegral_pi_cons",
+      "R529.lintegral_pi_dom"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ProjectedDeterminant",
+    "source": "R529/ProjectedDeterminant.lean",
+    "lines": [
+      20,
+      27,
+      38,
+      40,
+      57,
+      61
+    ],
+    "names": [
+      "R529.planeProjection_measurable",
+      "R529.planeFrame_orthonormal",
+      "R529.projectedDet_nonneg",
+      "R529.projectedGram_frame",
+      "R529.projectedDet_frame",
+      "R529.projectedDet_measurable"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ProjectedFrames",
+    "source": "R529/ProjectedFrames.lean",
+    "lines": [
+      15,
+      32,
+      48,
+      63,
+      68,
+      75,
+      79,
+      99,
+      106
+    ],
+    "names": [
+      "R529.projectedGram_basis",
+      "R529.projectedDet_basis",
+      "R529.actualFrameBasis_val",
+      "R529.projectedDet_for_orthonormal_frame",
+      "R529.coordinateUnits_orthonormal",
+      "R529.coordinatePlane_det",
+      "R529.frameEntries_det_column_expansion",
+      "R529.frame_minor_zero_of_not_injective",
+      "R529.projectedDet_coordinate_dom"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.ProjectedStretchBound",
+    "source": "R529/ProjectedStretchBound.lean",
+    "lines": [
+      15,
+      45
+    ],
+    "names": [
+      "R529.projectedRow_stretch_lower",
+      "R529.StepDensity.higherRawFactor_stretch_lower"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialAverage",
+    "source": "R529/RadialAverage.lean",
+    "lines": [
+      15,
+      23,
+      29,
+      39,
+      47,
+      77,
+      90,
+      102,
+      126
+    ],
+    "names": [
+      "R529.unitary_clm_norm",
+      "R529.diagonal_clm_apply",
+      "R529.eigen_adjoint_coordinate",
+      "R529.eigenConj_norm_sq",
+      "R529.moment_eigen_integral",
+      "R529.stepRatio_pos",
+      "R529.stepRatio_integrable",
+      "R529.stepRatio_integral",
+      "R529.stepRatio_average_le_one"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialGeometry",
+    "source": "R529/RadialGeometry.lean",
+    "lines": [
+      18,
+      25,
+      30,
+      36,
+      50,
+      57,
+      61,
+      64,
+      76,
+      79,
+      82,
+      90,
+      100,
+      105,
+      117,
+      139
+    ],
+    "names": [
+      "R529.radial_matCLM_comp",
+      "R529.radial_matCLM_one",
+      "R529.radial_matCLM_adjoint",
+      "R529.radial_matCLM_injective",
+      "R529.transformedEval_ne",
+      "R529.radialEval_norm",
+      "R529.transformedEval_contDiff",
+      "R529.radialEval_contDiff",
+      "R529.radialCoords_norm",
+      "R529.radialCoords_continuous",
+      "R529.radialCoords_abs_le_one",
+      "R529.momentEntry_integrable",
+      "R529.momentMatrix_hermitian",
+      "R529.momentMatrix_trace",
+      "R529.momentMatrix_quadratic",
+      "R529.momentMatrix_psd"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialIteration",
+    "source": "R529/RadialIteration.lean",
+    "lines": [
+      21,
+      25,
+      28,
+      37,
+      45,
+      51,
+      73,
+      78,
+      120
+    ],
+    "names": [
+      "R529.radialStep_eq",
+      "R529.radialStep_unit",
+      "R529.stepRatio_eq_div",
+      "R529.stepRatio_log_eq",
+      "R529.radial_t_mean",
+      "R529.radialPotential_step_identity",
+      "R529.radialGap_pos",
+      "R529.radialPotential_failed_step",
+      "R529.radial_iteration_actual"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialLocal",
+    "source": "R529/RadialLocal.lean",
+    "lines": [
+      17,
+      20,
+      27,
+      49,
+      59,
+      75
+    ],
+    "names": [
+      "R529.radialCoords_contDiff",
+      "R529.radialCoords_speed",
+      "R529.radialMoment_unit",
+      "R529.radialMoment_integrable",
+      "R529.radial_local_covariance",
+      "R529.actual_local_determinant"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialPotential",
+    "source": "R529/RadialPotential.lean",
+    "lines": [
+      15,
+      25,
+      41,
+      54,
+      86
+    ],
+    "names": [
+      "R529.cubeMixture_ae_box",
+      "R529.cubeMixture_continuous_integrable",
+      "R529.transformedLog_continuous",
+      "R529.radialPotential_lower",
+      "R529.radialPotential_upper"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialSpectrum",
+    "source": "R529/RadialSpectrum.lean",
+    "lines": [
+      15,
+      22,
+      25,
+      39,
+      53,
+      72,
+      90
+    ],
+    "names": [
+      "R529.eigenvector_clm",
+      "R529.eigenvector_norm",
+      "R529.gram_eigenvalue_norm",
+      "R529.gram_eigenvalue_pos",
+      "R529.gram_eigenvector_bound",
+      "R529.gram_logdet_bound",
+      "R529.gram_max_eigenvector"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialStopping",
+    "source": "R529/RadialStopping.lean",
+    "lines": [
+      20,
+      28,
+      36
+    ],
+    "names": [
+      "R529.iterationBudget_bound",
+      "R529.actual_radial_isotropy_stops",
+      "R529.actual_radial_isotropy_matrix"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RadialUpdate",
+    "source": "R529/RadialUpdate.lean",
+    "lines": [
+      22,
+      31,
+      43,
+      48,
+      53,
+      61,
+      83,
+      90,
+      94,
+      101,
+      106,
+      112,
+      125
+    ],
+    "names": [
+      "R529.stepEigen_pos",
+      "R529.eigenConj_mul",
+      "R529.eigenConj_one",
+      "R529.eigenConj_psd",
+      "R529.eigenConj_hermitian",
+      "R529.stepCov_spectral",
+      "R529.stepRoot_square",
+      "R529.stepRoot_eq_sqrt",
+      "R529.stepInverseRoot_mul_root",
+      "R529.stepInverseRoot_posDef",
+      "R529.stepInverseRoot_eq",
+      "R529.eigenConj_det",
+      "R529.stepInverseRoot_logdet"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RegularFiberFinite",
+    "source": "R529/RegularFiberFinite.lean",
+    "lines": [
+      17,
+      27,
+      70
+    ],
+    "names": [
+      "R529.planeCoordinate_restrict_normDet",
+      "R529.regularFiber_local_finite",
+      "R529.regularFiber_sigmaFinite"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RegularTangent",
+    "source": "R529/RegularTangent.lean",
+    "lines": [
+      15,
+      27,
+      31,
+      44,
+      63,
+      79,
+      99,
+      106
+    ],
+    "names": [
+      "R529.gram_invertible",
+      "R529.gram_invertible_iff",
+      "R529.regularKer_dim",
+      "R529.kernelProjection_eq",
+      "R529.kernelProjection_continuousAt",
+      "R529.regularDomain_open",
+      "R529.tangentPlane_eq",
+      "R529.tangentPlane_measurable"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RootCountAlgebra",
+    "source": "R529/RootCountAlgebra.lean",
+    "lines": [
+      23,
+      29,
+      39,
+      51,
+      56,
+      99,
+      109,
+      117,
+      126,
+      143
+    ],
+    "names": [
+      "R529.support_degree_sum",
+      "R529.monomial_update_sum",
+      "R529.monomial_update_split",
+      "R529.monomial_values_add",
+      "R529.perturbation_monomial_span",
+      "R529.polynomial_values_in_span",
+      "R529.exists_separationIndex",
+      "R529.separationIndex_ne",
+      "R529.separationPoly_delta",
+      "R529.actual_perturbed_root_count"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RootCountGlobal",
+    "source": "R529/RootCountGlobal.lean",
+    "lines": [
+      15,
+      41
+    ],
+    "names": [
+      "R529.actual_regularPolynomialZeros_encard",
+      "R529.actual_regularPolynomialZeros_finite"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RootCountIFT",
+    "source": "R529/RootCountIFT.lean",
+    "lines": [
+      19,
+      29,
+      37,
+      46,
+      59,
+      76
+    ],
+    "names": [
+      "R529.polynomial_eval_smooth",
+      "R529.polynomialSystem_smooth",
+      "R529.perturbedSystem_smooth",
+      "R529.perturbedSystem_partial",
+      "R529.perturbed_root_near",
+      "R529.actual_nondegenerate_root_count"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.RowNormGeometry",
+    "source": "R529/RowNormGeometry.lean",
+    "lines": [
+      13,
+      19,
+      31,
+      45,
+      50,
+      55,
+      62,
+      75,
+      78,
+      89,
+      106
+    ],
+    "names": [
+      "R529.shiftAverage_smul",
+      "R529.shiftAverage_add_le",
+      "R529.shiftAverage_norm_bound",
+      "R529.norm_le_coordinate_sum",
+      "R529.rowNorm_coercive",
+      "R529.rowNorm_smul",
+      "R529.rowNorm_triangle",
+      "R529.rowNormBound_nonneg",
+      "R529.rowNorm_le_bound",
+      "R529.rowNorm_continuous",
+      "R529.rowNorm_unitBall_compact"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.SampledArea",
+    "source": "R529/SampledArea.lean",
+    "lines": [
+      20,
+      24,
+      35,
+      47,
+      56,
+      67,
+      78,
+      87,
+      132
+    ],
+    "names": [
+      "R529.targetBox_measurable",
+      "R529.targetBox_volume",
+      "R529.ae_nonzero_coordinates",
+      "R529.polynomialRegular_measurable",
+      "R529.rowGate_measurable",
+      "R529.projectedDet_row_smul",
+      "R529.sampleRow_scale",
+      "R529.actual_fixed_sample_area",
+      "R529.row_factor_numeric"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.SmoothLength",
+    "source": "R529/SmoothLength.lean",
+    "lines": [
+      18,
+      24,
+      71,
+      84,
+      117
+    ],
+    "names": [
+      "R529.chordSlope_continuous",
+      "R529.partition_average_bound",
+      "R529.slope_limit",
+      "R529.compact_speed_bound",
+      "R529.global_speed_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepDensity",
+    "source": "R529/StepDensity.lean",
+    "lines": [
+      13,
+      46,
+      53,
+      57,
+      64,
+      67,
+      72,
+      77,
+      83,
+      103,
+      111
+    ],
+    "names": [
+      "R529.cubeProb_eq_normalizedCube",
+      "R529.StepDensity.value_nonneg",
+      "R529.StepDensity.value_measurable",
+      "R529.StepDensity.value_eq_cell",
+      "R529.StepDensity.value_eq_zero_off",
+      "R529.StepDensity.value_pos_exists_cell",
+      "R529.StepDensity.value_support",
+      "R529.StepDensity.value_integrable",
+      "R529.StepDensity.value_integral",
+      "R529.StepDensity.around_inside_triple",
+      "R529.StepDensity.triple_density"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepDirection",
+    "source": "R529/StepDirection.lean",
+    "lines": [
+      18,
+      31,
+      36,
+      46,
+      49,
+      72,
+      98
+    ],
+    "names": [
+      "R529.shiftSpeed_continuous",
+      "R529.shiftAverage_measurable",
+      "R529.shiftAverage_integrable",
+      "R529.shiftAverage_nonneg",
+      "R529.shiftAverage_eq_cube",
+      "R529.shiftAverage_line",
+      "R529.support_line_mass"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepFactor",
+    "source": "R529/StepFactor.lean",
+    "lines": [
+      15,
+      18,
+      23,
+      37
+    ],
+    "names": [
+      "R529.coordinateUnit_norm",
+      "R529.coordinateUnit_expansion",
+      "R529.directionalSpeed_coord_dom",
+      "R529.shiftAverage_coord_dom"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepFactorBound",
+    "source": "R529/StepFactorBound.lean",
+    "lines": [
+      15,
+      18,
+      24,
+      37,
+      50,
+      57,
+      101
+    ],
+    "names": [
+      "R529.StepDensity.supportSet_measurable",
+      "R529.StepDensity.rawFactor_nonneg",
+      "R529.StepDensity.factor_measurable",
+      "R529.StepDensity.rawFactor_coord_dom",
+      "R529.StepDensity.factor_coord_dom",
+      "R529.StepDensity.rawFactor_line",
+      "R529.StepDensity.rawFactor_point"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepMaxdet",
+    "source": "R529/StepMaxdet.lean",
+    "lines": [
+      13,
+      22,
+      30,
+      53,
+      55,
+      65,
+      77
+    ],
+    "names": [
+      "R529.columnMatrix_det_column_smul",
+      "R529.StepDensity.rawFactor_smul",
+      "R529.StepDensity.rawFactor_homogeneous_point",
+      "R529.rowComparisonConstant_pos",
+      "R529.rowNorm_ge_directional",
+      "R529.column_ne_of_isUnit",
+      "R529.StepDensity.actual_maxdet"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepProjectedDomination",
+    "source": "R529/StepProjectedDomination.lean",
+    "lines": [
+      13,
+      22,
+      37
+    ],
+    "names": [
+      "R529.projectedRow_integrand_fixed_measurable",
+      "R529.projectedRowIntegral_coordinate_dom",
+      "R529.StepDensity.higherRawFactor_coordinate_dom"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepProjectedFactor",
+    "source": "R529/StepProjectedFactor.lean",
+    "lines": [
+      21,
+      36,
+      41,
+      54,
+      62,
+      92
+    ],
+    "names": [
+      "R529.projectedRow_integrand_measurable",
+      "R529.projectedRowIntegral_measurable",
+      "R529.StepDensity.higherRawFactor_measurable",
+      "R529.abs_det_le_permutation_sum",
+      "R529.projectedRowIntegral_finite",
+      "R529.StepDensity.higherRawFactor_finite"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepProjectedRows",
+    "source": "R529/StepProjectedRows.lean",
+    "lines": [
+      33,
+      46,
+      49,
+      52,
+      70,
+      75,
+      81,
+      87,
+      93,
+      108,
+      112
+    ],
+    "names": [
+      "R529.gradientRow_continuous",
+      "R529.sampleRow_zero",
+      "R529.sampleRow_succ",
+      "R529.sampleRow_measurable",
+      "R529.gradientRow_abs_inner",
+      "R529.gradientRow_scalar_measurable",
+      "R529.gradientRow_gaussian_inner",
+      "R529.shiftAverage_lintegral",
+      "R529.shiftGaussian_scalar_moment",
+      "R529.rowNorm_nonneg",
+      "R529.sampleRow_moment"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepSampleBudget",
+    "source": "R529/StepSampleBudget.lean",
+    "lines": [
+      17
+    ],
+    "names": [
+      "R529.actual_step_algebraic_area"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StepSampleGeometry",
+    "source": "R529/StepSampleGeometry.lean",
+    "lines": [
+      15,
+      55,
+      89,
+      99
+    ],
+    "names": [
+      "R529.actual_fixed_scaled_sample_area",
+      "R529.sampleGate_joint",
+      "R529.rawFiberConstant_finite",
+      "R529.rawFiberConstant_pos"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.StrictChartVolume",
+    "source": "R529/StrictChartVolume.lean",
+    "lines": [
+      15,
+      28
+    ],
+    "names": [
+      "R529.euclideanHausdorff_lipschitz_image",
+      "R529.strictChart_volume_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.TangentJacobian",
+    "source": "R529/TangentJacobian.lean",
+    "lines": [
+      21,
+      25,
+      31,
+      40,
+      67,
+      78
+    ],
+    "names": [
+      "R529.jacRows_continuous",
+      "R529.jacRows_measurable",
+      "R529.tangentJacobian_measurable",
+      "R529.tangentJacobian_continuousOn",
+      "R529.restrictedDerivative_normDet",
+      "R529.tangentJacobian_positive_iff"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.TensorEntropy",
+    "source": "R529/TensorEntropy.lean",
+    "lines": [
+      12,
+      20,
+      35,
+      55
+    ],
+    "names": [
+      "R529.tail_count",
+      "R529.level_excess_mean",
+      "R529.axis_expected_log",
+      "R529.tensor_entropy_rank"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.TensorWalsh",
+    "source": "R529/TensorWalsh.lean",
+    "lines": [
+      20,
+      27,
+      37,
+      45,
+      54
+    ],
+    "names": [
+      "R529.tensorFlip_same_axis",
+      "R529.tensorFlip_other_axis",
+      "R529.tensorCoeff_formula",
+      "R529.tensor_parseval",
+      "R529.tensor_tail"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.TileAverage",
+    "source": "R529/TileAverage.lean",
+    "lines": [
+      16,
+      19,
+      23,
+      33,
+      37,
+      46,
+      72
+    ],
+    "names": [
+      "R529.tileAverage_nonneg",
+      "R529.tileAverage_joint_continuous",
+      "R529.tileAverage_joint_integrable",
+      "R529.tileAverage_integrable",
+      "R529.translate_integral_image",
+      "R529.tileAverage_integral_bound",
+      "R529.innerCube_volume_lower"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.WalshLevels",
+    "source": "R529/WalshLevels.lean",
+    "lines": [
+      16,
+      30,
+      34,
+      53,
+      55,
+      63,
+      67,
+      72
+    ],
+    "names": [
+      "R529.bitLevel_le",
+      "R529.bitLevel_max",
+      "R529.lowBits_card_le",
+      "R529.axisPrior_pos",
+      "R529.axisPrior_log",
+      "R529.geometric_half_sum_eq",
+      "R529.geometric_half_sum_le",
+      "R529.axisPrior_total"
+    ],
+    "kind": "new"
+  },
+  {
+    "module": "R529.WalshTail",
+    "source": "R529/WalshTail.lean",
+    "lines": [
+      15,
+      16,
+      17,
+      25,
+      27,
+      41,
+      57
+    ],
+    "names": [
+      "R529.flipBit_same",
+      "R529.flipBit_other",
+      "R529.flipBit_involutive",
+      "R529.flipEquiv_apply",
+      "R529.walsh_flip",
+      "R529.walshCoeff_flip_zero",
+      "R529.walsh_tail_bound"
+    ],
+    "kind": "new"
+  },
+  {
+    "kind": "inherited",
+    "source": "R450/MatrixCore.lean",
+    "module": "R450.MatrixCore",
+    "lines": [
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79,
+      82,
+      89,
+      95,
+      100,
+      110,
+      144,
+      152,
+      159,
+      162,
+      168,
+      172
+    ],
+    "names": [
+      "R450.rtrace_add",
+      "R450.rtrace_sub",
+      "R450.rtrace_smul",
+      "R450.rtrace_sum",
+      "R450.rtrace_conjTranspose",
+      "R450.rtrace_mul_comm",
+      "R450.rtrace_mul_cycle",
+      "R450.pos_rtrace_nonneg",
+      "R450.msqrt_psd",
+      "R450.msqrt_hermitian",
+      "R450.msqrt_sq",
+      "R450.msqrt_unique",
+      "R450.msqrt_posDef",
+      "R450.traceNorm_nonneg",
+      "R450.pos_mul_rtrace_nonneg",
+      "R450.rtrace_mul_mono",
+      "R450.norm_mul_self_left",
+      "R450.psd_norm_spectral",
+      "R450.psd_le_scalar_iff",
+      "R450.psd_le_norm_one",
+      "R450.psd_norm_le_of_le_smul",
+      "R450.psd_norm_mono",
+      "R450.density_trace_bound",
+      "R450.rtrace_diagonal",
+      "R450.norm_unitary_mul"
+    ],
+    "source_sha256": "d9adcf1116aa6bd752c3eeab5275ace3476ee758e020b991e70fbbe5adab53e9"
+  },
+  {
+    "kind": "inherited",
+    "source": "R450/MatrixNorms.lean",
+    "module": "R450.MatrixNorms",
+    "lines": [
+      20,
+      38,
+      57,
+      85,
+      92,
+      95,
+      100,
+      125
+    ],
+    "names": [
+      "R450.norm_le_unit_re_inner",
+      "R450.opNorm_le_unit_re_pair",
+      "R450.unit_phase_alignment",
+      "R450.phaseNorm_fin",
+      "R450.matCLM_mulVec",
+      "R450.matCLM_linear_sum",
+      "R450.phase_pair_bound",
+      "R450.phaseNorm_le_of_pair_bound"
+    ],
+    "source_sha256": "61898fcd597495013bfe7747845d7a4e805bcb30859887e5f1c1ffcfe7f9fe1a"
+  }
+]
