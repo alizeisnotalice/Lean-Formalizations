@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarR533.theorem_1_1",
+    "PalomarR533.theorem_1_1_normalization",
+    "PalomarR533.theorem_1_1_all_sets",
+    "PalomarR533.sidon_definition_maximum",
+    "PalomarR533.theorem_1_2",
+    "PalomarR533.theorem_1_2_interval",
+    "PalomarR533.theorem_1_2_constraint_row",
+    "PalomarR533.theorem_1_2_objective_row",
+    "PalomarR533.theorem_1_2_optimum",
+    "PalomarR533.theorem_1_2_rational_optimum",
+    "PalomarR533.theorem_1_3_accumulation",
+    "PalomarR533.theorem_1_3_all_sets",
+    "PalomarR533.theorem_1_3_fixed_rate",
+    "PalomarR533.theorem_1_3_growing_rate",
+    "PalomarR533.theorem_1_3_sharp",
+    "PalomarR533.theorem_1_3_leading",
+    "PalomarR533.theorem_1_3_real_phases",
+    "PalomarR533.theorem_1_4",
+    "PalomarR533.lemma_2_1",
+    "PalomarR533.lemma_2_1_minimax",
+    "PalomarR533.lemma_3_1",
+    "PalomarR533.lemma_9_1_uniform_degree",
+    "PalomarR533.lemma_9_1_projection",
+    "PalomarR533.lemma_9_1_degree",
+    "PalomarR533.lemma_9_1_exact_degree"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -88,3 +88,5 @@ Each entry will distinguish the exact statements formally proved, the pinned Lea
 The code in this repository is distributed under Apache License 2.0. See [LICENSE](LICENSE). External dependencies retain their own licenses.
 
 | [Fourier gaps and exact low-degree projections of monotone Boolean functions](https://hexagonmath.org/2612.08577v1) | [Paper directory](fourier-gaps-and-exact-low-degree-projections-of-monotone-boolean-functions/) · [Comparison targets](fourier-gaps-and-exact-low-degree-projections-of-monotone-boolean-functions/comparator.json) | Pending |
+
+| [Sidon constants of four integer frequencies](https://hexagonmath.org/2612.08498v1) | [Paper directory](sidon-constants-of-four-integer-frequencies/) · [Comparison targets](sidon-constants-of-four-integer-frequencies/comparator.json) | Pending |

@@ -1,0 +1,44 @@
+version: v0.4
+project:
+  name: Sidon constants of four integer frequencies
+  description: Exact top-three four-frequency Sidon classification, algebraic contact root-selection and rational LP isolation, accumulation set and sharp rates, and minimal real versus complex sign separation.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42A05
+    - 42A45
+    - 13P10
+sources:
+  - title: Sidon constants of four integer frequencies
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08498v1
+    type: paper
+    location: https://hexagonmath.org/2612.08498v1
+    relationship: formalizes
+    note: All seven numbered results; exact public version and original finite calculation inputs.
+status:
+  scope: All seven numbered results, with separate target names for the full theorem components, exact algebraic projections and LP interfaces. Two independent local clean source replays succeeded on the pinned toolchain. The first built all 255 Lean modules and audited 5,226 unique declarations (25 comparison targets and 5,201 auxiliary guards) using only standard axioms. The original supplementary computation certificates were independently replayed twice. Official sandboxed Comparator 0.2.0 accepted all six stages, both statement comparers and all four kernels. No remote registry entry or human peer review is claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The original preprint discloses AI assistance.
+    - method: agent
+      tool_setup: OpenAI AI agents assisted with Lean proof development and independent comparison statement preparation.
+      prompting_notes: The exact public version and original hypotheses and conclusions govern the scope.
+  notes: No allocation percentage or cost estimate is available.
+fidelity:
+  divergences: Finite integer sets are indexed by finite types; the normalized representative is proved to preserve Sidon values and repeated differences. The unique sextic root is given existentially with the original isolating interval. See STATEMENT-ALIGNMENT.md.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Independent local kernel and Comparator verification is not a claim of external human review or platform registration.
+acknowledgements: Lean, Mathlib, and the authors of the cited prior results credited in the original paper.
