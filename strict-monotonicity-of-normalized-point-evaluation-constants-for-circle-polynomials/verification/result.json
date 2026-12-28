@@ -1,0 +1,41 @@
+{
+  "status": "accepted",
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlib": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+  "source_module_count": 285,
+  "comparison_targets": [
+    "PalomarR552.theorem_1_1",
+    "PalomarR552.theorem_1_2"
+  ],
+  "unique_axiom_checks": 1720,
+  "auxiliary_checked": 1718,
+  "guard_occurrences": 1748,
+  "commands_passed": 56,
+  "comparator_version": "0.2.0",
+  "sandboxed": true,
+  "comparator_steps": {
+    "resolve_dependencies": "success",
+    "build_challenge": "success",
+    "export_challenge": "success",
+    "build_solution": "success",
+    "export_solution": "success",
+    "check_axioms": "success"
+  },
+  "statement_comparers": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "independent_kernels": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "completed_utc": "2026-12-28T15:06:54.903087+00:00",
+  "source_commit_before_documentation_update": "4655f4b7c8965ded00818b30800568a410e57fab",
+  "raw_comparator_sha256": "a51e5bbe4ea1c7f55a511bee04b681088b87084f1c2d54721a5c702de3f5dca1",
+  "raw_summary_sha256": "d580fe62c668e26c94f4449dc19650e8f605d0b9e76f777660d53fb0134aa64b",
+  "raw_axioms_sha256": "6e009890e7d38fa52bf01a3ef69e7cfbbf1f2a8755c5d914df302b0791d867e6",
+  "registry_status": "not submitted or registered by this verification",
+  "scope_note": "Two numbered original theorems only; unnumbered Paley–Wiener application is outside the comparison targets."
+}

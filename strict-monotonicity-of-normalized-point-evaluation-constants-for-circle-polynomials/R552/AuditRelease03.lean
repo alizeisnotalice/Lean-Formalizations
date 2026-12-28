@@ -1,0 +1,202 @@
+module
+public import R552.ActualAnalyticMinimum
+public import R552.ActualAnalyticStripMinimum
+public import R552.ActualCircleEnvelope
+public import R552.ActualCircleRootFactors
+public import R552.ActualCircleRootProduct
+public import R552.ActualCircleRootStructure
+public import R552.ActualCircleRootVariations
+public import R552.ActualCircleSymmetry
+public import R552.ActualCircleVariation
+public import R552.ActualComplexStationarity
+public import R552.ActualInteriorLogPotential
+public import R552.ActualLargeExponentSector
+public import R552.ActualLargeSectorKernels
+public import R552.ActualLogChord
+public import R552.ActualLogPotentialBoundary
+public import R552.ActualLogPotentialBoundaryDerivative
+public import R552.ActualLogPotentialTrace
+public import R552.ActualRootCauchyStationarity
+public import R552.ActualRootEntropy
+public import R552.ActualRootPotentialOrder
+public import R552.ActualStationaritySign
+public import R552.ActualStripMixtureBoundary
+public import R552.ActualStripMixtureRepresentation
+public import R552.ActualStripTwoCornerUniqueness
+public import R552.ActualStripWindowBoundary
+public import R552.ActualStripWindowIntegrability
+public import R552.ActualStripWindowKernel
+public import R552.ActualToothAngleInverse
+public import R552.ActualToothArcMonotone
+public import R552.ActualToothBoundaryDerivative
+public import R552.ActualToothHarmonicQ
+public import R552.ActualToothInverseBoundarySlope
+public import R552.ActualToothNormalComparison
+public import R552.ActualToothQBoundary
+public import R552.ActualToothQShift
+public import R552.ActualToothQVertical
+public import R552.ActualToothReflectionCompare
+public import R552.ActualToothReflectionGeometry
+@[expose] public section
+noncomputable section
+
+#check R552.fourthCone_integral
+#check R552.strictFourthCone_product
+#check R552.strictFourthCone_ratio_real_positive
+#check R552.positive_real_over_upper_cone
+#check R552.actual_large_exponent_sector_receiver
+#check R552.actual_complex_cos_parts
+#check R552.actual_largeSector_trig
+#check R552.actual_largeSector_denominator
+#check R552.actual_largeSector_stripWindowKernel
+#check R552.actual_largeSector_inverse_sine
+#check R552.actualStripMixture_integrable
+#check R552.actualStripMixture_re
+#check R552.actualStripMixture_re_bounded
+#check R552.actualStripMixture_re_right_limit
+#check R552.actualStripMixture_re_left_limit
+#check R552.actualStripMixture_analytic
+#check R552.actualStripMixture_re_eq
+#check R552.actual_analytic_derivative_eq_of_re_eq
+#check R552.stripCornerBarrier_analytic
+#check R552.stripCornerBarrier_nonnegative
+#check R552.stripCornerBarrier_left_atTop
+#check R552.stripCornerBarrier_right_atTop
+#check R552.stripTwoCorner_minimum
+#check R552.stripWindowPrimitive_re
+#check R552.stripWindowPrimitive_re_bounded
+#check R552.periodicExp_at_right
+#check R552.actual_strip_arg_boundary
+#check R552.stripWindowPrimitive_right_limit
+#check R552.stripWindowPrimitive_left_limit
+#check R552.stripWindowPrimitive_norm_bound
+#check R552.stripWindowPrimitive_continuous_param
+#check R552.stripWindowKernel_continuous_param
+#check R552.actualStripMixture_hasDerivAt
+#check R552.comparisonHalfStrip_open
+#check R552.comparisonHalfStrip_convex
+#check R552.periodicExp_im_formula
+#check R552.periodicExp_im_pos
+#check R552.stripWindowRaw_derivative
+#check R552.stripWindowPrimitive_derivative
+#check R552.stripWindowKernel_norm_bound
+#check R552.stripWindowKernel_formula
+#check R552.real_analytic_minimum_liminf
+#check R552.stripBarrier_re
+#check R552.stripBarrier_pos
+#check R552.stripBarrier_horiz_grows
+#check R552.stripBarrier_analytic
+#check R552.real_analytic_strip_minimum_liminf
+#check R552.actual_normalizedWeight_mass
+#check R552.actual_normalizedWeight_sine_zero
+#check R552.actual_toothKernel_log_identity
+#check R552.actual_toothH_log_identity
+#check R552.actualDiskLogPotential_deriv
+#check R552.actual_logChord_integrable
+#check R552.actual_radialLogKernel_bound
+#check R552.actual_radialLogKernel_slit
+#check R552.actual_radialLogIntegral_continuous
+#check R552.actual_radialLogIntegral_eq
+#check R552.actualDiskLogPotential_boundary_limit
+#check R552.actualAngularLogPotential_boundary_diff
+#check R552.actualBoundaryPotential_derivative
+#check R552.actual_logPotentialKernel_integrable
+#check R552.actualDiskLogPotential_re
+#check R552.actualAngularLogPotential_derivative
+#check R552.actualAngularLogPotential_boundary_limit
+#check R552.actualAngularLogPotential_boundary_deriv_limit
+#check R552.actualToothNormalFactor_nonneg
+#check R552.actualToothPotential_derivative
+#check R552.actualToothNormalFactor_pair
+#check R552.actual_rootPotential_ordered
+#check R552.actual_toothAngleInverse_right
+#check R552.actual_toothAngle_gap_mem
+#check R552.actual_toothAngleInverse_left
+#check R552.actual_toothAngleInverse_mono
+#check R552.actual_toothAngleInverse_continuous
+#check R552.actual_toothAngleInverse_derivative
+#check R552.actual_toothAngleInverse_at_left
+#check R552.actual_toothAngleInverse_at_right
+#check R552.stripCayley_im
+#check R552.stripTan_im_positive
+#check R552.actual_stripTan_analyticAt
+#check R552.stripTan_eq_tan
+#check R552.toothQ_range
+#check R552.toothQLog_analytic
+#check R552.toothQ_harmonic
+#check R552.actualToothMapExtended_boundary_complex_diff
+#check R552.actualToothMap_boundary_slope
+#check R552.actualToothInverse_boundary_slope
+#check R552.actual_tooth_normal_comparison
+#check R552.stripCayley_re
+#check R552.stripTan_real_positive
+#check R552.stripTan_continuousAt_real
+#check R552.actual_toothQ_boundary_zero
+#check R552.stripTan_period_flip
+#check R552.arg_neg_inv_of_upper
+#check R552.actual_toothQ_period
+#check R552.actual_toothDomain_shift
+#check R552.actual_toothQ_minus_period
+#check R552.actual_toothQ_two_minus_period
+#check R552.actual_toothQ_boundary_tooth_zero
+#check R552.actual_toothQ_boundary_tooth_next
+#check R552.actual_toothQ_boundary_tooth_prev
+#check R552.actual_toothDomain_boundary_arc
+#check R552.stripTan_derivative
+#check R552.stripTanExp_real_sine
+#check R552.actual_stripTanLog_real_derivative
+#check R552.actual_tooth_arc_upward_enters
+#check R552.actual_toothQ_vertical_slope
+#check R552.toothComparisonAnalytic_re
+#check R552.toothComparisonDomain_open
+#check R552.toothComparisonAnalytic_analytic
+#check R552.toothComparison_boundary_liminf
+#check R552.actual_tooth_reflection_comparison
+#check R552.toothReflection_re
+#check R552.toothReflection_im
+#check R552.toothReflection_continuous
+#check R552.toothReflection_involutive
+#check R552.toothReflection_arc
+#check R552.actual_toothCenter_bounds
+#check R552.actual_toothCenter_increasing_gap
+#check R552.actual_arc_right_strip_indices
+#check R552.actual_arc_left_strip_indices
+#check R552.actual_arc_reflect_matching
+#check R552.actual_circle_minimum_derivative
+#check R552.actual_point_stationarity
+#check R552.actual_extremizer_real_palindromic
+#check R552.actual_stationarity_sign
+#check R552.actual_circle_avoid_finitely_many
+#check R552.actual_circle_polynomial_avoid
+#check R552.actual_polynomial_stationarity_sign
+#check R552.actual_extremizer_reciprocal_root
+#check R552.actual_extremizer_zero_eval_of_degree_lt
+#check R552.actual_reciprocal_pair_impossible
+#check R552.actual_nonunit_root_impossible
+#check R552.actual_unit_double_root_impossible
+#check R552.actual_extremizer_full_degree
+#check R552.actual_extremizer_constant_ne_zero
+#check R552.actual_extremizer_unit_roots
+#check R552.actual_extremizer_unit_simple_roots
+#check R552.actual_extremal_roots_card
+#check R552.actual_extremal_roots_nodup
+#check R552.actual_extremal_root_property
+#check R552.actual_extremal_root_product
+#check R552.actual_extremalDensity_integrable
+#check R552.actual_extremalDensity_integral
+#check R552.actual_extremalLogRoot_integrable
+#check R552.actual_extremalEntropy_point
+#check R552.actual_root_entropy_sum
+#check R552.actual_root_log_derivative
+#check R552.actual_complex_point_stationarity
+#check R552.actual_polynomial_ratio_stationarity
+#check R552.actual_rootCauchy_integrable
+#check R552.actual_rootCauchy_identity
+#check R552.actual_toothBoundaryAngle_derivative_pos
+#check R552.actual_toothBoundaryAngle_strictMono
+#check R552.actual_toothGap_unique_node
+#check R552.actual_toothCenter_separation
+#check R552.actual_toothGap_open
+#check R552.actual_real_mem_closure_upper
+#check R552.actualToothMapExtended_derivative
+#check R552.actualToothMapExtended_boundary_diff

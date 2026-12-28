@@ -1,0 +1,199 @@
+module
+public import R552.ActualBoundaryRootRatio
+public import R552.ActualCircleChordIntegral
+public import R552.ActualComparisonAsymptotic
+public import R552.ActualComparisonBoundary
+public import R552.ActualComparisonSeam
+public import R552.ActualComparisonSeamZero
+public import R552.ActualComparisonSymmetry
+public import R552.ActualComparisonUpper
+public import R552.ActualHerglotzBoundaryRegularization
+public import R552.ActualHerglotzConstant
+public import R552.ActualHerglotzRadialBound
+public import R552.ActualHerglotzRadialDerivative
+public import R552.ActualNormalizedToothMap
+public import R552.ActualOrderedToothNodes
+public import R552.ActualRootAngles
+public import R552.ActualRootArcControl
+public import R552.ActualRootArcGeometry
+public import R552.ActualToothAngleLimits
+public import R552.ActualToothArcTrace
+public import R552.ActualToothBoundaryExtension
+public import R552.ActualToothBoundaryLimit
+public import R552.ActualToothChordAngles
+public import R552.ActualToothEndpointHeight
+public import R552.ActualToothFullRootLimit
+public import R552.ActualToothGapBoundary
+public import R552.ActualToothGapRank
+public import R552.ActualToothHeightFactor
+public import R552.ActualToothRadialODELimit
+public import R552.ActualToothRadialRootLimits
+public import R552.ActualToothRootDerivative
+public import R552.ActualToothSingularCoefficient
+public import R552.ActualToothWeightLipschitz
+public import R552.ActualUniformAngleInverse
+public import R552.ActualUniformArcDerivative
+public import R552.ActualUniformImagSign
+@[expose] public section
+noncomputable section
+
+#check R552.unit_ball_nhdsWithin_neBot
+#check R552.actual_toothRootRatio_limit_at_other_boundary
+#check R552.actual_toothBoundaryRootRatio_limit
+#check R552.periodicExp_real_ne_of_ne_close
+#check R552.actual_periodicExp_to_sphere_punctured
+#check R552.actual_toothBoundaryRoot_slope_limit
+#check R552.toothDenominatorProduct_pos
+#check R552.toothNormalization_pos
+#check R552.actualToothMap_derivative
+#check R552.actualToothMap_injOn
+#check R552.periodicExp_period
+#check R552.actualToothMap_period
+#check R552.toothEffectiveMagnitude_pos
+#check R552.actualToothMap_im
+#check R552.actual_rootAngle_injOn
+#check R552.actual_toothRootAngles_card
+#check R552.actual_toothRootAngles_bounds
+#check R552.actual_toothNodes_card
+#check R552.actual_toothNodes_mem
+#check R552.actual_toothNodes_range
+#check R552.actual_toothNodes_bounds
+#check R552.actual_toothNode_zero
+#check R552.actual_toothNode_last
+#check R552.actual_toothNode_root
+#check R552.actual_toothGap_between_nodes
+#check R552.rootAngle_arg_ne_zero
+#check R552.actual_rootAngle_bounds
+#check R552.actual_rootAngle_exp
+#check R552.actual_rootAngle_conj
+#check R552.actual_root_conj_mem
+#check R552.actual_rootAngles_sum
+#check R552.actual_toothBoundaryAngle_continuousOn
+#check R552.actual_toothBoundaryAngle_right
+#check R552.actual_toothBoundaryAngle_left
+#check R552.actual_toothBoundaryAngle_range
+#check R552.actualToothBoundaryMap_re
+#check R552.tooth_unit_chord_sq
+#check R552.actualToothBoundaryMap_im
+#check R552.actual_tooth_boundary_arc
+#check R552.complex_chord_arg_pos
+#check R552.periodicExp_neg_real
+#check R552.complex_chord_arg_neg
+#check R552.actual_rootChord_arg
+#check R552.actual_rootChord_arg_sum
+#check R552.actual_toothRootRatioLimit_ne_zero
+#check R552.actual_toothHeightRatio_full_root_limit
+#check R552.periodicExp_tendsto_disk
+#check R552.actualToothMap_endpoint_im_atBot
+#check R552.periodicExp_real_unit
+#check R552.periodicExp_real_ne_one
+#check R552.unit_real_lt_one
+#check R552.actual_toothGap_boundary_re_pos
+#check R552.periodicRootLog_continuous_at_gap
+#check R552.actualToothMap_boundary_limit
+#check R552.actual_toothNode_filter_rank
+#check R552.actual_rootsBefore_gap_rank
+#check R552.actual_toothGap_angle_surjective
+#check R552.actual_tooth_arc_surjective
+#check R552.nonnegative_finset_prod_rpow
+#check R552.actual_norm_rootFactor
+#check R552.actual_extremal_product_norm
+#check R552.actual_toothHeightRatio_eq
+#check R552.actual_toothHeightRatio_pos
+#check R552.actualToothMap_im
+#check R552.angular_chord_lower
+#check R552.chord_integrable_negative
+#check R552.chord_integrable
+#check R552.rotated_chord_integrable
+#check R552.actual_circle_rotated_integral
+#check R552.regularizedKernel_bound
+#check R552.radialHerglotzRegularized_continuous
+#check R552.actual_constantHerglotz_inside
+#check R552.actual_toothKernel_mean
+#check R552.radial_unit_chord_sq
+#check R552.radial_unit_chord_lower
+#check R552.toothKernel_radial_difference
+#check R552.toothKernel_radial_derivative_bound
+#check R552.actual_tooth_radial_derivative_of_integrable
+#check R552.actual_toothRootRatioForcing_continuousAt
+#check R552.actual_toothRootRatioForcing_zero
+#check R552.actual_rootRatio_arc_control
+#check R552.actual_rootApproachArc_norm_sq
+#check R552.actual_rootApproachArc_dist
+#check R552.actual_rootApproachArc_derivative
+#check R552.actual_rootApproachArc_exists
+#check R552.toothKernel_rotation
+#check R552.actual_tooth_radialRegularized_inside
+#check R552.actual_tooth_radialRegularized_boundary_re
+#check R552.actual_tooth_radialRegularized_boundary_zero_weight
+#check R552.actual_toothBoundaryValue_re
+#check R552.actual_toothBoundaryValue_at_root
+#check R552.radialParameters_unit
+#check R552.radialParameters_continuousAt
+#check R552.radialParameters_mem
+#check R552.actual_toothBoundaryValue_limit
+#check R552.actual_toothBoundaryValue_continuous
+#check R552.actual_toothRootRatio_full_limit
+#check R552.actual_toothRootRatio_radial
+#check R552.actual_tooth_root_radialCoeff
+#check R552.actual_toothRootRatioLimit_equation
+#check R552.actual_boundaryDerivative_seam
+#check R552.actual_boundaryDerivative_seam_integrable
+#check R552.actual_tooth_root_radial_limit
+#check R552.actual_tooth_root_radial_derivative_pos
+#check R552.actual_boundaryDerivative_seam_integrand
+#check R552.actual_boundaryDerivative_root_integrable
+#check R552.actual_boundaryDerivative_positive
+#check R552.toothBoundaryDerivative_kernel
+#check R552.actual_toothRootOrder_gt_one
+#check R552.toothRegularCoeff_at_root
+#check R552.toothRegularCoeff_eq
+#check R552.toothKernel_continuousAt_param
+#check R552.finite_sum_continuousAt
+#check R552.actual_toothRegularCoeff_continuousAt
+#check R552.actual_toothRootRatio_ode
+#check R552.actual_polynomial_eval_contDiff_real
+#check R552.actual_toothWeight_lipschitz
+#check R552.actual_periodicExp_norm
+#check R552.actual_periodicExp_at_upper
+#check R552.actualToothMap_eq_correction
+#check R552.uniformToothMap_eq_correction
+#check R552.actualToothCorrection_continuousAt_zero
+#check R552.uniformToothCorrection_continuousAt_zero
+#check R552.actualToothHerglotz_zero
+#check R552.actualToothCorrection_zero_re
+#check R552.uniformToothCorrection_zero
+#check R552.actualToothMap_upper_real_asymptotic
+#check R552.uniformToothMap_upper_real_asymptotic
+#check R552.uniformInverse_sub_period
+#check R552.uniformInverse_shifted_boundary_limit
+#check R552.actualComparisonL_boundary_limit
+#check R552.actualComparisonL_seam_preimage
+#check R552.uniformHerglotz_im_negative
+#check R552.actualComparisonXi_derivative_pos
+#check R552.actualComparisonXi_strictMono
+#check R552.actualComparisonL_seam_bottom
+#check R552.actualComparisonXi_zero_limit
+#check R552.actualComparisonXi_range
+#check R552.actualToothMap_mid_reflect
+#check R552.uniformToothMap_mid_reflect
+#check R552.actualComparisonL_mid_reflect
+#check R552.actualComparisonL_midline
+#check R552.actual_uniformHeightRatio_bounded
+#check R552.uniformToothMap_global_height_upper
+#check R552.actualToothMap_im_at_upper
+#check R552.actualComparisonL_seam_top
+#check R552.actualComparisonXi_upper_limit
+#check R552.actual_uniformAngle_surjective
+#check R552.actual_uniformAngleInverse_right
+#check R552.actual_uniformAngle_gap_mem
+#check R552.actual_uniformAngleInverse_left
+#check R552.actual_uniformAngleInverse_mono
+#check R552.actual_uniformAngleInverse_continuous
+#check R552.uniformToothMapExtended_derivative
+#check R552.uniformToothMapExtended_boundary_diff
+#check R552.uniformBoundaryMap_derivative
+#check R552.actual_uniformBoundaryAngle_derivative
+#check R552.actual_uniformBoundaryAngle_derivative_pos
+#check R552.actual_uniformBoundaryAngle_strictMono
+#check R552.uniformPoisson_im_formula

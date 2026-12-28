@@ -1,0 +1,38 @@
+version: v0.4
+project:
+  name: Strict monotonicity of normalized point evaluation constants for circle polynomials
+  description: Strict normalized finite-degree boundary point-evaluation monotonicity on p ≥ 1, a counterexample to the all-positive-exponent assertion, and strict interior radial comparisons for arbitrary n ≥ 1 on both sides of p = 2.
+  authors:
+    - Zhihao Zheng
+  responsible_maintainers:
+    - Zhihao Zheng
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.CA
+    - math.CV
+  msc2020:
+    - 30C10
+    - 30C35
+    - 42A05
+    - 30H10
+sources:
+  - title: Strict monotonicity of normalized point evaluation constants for circle polynomials
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08533v1
+    type: paper
+    location: https://hexagonmath.org/2612.08533v1
+    relationship: formalizes
+status:
+  scope: The two numbered theorem environments in the original v1 manuscript are the comparison targets. The unnumbered Paley–Wiener application outside those two statements is not a comparison target. Mathematical development includes the actual finite-degree minimizer, root structure, derivative variation, periodic conformal comparisons and all exponent regimes, as well as the independent interior disk theorem. Two independent local clean source replays succeeded on the pinned toolchain. The first built all 285 Lean modules and audited 1,720 unique declarations (2 comparison targets and 1,718 auxiliary guards) using only standard axioms. Official sandboxed Comparator 0.2.0 accepted all six stages, both statement comparers and all four kernels. No remote registry entry or human peer review is claimed.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI
+      tool_setup: OpenAI AI agents assisted mathematical formalization, independent statements and verification.
+review:
+  status: not-reviewed
+  notes: No external human or registry review is claimed.

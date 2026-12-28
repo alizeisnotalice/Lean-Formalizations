@@ -1,0 +1,194 @@
+module
+public import R552.ActualComparisonDomain
+public import R552.ActualComparisonMaps
+public import R552.ActualCovariance
+public import R552.ActualRootPotentialReduction
+public import R552.ActualRootPotentialSymmetry
+public import R552.ActualToothBoundaryDerivative
+public import R552.ActualToothBoundaryEscape
+public import R552.ActualToothDomain
+public import R552.ActualToothDomainConnected
+public import R552.ActualToothInverseBoundary
+public import R552.ActualToothInverseBoundaryLimit
+public import R552.ActualToothMapGrowth
+public import R552.ActualToothMapInverse
+public import R552.ActualToothMapOpen
+public import R552.ActualToothMapProper
+public import R552.ActualToothMapSymmetry
+public import R552.ActualToothStrip
+public import R552.ActualUniformAngle
+public import R552.ActualUniformArc
+public import R552.ActualUniformBoundary
+public import R552.ActualUniformBoundaryODE
+public import R552.ActualUniformConformal
+public import R552.ActualUniformDomain
+public import R552.ActualUniformFullRatio
+public import R552.ActualUniformHerglotzODE
+public import R552.ActualUniformModel
+public import R552.ActualUniformMonotonicity
+public import R552.ActualUniformRadialRatio
+public import R552.ActualUniformRatioODE
+public import R552.ActualWeightedCovariance
+@[expose] public section
+noncomputable section
+
+#check R552.actualToothBoundaryMap_derivative
+#check R552.actual_toothBoundaryAngle_derivative
+#check R552.actualToothMap_unique_boundary_limit
+#check R552.actualToothInverse_boundary_limit
+#check R552.actual_toothWeight_even
+#check R552.actual_diskToothHerglotz_conj
+#check R552.periodicExp_reflect
+#check R552.actualToothMap_reflect
+#check R552.actualToothMap_axis
+#check R552.actual_toothMap_horizontal_derivative
+#check R552.actual_toothMap_horizontal_strictMono
+#check R552.actualToothMap_vertical_strip_iff
+#check R552.actual_tooth_axis_disjoint
+#check R552.actualToothDomain_axis
+#check R552.actualToothInverse_axis
+#check R552.actual_rootsBefore_le
+#check R552.actualToothMap_boundary_output_in_tooth
+#check R552.actualToothMap_no_finite_boundary_limit
+#check R552.actual_closedTooth_eq
+#check R552.actual_closedTooth_closed
+#check R552.actual_toothBelow_open
+#check R552.actual_tooth_not_above
+#check R552.actual_toothDomain_above
+#check R552.actual_toothDomain_upward
+#check R552.actualToothMap_image_preconnected
+#check R552.actualToothMap_image_has_high_point
+#check R552.actualToothMap_image_subset_domain
+#check R552.actual_toothDomain_join_vertical
+#check R552.actual_toothDomain_join_above
+#check R552.actual_toothDomain_pathConnected
+#check R552.toothSlope_pos
+#check R552.actualToothMap_real_drift
+#check R552.actual_toothHeight_continuousAt_zero
+#check R552.actual_toothHeight_upper_control
+#check R552.actualToothInverse_right
+#check R552.actualToothInverse_left
+#check R552.actualToothDomain_open
+#check R552.actualToothInverse_derivative
+#check R552.actualToothInverse_derivative_real_pos
+#check R552.actualToothInverse_analytic
+#check R552.actualToothInverse_period
+#check R552.actual_upperHalfPlane_open
+#check R552.actual_upperHalfPlane_convex
+#check R552.actualToothMap_analytic
+#check R552.actualToothMap_open_image
+#check R552.toothPeriod_pos
+#check R552.periodicExp_int_period
+#check R552.actualToothMap_int_period
+#check R552.actualToothMap_boundary_not_image
+#check R552.actualToothMap_avoids_all_arcs
+#check R552.actualToothMap_bounded_preimages
+#check R552.actualToothMap_image_rel_closed
+#check R552.actual_toothMap_image_eq
+#check R552.actual_covariance_identity
+#check R552.actual_covariance_nonpos
+#check R552.actual_covariance_nonneg
+#check R552.actual_covariance_strict_nonpos
+#check R552.actual_rootPotential_sum_upper
+#check R552.actual_rootPotential_log_derivative_lower
+#check R552.actual_logRootPotential_conj
+#check R552.actual_rootPotential_period_reflect
+#check R552.actual_toothNodes_reflect_mem
+#check R552.actual_toothNode_reverse
+#check R552.actual_rootPotential_node_reverse
+#check R552.actual_toothNode_internal_of_root
+#check R552.actual_rootPotential_below_middle
+#check R552.actual_rootPotential_middle_upper
+#check R552.uniformHerglotz_haar
+#check R552.uniformComplexWeight_lipschitz
+#check R552.actual_uniform_radialRegularized_inside
+#check R552.actual_uniform_radialRegularized_boundary_re
+#check R552.actual_uniform_radialRegularized_boundary_zero_weight
+#check R552.actual_uniformBoundaryValue_re
+#check R552.actual_uniformBoundaryValue_limit
+#check R552.actual_uniformBoundaryValue_continuous
+#check R552.actual_uniformWeight_even
+#check R552.actual_uniformHerglotz_conj
+#check R552.uniformComplexWeight_one
+#check R552.actual_uniform_seam_zero
+#check R552.actual_uniformBoundaryValue_seam
+#check R552.actual_uniform_seam_product_integrable
+#check R552.actual_uniform_product_integral
+#check R552.actual_uniform_Herglotz_ODE
+#check R552.uniformHerglotz_positive_re
+#check R552.uniformForcing_re_pos
+#check R552.uniformToothMap_derivative
+#check R552.uniformToothMap_deriv_re_pos
+#check R552.uniformToothMap_injOn
+#check R552.actual_uniformRootRatioForcing_continuousAt
+#check R552.actual_uniformRootRatioForcing_zero
+#check R552.actual_uniformRootRatio_arc_control
+#check R552.actual_uniformRootRatio_full_limit
+#check R552.uniformComplexWeight_continuous
+#check R552.uniformHerglotz_hasDerivAt
+#check R552.uniformAngularDerivative_formula
+#check R552.uniformAngular_hasDerivAt
+#check R552.uniformAngularDerivative_continuous
+#check R552.actual_uniform_Herglotz_ibp
+#check R552.uniformChord_continuous
+#check R552.uniformChord_nonnegative
+#check R552.uniformChord_le_one
+#check R552.uniformChord_arc
+#check R552.uniformChord_half
+#check R552.uniformChord_one
+#check R552.uniformWeight_continuous
+#check R552.uniformWeight_integrable
+#check R552.uniformMoment_positive
+#check R552.uniformWeight_mul
+#check R552.uniformPoisson_continuous
+#check R552.uniformPoisson_formula
+#check R552.uniformPoisson_positive
+#check R552.uniformPoisson_antitone_chord
+#check R552.uniformPoisson_strict_antitone_chord
+#check R552.uniformPoisson_integral_one
+#check R552.uniformRadiusR_range
+#check R552.uniformRadiusR_exponent_strict
+#check R552.uniformPoisson_ratio_chord_strict
+#check R552.uniformPoisson_ratio_chord_mono
+#check R552.uniformRadiusR_radius_strict
+#check R552.uniformHeightR_height_strict
+#check R552.uniformComplexWeight_nonnegative
+#check R552.actual_uniformBoundaryDerivative_integrable
+#check R552.actual_uniformBoundaryDerivative_positive
+#check R552.actual_uniform_radial_derivative_of_integrable
+#check R552.actual_uniform_radial_limit
+#check R552.uniformRegularCoeff_one
+#check R552.uniformRegularCoeff_continuousAt
+#check R552.actual_uniformRegularCoeff_eq
+#check R552.actual_uniformRootRatio_ode
+#check R552.actual_uniformRootRatio_radial
+#check R552.actual_uniformRootRatioLimit_equation
+#check R552.actual_weighted_covariance_identity
+#check R552.actual_weighted_covariance_strict_positive
+#check R552.actual_weighted_covariance_strict_negative
+#check R552.actual_toothDomain_uniform_centers
+#check R552.actual_toothPeriod_eq
+#check R552.actual_uniform_domain_strip_eq
+#check R552.actual_uniform_domain_large
+#check R552.actual_uniform_domain_small
+#check R552.actualComparisonL_domain
+#check R552.actualComparisonL_derivative
+#check R552.actualComparisonL_upper
+#check R552.actualComparisonL_range
+#check R552.actualComparisonF_domain
+#check R552.actualComparisonF_derivative
+#check R552.actual_uniformGap_boundary_re_pos
+#check R552.actual_uniformRootRatio_limit_at_other_boundary
+#check R552.actual_uniformBoundaryRootRatio_limit
+#check R552.actual_uniformBoundaryRoot_slope_limit
+#check R552.actual_uniformBoundaryAngle_continuousOn
+#check R552.actual_uniformBoundaryAngle_right
+#check R552.actual_uniformBoundaryAngle_left
+#check R552.actual_uniformMap_boundary_limit
+#check R552.actual_uniformBoundaryMap_re
+#check R552.actual_uniformBoundaryMap_im
+#check R552.actual_uniform_boundary_arc
+#check R552.actual_uniformBoundaryAngle_range
+#check R552.actual_uniform_arc_surjective
+#check R552.actual_uniformMap_analytic
+#check R552.actual_uniformMap_open_image

@@ -1,0 +1,8594 @@
+{
+  "PalomarR552.theorem_1_1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR552.theorem_1_2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_ball_nhdsWithin_neBot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatio_limit_at_other_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryRootRatio_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_real_ne_of_ne_close": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_periodicExp_to_sphere_punctured": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryRoot_slope_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothDenominatorProduct_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothNormalization_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_injOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothEffectiveMagnitude_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootAngle_injOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootAngles_card": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootAngles_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNodes_card": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNodes_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNodes_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNodes_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNode_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNode_last": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNode_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothGap_between_nodes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rootAngle_arg_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootAngle_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootAngle_exp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootAngle_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_root_conj_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootAngles_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothBoundaryMap_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.tooth_unit_chord_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothBoundaryMap_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_boundary_arc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complex_chord_arg_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_neg_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complex_chord_arg_neg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootChord_arg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootChord_arg_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatioLimit_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothHeightRatio_full_root_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_tendsto_disk": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_endpoint_im_atBot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_real_unit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_real_ne_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_real_lt_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothGap_boundary_re_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicRootLog_continuous_at_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNode_filter_rank": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootsBefore_gap_rank": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothGap_angle_surjective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_arc_surjective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.nonnegative_finset_prod_rpow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_norm_rootFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_product_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothHeightRatio_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothHeightRatio_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angular_chord_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.chord_integrable_negative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.chord_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rotated_chord_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_rotated_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.regularizedKernel_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialHerglotzRegularized_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_constantHerglotz_inside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothKernel_mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radial_unit_chord_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radial_unit_chord_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_radial_difference": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_radial_derivative_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_radial_derivative_of_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatioForcing_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatioForcing_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootRatio_arc_control": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootApproachArc_norm_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootApproachArc_dist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootApproachArc_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootApproachArc_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_rotation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_radialRegularized_inside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_radialRegularized_boundary_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_radialRegularized_boundary_zero_weight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryValue_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryValue_at_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialParameters_unit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialParameters_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialParameters_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryValue_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryValue_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatio_full_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatio_radial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_root_radialCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatioLimit_equation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_boundaryDerivative_seam": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_boundaryDerivative_seam_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_root_radial_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_root_radial_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_boundaryDerivative_seam_integrand": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_boundaryDerivative_root_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_boundaryDerivative_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBoundaryDerivative_kernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootOrder_gt_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRegularCoeff_at_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRegularCoeff_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_continuousAt_param": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.finite_sum_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRegularCoeff_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothRootRatio_ode": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_polynomial_eval_contDiff_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothWeight_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_periodicExp_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_periodicExp_at_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_eq_correction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_eq_correction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothCorrection_continuousAt_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothCorrection_continuousAt_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothHerglotz_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothCorrection_zero_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothCorrection_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_upper_real_asymptotic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_upper_real_asymptotic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformInverse_sub_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformInverse_shifted_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_seam_preimage": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_im_negative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_seam_bottom": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi_zero_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_mid_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_mid_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_mid_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformHeightRatio_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_global_height_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_im_at_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_seam_top": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi_upper_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformAngle_surjective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformAngleInverse_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformAngle_gap_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformAngleInverse_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformAngleInverse_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformAngleInverse_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMapExtended_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMapExtended_boundary_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformBoundaryMap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_im_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniform_rotatedWeight_compare": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_im_negative_angular": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_unique_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_angularMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremalWeight_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothWeight_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothWeight_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothWeight_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskToothHerglotz_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskToothG_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskToothG_positive_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.sineVariationPoly_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.sineVariationPoly_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.sineVariationPoly_eval_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularPower_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.powerVariation_sine_algebra": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_unit_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_unit_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_log_deriv_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_angular_deriv_complex": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_one_weight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularToothValue_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularToothDerivative_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularTooth_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularToothDerivative_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_eq_Herglotz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_conj_inv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_re_quot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_im_quot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_weight_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_product_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel_at_evaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothWeight_haar_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremalWeight_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremalDensity_even": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_sine_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_norm_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicRootLog_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicToothPrimitive_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicToothPrimitive_deriv_re_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicToothPrimitive_injOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskToothHerglotz_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularKernel_exp_unit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularKernel_den": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularExp_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularKernel_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularKernel_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularKernel_derivative_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_integration_by_parts": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothKernel_product_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_diskToothHerglotz_ODE": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_periodic_G_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothWeight_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothKernel_inside_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothKernel_root_weight_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothKernel_product_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_root_density_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootHerglotz_weighted_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootHerglotz_weighted_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootHerglotz_weighted_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_root_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_seam_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.polynomial_parseval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleEvaluation_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_disk_pTwo": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_joint_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation_attained": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointMinimum_attained": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleEvaluation_eq_pointOne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalized_point_minimizer_unique": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.powerEntropy_joint_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circle_minimizer_continuous_unique": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_polynomial_ae_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circleAverage_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMinimum_degreeOne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_degree_one_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineCircleMean_recurrence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineCircleMean_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineLogSlope_eq_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_degree_one_monotonicity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonBoundaryD_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonBoundaryD_complex": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_boundary_deriv_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualUniformChannel_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualChannelX_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualChannelX_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_realRange": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_channel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualUniformChannel_at_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualUniformChannel_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_im_at_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_root_at_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.fourthCone_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonCorrection_hasDeriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonCorrection_fourth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonCorrection_closed_fourth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_velocity_inv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChord_fourth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonMiddle_energy_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonU_real_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonEnergy_at_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonEnergy_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullStrip_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonRootSet_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonRootSet_internal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullL_differentiable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullL_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullL_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullL_re_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_left_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_right_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonHalfStrip_conj_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonHalfStrip_conj_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_conj_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_left_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_right_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_nonpos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement_re_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_mixture_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixtureDerivative_fourthCone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonLambda_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonMiddle_index": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_midline_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonMiddle_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonMiddle_angle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualUniformChannel_Herglotz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChord_cos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonU_chain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonEnergyPath_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_upper_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_upper_gap_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_gap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonRootSet_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonRootSet_mem_of_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_diff_off_roots": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_upper_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL_locally_bounded_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualSeamXi0_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualSeamXi0_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualSeamXi0_upper_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonSeamMass_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonSeamMass_tail": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonSeamMass_total": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_middle_large_p_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_large_exponent_log_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.fourthCone_add": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.fourthCone_pos_real_add": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.fourthCone_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictFourthCone_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictFourthCone_ratio_real_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.positive_real_over_upper_cone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_large_exponent_sector_receiver": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_complex_cos_parts": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_largeSector_trig": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_largeSector_denominator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_largeSector_stripWindowKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_largeSector_inverse_sine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_re_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_re_right_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_re_left_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_re_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_analytic_derivative_eq_of_re_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCornerBarrier_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCornerBarrier_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCornerBarrier_left_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCornerBarrier_right_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTwoCorner_minimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_re_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_at_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_strip_arg_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_right_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_left_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_continuous_param": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowKernel_continuous_param": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonHalfStrip_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonHalfStrip_convex": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_im_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_im_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowRaw_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowKernel_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowKernel_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.real_analytic_minimum_liminf": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripBarrier_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripBarrier_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripBarrier_horiz_grows": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripBarrier_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.real_analytic_strip_minimum_liminf": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_normalizedWeight_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_normalizedWeight_sine_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothKernel_log_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothH_log_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualDiskLogPotential_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_logChord_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_radialLogKernel_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_radialLogKernel_slit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_radialLogIntegral_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_radialLogIntegral_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualDiskLogPotential_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualAngularLogPotential_boundary_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualBoundaryPotential_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_logPotentialKernel_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualDiskLogPotential_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualAngularLogPotential_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualAngularLogPotential_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualAngularLogPotential_boundary_deriv_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothNormalFactor_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothPotential_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothNormalFactor_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_ordered": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngle_gap_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_at_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothAngleInverse_at_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCayley_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan_im_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_stripTan_analyticAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan_eq_tan": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothQ_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothQLog_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothQ_harmonic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMapExtended_boundary_complex_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_boundary_slope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_boundary_slope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_normal_comparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCayley_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan_real_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan_continuousAt_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_boundary_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan_period_flip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.arg_neg_inv_of_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_shift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_minus_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_two_minus_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_boundary_tooth_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_boundary_tooth_next": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_boundary_tooth_prev": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_boundary_arc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTanExp_real_sine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_stripTanLog_real_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_arc_upward_enters": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothQ_vertical_slope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothComparisonAnalytic_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothComparisonDomain_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothComparisonAnalytic_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothComparison_boundary_liminf": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_reflection_comparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothReflection_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothReflection_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothReflection_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothReflection_involutive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothReflection_arc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothCenter_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothCenter_increasing_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_arc_right_strip_indices": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_arc_left_strip_indices": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_arc_reflect_matching": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_minimum_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_point_stationarity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_real_palindromic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_stationarity_sign": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_avoid_finitely_many": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_polynomial_avoid": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_polynomial_stationarity_sign": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_reciprocal_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_zero_eval_of_degree_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_reciprocal_pair_impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_nonunit_root_impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_unit_double_root_impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_full_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_constant_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_unit_roots": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremizer_unit_simple_roots": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_roots_card": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_roots_nodup": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_root_property": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremal_root_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremalDensity_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremalDensity_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremalLogRoot_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_extremalEntropy_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_root_entropy_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_root_log_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_complex_point_stationarity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_polynomial_ratio_stationarity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootCauchy_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootCauchy_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothGap_unique_node": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothCenter_separation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothGap_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_real_mem_closure_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMapExtended_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMapExtended_boundary_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothBoundaryMap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBoundaryAngle_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_unique_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothWeight_even": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_diskToothHerglotz_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_axis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothMap_horizontal_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothMap_horizontal_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_vertical_strip_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_axis_disjoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothDomain_axis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_axis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootsBefore_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_boundary_output_in_tooth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_no_finite_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_closedTooth_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_closedTooth_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothBelow_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_not_above": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_above": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_upward": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_image_preconnected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_image_has_high_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_image_subset_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_join_vertical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_join_above": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_pathConnected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothSlope_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_real_drift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothHeight_continuousAt_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothHeight_upper_control": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothDomain_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_derivative_real_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_upperHalfPlane_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_upperHalfPlane_convex": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_open_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothPeriod_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_int_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_int_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_boundary_not_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_avoids_all_arcs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_bounded_preimages": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_image_rel_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothMap_image_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_covariance_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_covariance_nonpos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_covariance_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_covariance_strict_nonpos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_sum_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_log_derivative_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_logRootPotential_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_period_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNodes_reflect_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNode_reverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_node_reverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothNode_internal_of_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_below_middle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rootPotential_middle_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformComplexWeight_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_radialRegularized_inside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_radialRegularized_boundary_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_radialRegularized_boundary_zero_weight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryValue_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryValue_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryValue_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformWeight_even": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformHerglotz_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformComplexWeight_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_seam_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryValue_seam": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_seam_product_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_product_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_Herglotz_ODE": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_positive_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformForcing_re_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_deriv_re_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_injOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatioForcing_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatioForcing_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatio_arc_control": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatio_full_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformComplexWeight_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformAngularDerivative_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformAngular_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformAngularDerivative_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_Herglotz_ibp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord_le_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord_arc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformWeight_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformWeight_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformMoment_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformWeight_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_antitone_chord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_strict_antitone_chord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_integral_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_exponent_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_ratio_chord_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson_ratio_chord_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_radius_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightR_height_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformComplexWeight_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryDerivative_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryDerivative_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_radial_derivative_of_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_radial_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRegularCoeff_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRegularCoeff_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRegularCoeff_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatio_ode": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatio_radial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatioLimit_equation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weighted_covariance_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weighted_covariance_strict_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weighted_covariance_strict_negative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothDomain_uniform_centers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_toothPeriod_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_domain_strip_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_domain_large": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_domain_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonF_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonF_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformGap_boundary_re_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformRootRatio_limit_at_other_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryRootRatio_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryRoot_slope_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryMap_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryMap_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_boundary_arc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformBoundaryAngle_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniform_arc_surjective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_open_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_int_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_boundary_not_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_avoids_all_arcs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformDomain_above": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformDomain_upward": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_image_preconnected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_image_has_high_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_image_subset_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformDomain_join_vertical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformDomain_join_above": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformDomain_pathConnected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_boundary_output_in_tooth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_no_finite_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_bounded_preimages": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_image_rel_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_image_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformSlope_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightRatio_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_real_drift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformHeight_continuousAt_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformHeight_upper_control": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformHeightRatio_seam_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformMap_endpoint_im_atBot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp_imaginary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz_height": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_uniformHeightR_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_limit_at_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_limit_at_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightR_limit_at_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightR_limit_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothDomain_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_derivative_real_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_axis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_horizontal_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_horizontal_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_channels": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_center": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_vertical_strip_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothDomain_channel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_left_half_tooth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_uniformTwo_left_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothDomain_mid_reflect_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformTwo_domain_negative_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_domain_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutPhysical_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothD": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_correction_uniform_height": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_height_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_height_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_height_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap_height_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_log_pi_half_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_exp_one_twenty_eight_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_negative_entropy_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_degree_two_scalar_entropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angleFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angleFactor_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angleFactor_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallExponentError": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.errorAmplitude_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.small_error_large_dimension": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.small_error_large_dimension_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.small_error_d3_case_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.small_error_d3_case_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.small_error_d3_ten_term_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedCircleFunctional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleFunctional_eq_of_fourier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reflected_factor_boundary_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reflected_factor_disk_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_minimizer_no_interior_roots": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_sq_expand": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_nonzero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactorDeriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_deriv_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_deriv_abs_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.realRpow_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_bound_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootObjective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootObjective_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.interiorFactorSq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.interiorFactorSq_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.interiorFactor_rpow_deriv_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootReplacement": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootReplacement_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootReplacement_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootReplacement_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryRootRatio_deriv_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_minimizer_no_boundary_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_minimizer_closed_rootfree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_den_ne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_norm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_norm_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_den_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_involution": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_norm_den_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.mobiusPolynomial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.mobiusPolynomial_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.mobiusPolynomial_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.mobiusPolynomial_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMobius": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMobius_toCircle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMobius_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMobius_involutive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePoisson": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePoisson_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskMobius_diffContOnCl": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_fourier_nat_circle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMobius_fourier_nat": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePoisson_fourier_nat": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMobius_fourier_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_mobiusHaar_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskWeightedObjective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePoisson_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_mobiusHaar_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedObjective_mobius": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskWeightedMinimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.mobiusPolynomial_inverse_normalized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskWeightedMinimum_actual_attained": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weightedDisk_rootfree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weighted_factorization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorLog": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticLog": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactor_re_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactor_slit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorLog_analyticAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower_analyticAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorLog_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower_norm_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualCapacityInverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse_strip_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualCapacityInverse_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualCapacityInverse_height": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualCapacityInverse_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutMap_analyticAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutMap_injOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutMap_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutPhysical_strict_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_no_interior_overlap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_bottom": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_image_null_side": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_images_aedisjoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_vertical_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_capacity_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_norm_power_line_nonzero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weighted_stationarity_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformMoment_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformMoment_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformMoment_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformD_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformD_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformD_ge_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_tooth_capacity_displacement_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedCauchy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKernel_den_ne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_den_ne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_den_ne_inside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_kernel_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_kernel_h_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_kernel_conj_h_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKernel_continuous_circle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_continuous_circle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedCauchy_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedCauchy_h_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedCauchy_conj_h_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBoundaryDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBoundaryHerglotz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskCauchyTransform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskTheta": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBoundaryDensity_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBoundaryDensity_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBoundaryDensity_probability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBoundaryHerglotz_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskCauchyTransform_re_gt_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskTheta_norm_lt_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.analyticAnnularDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.analyticAnnularDensity_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.analyticAnnularDensity_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.annularCauchyProjection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.annularCauchyProjection_contour_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.annularCauchyProjection_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_diskCauchyProjection_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.lower_contact_right_step": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.lower_contact_left_step": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictAntiOn_of_right_contact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictMonoOn_of_left_contact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower_wider": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_extended_transform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_boundary_radial_deriv_ge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_boundary_radial_deriv_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_nonzero_norm_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskRadialU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskRadialV": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_min_signs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_max_signs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_E_mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskDNEquation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_DN_min_algebra": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_DN_max_algebra": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_mean_consequence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialComparisonFunction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialComparisonFunction_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialComparisonFunction_limit_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialComparisonFunction_strict_upper_receiver": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialComparisonFunction_strict_lower_receiver": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_phase_count": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskReflectedPoly": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskReflectedPoly_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskReflectedPoly_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskImagNumerator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskImagNumerator_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskImagNumerator_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complex_im_div_eq_zero_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_rational_imaginary_circle_zeros": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_analytic_disk_zeros": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_add": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_neg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_coe": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseFactorWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseFactor_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseFactor_gain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseFactor_representation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_nat_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_finset_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.phaseUnit_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_zero_order_count": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleCoord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_poisson_circle_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_poisson_circle_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_poisson_circle_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_poisson_radial_far": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_poisson_radial_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weighted_stationarity_complex": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskCauchyTransform_eq_weightedCauchy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_extended_transform_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorPolynomial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorPolynomial_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorPolynomial_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorPolynomial_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_stationary_moments": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_projection_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskConjRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskConjRatio_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskConjRatio_conj_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_conj_moment_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskOrderRemainder": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskOrderRemainder_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskOrderRemainder_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_remainder_start": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_remainder_step": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_remainder_iterate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_transform_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_periodic_rolle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_periodic_rolle_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorLogDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorLog_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticLog_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAnalyticPower_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_factor_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorLogDerivative_eq_poly": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_angular_log_density": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_extended_transform_wider": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKDen": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKNum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKNum_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKDen_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKNum_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKDen_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_eq_rational": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_rational_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_im_not_identically_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_density_level_root_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_transform_order_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_transform_real_zero_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_transform_not_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_order_saturates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskRKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weightedCauchy_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_circle_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_conj_circle_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKernel_angular_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskDensity_complex_angular_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_RM_projection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskHReverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKReverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskHReverse_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKReverse_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circle_multiset_mul_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_k_projection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_conj_k_projection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_boundary_eq_of_inner_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_continuousAt_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskHReverse_continuousAt_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_continuousAt_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskKReverse_continuousAt_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_poisson_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_RM_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskPoissonSum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskPoisson_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskPoissonSum_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_re_poisson": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_re_poisson": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschkeFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschke_product": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschkeFactor_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschkeProd_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschke_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschke_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAuxiliaryE": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAuxiliaryE_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAuxiliaryE_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAuxiliaryE_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskTheta_norm_algebra": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskAuxiliaryE_boundary_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_closed_disk_deriv_eq_of_eqOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskRadialU_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_complex_algebra": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_real_algebra": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_E_log_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_J_log_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_equation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_E_mean_I_gt_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_DN_mean_any_delta": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialFactor_hasDerivAt_interior": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_re_radial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskWeightedRadialDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskWeightedRadialDerivative_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weightedObjective_hasDerivAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_weightedObjective_derivative_delta": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_minimum_DN": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_contact_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_contact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_radialComparison_strict_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_radialComparison_strict_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_disk_comparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschke": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskThetaExtended": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskFactorPolynomial_nonzero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskBlaschke_norm_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_factor_residual": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskThetaExtended_nonzero_den": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_J_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_derivative_integral_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskK_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_im_mean_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_multiset_continuous_circle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskH_multiset_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_disk_delta_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.weightedCircleFunctional_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_circle_main": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_degree_two_log_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_small_exponent_log_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_exponent_two_log_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardStrip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardStrip_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardRootSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardRootSet_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardRootSet_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_exists_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF_diff_off_roots": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF_upper_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardBoundaryF_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_endpoint_exp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF_locally_bounded_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardPhysical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardPhysical_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardPhysical_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardPhysical_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardPhysical_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_actual_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_actual_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_inverseL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardSlope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardH": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardH_re_nonpositive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFraction_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_top_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_top_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardC_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_mass_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHalfStrip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHalfStrip_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardSlope_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_upper_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_bottom_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_re_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_nonpositive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_upper_asymptotic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF_differentiable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleX": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleB": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleθ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleX_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddle_angle_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleB_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleθ_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleH_deriv_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardF_channel_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullF_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleChannel_velocity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleChannel_height": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallExpF": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallExpF_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallExpF_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallExpF_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpRate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpDeficit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpLower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpWeight_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpRate_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpL_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpL_deriv_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpL_atZero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpL_atTop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_param_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_derivative_param_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixtureD": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_re_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixtureD_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_den_ne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_real_exp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_den_normSq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_den_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_re_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_derivative_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_derivative_re_nonpos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonPrimitive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonPrimitive_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonPrimitive_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_re_continuous_param": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_interval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_row": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoisson_local_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleX_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleB_two_capacity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleθ_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleBθ_two_cases": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleθ_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleError_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_even": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardH_continuousAt_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_continuousAt_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_continuousAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_left_re_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleJ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleU_zero_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleU_atTop_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleJ_zero_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleJ_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleJ_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardA_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleZ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleW": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleU_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleE_deriv_inequality": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleY_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleW_norm_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF_upper_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF_upper_gap_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardReflectedF_gap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformOneCosKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformOneCosKernel_den": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformOneCosKernel_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_one_cos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformOneR_rational_substitution": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR_one_deficit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerA": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerB": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleSqrt2_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleD3_fraction_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleD3_fraction_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG_le_U": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleD3_cubic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerG_cubic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleChannel_horizontal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardF_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardH_midline_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_midline_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_upper_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh_mono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh_cubic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallTanh_half_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonChord_den_normSq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonChord_denom_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChord_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonU_formula": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_rectangle_identity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformOneFinite_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleN": [],
+  "R552.smallMiddleLowerBudget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerBudget_large": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerBudget_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleLowerBudget_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardSlope_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleB_capacity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddle_angle_large": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleB_large_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallMiddleθ_large_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_middle_small_p_strict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteEnergyReceiver": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallAnglePrimitive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallAnglePrimitive_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallAnglePrimitive_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallAnglePrimitive_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardGapInterval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardAngle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardBoundaryF": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardBoundaryF_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_gap_scale": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_gap_angle_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_boundary_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardPhysical_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_boundary_arc_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardF_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardBoundaryD": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_boundary_exp_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardBoundaryD_complex": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardF_boundary_deriv_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_deriv_interior": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_deriv_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardFullH_im_height": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightR_differentiable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightR_deriv_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpDeficit_le_R": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallFiniteExpL_physical_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardScale": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardScale_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardScale_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHnorm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardAnorm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_scale_half_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardAnorm_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHnorm_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHnorm_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHnorm_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForward_poisson_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallForwardHnorm_deriv_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallStripPoissonMixture_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonL_boundary_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonL_boundary_deriv_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonFullL_differentiable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonFullL_analytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_offset_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_local_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_local_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_gap_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_exists_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_vertical_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_eventually_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_eventually_domain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectX": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectX_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonFullL_conj_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectX_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectX_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectX_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonFullL_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_right_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight_half_equiv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectedL_upper_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectedL_upper_gap_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectedL_gap_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectedL_diff_off_roots": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonReflectedL_locally_bounded_root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_actual_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_actual_half_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_L_mid_reflect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_offset_half_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_L_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparison_uniform_inverse_seam": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPhysicalR": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPhysicalR_seam": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPhysicalR_seam_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPhysicalR_local_nonpos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonRight_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonFullL_midline": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_right_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_left_boundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_boundary_liminf": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_nonnegative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.analyticAt_conj_comp_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.realAnalyticUpperSupport_conj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_right_local": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_upper_local": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.smallComparisonPotential_local": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.RealAnalyticUpperSupport": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.real_analytic_local_min_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.real_support_strict_min_impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.real_support_minimum_bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.realSupport_strip_minimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoWeight_affine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_circle_arcsine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoWeight_intervalIntegrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_arc_cos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_J_at_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoSigned_strictMono": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_reflect_density": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_log_half_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoEnt_cont": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_pos_entropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_neg_entropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_total_entropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoCoeff_normalized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoCoeff_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoCoeff_boundary_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_extremizer_form": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_extremizer_parameter_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoR_eq_weight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoR_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_positive_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoR_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_IBP_first": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_IBP_second": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoH_cont": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoM_cont": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoB_cont": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoM_eq_xH": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoJ_pos_eq_H": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoHInt_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_weight_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_M_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_B_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_J_base_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_parameter_ge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoSlope_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoSigned_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoJ_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwo_stationarity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.verticalStrip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripBarrier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.StrictExponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictToPositive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictToPositive_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremizer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremizer_spec": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.argmaxGraph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizeOnValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.argmaxGraph_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.argmax_eval_nonzero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.argmax_normalize_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremizer_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBoundaryRootRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_capacity_cut_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_capacity_cut_limit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremalWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskToothHerglotz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.diskToothG": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_slope_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremizer_minimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.UnitCoefficients": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.PositiveExponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unitCoefficients_eq_sphere": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unitCoefficients_compactSpace": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.oneCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.oneCoeff_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.oneCoeff_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unitCoefficients_nonempty": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.oneCoeff_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizeCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizeCoeff_ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unitCoeff_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffRatio_joint_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation_eq_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation_ge_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointMinimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_log_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_circle_normalized_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.literal_circle_normalized_antitone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circle_toCircle_real": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_single_point_ae": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_circle_ae_ne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.sineVariationPoly": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularPower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.CirclePoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePeriod_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleProbability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleProbability_isProbabilityMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.CircleCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffPolynomial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffPolynomial_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffPolynomial_coeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffPolynomial_eq_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffPolynomial_recover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffPolynomial_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEval_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEval_smul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffBoundary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffBoundary_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_eq_boundaryMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_smul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluation_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reverseConjCoeff_eval_nonzero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedExtremizer_reverseConj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.two_distinct_root_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reciprocal_distinct_of_nonunit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.extremalPolynomial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.extremalPolynomial_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.extremalPolynomial_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_pair_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.unit_one_square": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.real_inner_common_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rotateCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rotateCoeff_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rotateCoeff_nonzero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rotateCoeff_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleEvaluation_continuousOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleEvaluation_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMinimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleMinimum_attained": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.midpointCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEval_midpoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.norm_power_midpoint_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.norm_power_midpoint_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffBoundary_distinct": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_midpoint_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.conjCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reverseConjCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.conjCoeff_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.conjCoeff_eval_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.conjCoeff_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reverseConjCoeff_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reverseConjCoeff_eval_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.reverseConjCoeff_moment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEval_add": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.powerVariation_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_variation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothCorrection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothCorrection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonBoundaryL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonBoundaryU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonBoundaryD": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualChannelX": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualUniformChannel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChannel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonCorrection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL_two_seam": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonC_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonLambda_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_positive_edge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_edge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_displacement_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_correction_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullStrip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonDisplacement": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonF": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonLambda": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualChannelVelocity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonChord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonEnergyPath": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonReflectedL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonRootSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonFullL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonXi": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualSeamXi0": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexVariation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexVariation_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexVariation_im": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexVariation_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexVariation_eq_ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_complex_vertical_derivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_complex_vertical_FTC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_conformal_rectangle_realDerivative_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_conformal_rectangle_energy_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle_eq_image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle_compact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle_measurable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle_volume": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle_realVolume": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complexRectangle_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.complex_derivative_real_det": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_conformal_area": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_conformal_area_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineLogSlope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineEntropy_nonpos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineLogSlope_nonneg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineEntropy_recurrence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineLogSlope_recurrence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.entropy_upper_point": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineLogSlope_small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.exactSlopeIntegral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.exactSlopeIntegral_recurrence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.exactSlopeIntegral_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineEntropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffBoundary_degreeOne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffMoment_degreeOne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleEvaluation_degreeOne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.exactSlopeIntegral_strict_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degree_one_strict_denominator_deriv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoEnt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoR": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoH": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoM": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoHInt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoBInt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoMInt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoSigned": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoJ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeTwoSlope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.powerEntropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.powerEntropy_small_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.hasDerivAt_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEntropy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coeffEntropy_joint_continuous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_correction_zero_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_middle_angle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_chord_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualComparisonTwo_middle_energy_derivative_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialHerglotzRegularized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialParameterSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.constantHerglotz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualDiskLogPotential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.FourthCone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.StrictFourthCone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialLogIntegral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualAngularLogPotential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualBoundaryPotential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothDenominatorProduct": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothNormalization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothEffectiveMagnitude": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRootAngles": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothNodes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothNode": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.powerVariation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rootAngle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRootRatioForcing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rootApproachArc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rootCauchyDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.extremalDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.extremalLogRootPotential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothPotential": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothNormalFactor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_middle_node": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.CapacityCutIndex": [],
+  "R552.capacityCutQ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutA": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutB": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutShift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutL": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutR": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutPhysical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutQ_gt_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCutA_lt_B": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_left_right_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_physical_endpoint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_physical_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_width": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.capacityCut_total": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCornerBarrier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualStripMixtureDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.comparisonHalfStrip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowRaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripWindowPrimitive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothAngleInterval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothGapInterval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothAngleInverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothAngularCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularToothValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularToothDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothCenter": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBoundaryAngle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMapExtended": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBoundaryValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.radialParameters": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.rootsBefore": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.upperHalfPlane": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicExp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicRootLog": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.periodicToothPrimitive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.closedTooth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBelow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothDomain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothGap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBoundaryMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripCayley": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.stripTan": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothQLog": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothQ": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothHeightRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothMap_im'": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothKernelDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.angularKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothSlope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actualToothInverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothPeriod": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothArc": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.actual_periodic_G_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRootRatioLimit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothComparisonDomain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothComparisonAnalytic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothReflection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothBoundaryDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRootOrder": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRegularCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.toothRootRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformBoundaryRootRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformBoundaryAngle": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformAngleInverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformBoundaryMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMapExtended": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformBoundaryValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothMap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothDomain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRootRatioForcing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformSlope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformOffset": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPeriod": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformD": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformComplexWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHerglotz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformAngularValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformAngularDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformToothInverse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformChord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformPoisson": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRadiusR": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformHeightR": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformBoundaryDerivative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformForcing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRegularCoeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRootRatio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.uniformRootRatioLimit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOneValue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOneExtremizer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOne_energy_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOne_circle_energy_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOneExtremizer_value": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOneExtremizer_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOneExtremizer_circle_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.degreeOne_pTwo_sharp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineCircleMean_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineCircleMean_tendsto_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleConstant_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedLinearCircleConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedLinearCircleConstant_tendsto_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleConstant_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCirclePolynomial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleMean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineCircleMean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCirclePolynomial_rotated_re": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleMean_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleMean_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.cosineCircleMean_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleMean_eval_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleSupPower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleConstant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.linearCircleConstant_eq_inv_mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.CircleL2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePolynomial": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.coefficientEnergy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circlePolynomial_parseval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryValues": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryEnergy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationKernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.polynomial_eval_sq_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationExtremizer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationExtremizer_degree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationExtremizer_ne_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationExtremizer_energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationExtremizer_eval": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.evaluationExtremizer_attains": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryEnergy_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluationTwo": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.pointEvaluationTwo_eq_kernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.disk_pointEvaluationTwo": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circle_pointEvaluationTwo": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.boundaryMoment_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.circleEvaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.denominator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.hasDerivAt_denominator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.hasDerivAt_normalized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalized_deriv_neg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.strictAntiOn_normalized_of_deriv_condition": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalized_at_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.one_lt_normalized_of_lt_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalized_lt_one_of_two_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedCircleEvaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedCircleEvaluation_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R552.normalizedCircleEvaluation_comparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR552.circleMoment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR552.circleEvaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR552.pointEvaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "PalomarR552.normalizedCircleEvaluation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

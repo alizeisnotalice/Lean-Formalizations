@@ -77,6 +77,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [When projection flattening lifts to paraboloids](https://hexagonmath.org/2612.08518v1) | [Paper directory](when-projection-flattening-lifts-to-paraboloids/) · [Comparison targets](when-projection-flattening-lifts-to-paraboloids/comparator.json) | Pending |
 
+| [Strict monotonicity of normalized point evaluation constants for circle polynomials](https://hexagonmath.org/2612.08533v1) | [Paper directory](strict-monotonicity-of-normalized-point-evaluation-constants-for-circle-polynomials/) · [Comparison targets](strict-monotonicity-of-normalized-point-evaluation-constants-for-circle-polynomials/comparator.json) | Pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
