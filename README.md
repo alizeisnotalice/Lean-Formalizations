@@ -79,6 +79,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [Strict monotonicity of normalized point evaluation constants for circle polynomials](https://hexagonmath.org/2612.08533v1) | [Paper directory](strict-monotonicity-of-normalized-point-evaluation-constants-for-circle-polynomials/) · [Comparison targets](strict-monotonicity-of-normalized-point-evaluation-constants-for-circle-polynomials/comparator.json) | Pending |
 
+| [A Uniform Gap above n/2 toward Yau’s Conjecture](https://hexagonmath.org/2612.09263v1) | [Paper directory](a-uniform-gap-above-n-over-two-toward-yaus-conjecture/) · [Comparison targets](a-uniform-gap-above-n-over-two-toward-yaus-conjecture/comparator.json) | Clean Lean build and axiom audit passed; independent Comparator pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License
