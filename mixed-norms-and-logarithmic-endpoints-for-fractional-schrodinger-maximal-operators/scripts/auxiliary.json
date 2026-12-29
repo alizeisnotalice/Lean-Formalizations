@@ -1,0 +1,5272 @@
+[
+  {
+    "module": "R532.ActualAnnularFractionalUnconditional",
+    "source": "R532/ActualAnnularFractionalUnconditional.lean",
+    "names": [
+      "R532.actual_physical_annular_mass",
+      "R532.actual_physical_annular_weak"
+    ],
+    "lines": [
+      34,
+      43
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_physical_annular_mass",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_physical_annular_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualAnnularPaperOriginal",
+    "source": "R532/ActualAnnularPaperOriginal.lean",
+    "names": [
+      "R532.actual_paper_prop31_mixed_raw",
+      "R532.actual_paper_prop31_cubic_raw"
+    ],
+    "lines": [
+      85,
+      105
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_paper_prop31_mixed_raw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_paper_prop31_cubic_raw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualAnnularPaperRelativeGraph",
+    "source": "R532/ActualAnnularPaperRelativeGraph.lean",
+    "names": [
+      "R532.actual_paper_prop31_mixed_subtype",
+      "R532.actual_paper_prop31_cubic_subtype"
+    ],
+    "lines": [
+      27,
+      58
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_paper_prop31_mixed_subtype",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_paper_prop31_cubic_subtype",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualBlowupLogFinal",
+    "source": "R532/ActualBlowupLogFinal.lean",
+    "names": [
+      "R532.actual_proposition2_2"
+    ],
+    "lines": [
+      86
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_proposition2_2",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualDeletionLebesgue",
+    "source": "R532/ActualDeletionLebesgue.lean",
+    "names": [
+      "R532.actual_lemma4_1"
+    ],
+    "lines": [
+      91
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_lemma4_1",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualFractionalStationaryAllTime",
+    "source": "R532/ActualFractionalStationaryAllTime.lean",
+    "names": [
+      "R532.actual_fractional_stationary_literal_all_time",
+      "R532.actualFractionalPhysical_parameter_limit_all_time",
+      "R532.actual_fractional_physical_stationary_all_time"
+    ],
+    "lines": [
+      65,
+      10,
+      44
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_fractional_stationary_literal_all_time",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualFractionalPhysical_parameter_limit_all_time",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_fractional_physical_stationary_all_time",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualFractionalUniformCompact",
+    "source": "R532/ActualFractionalUniformCompact.lean",
+    "names": [
+      "R532.actual_fractional_stationary_uniform_compact"
+    ],
+    "lines": [
+      35
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_fractional_stationary_uniform_compact",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualGlidingTruncatedDistribution",
+    "source": "R532/ActualGlidingTruncatedDistribution.lean",
+    "names": [
+      "R532.actual_first_endpoint_truncated_distribution_constant",
+      "R532.actual_cubic_endpoint_truncated_distribution_constant"
+    ],
+    "lines": [
+      70,
+      77
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_first_endpoint_truncated_distribution_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_cubic_endpoint_truncated_distribution_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualGlidingTruncatedTheorem",
+    "source": "R532/ActualGlidingTruncatedTheorem.lean",
+    "names": [
+      "R532.actual_first_endpoint_truncated_weak_constant",
+      "R532.actual_cubic_endpoint_truncated_weak_constant"
+    ],
+    "lines": [
+      53,
+      78
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_first_endpoint_truncated_weak_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_cubic_endpoint_truncated_weak_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualKernelAwayEnvelope",
+    "source": "R532/ActualKernelAwayEnvelope.lean",
+    "names": [
+      "R532.actual_kernel_away_envelope"
+    ],
+    "lines": [
+      15
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_kernel_away_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualKernelLemma21",
+    "source": "R532/ActualKernelLemma21.lean",
+    "names": [
+      "R532.actual_kernel_zero_literal"
+    ],
+    "lines": [
+      71
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_kernel_zero_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualKernelNearEnvelope",
+    "source": "R532/ActualKernelNearEnvelope.lean",
+    "names": [
+      "R532.actual_kernel_near_envelope"
+    ],
+    "lines": [
+      137
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_kernel_near_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualKernelSmoothCutoff",
+    "source": "R532/ActualKernelSmoothCutoff.lean",
+    "names": [
+      "R532.actual_kernel_smooth_near"
+    ],
+    "lines": [
+      99
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_kernel_smooth_near",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualKernelTruncatedAway",
+    "source": "R532/ActualKernelTruncatedAway.lean",
+    "names": [
+      "R532.actual_kernel_smooth_away_envelope"
+    ],
+    "lines": [
+      15
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_kernel_smooth_away_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualKernelTruncationLimit",
+    "source": "R532/ActualKernelTruncationLimit.lean",
+    "names": [
+      "R532.actual_kernel_smooth_limit"
+    ],
+    "lines": [
+      89
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_kernel_smooth_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainCriticalClassify",
+    "source": "R532/ActualMainCriticalClassify.lean",
+    "names": [
+      "R532.actualMain_cubic_critical_log_failure",
+      "R532.actualMain_local_positive_log",
+      "R532.actualMain_local_pure_diagonal",
+      "R532.actualMain_real_exponents",
+      "R532.actualMain_nonsingular_critical_strong",
+      "R532.actualMain_nonsingular_critical_log",
+      "R532.actualMain_all_strict"
+    ],
+    "lines": [
+      81,
+      12,
+      17,
+      41,
+      47,
+      58,
+      71
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_cubic_critical_log_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_positive_log",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_pure_diagonal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_real_exponents",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_nonsingular_critical_strong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_nonsingular_critical_log",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_all_strict",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainCubicStrict",
+    "source": "R532/ActualMainCubicStrict.lean",
+    "names": [
+      "R532.actualMain_paper_of_movingStrong",
+      "R532.actualMain_moving_of_paperStrong",
+      "R532.actualMain_movingStrong_smooth",
+      "R532.actualMain_cubic_strict",
+      "R532.actualMain_finite_strict"
+    ],
+    "lines": [
+      11,
+      17,
+      22,
+      27,
+      59
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_paper_of_movingStrong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_moving_of_paperStrong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_movingStrong_smooth",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_cubic_strict",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_finite_strict",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainFinite",
+    "source": "R532/ActualMainFinite.lean",
+    "names": [
+      "R532.ActualMainLargeDiagonal",
+      "R532.ActualMainZeroRegion",
+      "R532.actualMain_moving_boundary",
+      "R532.actualMain_finite_critical_of_diagonal_zero"
+    ],
+    "lines": [
+      11,
+      14,
+      17,
+      35
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.ActualMainLargeDiagonal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.ActualMainZeroRegion",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_moving_boundary",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_finite_critical_of_diagonal_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainFiniteGeometry",
+    "source": "R532/ActualMainFiniteGeometry.lean",
+    "names": [
+      "R532.actualMain_finite_critical_eq",
+      "R532.actualMain_order_diffs",
+      "R532.actualMain_zero_order",
+      "R532.actualMain_moving_order",
+      "R532.actualMain_crossing_order",
+      "R532.actualMain_focusing_order",
+      "R532.actualMain_diagonal_small_order",
+      "R532.actualMain_diagonal_large_order",
+      "R532.actualMain_regression_orders"
+    ],
+    "lines": [
+      11,
+      18,
+      27,
+      39,
+      51,
+      67,
+      82,
+      95,
+      112
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_finite_critical_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_order_diffs",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_zero_order",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_moving_order",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_crossing_order",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_focusing_order",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_diagonal_small_order",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_diagonal_large_order",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_regression_orders",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainMixedLiteral",
+    "source": "R532/ActualMainMixedLiteral.lean",
+    "names": [
+      "R532.actualMain_mixed_below_failure",
+      "R532.actualMain_mixed_one_output_pure",
+      "R532.actualMain_mixed_critical_bad",
+      "R532.actualMain_mixed_crossing",
+      "R532.actualMain_local_q_lt_p",
+      "R532.actualMain_local_q_lt_p_log"
+    ],
+    "lines": [
+      11,
+      16,
+      24,
+      39,
+      47,
+      54
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_mixed_below_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_mixed_one_output_pure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_mixed_critical_bad",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_mixed_crossing",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_q_lt_p",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_q_lt_p_log",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainRatesInterior",
+    "source": "R532/ActualMainRatesInterior.lean",
+    "names": [
+      "R532.actualMain_interior_physical_maximal_eq",
+      "R532.actualMain_rates_interior_of_diagonal_zero"
+    ],
+    "lines": [
+      11,
+      14
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_interior_physical_maximal_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_rates_interior_of_diagonal_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainSingularClassify",
+    "source": "R532/ActualMainSingularClassify.lean",
+    "names": [
+      "R532.actualMain_singular_output_finite",
+      "R532.actualMain_singular_input_infty",
+      "R532.actualMain_singular_both_infty",
+      "R532.actualMain_singular_both_one"
+    ],
+    "lines": [
+      11,
+      23,
+      42,
+      48
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_singular_output_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_singular_input_infty",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_singular_both_infty",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_singular_both_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainTimeSupremum",
+    "source": "R532/ActualMainTimeSupremum.lean",
+    "names": [
+      "R532.actualMain_real_time_sup",
+      "R532.actualMain_multiplier_shift_eq",
+      "R532.actualMain_multiplier_continuous",
+      "R532.actualMain_maximal_measurable"
+    ],
+    "lines": [
+      35,
+      10,
+      18,
+      24
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_real_time_sup",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_multiplier_shift_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_multiplier_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_maximal_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainUnconditional",
+    "source": "R532/ActualMainUnconditional.lean",
+    "names": [
+      "R532.actualMain_all_strict_actual",
+      "R532.actualMain_nonsingular_critical_strong_actual",
+      "R532.actualMain_local_q_lt_p_actual",
+      "R532.actualMain_nonsingular_critical_log_actual",
+      "R532.actualMain_local_q_lt_p_log_actual",
+      "R532.actualMain_local_strictLog_actual",
+      "R532.actualMain_rates_interior_actual",
+      "R532.actualMain_largeDiagonal_actual",
+      "R532.actualMain_quadraticEdge_actual",
+      "R532.actualMain_zeroRegion_actual"
+    ],
+    "lines": [
+      29,
+      34,
+      46,
+      39,
+      52,
+      58,
+      65,
+      15,
+      19,
+      23
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_all_strict_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_nonsingular_critical_strong_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_q_lt_p_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_nonsingular_critical_log_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_q_lt_p_log_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_strictLog_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_rates_interior_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_largeDiagonal_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_quadraticEdge_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_zeroRegion_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainWeakDistribution",
+    "source": "R532/ActualMainWeakDistribution.lean",
+    "names": [
+      "R532.actualMain_weak_distribution_iff",
+      "R532.actualMixedDistributionBound"
+    ],
+    "lines": [
+      17,
+      12
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMain_weak_distribution_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMixedDistributionBound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualMainWeightedStatement",
+    "source": "R532/ActualMainWeightedStatement.lean",
+    "names": [
+      "R532.actualPaperWeightedStrong_iff",
+      "R532.actualPaperWeightedDistribution_iff",
+      "R532.actualMain_local_below_necessity_all_logs",
+      "R532.actualPaperMaximal",
+      "R532.actualPaperWeightedStrong",
+      "R532.actualPaperWeightedDistribution",
+      "R532.actualPaperWeight_inverse_left",
+      "R532.actualPaperWeight_inverse_right",
+      "R532.actualPaperMaximal_weighted_eq"
+    ],
+    "lines": [
+      43,
+      56,
+      74,
+      13,
+      17,
+      22,
+      27,
+      31,
+      35
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualPaperWeightedStrong_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperWeightedDistribution_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualMain_local_below_necessity_all_logs",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperWeightedStrong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperWeightedDistribution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperWeight_inverse_left",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperWeight_inverse_right",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actualPaperMaximal_weighted_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeAdjoint",
+    "source": "R532/ActualOtherEdgeAdjoint.lean",
+    "names": [
+      "R532.otherEdgeKernel",
+      "R532.otherEdgeAdj",
+      "R532.otherEdgeAdj_restricted_sup"
+    ],
+    "lines": [
+      10,
+      13,
+      16
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeKernel",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_restricted_sup",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeAdjointRank",
+    "source": "R532/ActualOtherEdgeAdjointRank.lean",
+    "names": [
+      "R532.otherEdgeAdjMagnitude",
+      "R532.otherEdgeMagnitude_measurable",
+      "R532.otherEdgeMagnitude_power_integrable",
+      "R532.otherEdgeAdj_square_restricted_of_energy",
+      "R532.otherEdgeAdj_rank_actual"
+    ],
+    "lines": [
+      10,
+      13,
+      18,
+      55,
+      81
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeAdjMagnitude",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeMagnitude_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeMagnitude_power_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_square_restricted_of_energy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_rank_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeAmplitude",
+    "source": "R532/ActualOtherEdgeAmplitude.lean",
+    "names": [
+      "R532.otherEdge_amplitude_sum",
+      "R532.otherEdge_amplitude_group",
+      "R532.otherEdge_power_embedding"
+    ],
+    "lines": [
+      10,
+      25,
+      61
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_amplitude_sum",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_amplitude_group",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_power_embedding",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeDual",
+    "source": "R532/ActualOtherEdgeDual.lean",
+    "names": [
+      "R532.otherEdgeForwardSum",
+      "R532.otherEdgeInputMagnitude",
+      "R532.otherEdgeForwardSum_measurable",
+      "R532.otherEdgeInputMagnitude_measurable",
+      "R532.otherEdgeForward_bound",
+      "R532.otherEdgeForwardSum_pair",
+      "R532.otherEdge_pair_square"
+    ],
+    "lines": [
+      11,
+      14,
+      17,
+      24,
+      28,
+      44,
+      82
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeForwardSum",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeInputMagnitude",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForwardSum_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeInputMagnitude_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForward_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForwardSum_pair",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_pair_square",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeEndpoint",
+    "source": "R532/ActualOtherEdgeEndpoint.lean",
+    "names": [
+      "R532.otherEdge_linearized_power",
+      "R532.otherEdge_maximal_power",
+      "R532.otherEdge_strong"
+    ],
+    "lines": [
+      12,
+      50,
+      74
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_linearized_power",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_maximal_power",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_strong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeEnergy",
+    "source": "R532/ActualOtherEdgeEnergy.lean",
+    "names": [
+      "R532.otherEdgeWeightedRaw",
+      "R532.otherEdgeAdj_square_energy"
+    ],
+    "lines": [
+      10,
+      13
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeWeightedRaw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_square_energy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeEnergyUnconditional",
+    "source": "R532/ActualOtherEdgeEnergyUnconditional.lean",
+    "names": [
+      "R532.otherEdgeWeightedRaw_eq",
+      "R532.otherEdge_restricted_energy_actual"
+    ],
+    "lines": [
+      11,
+      16
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeWeightedRaw_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_restricted_energy_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeFinitePair",
+    "source": "R532/ActualOtherEdgeFinitePair.lean",
+    "names": [
+      "R532.otherEdge_finitePair_actual"
+    ],
+    "lines": [
+      10
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_finitePair_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeFiniteStrong",
+    "source": "R532/ActualOtherEdgeFiniteStrong.lean",
+    "names": [
+      "R532.otherEdge_finiteStrong_actual"
+    ],
+    "lines": [
+      11
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_finiteStrong_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeForward",
+    "source": "R532/ActualOtherEdgeForward.lean",
+    "names": [
+      "R532.otherEdgeForward",
+      "R532.otherEdgeForward_measurable",
+      "R532.otherEdgeForward_convolution",
+      "R532.otherEdgeKernel_conj",
+      "R532.otherEdgeForward_pair"
+    ],
+    "lines": [
+      10,
+      13,
+      21,
+      56,
+      67
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeForward",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForward_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForward_convolution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeKernel_conj",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForward_pair",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeFourier",
+    "source": "R532/ActualOtherEdgeFourier.lean",
+    "names": [
+      "R532.otherEdgeRaw",
+      "R532.otherEdgeFreq",
+      "R532.otherEdgeRaw_measurable",
+      "R532.otherEdgeRaw_bound",
+      "R532.otherEdgeWide_scaled_compact",
+      "R532.otherEdgeFreq_integrable"
+    ],
+    "lines": [
+      12,
+      15,
+      18,
+      24,
+      30,
+      41
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeRaw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeFreq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeRaw_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeRaw_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_scaled_compact",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeFreq_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeFourierPair",
+    "source": "R532/ActualOtherEdgeFourierPair.lean",
+    "names": [
+      "R532.otherEdgeKernel_fourier",
+      "R532.otherEdgeAdj_fourier",
+      "R532.otherEdgeAdj_measurable",
+      "R532.otherEdgeAdj_two"
+    ],
+    "lines": [
+      10,
+      35,
+      76,
+      82
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeKernel_fourier",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_fourier",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_two",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeGeometric",
+    "source": "R532/ActualOtherEdgeGeometric.lean",
+    "names": [
+      "R532.otherEdge_geometric_min"
+    ],
+    "lines": [
+      10
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_geometric_min",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeGroupEnergy",
+    "source": "R532/ActualOtherEdgeGroupEnergy.lean",
+    "names": [
+      "R532.otherEdge_weighted_square",
+      "R532.otherEdge_group_energy"
+    ],
+    "lines": [
+      10,
+      17
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_weighted_square",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_group_energy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeGroupMatrix",
+    "source": "R532/ActualOtherEdgeGroupMatrix.lean",
+    "names": [
+      "R532.otherEdge_group_matrix"
+    ],
+    "lines": [
+      10
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_group_matrix",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeHighFinal",
+    "source": "R532/ActualOtherEdgeHighFinal.lean",
+    "names": [
+      "R532.otherEdgeWaveIntegrand",
+      "R532.otherEdgeWaveIntegrand_measurable",
+      "R532.otherEdgeWaveIntegrand_norm",
+      "R532.otherEdgeWaveIntegrand_integrable",
+      "R532.otherEdgeDyadic_integrable",
+      "R532.otherEdgeIndexedInput",
+      "R532.otherEdgeNatIndices",
+      "R532.otherEdgeInputMagnitude_eq",
+      "R532.otherEdgeFinite_eq_highPartial",
+      "R532.otherEdge_highPartial_measurable",
+      "R532.otherEdgeHighOutput",
+      "R532.otherEdgeHigh_limit"
+    ],
+    "lines": [
+      11,
+      14,
+      22,
+      28,
+      33,
+      46,
+      48,
+      50,
+      59,
+      86,
+      92,
+      95
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeWaveIntegrand",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWaveIntegrand_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWaveIntegrand_norm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWaveIntegrand_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeDyadic_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeIndexedInput",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeNatIndices",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeInputMagnitude_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeFinite_eq_highPartial",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_highPartial_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeHighOutput",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeHigh_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeHighStrong",
+    "source": "R532/ActualOtherEdgeHighStrong.lean",
+    "names": [
+      "R532.otherEdge_input_power",
+      "R532.otherEdge_high_strong_power"
+    ],
+    "lines": [
+      10,
+      30
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_input_power",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_high_strong_power",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeKernelEnvelope",
+    "source": "R532/ActualOtherEdgeKernelEnvelope.lean",
+    "names": [
+      "R532.otherEdge_fractionalIntegrand_split",
+      "R532.otherEdge_fractionalTTstar_envelope"
+    ],
+    "lines": [
+      12,
+      57
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_fractionalIntegrand_split",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_fractionalTTstar_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeLPBridge",
+    "source": "R532/ActualOtherEdgeLPBridge.lean",
+    "names": [
+      "R532.otherEdgeHighPartial",
+      "R532.otherEdgeWide_lpSpectrum",
+      "R532.otherEdgeForward_lpInput",
+      "R532.otherEdgeCutoff_telescope",
+      "R532.otherEdgeLPIndices",
+      "R532.otherEdgeLPIndices_nonneg"
+    ],
+    "lines": [
+      11,
+      15,
+      23,
+      48,
+      60,
+      62
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeHighPartial",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_lpSpectrum",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeForward_lpInput",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeCutoff_telescope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLPIndices",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLPIndices_nonneg",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeLevels",
+    "source": "R532/ActualOtherEdgeLevels.lean",
+    "names": [
+      "R532.otherEdgeLevel",
+      "R532.otherEdgeLevelPiece",
+      "R532.otherEdgeLevelTruncation",
+      "R532.otherEdgeLevel_measurable",
+      "R532.otherEdgeLevel_disjoint",
+      "R532.otherEdgeLevelPiece_measurable",
+      "R532.otherEdgeLevelPiece_integrable",
+      "R532.otherEdgeLevelPiece_bound",
+      "R532.otherEdgeLevelPiece_exact",
+      "R532.otherEdgeLevel_finite",
+      "R532.otherEdgeLevel_mass_budget"
+    ],
+    "lines": [
+      11,
+      12,
+      14,
+      17,
+      20,
+      32,
+      38,
+      44,
+      51,
+      57,
+      71
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeLevel",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelPiece",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelTruncation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevel_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevel_disjoint",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelPiece_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelPiece_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelPiece_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelPiece_exact",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevel_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevel_mass_budget",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeLinearity",
+    "source": "R532/ActualOtherEdgeLinearity.lean",
+    "names": [
+      "R532.otherEdgeKernel_measurable",
+      "R532.otherEdgeKernel_uniform",
+      "R532.otherEdgeAdj_integrand_integrable",
+      "R532.otherEdgeAdj_ae",
+      "R532.otherEdgeAdj_add_levels",
+      "R532.otherEdgeLevelTruncation_eq",
+      "R532.otherEdgeLevelTruncation_norm",
+      "R532.otherEdgeAdj_truncated_limit"
+    ],
+    "lines": [
+      10,
+      20,
+      33,
+      40,
+      47,
+      63,
+      81,
+      85
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeKernel_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeKernel_uniform",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_integrand_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_ae",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_add_levels",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelTruncation_eq",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLevelTruncation_norm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeAdj_truncated_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeLowEnvelope",
+    "source": "R532/ActualOtherEdgeLowEnvelope.lean",
+    "names": [
+      "R532.otherEdge_bounded_envelope_double"
+    ],
+    "lines": [
+      12
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_bounded_envelope_double",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeLowPhysical",
+    "source": "R532/ActualOtherEdgeLowPhysical.lean",
+    "names": [
+      "R532.otherEdgeLowOutput",
+      "R532.otherEdgeLow_integral",
+      "R532.otherEdgeFull_integral",
+      "R532.otherEdge_split",
+      "R532.otherEdgeHighOutput_measurable",
+      "R532.otherEdgeLowOutput_measurable",
+      "R532.otherEdge_low_strong_power"
+    ],
+    "lines": [
+      13,
+      16,
+      55,
+      73,
+      97,
+      103,
+      113
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeLowOutput",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLow_integral",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeFull_integral",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_split",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeHighOutput_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeLowOutput_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_low_strong_power",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeMatrix",
+    "source": "R532/ActualOtherEdgeMatrix.lean",
+    "names": [
+      "R532.otherEdge_matrix_diagonal"
+    ],
+    "lines": [
+      11
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_matrix_diagonal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeOverlap",
+    "source": "R532/ActualOtherEdgeOverlap.lean",
+    "names": [
+      "R532.otherEdgeWide_band",
+      "R532.otherEdgeWide_overlap",
+      "R532.otherEdgeWide_weight",
+      "R532.otherEdgeWeightedOverlap"
+    ],
+    "lines": [
+      11,
+      19,
+      44,
+      67
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeWide_band",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_overlap",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_weight",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWeightedOverlap",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeScale",
+    "source": "R532/ActualOtherEdgeScale.lean",
+    "names": [
+      "R532.otherEdge_massIndex",
+      "R532.otherEdge_massIndex_bounds",
+      "R532.otherEdge_rank_bound"
+    ],
+    "lines": [
+      10,
+      12,
+      22
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdge_massIndex",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_massIndex_bounds",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_rank_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeTimeSplit",
+    "source": "R532/ActualOtherEdgeTimeSplit.lean",
+    "names": [
+      "R532.OtherEdgeRestrictedEnergy",
+      "R532.otherEdgeWeightedRaw_time_split",
+      "R532.otherEdge_restricted_all_times"
+    ],
+    "lines": [
+      10,
+      15,
+      62
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.OtherEdgeRestrictedEnergy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWeightedRaw_time_split",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdge_restricted_all_times",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualOtherEdgeWide",
+    "source": "R532/ActualOtherEdgeWide.lean",
+    "names": [
+      "R532.otherEdgeOuterBump",
+      "R532.otherEdgeInnerBump",
+      "R532.otherEdgeWideRoot",
+      "R532.otherEdgeWide",
+      "R532.otherEdgeWideRoot_smooth",
+      "R532.otherEdgeWide_smooth",
+      "R532.otherEdgeWideRoot_zero",
+      "R532.otherEdgeWideRoot_support",
+      "R532.otherEdgeWide_support",
+      "R532.otherEdgeWide_one",
+      "R532.otherEdgeWide_norm",
+      "R532.otherEdgeWide_real"
+    ],
+    "lines": [
+      10,
+      11,
+      13,
+      14,
+      16,
+      19,
+      21,
+      29,
+      40,
+      45,
+      53,
+      62
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.otherEdgeOuterBump",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeInnerBump",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWideRoot",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWideRoot_smooth",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_smooth",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWideRoot_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWideRoot_support",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_support",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_norm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.otherEdgeWide_real",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.ActualTheorem42",
+    "source": "R532/ActualTheorem42.lean",
+    "names": [
+      "R532.actual_theorem4_2_adjoint_weak",
+      "R532.actual_theorem4_2_lorentz"
+    ],
+    "lines": [
+      74,
+      102
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_theorem4_2_adjoint_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.actual_theorem4_2_lorentz",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.CubicStoppingBorderline",
+    "source": "R532/CubicStoppingBorderline.lean",
+    "names": [
+      "R532.actual_cubic_borderline_divergence",
+      "R532.cubic_borderline_series_diverges"
+    ],
+    "lines": [
+      61,
+      12
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_cubic_borderline_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.cubic_borderline_series_diverges",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.CubicStoppingDivergence",
+    "source": "R532/CubicStoppingDivergence.lean",
+    "names": [
+      "R532.actual_cubic_endpoint_divergence"
+    ],
+    "lines": [
+      28
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_cubic_endpoint_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.Gliding.Finish",
+    "source": "R532/Gliding/Finish.lean",
+    "names": [
+      "R532.actual_gliding_lemma51"
+    ],
+    "lines": [
+      183
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_gliding_lemma51",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.Gliding.FirstEndpointFinal",
+    "source": "R532/Gliding/FirstEndpointFinal.lean",
+    "names": [
+      "R532.actual_first_endpoint_divergence"
+    ],
+    "lines": [
+      58
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_first_endpoint_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.Gliding.ShortTimeEndpointLiteral",
+    "source": "R532/Gliding/ShortTimeEndpointLiteral.lean",
+    "names": [
+      "R532.actual_shortTime_literal_finite"
+    ],
+    "lines": [
+      81
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_shortTime_literal_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.Gliding.ShortTimeLiteralNorms",
+    "source": "R532/Gliding/ShortTimeLiteralNorms.lean",
+    "names": [
+      "R532.actual_shortTime_literal_infinity"
+    ],
+    "lines": [
+      74
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actual_shortTime_literal_infinity",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.LargeDiagonalCriticalEndpoint",
+    "source": "R532/LargeDiagonalCriticalEndpoint.lean",
+    "names": [
+      "R532.largeDiagonalCritical_linearized",
+      "R532.largeDiagonalCritical_maximal_of_holder",
+      "R532.largeDiagonalCritical_maximal",
+      "R532.largeDiagonalCritical_strong",
+      "R532.largeDiagonalCritical_weak"
+    ],
+    "lines": [
+      15,
+      21,
+      48,
+      53,
+      68
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.largeDiagonalCritical_linearized",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.largeDiagonalCritical_maximal_of_holder",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.largeDiagonalCritical_maximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.largeDiagonalCritical_strong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.largeDiagonalCritical_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.MixedNecessityAllLocal",
+    "source": "R532/MixedNecessityAllLocal.lean",
+    "names": [
+      "R532.actualMixed_q_lt_p_local_log_power_necessary"
+    ],
+    "lines": [
+      81
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMixed_q_lt_p_local_log_power_necessary",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "R532.MixedNecessityGlobalFinal",
+    "source": "R532/MixedNecessityGlobalFinal.lean",
+    "names": [
+      "R532.actualMixed_q_lt_p_global_failure"
+    ],
+    "lines": [
+      20
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.actualMixed_q_lt_p_global_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "Solution",
+    "source": "Solution.lean",
+    "names": [
+      "R532.paper_actualMain_real_time_sup",
+      "R532.paper_actualMain_weak_distribution_iff",
+      "R532.paper_actualPaperWeightedStrong_iff",
+      "R532.paper_actualPaperWeightedDistribution_iff",
+      "R532.paper_actualMain_mixed_below_failure",
+      "R532.paper_actualMain_mixed_one_output_pure",
+      "R532.paper_actualMain_mixed_critical_bad",
+      "R532.paper_actualMain_mixed_crossing",
+      "R532.paper_actualMixed_q_lt_p_global_failure",
+      "R532.paper_actualMain_singular_output_finite",
+      "R532.paper_actualMain_singular_input_infty",
+      "R532.paper_actualMain_singular_both_infty",
+      "R532.paper_actualMain_singular_both_one",
+      "R532.paper_actualMain_cubic_critical_log_failure",
+      "R532.paper_actualMixed_q_lt_p_local_log_power_necessary",
+      "R532.paper_actualMain_local_below_necessity_all_logs",
+      "R532.paper_actual_first_endpoint_divergence",
+      "R532.paper_actual_cubic_endpoint_divergence",
+      "R532.paper_actual_cubic_borderline_divergence",
+      "R532.paper_actual_first_endpoint_truncated_weak_constant",
+      "R532.paper_actual_cubic_endpoint_truncated_weak_constant",
+      "R532.paper_actual_first_endpoint_truncated_distribution_constant",
+      "R532.paper_actual_cubic_endpoint_truncated_distribution_constant",
+      "R532.paper_actual_kernel_near_envelope",
+      "R532.paper_actual_kernel_away_envelope",
+      "R532.paper_actual_kernel_smooth_near",
+      "R532.paper_actual_kernel_smooth_away_envelope",
+      "R532.paper_actual_kernel_smooth_limit",
+      "R532.paper_actual_kernel_zero_literal",
+      "R532.paper_actual_fractional_stationary_literal_all_time",
+      "R532.paper_actual_fractional_stationary_uniform_compact",
+      "R532.paper_actual_proposition2_2",
+      "R532.paper_actual_paper_prop31_mixed_raw",
+      "R532.paper_actual_paper_prop31_cubic_raw",
+      "R532.paper_actual_paper_prop31_mixed_subtype",
+      "R532.paper_actual_paper_prop31_cubic_subtype",
+      "R532.paper_actual_physical_annular_mass",
+      "R532.paper_actual_physical_annular_weak",
+      "R532.paper_actual_lemma4_1",
+      "R532.paper_actual_theorem4_2_adjoint_weak",
+      "R532.paper_actual_theorem4_2_lorentz",
+      "R532.paper_actual_gliding_lemma51",
+      "R532.paper_actual_shortTime_literal_finite",
+      "R532.paper_actual_shortTime_literal_infinity",
+      "R532.paper_actualMain_all_strict_actual",
+      "R532.paper_actualMain_nonsingular_critical_strong_actual",
+      "R532.paper_actualMain_local_q_lt_p_actual",
+      "R532.paper_actualMain_nonsingular_critical_log_actual",
+      "R532.paper_actualMain_local_q_lt_p_log_actual",
+      "R532.paper_actualMain_local_strictLog_actual",
+      "R532.paper_actualMain_rates_interior_actual",
+      "R532Statement.CFJLZSelection.Plane",
+      "R532Statement.CFJLZSelection.LinePacket",
+      "R532Statement.CFJLZSelection.phaseDomain",
+      "R532Statement.CFJLZSelection.ActualCFJLZPhaseClass",
+      "R532Statement.CFJLZSelection.physicalPhaseDensity",
+      "R532Statement.CFJLZSelection.actualPhaseEvolution",
+      "R532Statement.actualJapanese",
+      "R532Statement.actualLogStep",
+      "R532Statement.actualLogLevel",
+      "R532Statement.actualLogWeight",
+      "R532Statement.actualPhaseExp",
+      "R532Statement.actualFractionalPhysicalRayIntegrand",
+      "R532Statement.actualImproperPositiveRay",
+      "R532Statement.actualFractionalKernel",
+      "R532Statement.actualKernelKappa",
+      "R532Statement.actualSmoothTruncatedKernel",
+      "R532Statement.actualStarFrequency",
+      "R532Statement.actualFractionalStationaryMain",
+      "R532Statement.actualEndpointFourier",
+      "R532Statement.actualEndpointMultiplier",
+      "R532Statement.actualEndpointTime",
+      "R532Statement.actualEndpointMaximal",
+      "R532Statement.GlideL2",
+      "R532Statement.GlideSchwartz",
+      "R532Statement.actualMixedWeakBound",
+      "R532Statement.actualMixedD",
+      "R532Statement.actualMixedP",
+      "R532Statement.actualMixedF",
+      "R532Statement.actualMixedCriticalOrder",
+      "R532Statement.mainPaperStrongBound",
+      "R532Statement.LocalMixedPureRange",
+      "R532Statement.actualTail",
+      "R532Statement.actualQuantile",
+      "R532Statement.actualCrossingOutputInv",
+      "R532Statement.actualLorentzPower",
+      "R532Statement.actualBlowupNorm",
+      "R532Statement.angularFourier",
+      "R532Statement.angularEvolution",
+      "R532Statement.AnnularGraph",
+      "R532Statement.AnnularExponent",
+      "R532Statement.FractionalAnnularSupport",
+      "R532Statement.actualPhysicalAnnularOperator",
+      "R532Statement.paperAnnularEvolution",
+      "R532Statement.paperAnnularSupport",
+      "R532Statement.paperAnnularPNorm",
+      "R532Statement.AnnularGraph.phaseCompatible",
+      "R532Statement.AnnularGraph.planeMap",
+      "R532Statement.paperAnnularMeasure",
+      "R532Statement.ActualSupportedTest",
+      "R532Statement.actualTTstarPair",
+      "R532Statement.ActualL2",
+      "R532Statement.ActualL2Operator",
+      "R532Statement.actualSupportedTest_memLp",
+      "R532Statement.actualAdjointScale",
+      "R532Statement.ActualTTstarRepresentation",
+      "R532Statement.ActualEndpointAdjointBound",
+      "R532Statement.actualStationarySet",
+      "R532Statement.actualPowerRow",
+      "R532Statement.actualRemainderRow",
+      "R532Statement.actualQuadraticEnvelope",
+      "R532Statement.actualRemainderConstant",
+      "R532Statement.ActualTimeFamily",
+      "R532Statement.actualDeletionScaleConstant",
+      "R532Statement.actualDeletionBudget",
+      "R532Statement.ActualTimeFamily.v",
+      "R532Statement.ActualTimeFamily.e",
+      "R532Statement.ActualTimeFamily.constant",
+      "R532Statement.ActualTimeFamily.adjointENorm",
+      "R532Statement.ActualTimeFamily.badConstant",
+      "R532Statement.ActualTimeFamily.deletionConstant",
+      "R532Statement.ActualTimeFamily.distributionConstant",
+      "R532Statement.ActualTimeFamily.summationConstant",
+      "R532Statement.ActualTimeFamily.adjointSumConstant",
+      "R532Statement.ActualTimeFamily.finiteOutput",
+      "R532Statement.ActualCrossingExponents",
+      "R532Statement.glidePhase",
+      "R532Statement.glidePhase_norm",
+      "R532Statement.glidePhase_measurable",
+      "R532Statement.glidePhase_mul_memLp",
+      "R532Statement.glidePhaseMul",
+      "R532Statement.glidePhaseMul_ae",
+      "R532Statement.glidePhaseMul_norm",
+      "R532Statement.glidePhaseLinear",
+      "R532Statement.glidePhaseCLM",
+      "R532Statement.glideEvolution",
+      "R532Statement.glideWaveFourier",
+      "R532Statement.glideObserve",
+      "R532Statement.GlideDiverges",
+      "R532Statement.GlideInputs",
+      "R532Statement.glide_fact",
+      "R532Statement.GlideWeightedSpace",
+      "R532Statement.glideWeighted",
+      "R532Statement.glideReal",
+      "R532Statement.GlideStage",
+      "R532Statement.glideInputHypothesis",
+      "R532Statement.glidePaperSymbol",
+      "R532Statement.shortWeightedInput",
+      "R532Statement.shortDifferenceObserve",
+      "R532Statement.shortDifferenceMaximal",
+      "R532Statement.shortDifferenceInfinityNorm",
+      "R532Statement.shortDifferenceFiniteNorm",
+      "R532Statement.shortPositiveDifferenceMaximal",
+      "R532Statement.shortPositiveDifferenceInfinityNorm",
+      "R532Statement.shortPositiveDifferenceFiniteNorm",
+      "R532Statement.shortFiniteOutputConstant",
+      "R532Statement.shortFiniteInputConstant",
+      "R532Statement.shortPositiveFiniteOutputConstant",
+      "R532Statement.shortPositiveFiniteInputConstant",
+      "R532Statement.shortRatesEndpointCritical",
+      "R532Statement.paperTruncatedMaximal",
+      "R532Statement.paperTruncatedBand",
+      "R532Statement.paperTruncatedWeakConstant",
+      "R532Statement.paperTruncatedDistributionConstant",
+      "R532Statement.actualMixedDistributionBound",
+      "R532Statement.mainPaperWeight",
+      "R532Statement.actualPaperMaximal",
+      "R532Statement.actualPaperWeightedStrong",
+      "R532Statement.actualPaperWeightedDistribution",
+      "R532Statement.shortInteriorLpNorm",
+      "R532Statement.shortInteriorMaxNorm",
+      "R532Statement.shortDifferencePositiveMaximal",
+      "R532Statement.shortInteriorPositiveMaxNorm",
+      "R532Statement.shortInteriorLog",
+      "R532Statement.shortInteriorExactRate",
+      "R532Statement.shortInteriorOperatorNorm",
+      "R532Statement.shortInteriorPositiveOperatorNorm",
+      "R532Statement.statement_paper_actualMain_real_time_sup",
+      "R532Statement.statement_paper_actualMain_weak_distribution_iff",
+      "R532Statement.statement_paper_actualPaperWeightedStrong_iff",
+      "R532Statement.statement_paper_actualPaperWeightedDistribution_iff",
+      "R532Statement.statement_paper_actualMain_mixed_below_failure",
+      "R532Statement.statement_paper_actualMain_mixed_one_output_pure",
+      "R532Statement.statement_paper_actualMain_mixed_critical_bad",
+      "R532Statement.statement_paper_actualMain_mixed_crossing",
+      "R532Statement.statement_paper_actualMixed_q_lt_p_global_failure",
+      "R532Statement.statement_paper_actualMain_singular_output_finite",
+      "R532Statement.statement_paper_actualMain_singular_input_infty",
+      "R532Statement.statement_paper_actualMain_singular_both_infty",
+      "R532Statement.statement_paper_actualMain_singular_both_one",
+      "R532Statement.statement_paper_actualMain_cubic_critical_log_failure",
+      "R532Statement.statement_paper_actualMixed_q_lt_p_local_log_power_necessary",
+      "R532Statement.statement_paper_actualMain_local_below_necessity_all_logs",
+      "R532Statement.statement_paper_actual_first_endpoint_divergence",
+      "R532Statement.statement_paper_actual_cubic_endpoint_divergence",
+      "R532Statement.statement_paper_actual_cubic_borderline_divergence",
+      "R532Statement.statement_paper_actual_first_endpoint_truncated_weak_constant",
+      "R532Statement.statement_paper_actual_cubic_endpoint_truncated_weak_constant",
+      "R532Statement.statement_paper_actual_first_endpoint_truncated_distribution_constant",
+      "R532Statement.statement_paper_actual_cubic_endpoint_truncated_distribution_constant",
+      "R532Statement.statement_paper_actual_kernel_near_envelope",
+      "R532Statement.statement_paper_actual_kernel_away_envelope",
+      "R532Statement.statement_paper_actual_kernel_smooth_near",
+      "R532Statement.statement_paper_actual_kernel_smooth_away_envelope",
+      "R532Statement.statement_paper_actual_kernel_smooth_limit",
+      "R532Statement.statement_paper_actual_kernel_zero_literal",
+      "R532Statement.statement_paper_actual_fractional_stationary_literal_all_time",
+      "R532Statement.statement_paper_actual_fractional_stationary_uniform_compact",
+      "R532Statement.statement_paper_actual_proposition2_2",
+      "R532Statement.statement_paper_actual_paper_prop31_mixed_raw",
+      "R532Statement.statement_paper_actual_paper_prop31_cubic_raw",
+      "R532Statement.statement_paper_actual_paper_prop31_mixed_subtype",
+      "R532Statement.statement_paper_actual_paper_prop31_cubic_subtype",
+      "R532Statement.statement_paper_actual_physical_annular_mass",
+      "R532Statement.statement_paper_actual_physical_annular_weak",
+      "R532Statement.statement_paper_actual_lemma4_1",
+      "R532Statement.statement_paper_actual_theorem4_2_adjoint_weak",
+      "R532Statement.statement_paper_actual_theorem4_2_lorentz",
+      "R532Statement.statement_paper_actual_gliding_lemma51",
+      "R532Statement.statement_paper_actual_shortTime_literal_finite",
+      "R532Statement.statement_paper_actual_shortTime_literal_infinity",
+      "R532Statement.statement_paper_actualMain_all_strict_actual",
+      "R532Statement.statement_paper_actualMain_nonsingular_critical_strong_actual",
+      "R532Statement.statement_paper_actualMain_local_q_lt_p_actual",
+      "R532Statement.statement_paper_actualMain_nonsingular_critical_log_actual",
+      "R532Statement.statement_paper_actualMain_local_q_lt_p_log_actual",
+      "R532Statement.statement_paper_actualMain_local_strictLog_actual",
+      "R532Statement.statement_paper_actualMain_rates_interior_actual",
+      "R532Statement.CFJLZSelection.phaseToOriginal",
+      "R532Statement.CFJLZSelection.phaseFromOriginal",
+      "R532Statement.CFJLZSelection.phaseExactIff",
+      "R532Statement.timeFamilyToOriginal",
+      "R532Statement.timeFamilyFromOriginal",
+      "R532Statement.timeFamilyToFrom",
+      "R532Statement.timeFamilyFromTo",
+      "R532Statement.glideInputsToOriginal",
+      "R532Statement.glideInputsFromOriginal",
+      "R532Statement.glideInputsToFrom",
+      "R532Statement.glideInputsFromTo",
+      "R532Statement.glideStageToOriginal",
+      "R532Statement.glideStageFromOriginal",
+      "R532Statement.glideStageToFrom",
+      "R532Statement.glideStageFromTo",
+      "R532Statement.glideInputExactIff"
+    ],
+    "lines": [
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1057,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1068,
+      1069,
+      1070,
+      1076,
+      1082,
+      1088,
+      1094,
+      1095,
+      1096,
+      1097,
+      1100,
+      1103,
+      1106,
+      1107,
+      1108,
+      1109,
+      1110,
+      1111,
+      1112,
+      1113,
+      1114,
+      41,
+      43,
+      45,
+      47,
+      52,
+      55,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      79,
+      81,
+      85,
+      87,
+      91,
+      93,
+      100,
+      103,
+      106,
+      108,
+      111,
+      113,
+      115,
+      121,
+      123,
+      125,
+      127,
+      129,
+      132,
+      137,
+      140,
+      143,
+      145,
+      148,
+      154,
+      157,
+      160,
+      176,
+      178,
+      180,
+      183,
+      186,
+      189,
+      198,
+      201,
+      209,
+      212,
+      215,
+      218,
+      220,
+      222,
+      237,
+      240,
+      246,
+      252,
+      255,
+      257,
+      259,
+      262,
+      264,
+      302,
+      304,
+      310,
+      312,
+      314,
+      317,
+      320,
+      322,
+      325,
+      328,
+      331,
+      334,
+      341,
+      345,
+      348,
+      352,
+      356,
+      362,
+      365,
+      369,
+      376,
+      393,
+      396,
+      399,
+      402,
+      405,
+      408,
+      414,
+      416,
+      418,
+      422,
+      424,
+      429,
+      437,
+      440,
+      443,
+      445,
+      448,
+      451,
+      454,
+      457,
+      460,
+      463,
+      466,
+      469,
+      472,
+      475,
+      477,
+      480,
+      483,
+      490,
+      496,
+      501,
+      504,
+      507,
+      512,
+      517,
+      520,
+      523,
+      526,
+      529,
+      531,
+      535,
+      538,
+      546,
+      551,
+      556,
+      560,
+      565,
+      571,
+      577,
+      583,
+      590,
+      595,
+      601,
+      607,
+      613,
+      620,
+      625,
+      633,
+      640,
+      650,
+      662,
+      672,
+      678,
+      684,
+      690,
+      696,
+      701,
+      707,
+      714,
+      721,
+      729,
+      734,
+      740,
+      747,
+      754,
+      764,
+      774,
+      785,
+      796,
+      804,
+      811,
+      821,
+      835,
+      849,
+      857,
+      870,
+      877,
+      882,
+      887,
+      893,
+      900,
+      906,
+      913,
+      927,
+      929,
+      931,
+      937,
+      975,
+      1013,
+      1014,
+      1016,
+      1017,
+      1018,
+      1019,
+      1021,
+      1022,
+      1023,
+      1024,
+      1026
+    ],
+    "expected_axioms": [
+      {
+        "name": "R532.paper_actualMain_real_time_sup",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_weak_distribution_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualPaperWeightedStrong_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualPaperWeightedDistribution_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_mixed_below_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_mixed_one_output_pure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_mixed_critical_bad",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_mixed_crossing",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMixed_q_lt_p_global_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_singular_output_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_singular_input_infty",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_singular_both_infty",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_singular_both_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_cubic_critical_log_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMixed_q_lt_p_local_log_power_necessary",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_local_below_necessity_all_logs",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_first_endpoint_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_cubic_endpoint_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_cubic_borderline_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_first_endpoint_truncated_weak_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_cubic_endpoint_truncated_weak_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_first_endpoint_truncated_distribution_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_cubic_endpoint_truncated_distribution_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_kernel_near_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_kernel_away_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_kernel_smooth_near",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_kernel_smooth_away_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_kernel_smooth_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_kernel_zero_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_fractional_stationary_literal_all_time",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_fractional_stationary_uniform_compact",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_proposition2_2",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_paper_prop31_mixed_raw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_paper_prop31_cubic_raw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_paper_prop31_mixed_subtype",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_paper_prop31_cubic_subtype",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_physical_annular_mass",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_physical_annular_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_lemma4_1",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_theorem4_2_adjoint_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_theorem4_2_lorentz",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_gliding_lemma51",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_shortTime_literal_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actual_shortTime_literal_infinity",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_all_strict_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_nonsingular_critical_strong_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_local_q_lt_p_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_nonsingular_critical_log_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_local_q_lt_p_log_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_local_strictLog_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532.paper_actualMain_rates_interior_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.Plane",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.LinePacket",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.phaseDomain",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.ActualCFJLZPhaseClass",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.physicalPhaseDensity",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.actualPhaseEvolution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualJapanese",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualLogStep",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualLogLevel",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualLogWeight",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualPhaseExp",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualFractionalPhysicalRayIntegrand",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualImproperPositiveRay",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualFractionalKernel",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualKernelKappa",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualSmoothTruncatedKernel",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualStarFrequency",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualFractionalStationaryMain",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualEndpointFourier",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualEndpointMultiplier",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualEndpointTime",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualEndpointMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.GlideL2",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.GlideSchwartz",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualMixedWeakBound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualMixedD",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualMixedP",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualMixedF",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualMixedCriticalOrder",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.mainPaperStrongBound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.LocalMixedPureRange",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualTail",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualQuantile",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualCrossingOutputInv",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualLorentzPower",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualBlowupNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.angularFourier",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.angularEvolution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.AnnularGraph",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.AnnularExponent",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.FractionalAnnularSupport",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualPhysicalAnnularOperator",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperAnnularEvolution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperAnnularSupport",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperAnnularPNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.AnnularGraph.phaseCompatible",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.AnnularGraph.planeMap",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperAnnularMeasure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualSupportedTest",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualTTstarPair",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualL2",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualL2Operator",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualSupportedTest_memLp",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualAdjointScale",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTTstarRepresentation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualEndpointAdjointBound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualStationarySet",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualPowerRow",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualRemainderRow",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualQuadraticEnvelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualRemainderConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualDeletionScaleConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualDeletionBudget",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.v",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.e",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.adjointENorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.badConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.deletionConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.distributionConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.summationConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.adjointSumConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualTimeFamily.finiteOutput",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.ActualCrossingExponents",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhase",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhase_norm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhase_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhase_mul_memLp",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhaseMul",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhaseMul_ae",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhaseMul_norm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhaseLinear",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePhaseCLM",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideEvolution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideWaveFourier",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideObserve",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.GlideDiverges",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.GlideInputs",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glide_fact",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.GlideWeightedSpace",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideWeighted",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideReal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.GlideStage",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideInputHypothesis",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glidePaperSymbol",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortWeightedInput",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortDifferenceObserve",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortDifferenceMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortDifferenceInfinityNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortDifferenceFiniteNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortPositiveDifferenceMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortPositiveDifferenceInfinityNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortPositiveDifferenceFiniteNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortFiniteOutputConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortFiniteInputConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortPositiveFiniteOutputConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortPositiveFiniteInputConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortRatesEndpointCritical",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperTruncatedMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperTruncatedBand",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperTruncatedWeakConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.paperTruncatedDistributionConstant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualMixedDistributionBound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.mainPaperWeight",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualPaperMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualPaperWeightedStrong",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.actualPaperWeightedDistribution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorLpNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorMaxNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortDifferencePositiveMaximal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorPositiveMaxNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorLog",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorExactRate",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorOperatorNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.shortInteriorPositiveOperatorNorm",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_real_time_sup",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_weak_distribution_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualPaperWeightedStrong_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualPaperWeightedDistribution_iff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_mixed_below_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_mixed_one_output_pure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_mixed_critical_bad",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_mixed_crossing",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMixed_q_lt_p_global_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_singular_output_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_singular_input_infty",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_singular_both_infty",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_singular_both_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_cubic_critical_log_failure",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMixed_q_lt_p_local_log_power_necessary",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_local_below_necessity_all_logs",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_first_endpoint_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_cubic_endpoint_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_cubic_borderline_divergence",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_first_endpoint_truncated_weak_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_cubic_endpoint_truncated_weak_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_first_endpoint_truncated_distribution_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_cubic_endpoint_truncated_distribution_constant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_kernel_near_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_kernel_away_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_kernel_smooth_near",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_kernel_smooth_away_envelope",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_kernel_smooth_limit",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_kernel_zero_literal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_fractional_stationary_literal_all_time",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_fractional_stationary_uniform_compact",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_proposition2_2",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_paper_prop31_mixed_raw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_paper_prop31_cubic_raw",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_paper_prop31_mixed_subtype",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_paper_prop31_cubic_subtype",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_physical_annular_mass",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_physical_annular_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_lemma4_1",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_theorem4_2_adjoint_weak",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_theorem4_2_lorentz",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_gliding_lemma51",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_shortTime_literal_finite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actual_shortTime_literal_infinity",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_all_strict_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_nonsingular_critical_strong_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_local_q_lt_p_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_nonsingular_critical_log_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_local_q_lt_p_log_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_local_strictLog_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.statement_paper_actualMain_rates_interior_actual",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.phaseToOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.phaseFromOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.CFJLZSelection.phaseExactIff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.timeFamilyToOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.timeFamilyFromOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.timeFamilyToFrom",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.timeFamilyFromTo",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideInputsToOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideInputsFromOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideInputsToFrom",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideInputsFromTo",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideStageToOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideStageFromOriginal",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideStageToFrom",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideStageFromTo",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "name": "R532Statement.glideInputExactIff",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  }
+]

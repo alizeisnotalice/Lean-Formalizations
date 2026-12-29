@@ -1,0 +1,9 @@
+{
+  "paper": "https://hexagonmath.org/2612.08484v1",
+  "main_tex_sha256": "dda872316b2f46e8c38059476f5560ca15503d0e7b9bea88fae393f4346b18cb",
+  "source_tree_sha256": "f1e867bfab4493e8876d1ef02eb6c4eed834143ef34998161d1f14015918b73f",
+  "CFJLZ_source": "https://arxiv.org/abs/2612.37186v1",
+  "CFJLZ_HTML_sha256": "b5ca7e87ad9b621e49970dce591c1a50af87a5cbc2aff5f95a4ce1e9a42531d2",
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlib_commit": "b388042a3844422c2f0c29bb40a8c3c0595befce"
+}

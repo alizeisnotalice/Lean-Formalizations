@@ -1,0 +1,65 @@
+version: v0.4
+project:
+  name: Mixed norms and logarithmic endpoints for fractional Schrödinger maximal operators
+  description: Sharp mixed maximal bounds, Lorentz crossing, logarithmic thresholds, real divergence and short-time norm orders.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 35Q41
+    - 42B15
+sources:
+  - title: Mixed norms and logarithmic endpoints for fractional Schrödinger maximal operators
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.08484v1
+    type: paper
+    location: https://hexagonmath.org/2612.08484v1
+    relationship: formalizes
+    note: All ten numbered environments of the exact v1 paper, aligned to 51 comparison declarations. The two explicitly unresolved positive-log weak ranges are not asserted.
+  - title: Pointwise convergence and maximal estimates for fractional Schrödinger means on the line
+    authors:
+      - J. Chen
+      - D. Fan
+      - J. Jiang
+      - Z. Liu
+      - D. Zheng
+    id: https://arxiv.org/abs/2612.37186v1
+    type: paper
+    location: https://arxiv.org/abs/2612.37186v1
+    relationship: references
+    note: Genuine reproof of the broad estimate and diagonal inputs needed by the mixed proof.
+  - title: Two-ends Furstenberg estimates in the plane
+    authors:
+      - Hong Wang
+      - Shukun Wu
+    id: https://arxiv.org/abs/2509.21869v3
+    type: paper
+    location: https://arxiv.org/abs/2509.21869v3
+    relationship: references
+    note: The needed two-ends incidence reduction is proved with actual finite geometry and verified scale estimates.
+status:
+  scope: All ten original numbered environments are aligned to 51 independent comparison declarations. A clean independent source export built all 1960 modules and passed 462 direct axiom checks. The official sandbox Comparator v0.2.0 accepted the second independent source export, with all six phases, two comparers and four kernels successful. The second cold export was resumed after a connection interruption using only its own trace-validated local objects. No human or registry review is claimed.
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: OpenAI AI agents
+      tool_setup: AI agents produced and audited the actual mathematical Lean proofs and independent statement interfaces.
+      prompting_notes: Retain the exact original mathematical quantifiers, physical normalization, common selector, infinite systems, and explicitly unresolved domains, with no additional target-equivalent assumptions.
+  notes: AI assistance included mathematical reasoning, proof implementation and auditing. No model-name or cost allocation is claimed.
+fidelity:
+  divergences: The inverse-weighted input formulation on actual Schwartz functions is proved equivalent to the original weighted norm. Countable clipped rational times agree with the full real-time supremum. See STATEMENT-ALIGNMENT.md for all numbered scopes.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Independent mechanical kernel and sandbox checks passed. Palomar registry and human review have not been claimed.
+acknowledgements: The original mathematical sources and exact proved dependency ranges are credited separately.

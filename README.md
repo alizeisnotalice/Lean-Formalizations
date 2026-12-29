@@ -81,6 +81,8 @@ A public collection of Lean 4 formalizations accompanying mathematical research 
 
 | [A Uniform Gap above n/2 toward Yau’s Conjecture](https://hexagonmath.org/2612.09263v1) | [Paper directory](a-uniform-gap-above-n-over-two-toward-yaus-conjecture/) · [Comparison targets](a-uniform-gap-above-n-over-two-toward-yaus-conjecture/comparator.json) | Clean Lean build and axiom audit passed; independent Comparator pending |
 
+| [Mixed norms and logarithmic endpoints for fractional Schrödinger maximal operators](https://hexagonmath.org/2612.08484v1) | [Paper directory](mixed-norms-and-logarithmic-endpoints-for-fractional-schrodinger-maximal-operators/) · [Comparison targets](mixed-norms-and-logarithmic-endpoints-for-fractional-schrodinger-maximal-operators/comparator.json) | Independent Comparator passed; registry pending |
+
 Each entry will distinguish the exact statements formally proved, the pinned Lean/Mathlib versions, and any limitations. A repository link is not a claim of acceptance by Palomar or Mathlib.
 
 ## License

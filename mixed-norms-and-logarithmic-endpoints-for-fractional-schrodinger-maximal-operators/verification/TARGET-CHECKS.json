@@ -1,0 +1,665 @@
+[
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_real_time_sup",
+    "actual": "R532.actualMain_real_time_sup",
+    "source": "R532/ActualMainTimeSupremum.lean",
+    "statement_sha256": "c2757772ed7d5507a50cee9ab467ad028d02aa3b8d628891f31c15d082deb2ac",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_weak_distribution_iff",
+    "actual": "R532.actualMain_weak_distribution_iff",
+    "source": "R532/ActualMainWeakDistribution.lean",
+    "statement_sha256": "dd244aeaaa3c6cba6fc8b9695251b3b96406d7aaf7a728d350322b031344fa2f",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualPaperWeightedStrong_iff",
+    "actual": "R532.actualPaperWeightedStrong_iff",
+    "source": "R532/ActualMainWeightedStatement.lean",
+    "statement_sha256": "38a1afc1e0c77f5d1531122f737ab726b1ca7807d1e6b9ca9eabb65f223e7697",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualPaperWeightedDistribution_iff",
+    "actual": "R532.actualPaperWeightedDistribution_iff",
+    "source": "R532/ActualMainWeightedStatement.lean",
+    "statement_sha256": "a1dcf368239172c307ec187ce95d514352e4607d574f285be0f8c92392611ef0",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_mixed_below_failure",
+    "actual": "R532.actualMain_mixed_below_failure",
+    "source": "R532/ActualMainMixedLiteral.lean",
+    "statement_sha256": "ac2979a939e335a61dead580cb5222231326329c45af3423a266e197e44ff541",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_mixed_one_output_pure",
+    "actual": "R532.actualMain_mixed_one_output_pure",
+    "source": "R532/ActualMainMixedLiteral.lean",
+    "statement_sha256": "b31aec4d77fb1262a3e4b1ee971476192a9abc561c212f31bfd686e2c88eb0a4",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_mixed_critical_bad",
+    "actual": "R532.actualMain_mixed_critical_bad",
+    "source": "R532/ActualMainMixedLiteral.lean",
+    "statement_sha256": "f2aaa01e46ca4db2d021f43de816acb7a70f0bc1b747222bc9b546efd6990ee0",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_mixed_crossing",
+    "actual": "R532.actualMain_mixed_crossing",
+    "source": "R532/ActualMainMixedLiteral.lean",
+    "statement_sha256": "8e0ae4aa3e151d19a920fac7265de7264011f481c4323b710b9a05e04207a572",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMixed_q_lt_p_global_failure",
+    "actual": "R532.actualMixed_q_lt_p_global_failure",
+    "source": "R532/MixedNecessityGlobalFinal.lean",
+    "statement_sha256": "67c8707978569a9232d02f272859aeff09eb77183f0f6d8085ad1d97e245e040",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_singular_output_finite",
+    "actual": "R532.actualMain_singular_output_finite",
+    "source": "R532/ActualMainSingularClassify.lean",
+    "statement_sha256": "8a67986d3f4c070adad422befa5632f49c12ee039ea48e8e8ff97119b7f8a196",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_singular_input_infty",
+    "actual": "R532.actualMain_singular_input_infty",
+    "source": "R532/ActualMainSingularClassify.lean",
+    "statement_sha256": "efab79c0fa5846f6e2e2333d3d83cb11dbeeba5c08830d0000f78c6d03d7d9d9",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_singular_both_infty",
+    "actual": "R532.actualMain_singular_both_infty",
+    "source": "R532/ActualMainSingularClassify.lean",
+    "statement_sha256": "528a188aaa6c9267577e3024bb13d79fb17d706440a337c4efbc8210621ac221",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_singular_both_one",
+    "actual": "R532.actualMain_singular_both_one",
+    "source": "R532/ActualMainSingularClassify.lean",
+    "statement_sha256": "8a8de95f1dae786cffa8db39925d21213cefcee216e43c6d0125f6a6f7224b06",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_cubic_critical_log_failure",
+    "actual": "R532.actualMain_cubic_critical_log_failure",
+    "source": "R532/ActualMainCriticalClassify.lean",
+    "statement_sha256": "0c5706452d750f29aa6af4473b1122f0bd5f6add144cbd11947d78029c94f187",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMixed_q_lt_p_local_log_power_necessary",
+    "actual": "R532.actualMixed_q_lt_p_local_log_power_necessary",
+    "source": "R532/MixedNecessityAllLocal.lean",
+    "statement_sha256": "aeecf29a31c13b9be33d771b987022fd4b557c5fab412110ba940f22cfa7dcb4",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_local_below_necessity_all_logs",
+    "actual": "R532.actualMain_local_below_necessity_all_logs",
+    "source": "R532/ActualMainWeightedStatement.lean",
+    "statement_sha256": "8652f58c77519b7058557d08365fd0a77db8a8e370c3e46cfc187f7f56b84d86",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_first_endpoint_divergence",
+    "actual": "R532.actual_first_endpoint_divergence",
+    "source": "R532/Gliding/FirstEndpointFinal.lean",
+    "statement_sha256": "0a10ea2d4e8cbd825af4e1b04363c42c47cc4cf116f0dc65d9c8defe1acde321",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_cubic_endpoint_divergence",
+    "actual": "R532.actual_cubic_endpoint_divergence",
+    "source": "R532/CubicStoppingDivergence.lean",
+    "statement_sha256": "9592ebdf1d91ba2dcb110d3ed14e467b62530a6d8b9d3d7d682aa701e4bde1ef",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_cubic_borderline_divergence",
+    "actual": "R532.actual_cubic_borderline_divergence",
+    "source": "R532/CubicStoppingBorderline.lean",
+    "statement_sha256": "551219c567a1f330f29337d24e2887b71b4c7bd1d9b73894d128041472730fbe",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_first_endpoint_truncated_weak_constant",
+    "actual": "R532.actual_first_endpoint_truncated_weak_constant",
+    "source": "R532/ActualGlidingTruncatedTheorem.lean",
+    "statement_sha256": "49c148ec91bba12401fdd4fba04c90adf4b5b3a5a1a34114404addce998da8dd",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_cubic_endpoint_truncated_weak_constant",
+    "actual": "R532.actual_cubic_endpoint_truncated_weak_constant",
+    "source": "R532/ActualGlidingTruncatedTheorem.lean",
+    "statement_sha256": "3fee06825298b75dfb688ef0e76c68309fed9e9fe705f120bb7e46f6501ea5f9",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_first_endpoint_truncated_distribution_constant",
+    "actual": "R532.actual_first_endpoint_truncated_distribution_constant",
+    "source": "R532/ActualGlidingTruncatedDistribution.lean",
+    "statement_sha256": "e61a2d743fd36f3a13fff54ac4a9871b5efd3e52019fad0f3bdc0377e0ca2a99",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.3",
+    "target": "R532.paper_actual_cubic_endpoint_truncated_distribution_constant",
+    "actual": "R532.actual_cubic_endpoint_truncated_distribution_constant",
+    "source": "R532/ActualGlidingTruncatedDistribution.lean",
+    "statement_sha256": "3b8265167249dd0d4a1a7f92d7cd6b0c60400df4fdc5bb1ce8ae784e5123992c",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_kernel_near_envelope",
+    "actual": "R532.actual_kernel_near_envelope",
+    "source": "R532/ActualKernelNearEnvelope.lean",
+    "statement_sha256": "6deaa45f96f9163f4b1ab0ffab8d254600419855604fe017e8d5d7d8a5494214",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_kernel_away_envelope",
+    "actual": "R532.actual_kernel_away_envelope",
+    "source": "R532/ActualKernelAwayEnvelope.lean",
+    "statement_sha256": "f06501e66e1403e2689b831ebcaef6df668227ef8b6039a556ca4c5809b8b9f4",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_kernel_smooth_near",
+    "actual": "R532.actual_kernel_smooth_near",
+    "source": "R532/ActualKernelSmoothCutoff.lean",
+    "statement_sha256": "ceebabec407e4318e31009a5b30c58722f41f9d19d76f2aa2d0b16ed70111795",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_kernel_smooth_away_envelope",
+    "actual": "R532.actual_kernel_smooth_away_envelope",
+    "source": "R532/ActualKernelTruncatedAway.lean",
+    "statement_sha256": "b13547687ffd4b2785826e021df5eec602d83942b3231b1cff286046b527dcbc",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_kernel_smooth_limit",
+    "actual": "R532.actual_kernel_smooth_limit",
+    "source": "R532/ActualKernelTruncationLimit.lean",
+    "statement_sha256": "24059abe8ee200d16d9a27827635d3728ace772849dec6e339c54630110a8fd3",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_kernel_zero_literal",
+    "actual": "R532.actual_kernel_zero_literal",
+    "source": "R532/ActualKernelLemma21.lean",
+    "statement_sha256": "ff99108a94a011a3cb62e00257da5e7f16d7bcef62cb3db171656f723795bacb",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_fractional_stationary_literal_all_time",
+    "actual": "R532.actual_fractional_stationary_literal_all_time",
+    "source": "R532/ActualFractionalStationaryAllTime.lean",
+    "statement_sha256": "1341a82908f1cdb07d67b143ef830a41612261dc8ea4f440b34fbe7955d76f67",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.1",
+    "target": "R532.paper_actual_fractional_stationary_uniform_compact",
+    "actual": "R532.actual_fractional_stationary_uniform_compact",
+    "source": "R532/ActualFractionalUniformCompact.lean",
+    "statement_sha256": "57e554fe2705e13ba184dbd44fa9f0d0cbf67ebdbc8dd11db4929cb70ef0ad6b",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "2.2",
+    "target": "R532.paper_actual_proposition2_2",
+    "actual": "R532.actual_proposition2_2",
+    "source": "R532/ActualBlowupLogFinal.lean",
+    "statement_sha256": "c372b3be1ed4ab6c5e6e8661898eee7ccc38360c711c540ac510780315ec091c",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "3.1",
+    "target": "R532.paper_actual_paper_prop31_mixed_raw",
+    "actual": "R532.actual_paper_prop31_mixed_raw",
+    "source": "R532/ActualAnnularPaperOriginal.lean",
+    "statement_sha256": "483d747e402331ae123eed21ae35ade5e736da60be8828da6df9b9922bb97a1f",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "3.1",
+    "target": "R532.paper_actual_paper_prop31_cubic_raw",
+    "actual": "R532.actual_paper_prop31_cubic_raw",
+    "source": "R532/ActualAnnularPaperOriginal.lean",
+    "statement_sha256": "ae8e22f7a3d50d782736943ea1fd2899ea6429987f57c2772f33437916568cc3",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "3.1",
+    "target": "R532.paper_actual_paper_prop31_mixed_subtype",
+    "actual": "R532.actual_paper_prop31_mixed_subtype",
+    "source": "R532/ActualAnnularPaperRelativeGraph.lean",
+    "statement_sha256": "ef8df7f56ddc582c48832c93159108b3b848d56e27b2583242779fbcf6f935ab",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "3.1",
+    "target": "R532.paper_actual_paper_prop31_cubic_subtype",
+    "actual": "R532.actual_paper_prop31_cubic_subtype",
+    "source": "R532/ActualAnnularPaperRelativeGraph.lean",
+    "statement_sha256": "6838de243e043788d47b53aec525e2f5d012cb0012ce4b4e8ea9229b4b08475b",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "3.1",
+    "target": "R532.paper_actual_physical_annular_mass",
+    "actual": "R532.actual_physical_annular_mass",
+    "source": "R532/ActualAnnularFractionalUnconditional.lean",
+    "statement_sha256": "a6a8e95dadd17c8647ef21e9ab5de0e52a7585671d5c733fbdd1822696e9ad55",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "3.1",
+    "target": "R532.paper_actual_physical_annular_weak",
+    "actual": "R532.actual_physical_annular_weak",
+    "source": "R532/ActualAnnularFractionalUnconditional.lean",
+    "statement_sha256": "f59a70b617a54bf559f3a0f5e6033b4e7f2978d26677dc9e91af004dca46f12e",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "4.1",
+    "target": "R532.paper_actual_lemma4_1",
+    "actual": "R532.actual_lemma4_1",
+    "source": "R532/ActualDeletionLebesgue.lean",
+    "statement_sha256": "cb3ba66385df4369fe08ba81477042e1b6b67ce45c158e1e884ff24d629bd8c5",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "4.2",
+    "target": "R532.paper_actual_theorem4_2_adjoint_weak",
+    "actual": "R532.actual_theorem4_2_adjoint_weak",
+    "source": "R532/ActualTheorem42.lean",
+    "statement_sha256": "c053433ba1ebb06f3eea774aa2ab8414f86a71401015ca72245997ee340e02c4",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "4.2",
+    "target": "R532.paper_actual_theorem4_2_lorentz",
+    "actual": "R532.actual_theorem4_2_lorentz",
+    "source": "R532/ActualTheorem42.lean",
+    "statement_sha256": "5fbdaf1d6ab20b4be2e2aba0d08b55c80f696ad957fd5320f2a1f034890f4da5",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "5.1",
+    "target": "R532.paper_actual_gliding_lemma51",
+    "actual": "R532.actual_gliding_lemma51",
+    "source": "R532/Gliding/Finish.lean",
+    "statement_sha256": "d6198fea5583edd0ceb0636623efe39633953bb27462332082503a934f0b8dea",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "6",
+    "target": "R532.paper_actual_shortTime_literal_finite",
+    "actual": "R532.actual_shortTime_literal_finite",
+    "source": "R532/Gliding/ShortTimeEndpointLiteral.lean",
+    "statement_sha256": "5d9ed5633b8ea5c67b7ed056f3d3afd3bed34203a87808da96692dffc1dc1e8a",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "6",
+    "target": "R532.paper_actual_shortTime_literal_infinity",
+    "actual": "R532.actual_shortTime_literal_infinity",
+    "source": "R532/Gliding/ShortTimeLiteralNorms.lean",
+    "statement_sha256": "e230b1b4d3bd19a8b72eababdcc9126cd51891a610e14865922c2d0a363ca14c",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_all_strict_actual",
+    "actual": "R532.actualMain_all_strict_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "a7e615838d428949155d46cc2156364394b7d6d93cf537031ca3ad8d2fe7b61a",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_nonsingular_critical_strong_actual",
+    "actual": "R532.actualMain_nonsingular_critical_strong_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "2070cfae43038c6c36b4dd8250cf312ac5af48ab6fcca3a92aa516e4cb1c2aef",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.1",
+    "target": "R532.paper_actualMain_local_q_lt_p_actual",
+    "actual": "R532.actualMain_local_q_lt_p_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "a242063377cf0d28a3bb7e7017b8baad35d6e33c18c527911f0db874beea6cb3",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_nonsingular_critical_log_actual",
+    "actual": "R532.actualMain_nonsingular_critical_log_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "60bd4b10d2277b02d1737aa652ccf2b47d79ae0dc18e8bf03ebf52350ddbc627",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_local_q_lt_p_log_actual",
+    "actual": "R532.actualMain_local_q_lt_p_log_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "ae299394d92407615f30d5fcb2893472bd60ec57cd0e9d82bbe40ac50a606852",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "1.2",
+    "target": "R532.paper_actualMain_local_strictLog_actual",
+    "actual": "R532.actualMain_local_strictLog_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "49270b2f6002a9eba0c6067c917829e82432aade8c9d236e81f59aa6b314a646",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  },
+  {
+    "number": "6",
+    "target": "R532.paper_actualMain_rates_interior_actual",
+    "actual": "R532.actualMain_rates_interior_actual",
+    "source": "R532/ActualMainUnconditional.lean",
+    "statement_sha256": "db46b488807ae36ac4ab2eefdd12c075a43db3c78ec0716c35c4411e245eb035",
+    "cold_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_statement_comparers": "success"
+  }
+]

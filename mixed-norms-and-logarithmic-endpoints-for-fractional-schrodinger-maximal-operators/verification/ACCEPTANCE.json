@@ -1,0 +1,141 @@
+{
+  "validated_commit": "b3894d6c874375e71915d26242ec7270583646d8",
+  "validated_source_manifest_sha256": "21d5fbe0f41bcc09b63c57d10c32504070e6f003668bf8a553c987e17953f71e",
+  "paper_source_sha256": "dda872316b2f46e8c38059476f5560ca15503d0e7b9bea88fae393f4346b18cb",
+  "source_modules": 1960,
+  "original_numbered_environments": 10,
+  "comparison_targets": 51,
+  "direct_axiom_checks": 462,
+  "target_axiom_checks": 51,
+  "auxiliary_axiom_checks": 411,
+  "all_historical_guards_passed": 462,
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "pins": {
+    "mathlib": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+    "plausible": "727982a6e4429c9700b7922891dc1cc912858e55",
+    "LeanSearchClient": "a80446b3b976e4057d01185d727bfe095cdd2ee5",
+    "importGraph": "f056aa77bfb9d33973444dc50bde42e58afbdc39",
+    "proofwidgets": "1e899575261fdacba2dfae571817964af264aee9",
+    "aesop": "f87ccd51e281863b9c2122609584fed4e6146ead",
+    "Qq": "8fd9207ab2d145907fc9e34d772fe56a188c195f",
+    "batteries": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+    "Cli": "176e4337311004b244d9b1ff6574406153a40960"
+  },
+  "pinned_file_sha256": {
+    "lean-toolchain": "a0c8c36b4fcee866fe5172fad3849687a771131d84950173a8d268e6e067b0b6",
+    "lakefile.toml": "c42b7874bacd6fb919f0c02eded59c8c4c5d2c4927f6a9d8999473aa84a5c122",
+    "lake-manifest.json": "f37f4531cfe5dc9335a6b1e4bde56cfe6dd32ac9b9965c83abaa0848424e240e",
+    "comparator.json": "b20e29e2d7921d4e7f4d7081f6e84520efa8a7c4860e2dcb264363df065042ca"
+  },
+  "cold_A": {
+    "independent_source_only_export": true,
+    "actual_commands_passed": 30,
+    "all_modules": 1960,
+    "receipt": [
+      {
+        "command_label": "build",
+        "exit_code": 0,
+        "started_utc": "2026-12-29T07:00:31.277706+00:00",
+        "finished_utc": "2026-12-29T08:12:46.319558+00:00",
+        "stdout_sha256": "0b123de567f1ee7c0d4e579fbc91d29a77c17551e8e8094b542f066a3046f9b4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command_label": "all-modules",
+        "exit_code": 0,
+        "started_utc": "2026-12-29T08:12:46.347290+00:00",
+        "finished_utc": "2026-12-29T08:13:16.239468+00:00",
+        "stdout_sha256": "62466ddfba9cde3f2793b8de506d00a89bf1e5661961ea0d8c5901f74bc55e83",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command_label": "axioms",
+        "exit_code": 0,
+        "started_utc": "2026-12-29T08:13:16.327450+00:00",
+        "finished_utc": "2026-12-29T08:23:05.068141+00:00",
+        "stdout_sha256": "54338a3be51504fee536d0b8c1f1bfbfe7e9c798d8dd5883bfe3363a2f727bea",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "cold_B": {
+    "independent_source_only_export": true,
+    "original_backend_interruption": true,
+    "original_comparator_exit_code": null,
+    "independently_generated_oleans_at_interruption": 1246,
+    "external_project_objects_reused": false,
+    "full_official_comparator_reentered": true,
+    "resumption_commands_passed": 23,
+    "all_modules": 1960,
+    "receipt": [
+      {
+        "command_label": "comparator",
+        "exit_code": 0,
+        "started_utc": "2026-12-29T09:11:27.138044+00:00",
+        "finished_utc": "2026-12-29T09:44:18.429454+00:00",
+        "stdout_sha256": "b4b76d1237b9dd5b44006c87454288e50d40fecdc254d871934878626cf7fb55",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command_label": "commit-after",
+        "exit_code": 0,
+        "started_utc": "2026-12-29T09:44:20.040587+00:00",
+        "finished_utc": "2026-12-29T09:44:20.048869+00:00",
+        "stdout_sha256": "71b2399fff7534bd4d181c8d8691b1dc89cf7a667e93715ebe49c1886fe07145",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command_label": "status-after",
+        "exit_code": 0,
+        "started_utc": "2026-12-29T09:44:20.049541+00:00",
+        "finished_utc": "2026-12-29T09:44:20.062111+00:00",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "official_comparator": {
+    "version": "0.2.0",
+    "judgement": "accepted",
+    "sandboxed": true,
+    "steps": {
+      "resolve_dependencies": "success",
+      "build_challenge": "success",
+      "export_challenge": "success",
+      "build_solution": "success",
+      "export_solution": "success",
+      "check_axioms": "success"
+    },
+    "compare_statements": {
+      "con-leche": "success",
+      "comparator": "success"
+    },
+    "kernel_reports": {
+      "con-ron": "success",
+      "con-leche": "success",
+      "Lean paranoid": "success",
+      "Lean default": "success"
+    }
+  },
+  "raw_comparator_stdout_sha256": "b4b76d1237b9dd5b44006c87454288e50d40fecdc254d871934878626cf7fb55",
+  "public_comparator_sha256": "a8c227583bbe72820366f6177461f4e0116c7414650427077c41dd13dab86afe",
+  "public_report_redaction": "Only two occurrences of the same machine-local temporary export pathname were replaced by <temporary-export-file>; all official statuses, targets and other evidence bytes unchanged. The raw SHA is separately recorded.",
+  "acceptance_finished_utc": "2026-12-29T09:44:20.063018+00:00",
+  "post_verification_documentation_updates": {
+    "README.md": {
+      "validated_sha256": "bd77209b533f2557427c10e4723a2be9b35427fb9edf8e8e2df8d9276cfea937",
+      "published_sha256": "70ed00fa5d19e2b60f44a5a67cb3d60dcdc3c3427986957a722bffee531358e0"
+    },
+    "formalization.yaml": {
+      "validated_sha256": "a792c720998d54141e269dbf19069d3c06ee78d0530bbfdbddbd0d5ade4e81f6",
+      "published_sha256": "0a9adf5bd420b3b1b15bf200c84e1923ea488230524884cffe91565e964533cb"
+    }
+  },
+  "review": "Independent mechanical validation accepted; no human review or Palomar registry claim.",
+  "scope": "See STATEMENT-ALIGNMENT.md. The two explicitly open positive-log weak ranges are not asserted."
+}
