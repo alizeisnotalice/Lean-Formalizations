@@ -62,6 +62,15 @@ related_formalizations:
     relationship: builds-on
     note: The project builds on the numbered results in the dedicated Lean repository at this revision.
       This revision is later than the implementation linked in Appendix C of the paper.
+  - id: https://github.com/XinyuanXie-hub/CubeJohnNirenberg/tree/9f841233501a83b4aa2b210698b533caa3f5ae6f
+    relationship: independent
+    note: Xinyuan Xie's earlier independent Lean development publicly reports the same qualitative
+      dimension-free ordinary cube BMO tail bound, with explicit exponential rate 2^-759/(43e).
+      The present paper v2 states the rate log(2)/2^20; this compares stated sufficient rates,
+      not optimal constants. Xie's separate three-set geometric threshold and Algorithm C
+      termination are outside the present theorem's scope. This assessment relies on public
+      materials and the reported successful December 3 CI run 47081862249, without an independent
+      rebuild or incorporation of Xie's proof code. See PRIOR_SCOPE.md.
 status:
   scope: Comparison targets in Hexagon 2612.05986v2 include Theorem 1.1, Proposition 2.1,
     Proposition 3.1, Proposition 3.2, Proposition 3.3, Lemma 3.4, Remark 3.5, Lemma 4.1, Lemma 4.2,
