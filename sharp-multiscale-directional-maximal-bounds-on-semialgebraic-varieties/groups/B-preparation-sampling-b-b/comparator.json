@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "R604.paper_proposition_7_1_polynomial",
+    "R604.actual_lemma_8_1_complete",
+    "R604.actual_lemma_8_1_count_polynomial"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

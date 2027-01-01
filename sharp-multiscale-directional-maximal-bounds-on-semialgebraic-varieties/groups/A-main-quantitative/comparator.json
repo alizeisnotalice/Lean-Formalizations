@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "R604.actual_theorem_1_1",
+    "R604.actual_main_strong_below_two",
+    "R604.actual_main_weak_linear",
+    "R604.actual_theorem_1_2",
+    "R604.actual_theorem_2_1",
+    "R604.actual_proposition_8_2",
+    "R604.actual_section11_sharp_lower",
+    "R604.actual_plane_strong_p_upper",
+    "R604.actual_plane_weak_upper",
+    "R604.actual_plane_section13_lower",
+    "R604.actual_line_hilbert_log_interpolation",
+    "R604.actual_plane_log_interpolation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "R604.actual_section12_algebraic_sharp_carrier",
+    "R604.actualPlaneSlopeZariskiCarrier_exact",
+    "R604.actualPlaneSlopeZariskiCarrier_real_point",
+    "R604.actualPlucker_zariski_basis_invariant",
+    "R604.actualPlucker_basis_change"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

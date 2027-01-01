@@ -1,0 +1,50 @@
+{
+  "group": "D-algebraic-carrier-corrected",
+  "scope": "cold A plus independent fresh official B; original numbered/section-level targets",
+  "targets": [
+    "R604.actual_section12_algebraic_sharp_carrier",
+    "R604.actualPlaneSlopeZariskiCarrier_exact",
+    "R604.actualPlaneSlopeZariskiCarrier_real_point",
+    "R604.actualPlucker_zariski_basis_invariant",
+    "R604.actualPlucker_basis_change"
+  ],
+  "retained_lean_modules_including_challenge_and_root": 744,
+  "complete_actual_compiled_solution_modules": 742,
+  "source_pruning": "Only transitive local import closure of actual compiled Solution + independent Challenge and package root; each retained source byte matches original official inputs. Unused unbuilt modules omitted.",
+  "cold_A_exit": 0,
+  "full_environment_axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "full_environment_missing": [],
+  "full_environment_bad": [],
+  "target_types_paired_fingerprint_equal": true,
+  "official_B_exit": 0,
+  "official_B_version": "0.2.0",
+  "official_B_sandboxed": true,
+  "official_B_judgement": "accepted",
+  "raw_official_B_JSON_sha256": "7e0788dafc3469ebbfe6376e2f0225ac7ae57887c16ea0d6b2e1ce67fc7d1499",
+  "raw_official_B_exit_receipt_sha256": "7ab4ca202d807620210bf32c5e28888734441cc4cdaee7b99e14b5751269eaa3",
+  "raw_cold_A_exit_receipt_sha256": "fff33abfc29306f912817f4b5c7f5800a03abe1fb1358b16c998fd6d57506884",
+  "raw_cold_A_env_audit_sha256": "1852cc9fb110286d0d7b6ff4a958d61e00764dd6435c1fa6a5110589fd37f02d",
+  "raw_receipt_retained_privately": true,
+  "kernel_reports": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "statement_comparison": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "stages": {
+    "resolve_dependencies": "success",
+    "export_solution": "success",
+    "export_challenge": "success",
+    "check_axioms": "success",
+    "build_solution": "success",
+    "build_challenge": "success"
+  }
+}

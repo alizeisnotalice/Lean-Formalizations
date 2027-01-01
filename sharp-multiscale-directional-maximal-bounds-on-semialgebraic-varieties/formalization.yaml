@@ -1,0 +1,43 @@
+version: v0.4
+project:
+  name: Sharp multiscale directional maximal bounds on semialgebraic varieties
+  description: Sharp all-radius directional maximal line and plane bounds on semialgebraic carriers, independently varying grouped scales, carrier-wall almost orthogonality and a supplemental almost-everywhere angular refinement.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.CA
+  msc2020:
+    - 42B25
+    - 14P10
+sources:
+  - title: Sharp multiscale directional maximal bounds on semialgebraic varieties
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.09842v1
+    type: paper
+    location: https://hexagonmath.org/2612.09842v1
+    relationship: formalizes
+    note: The fixed public version's 14 numbered environments and 3 section-level groups, 38 original independent targets, plus the separately compared angular refinement.
+status:
+  scope: Nine independent original groups passed cold solution builds and independent official sandboxed Comparator builds, exports, both comparers and four kernels for 38 targets; the one supplemental angular target additionally passed a separately built official from-export check, not a distinct full dual-cold run. Standard three Lean axioms only in solution environments. No external registration claimed.
+automation:
+  methods:
+    - method: other
+      tool_setup: The original preprint discloses AI assistance.
+    - method: agent
+      tool_setup: OpenAI AI agents assisted with Lean proof development, comparison statements and verification.
+      prompting_notes: The fixed public paper's actual hypotheses and mathematical conclusions govern comparison scope.
+  notes: No allocation percentage or cost estimate is available.
+fidelity:
+  divergences: The classical unnumbered geometric projective-degree-to-bounded-separator theorem is not formalized end-to-end; the original numbered statements use actual semialgebraic complexity and do not require an added separator premise. The angular target's accepted independent comparison was from-export. The nine original source roots are separately scoped and must not be merged. See STATEMENT-ALIGNMENT.md and verification/SUMMARY.json.
+review:
+  status: unchecked
+  reviewers: []
+  notes: Local independent comparator and kernel checks are not external or human peer review.
+acknowledgements: Lean, Mathlib, the original paper authors and mathematical predecessors, and prior formalization contributors.

@@ -1,0 +1,20 @@
+{
+  "original_paper": "https://hexagonmath.org/2612.09842v1",
+  "original_mapped_groups": 17,
+  "numbered_environments": 14,
+  "section_level_groups": 3,
+  "cold_A_groups": 9,
+  "official_cold_B_groups": 9,
+  "original_cold_comparison_targets": 38,
+  "supplemental_angular_official_from_export_targets": 1,
+  "all_39_cold": false,
+  "permitted_axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "unformalized_classical_dependency": "Geometric complex projective degree to bounded separating polynomial theorem; standard external Heintz/Solymosi-Tao argument, not an extra main theorem premise; downstream conditional receiver exists in private development, not included among the official 39.",
+  "public_report_policy": "These JSON reports are summaries from real receipts; raw original reports/receipts and exports retained privately, not embedded here; path-bearing output removed. Original SHA256 hashes included.",
+  "private_main_manifest_sha256": "2311247cc5b3660112be95cf478000d950c7c7a99d0e36ce5e01cd45b0a82627",
+  "private_angular_manifest_sha256": "c2f2c1aeaa3a2163cb7259b9e56ff0dcab15ad066137dde0a4676b6b96452755"
+}

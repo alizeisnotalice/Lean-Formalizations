@@ -1,0 +1,51 @@
+{
+  "group": "C-wall-joint-b",
+  "scope": "cold A plus independent fresh official B; original numbered/section-level targets",
+  "targets": [
+    "R604.original_proposition10_1_augmented_maximal",
+    "R604.original_augmented_maximal_square_sum",
+    "R604.paper_joint_theorem_9_1_uniform",
+    "R604.actual_joint_plane_frame_independent",
+    "R604.actual_radial_disk_cutoff",
+    "R604.paper_radial_disk_all_radii"
+  ],
+  "retained_lean_modules_including_challenge_and_root": 769,
+  "complete_actual_compiled_solution_modules": 767,
+  "source_pruning": "Only transitive local import closure of actual compiled Solution + independent Challenge and package root; each retained source byte matches original official inputs. Unused unbuilt modules omitted.",
+  "cold_A_exit": 0,
+  "full_environment_axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "full_environment_missing": [],
+  "full_environment_bad": [],
+  "target_types_paired_fingerprint_equal": true,
+  "official_B_exit": 0,
+  "official_B_version": "0.2.0",
+  "official_B_sandboxed": true,
+  "official_B_judgement": "accepted",
+  "raw_official_B_JSON_sha256": "7988421998f08eccaeb8fe37dd0f5914b7bbe2df0e7adfed8a020876a0ddefcc",
+  "raw_official_B_exit_receipt_sha256": "4126cccd637e8dc8f2a48ebdd86910e01c27bf2acf0add2e18da7ba4fadb3ae9",
+  "raw_cold_A_exit_receipt_sha256": "deb4bbe9efd1be5462c33f12a08283b2e55221851d97622034fc448deac069dc",
+  "raw_cold_A_env_audit_sha256": "1cd01c74488d1b2a8180f087be3044341b04d6675864d79bebdc007e299901ac",
+  "raw_receipt_retained_privately": true,
+  "kernel_reports": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "statement_comparison": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "stages": {
+    "resolve_dependencies": "success",
+    "export_solution": "success",
+    "export_challenge": "success",
+    "check_axioms": "success",
+    "build_solution": "success",
+    "build_challenge": "success"
+  }
+}

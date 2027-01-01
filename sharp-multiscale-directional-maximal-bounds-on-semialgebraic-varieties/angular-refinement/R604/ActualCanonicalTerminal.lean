@@ -1,0 +1,60 @@
+module
+public import R604.ActualCanonicalSampleFamily
+public import R604.ActualComparisonError
+public import R604.ActualSamplingMassMeasurable
+
+@[expose] public section
+namespace R604
+open Set MeasureTheory Filter Polynomial
+open scoped ENNReal Classical
+noncomputable section
+set_option maxHeartbeats 2000000
+
+/-- The canonical sample family at the terminal level has the actual
+tie-sensitive expected original error. The majorant is explicitly
+measurable; no measurability assumption on selected comparison operators. -/
+theorem actual_canonical_terminal_majorant (m n s:ℕ):
+    ∃M:ℕ,∃C:ℝ≥0∞,C≠⊤∧∀{E r:ℕ}{α:Type*}[Fintype α]
+      (P:SamplingPreparedCell m (n+1) s E α)(Q:ℕ[X])(src:PreparedCanonicalMarkerSource P Q)
+      (f:AmbientL2 (n+1))(hf:f≠0),
+      let μ:=actualSpectralProbability f
+      let ν:=Measure.pi (fun _:Fin r=>μ)
+      ∃T:(Fin r→Ambient (n+1))→ℝ≥0∞,
+        Measurable T∧
+        (∀R,(∫⁻x,((src.totalFamily R).errMaxRat Finset.univ f x)^2∂volume)≤T R)∧
+        (∫⁻R,T R∂ν)≤C*(ENNReal.ofReal (samplingAnalyticBudget m (n+1) s P.b Q E))^M*
+          ENNReal.ofReal ‖f‖^2*(Fintype.card α:ℝ≥0∞)*((r+1:ℕ):ℝ≥0∞)⁻¹:=by
+  obtain ⟨M,C,hC,H⟩:=actualComparisonFamily_error_square n s (s*(n+1)) 1
+  refine ⟨M,C,hC,?_⟩
+  intro E r α _ P Q src f hf
+  dsimp only
+  let μ:=actualSpectralProbability f
+  letI:IsProbabilityMeasure μ:=actualSpectralProbability_isProbability f hf
+  let ν:=Measure.pi (fun _:Fin r=>μ)
+  let U:=fun R:Fin r→Ambient (n+1)=>∑z:α,μ (actualFiberMarkBad (P.D z) (P.t z) (actualSampleRadius (P.D z) (P.t z) R))
+  let A:=C*(ENNReal.ofReal (samplingAnalyticBudget m (n+1) s P.b Q E))^M*ENNReal.ofReal ‖f‖^2
+  have hU:Measurable U:=Finset.measurable_sum _ (fun z _=>actualSampleBadMass_measurable (P.D z) (P.hac z) (P.ht z) μ)
+  let T:=fun R=>A*U R
+  refine ⟨T,measurable_const.mul hU,?_,?_⟩
+  · intro R
+    let F:=src.totalFamily R
+    have hEq:(∑z:α,ENNReal.ofReal ‖F.proj z f‖^2)=U R*ENNReal.ofReal ‖f‖^2:=by
+      unfold U
+      rw [Finset.sum_mul]
+      apply Finset.sum_congr rfl
+      intro z hz
+      unfold ActualComparisonFamily.proj
+      rw [actualSpectralProbability_projection_energy f hf,(canonical_total_family_budget src R).2 z]
+    apply (H F Finset.univ f).trans_eq
+    rw [hEq,(canonical_total_family_budget src R).1]
+    unfold T A
+    ac_rfl
+  · have hM:=actualSampling_total_bad_mass (r:=r) (Finset.univ:Finset α) P.a P.c P.t P.D
+      (fun z _=>P.hac z) (fun z _=>P.ht z) μ
+    rw [Finset.card_univ] at hM
+    unfold T
+    rw [lintegral_const_mul _ hU]
+    exact (mul_le_mul' (le_refl A) hM).trans_eq (by unfold A;ac_rfl)
+
+end
+end R604

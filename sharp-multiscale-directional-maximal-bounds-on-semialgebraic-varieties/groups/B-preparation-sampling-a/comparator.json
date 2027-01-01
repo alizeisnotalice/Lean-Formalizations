@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "R604.paper_lemma_2_2_exact_lengths",
+    "R604.actual_general_mixed_branch_count",
+    "R604.paper_lemma_5_1_uniform_full",
+    "R604.paper_lemma_5_2_uniform_full"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

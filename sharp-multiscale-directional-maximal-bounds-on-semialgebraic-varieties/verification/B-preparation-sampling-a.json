@@ -1,0 +1,49 @@
+{
+  "group": "B-preparation-sampling-a",
+  "scope": "cold A plus independent fresh official B; original numbered/section-level targets",
+  "targets": [
+    "R604.paper_lemma_2_2_exact_lengths",
+    "R604.actual_general_mixed_branch_count",
+    "R604.paper_lemma_5_1_uniform_full",
+    "R604.paper_lemma_5_2_uniform_full"
+  ],
+  "retained_lean_modules_including_challenge_and_root": 432,
+  "complete_actual_compiled_solution_modules": 430,
+  "source_pruning": "Only transitive local import closure of actual compiled Solution + independent Challenge and package root; each retained source byte matches original official inputs. Unused unbuilt modules omitted.",
+  "cold_A_exit": 0,
+  "full_environment_axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "full_environment_missing": [],
+  "full_environment_bad": [],
+  "target_types_paired_fingerprint_equal": true,
+  "official_B_exit": 0,
+  "official_B_version": "0.2.0",
+  "official_B_sandboxed": true,
+  "official_B_judgement": "accepted",
+  "raw_official_B_JSON_sha256": "8bedee3f08e40a8c81483f62238be392cae8262e6c19117f96ce8ba99e15374b",
+  "raw_official_B_exit_receipt_sha256": "377d76c48c43e33ac22f2b80e7615a4249e32bb127a8ae5685dcff1afc566545",
+  "raw_cold_A_exit_receipt_sha256": "b6931ec108cb0cb22c89e25655f722beb6d71b7305b87d66207a385537537052",
+  "raw_cold_A_env_audit_sha256": "f52079a2f9c3acc17e64d2de996c074157ed10bebf4d818f9639e971bbf0cfe7",
+  "raw_receipt_retained_privately": true,
+  "kernel_reports": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "statement_comparison": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "stages": {
+    "resolve_dependencies": "success",
+    "export_solution": "success",
+    "export_challenge": "success",
+    "check_axioms": "success",
+    "build_solution": "success",
+    "build_challenge": "success"
+  }
+}

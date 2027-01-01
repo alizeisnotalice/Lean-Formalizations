@@ -1,0 +1,57 @@
+{
+  "group": "A-main-quantitative",
+  "scope": "cold A plus independent fresh official B; original numbered/section-level targets",
+  "targets": [
+    "R604.actual_theorem_1_1",
+    "R604.actual_main_strong_below_two",
+    "R604.actual_main_weak_linear",
+    "R604.actual_theorem_1_2",
+    "R604.actual_theorem_2_1",
+    "R604.actual_proposition_8_2",
+    "R604.actual_section11_sharp_lower",
+    "R604.actual_plane_strong_p_upper",
+    "R604.actual_plane_weak_upper",
+    "R604.actual_plane_section13_lower",
+    "R604.actual_line_hilbert_log_interpolation",
+    "R604.actual_plane_log_interpolation"
+  ],
+  "retained_lean_modules_including_challenge_and_root": 845,
+  "complete_actual_compiled_solution_modules": 843,
+  "source_pruning": "Only transitive local import closure of actual compiled Solution + independent Challenge and package root; each retained source byte matches original official inputs. Unused unbuilt modules omitted.",
+  "cold_A_exit": 0,
+  "full_environment_axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "full_environment_missing": [],
+  "full_environment_bad": [],
+  "target_types_paired_fingerprint_equal": true,
+  "official_B_exit": 0,
+  "official_B_version": "0.2.0",
+  "official_B_sandboxed": true,
+  "official_B_judgement": "accepted",
+  "raw_official_B_JSON_sha256": "3eb10293a0364616860068c0545f2675e5f1a604c636f8529b8dff1732925996",
+  "raw_official_B_exit_receipt_sha256": "38418eddbf6286996f03e2cf5271c5d9ae989d9f5f8bd40b1a917268136b055a",
+  "raw_cold_A_exit_receipt_sha256": "a878d301ed7077b82a93d941f3ef999c4c967b17bca9392ba7affbf6c124f878",
+  "raw_cold_A_env_audit_sha256": "5361340096b441ae6030537a279984c9f3e633362ef70c48e8014398587f9fbd",
+  "raw_receipt_retained_privately": true,
+  "kernel_reports": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "statement_comparison": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "stages": {
+    "resolve_dependencies": "success",
+    "export_solution": "success",
+    "export_challenge": "success",
+    "check_axioms": "success",
+    "build_solution": "success",
+    "build_challenge": "success"
+  }
+}

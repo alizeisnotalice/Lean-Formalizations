@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "R604.original_proposition10_1_augmented_maximal",
+    "R604.original_augmented_maximal_square_sum",
+    "R604.paper_joint_theorem_9_1_uniform",
+    "R604.actual_joint_plane_frame_independent",
+    "R604.actual_radial_disk_cutoff",
+    "R604.paper_radial_disk_all_radii"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

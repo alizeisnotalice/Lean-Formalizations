@@ -1,0 +1,49 @@
+{
+  "group": "angular-refinement",
+  "scope": "unnumbered Section 12 almost-everywhere angular slope-dimension refinement; one additional target, not a separately completed dual-cold group",
+  "targets": [
+    "R604.actual_plane_angular_theorem_upper"
+  ],
+  "new_proof_modules_fresh_compile": 5,
+  "independent_challenge_modules_fresh_compile": 2,
+  "accepted_original_A_module_receipts_rechecked": 843,
+  "accepted_original_A_artifact_hashes_rechecked": 5058,
+  "full_environment_project_declarations": 9025,
+  "full_environment_reachable": 77361,
+  "full_environment_axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "full_environment_missing": [],
+  "full_environment_bad": [],
+  "official_from_export_exit": 0,
+  "official_version": "0.2.0",
+  "official_sandboxed": true,
+  "official_judgement": "accepted",
+  "raw_official_JSON_sha256": "0d946b79564b56867e3f393d58f15b13c6a28902811ca7a7e425e462a52e7c1d",
+  "raw_challenge_export_sha256": "9b2b90a3e1d8d690956512ea40c120e72bb12b71095643ae190990ad43e467e8",
+  "raw_solution_export_sha256": "579252e41fdbbbd0b61fd712a0df58bd7456a9c37da23936ec97848db6b9f0d5",
+  "raw_first_failed_JSON_sha256": "e0a6f930b2d2981226de3a2fcf346a558d11ede78626ccadcbcb17730cc8568c",
+  "first_failure_repair": "The same graph-vector definition used a differently named compiler-lifted numeral proof in the one-file Challenge. Split independent Challenge vocabulary into a separate module to match the original elaboration; exact unchanged proof and target statement, no solution dependency added to Challenge. The first rejected receipt retained privately.",
+  "kernel_reports": {
+    "con-ron": "success",
+    "con-leche": "success",
+    "Lean paranoid": "success",
+    "Lean default": "success"
+  },
+  "statement_comparison": {
+    "con-leche": "success",
+    "comparator": "success"
+  },
+  "stages": {
+    "resolve_dependencies": "skipped",
+    "export_solution": "skipped",
+    "export_challenge": "skipped",
+    "check_axioms": "success",
+    "build_solution": "skipped",
+    "build_challenge": "skipped"
+  },
+  "retained_lean_modules": 707,
+  "standalone_replay_metadata": "The public angular root includes the necessary Lake library declaration for independent vocabulary and exact remaining source; full clean replay not performed for this supplemental standalone package. Official result was from-export."
+}
