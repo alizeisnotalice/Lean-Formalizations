@@ -5,7 +5,9 @@ project:
     subsets of phase space between concentric balls of radii R−10⁻⁴R⁻³ and R. A normalized Schwartz
     function gives a positive signed Wigner integral at least c_d R^(d−7/2). For real-analytic boundary
     with strictly positive principal curvatures the inner radius becomes R−2·10⁻⁴R⁻³. These signed
-    quadratic forms witness growth of the positive spectral edge.
+    quadratic forms witness growth of the positive spectral edge. For the analytic positively curved
+    bodies E, the normalized signed Wigner integral also admits a lower bound c_d |E|^((2d−7)/(4d))
+    in actual phase-space volume, excluding any uniform upper bound with a smaller volume exponent.
   authors:
     - Zhihao Zheng
   license: Apache-2.0
