@@ -1,0 +1,5 @@
+PROJECT DECLARATIONS 6458
+REACHABLE 71973
+AXIOMS #[Quot.sound, Classical.choice, propext]
+MISSING #[]
+BAD #[]

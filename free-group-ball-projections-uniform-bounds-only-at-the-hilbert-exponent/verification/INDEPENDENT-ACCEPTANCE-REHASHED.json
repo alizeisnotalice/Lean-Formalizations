@@ -1,0 +1,33 @@
+{
+  "source_archive_sha256": "ffd306adbb86100daed2f6414182135de8f36e08f11d9e2810d5bf59f23a705c",
+  "source_manifest_sha256": "3a788a412c0efb9c5f4347b8dffc7631186687d4b041e1da14be081a52fa1fb6",
+  "source_files": 344,
+  "cold_A_modules": 330,
+  "cold_A_object_artifact_files": 1980,
+  "cold_A_full_environment": "PROJECT DECLARATIONS 6458\nREACHABLE 71973\nAXIOMS #[Quot.sound, Classical.choice, propext]\nMISSING #[]\nBAD #[]",
+  "cold_A_audit_sha256": "356795f3c443acc2af0121aa50f38e55b8349b21348e5aeb43bf8073410b2712",
+  "cold_B_report_sha256": "1794c3960e2db55c8174ddcf4c3289de3b51f3a184df298244e4cbdb9fd66f87",
+  "cold_B_exit": 0,
+  "cold_B_sandboxed": true,
+  "cold_B_target_count": 34,
+  "cold_B_observed_project_object_artifact_files": 2696,
+  "cold_B_verified_stage_names": [
+    "resolve_dependencies",
+    "export_solution",
+    "export_challenge",
+    "check_axioms",
+    "build_solution",
+    "build_challenge"
+  ],
+  "cold_B_compare": [
+    "comparator",
+    "con-leche"
+  ],
+  "cold_B_kernels": [
+    "con-ron",
+    "con-leche",
+    "Lean paranoid",
+    "Lean default"
+  ],
+  "external_publication": false
+}

@@ -1,0 +1,26 @@
+version: v0.4
+project:
+  name: "Free group ball projections: uniform bounds only at the Hilbert exponent"
+  description: Both ordinary and completely bounded ball projection norms grow by explicit positive powers outside the Hilbert exponent.
+  authors:
+    - Zhihao Zheng
+  license: Apache-2.0
+  responsible_maintainers:
+    - Zhihao Zheng
+classification:
+  arxiv:
+    - math.FA
+  msc2020:
+    - 43A22
+    - 46L51
+    - 47B10
+sources:
+  - title: "Free group ball projections: uniform bounds only at the Hilbert exponent"
+    authors:
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    id: https://hexagonmath.org/2612.09836v1
+    type: paper
+    location: https://hexagonmath.org/2612.09836v1
+    relationship: formalizes

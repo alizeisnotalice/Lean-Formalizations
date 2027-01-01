@@ -1,0 +1,7 @@
+{
+  "exit": 0,
+  "seconds": 120.49112915992737,
+  "targets": 34,
+  "evidence_sha256": "192b35bc8e3aba46b881428c4cc1e9827e4e6396a529f019b83a00b1a43a711a",
+  "mode": "Current read-only object recheck against hash-verified previous independent cold A, not a new cold rebuild."
+}
