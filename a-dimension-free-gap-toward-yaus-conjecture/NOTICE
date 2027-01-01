@@ -1,0 +1,4 @@
+Geometric and analytic source modules under YauGap are from
+https://github.com/alizeisnotalice/Lean-Formalizations/tree/283e3ee9e31e54a6cc0da2ee4a88efb97a150910/a-uniform-gap-above-n-over-two-toward-yaus-conjecture
+by Zhihao Zheng, under Apache-2.0. The exact included Lean source digests are listed in LEAN-SOURCE-SHA256SUMS. The challenge restates the underlying geometric
+definitions and uses a new dimension-independent quantifier order.

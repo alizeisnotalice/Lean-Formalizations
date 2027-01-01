@@ -1,0 +1,33 @@
+version: v0.4
+project:
+  name: A Dimension-Free Gap toward Yau's Conjecture
+  description: >-
+    Lean development for a single positive relative gain above the half bound
+    across all dimensions, for stationary probability stresses with common
+    ambient tests and for embedded minimal hypersurfaces.
+  authors: [Zhihao Zheng]
+  responsible_maintainers: [Zhihao Zheng]
+  license: Apache-2.0
+classification:
+  arxiv: [math.DG, math.AP]
+  msc2020: [53C42, 58J50, 35P15, 58J35]
+sources:
+  - title: A Dimension-Free Gap toward Yau's Conjecture
+    type: paper
+    authors: [Zimo Liu, Yibo Peng, Haotian Tang, Zhihao Zheng]
+    relationship: formalizes
+    url: https://hexagonmath.org/2612.10365v1
+    note: >-
+      Version 1. Source SHA-256
+      1adc527d19b0466a79bdb6ad54a36a9d2635b303e713e3e49100530d4ed8ff72.
+status:
+  scope: >-
+    Preliminary source-only development snapshot. Historical development
+    standard-axiom checks cover 63 designated target statements and 551 shared
+    foundation declarations. Exact literal scope, later corrections, independent
+    cold source builds and official Comparator acceptance remain pending.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No independent human review or registry acceptance is asserted.
+acknowledgements: This project uses Lean, Mathlib and the geometric library credited in NOTICE.
