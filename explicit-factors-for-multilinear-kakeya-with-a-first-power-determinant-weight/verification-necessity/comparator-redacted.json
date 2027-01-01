@@ -1,0 +1,52 @@
+{"version": "0.2.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 36924 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout":
+      "con-leche: accepted 30239 declarations, 3 axioms justified by the solution solution-export2.jsonl (36924 declarations accepted) (--verified)\ncon-leche: theorem PalomarR529Necessity.projected_cylinders justified by the solution\ncon-leche: theorem PalomarR529Necessity.exact_atomic_ratio justified by the solution\ncon-leche: theorem PalomarR529Necessity.first_power_necessary justified by the solution\n",
+      "stderr":
+      "con-leche: stats: phases: parse 2.8s (index 0.0s), check 1.7s\ncon-leche: stats: check pool: 1.791s wall, 12 workers, 36924 records, busy 21.259s (98.9%); tail 0.022s after the last start, 12 busy then, 0.076s worker-time in it (27.8%)\ncon-leche: stats: phases: parse 5.0s (index 0.0s), check 1.3s\ncon-leche: stats: check pool: 1.300s wall, 12 workers, 30239 records, busy 15.185s (97.2%); tail 0.049s after the last start, 12 busy then, 0.194s worker-time in it (32.9%)\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "export_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "config":
+  {"theorem_names":
+   ["PalomarR529Necessity.projected_cylinders",
+    "PalomarR529Necessity.exact_atomic_ratio",
+    "PalomarR529Necessity.first_power_necessary"],
+   "solution_module": "NecessitySolution",
+   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+   "definition_names": [],
+   "challenge_module": "NecessityChallenge"},
+  "compare_statements":
+  {"con-leche":
+   {"output":
+    {"proc":
+     {"stdout":
+      "con-leche: accepted 30239 declarations, 3 axioms justified by the solution solution-export2.jsonl (36924 declarations accepted) (--verified)\ncon-leche: theorem PalomarR529Necessity.projected_cylinders justified by the solution\ncon-leche: theorem PalomarR529Necessity.exact_atomic_ratio justified by the solution\ncon-leche: theorem PalomarR529Necessity.first_power_necessary justified by the solution\n",
+      "stderr":
+      "con-leche: stats: phases: parse 2.8s (index 0.0s), check 1.7s\ncon-leche: stats: check pool: 1.791s wall, 12 workers, 36924 records, busy 21.259s (98.9%); tail 0.022s after the last start, 12 busy then, 0.076s worker-time in it (27.8%)\ncon-leche: stats: phases: parse 5.0s (index 0.0s), check 1.3s\ncon-leche: stats: check pool: 1.300s wall, 12 workers, 30239 records, busy 15.185s (97.2%); tail 0.049s after the last start, 12 busy then, 0.194s worker-time in it (32.9%)\n"}},
+    "judgement": "success"},
+   "comparator": {"output": {"str": {"string": ""}}, "judgement": "success"}},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

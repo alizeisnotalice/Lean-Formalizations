@@ -1,0 +1,11 @@
+{
+  "challenge_module": "NecessityChallenge",
+  "solution_module": "NecessitySolution",
+  "theorem_names": [
+    "PalomarR529Necessity.projected_cylinders",
+    "PalomarR529Necessity.exact_atomic_ratio",
+    "PalomarR529Necessity.first_power_necessary"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

@@ -1,7 +1,7 @@
 version: v0.4
 project:
   name: Explicit factors for multilinear Kakeya with a first-power determinant weight
-  description: Explicit jointly measurable line factors, the first-power weighted multilinear Kakeya endpoint, radial matrix iteration, directional variation and tensor entropy, higher-dimensional affine and regular algebraic factors with the actual inverse Brascamp–Lieb constant.
+  description: Explicit jointly measurable line factors, the first-power weighted multilinear Kakeya endpoint, radial matrix iteration, directional variation and tensor entropy, higher-dimensional affine and regular algebraic factors with the actual inverse Brascamp–Lieb constant, and the necessity of the first determinant power.
   authors:
     - Zhihao Zheng
   license: Apache-2.0
@@ -23,13 +23,13 @@ sources:
     type: paper
     location: https://hexagonmath.org/2612.08465v1
     relationship: formalizes
-    note: All seven numbered results in the fixed public version, with earlier integrated endpoint results credited as in the source.
+    note: All seven numbered results and the unnumbered Section 7 determinant-power necessity result in the fixed public version, with earlier integrated endpoint results credited as in the source.
 related_formalizations:
   - id: https://github.com/alizeisnotalice/Lean-Formalizations/tree/main/real-phase-map-constants-and-countable-atomic-matrix-balancing
     relationship: builds-on
     note: The exact locally included Euclidean matrix operator and positive square-root foundation is reused.
 status:
-  scope: All seven numbered results. Two independent local clean-source replays passed all seven comparison targets and 745 unique standard-axiom guards. Sandboxed Comparator 0.2.0 passed all six stages, both statement comparers and all four kernels; no remote registration is claimed.
+  scope: Original seven numbered results and the unnumbered Section 7 necessity claim. The original seven independent targets passed two clean-source replays, 745 unique standard-axiom guards and the full sandboxed Comparator 0.2.0. Three supplemental independent targets passed actual new source builds, 35 additional standard-axiom guards and sandboxed Comparator 0.2.0 from-export comparison with both statement comparers and all four kernels. The supplement reused the previously verified dependencies; no complete new ten-target cold-source replay or remote registration is claimed.
 automation:
   methods:
     - method: other

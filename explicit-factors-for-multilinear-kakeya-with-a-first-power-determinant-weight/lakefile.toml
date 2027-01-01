@@ -19,3 +19,10 @@ name = "Solution"
 
 [[lean_lib]]
 name = "R450"
+
+
+[[lean_lib]]
+name = "NecessityChallenge"
+
+[[lean_lib]]
+name = "NecessitySolution"

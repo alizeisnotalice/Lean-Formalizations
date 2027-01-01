@@ -1,0 +1,62 @@
+{
+  "source_version": "https://hexagonmath.org/2612.08465v1",
+  "original_tex_sha256": "ea4b1bb7d4a7b87dcf9bb77c00bce12ef96659464ec0f5de365df4322354532e",
+  "original_public_commit": "482270d0e94c5d5a782b51a71e3054bbb9b5a201",
+  "original_source_files_byte_matched": 105,
+  "original_independent_clean_targets": 7,
+  "original_unique_named_guards": 745,
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "mathlib": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+  "supplement_source_builds": {
+    "R529/NecessityGeometry.lean": {
+      "exit_code": 0,
+      "source_sha256": "83744ec1b21aa32f1ef11d44bcdf97f011353832b014cfe21e9557c24db982e6",
+      "raw_log_sha256": "884633beeac456f6072627d2330250182d5f63497a6cbb2aa53be1279b5902f3"
+    },
+    "NecessityChallenge.lean": {
+      "exit_code": 0,
+      "source_sha256": "da4d3c68ab0b38097a9f9ada43ac9c3fb07162ebef3f708483fae64800e0a050",
+      "raw_log_sha256": "35e08602adae3bc4f51b708bc60864a4b971730b5dc5fb051bb3280c47dd1189"
+    },
+    "NecessitySolution.lean": {
+      "exit_code": 0,
+      "source_sha256": "7e1e264bab418b6b4f52ce2700e28801b4559f32d64df05c7d1c639c55ecd823",
+      "raw_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "supplement_guard_count": 35,
+  "supplement_guard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "supplement_actual_from_export": {
+    "comparator_version": "0.2.0",
+    "exit_code": 0,
+    "sandboxed": true,
+    "judgement": "accepted",
+    "target_count": 3,
+    "comparator_config_sha256": "f6e0e5c071c7ea0089461c9affe5c8bb200891486eb7f07d898491c8cf4e3474",
+    "challenge_export_bytes": 166970741,
+    "challenge_export_sha256": "6848d2d5850d24351fd6f1d30ed9c729aaf691f59baba9b9af78582e3e66c7c5",
+    "solution_export_bytes": 216616478,
+    "solution_export_sha256": "db526b0f35106e220fca1334721cbf4fb5eff6dbd172c1985c044ca99e3eb741",
+    "raw_report_sha256": "76a6a684e68fd14f0fcdde8b9aa6c6bb4bfcf191a0c6874d2472ff3c8c90af43",
+    "redacted_report_sha256": "d51b043d28ce840729b1e5453dda4ec2e3bf87d943c643a7da47e23e69a1a60a",
+    "redaction": "Replaced the absolute local path of the solution export by its bare filename. No verdict, theorem name or output other than this path was changed.",
+    "statement_comparers": {
+      "con-leche": "success",
+      "comparator": "success"
+    },
+    "kernel_reports": {
+      "con-ron": "success",
+      "con-leche": "success",
+      "Lean paranoid": "success",
+      "Lean default": "success"
+    },
+    "standard_axiom_check": "success",
+    "solution_export_kernel_declarations": 36924,
+    "challenge_export_conleche_declarations": 30239
+  },
+  "scope_limit": "Historical original seven targets passed prior independent clean-source checks. New modules were built from new source with prior verified dependencies; the new independent comparison uses separately built and exported modules. No complete new cold-source ten-target replay is claimed."
+}
